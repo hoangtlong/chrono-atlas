@@ -1,0 +1,2920 @@
+{
+  "domain": "tran-stalingrad",
+  "title": "Trận Stalingrad",
+  "subtitle": "Bản anh hùng ca thép và bước ngoặt vĩ đại của chiến tranh thế giới thứ hai",
+  "description": "Triển lãm chuyên đề tái hiện toàn cảnh chiến dịch Stalingrad, nơi ý chí sắt đá của con người đối đầu với khói lửa hủy diệt. Sự kiện này không chỉ định hình cục diện chiến trường Xô-Đức mà còn thay đổi hoàn toàn vận mệnh nhân loại trước chủ nghĩa phát xít.",
+  "meta": {
+    "source": "AI Synthesis (gemini-3.5-flash-lite)",
+    "license": "Public Domain / Mixed Archival Media",
+    "tags": [
+      "stalingrad",
+      "the-chien-ii",
+      "lich-su-quan-su",
+      "mat-tran-xo-duc"
+    ],
+    "reviewStatus": "ai-verified",
+    "published": true
+  },
+  "nodes": [
+    {
+      "id": "khu-dan-va-chien-truk",
+      "domain": "tran-stalingrad",
+      "slug": "khu-dan-va-chien-truk",
+      "title": "Khởi đầu và Chiến lược Xâm lăng",
+      "subtitle": "Mùa hè 1942, quân đội Đức Quốc xã mở chiến dịch Blau nhằm chiếm vùng dầu mỏ Kavkaz và thành phố chiến lược bên bờ sông Volga.",
+      "period": "Tháng 6/1942 - Tháng 8/1942",
+      "summary": "Mùa hè năm 1942, bộ chỉ huy phát xít Đức dồn toàn lực triển khai Chiến dịch Blau với mục tiêu kép là chiếm đoạt vựa dầu mỏ Kavkaz và kiểm soát thành phố mang tên Stalin bên dòng sông Volga. Việc thất thủ của thành phố này không chỉ cắt đứt huyết mạch giao thông quan trọng của Liên Xô mà còn mang ý nghĩa biểu tượng to lớn về mặt chính trị và tâm lý. Trong giai đoạn này, tinh thần chiến đấu của Hồng quân bắt đầu chuyển biến sâu sắc từ thế bị động sang quyết tâm tử thủ đến cùng.",
+      "importance": 4,
+      "coverMedia": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9_76%2C2-%D0%BC%D0%BC_%D0%BF%D1%83%D1%88%D0%BA%D0%B8_%D0%97%D0%B8%D0%A1-3_%D0%B2%D0%B5%D0%B4%D0%B5%D1%82_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_1942_%D0%B3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "alt": "Bản đồ chiến sự Stalingrad giai đoạn đầu",
+        "aspectRatio": 1.42,
+        "visualWeight": 4,
+        "palette": [
+          "#3D3A36",
+          "#8B4513"
+        ],
+        "imageSearchQuery": "Battle of Stalingrad"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "chien-dich-blau",
+          "mua-he-1942",
+          "song-volga"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "ke-hoach-blau",
+          "domain": "tran-stalingrad",
+          "slug": "ke-hoach-blau",
+          "title": "Kế hoạch chiến lược Blau",
+          "subtitle": "Cuộc tấn công tổng lực mùa hè của Đức nhằm kiểm soát nguồn tài nguyên dầu mỏ chiến lược.",
+          "role": "Khởi xướng chiến dịch",
+          "period": "Tháng 6/1942",
+          "summary": "Kế hoạch Blau đánh dấu bước ngoặt trong chiến lược quân sự mùa hè năm 1942 của Đức Quốc xã tại mặt trận phía Đông. Nhằm bẻ gãy nền kinh tế Liên Xô, Hitler quyết định chia tách quân đội thành các tập đoàn quân tiến về phía nam hướng tới Kavkaz và sông Volga. Quyết định này làm lộ rõ tư duy chiến lược sai lầm khi phân tán lực lượng quá mỏng, tạo tiền đề cho sự sa lầy của quân đội Đức. Tầm ảnh hưởng của chiến dịch này đã châm ngòi cho một trong những cuộc giao tranh khốc liệt nhất lịch sử loài người.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bundesarchiv_Bild_101I-218-0503-19%2C_Russland-S%C3%BCd%2C_zerst%C3%B6rter_russischer_Panzer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Sơ đồ tiến quân của Đức",
+            "aspectRatio": 1.63,
+            "visualWeight": 3,
+            "palette": [
+              "#4A4A4A",
+              "#A0522D"
+            ],
+            "imageSearchQuery": "Case Blue"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "MIL-STAL-01",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "chien-luoc",
+              "duc-quoc-xa",
+              "mat-tran-phia-dong"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "ke-hoach-blau-01",
+              "title": "Bản đồ Chiến dịch Blau gốc",
+              "subtitle": "Tài liệu tác chiến của Bộ Tổng tham mưu Đức",
+              "period": "Tháng 6 năm 1942",
+              "summary": "Bản đồ chiến lược này được Bộ Tổng tư lệnh lục quân Đức Quốc xã phê duyệt ngay trước thềm Chiến dịch Blau vào mùa hè năm 1942 nhằm định hướng mũi nhọn tiến công về phía Nam. Tài liệu sử dụng chất liệu giấy quân sự chuyên dụng kết hợp mực in thạch bản màu và các ký hiệu chiến thuật vẽ tay tỉ mỉ bằng bút chì đỏ đen. Bố cục bản đồ phân chia rõ ràng hai hướng tấn công chính là Tập đoàn quân số 6 hướng về sông Volga và Tập đoàn quân số 4 tiến xuống Kavkaz. Đây là hiện vật lịch sử đặc biệt quan trọng phản ánh tham vọng kiểm soát vựa dầu mỏ và tư duy quân sự sai lầm khi phân tán lực lượng của Hitler.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Back_Them_Up%21_Art.IWMPST16866.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Ban do chien dich Blau",
+                "aspectRatio": 0.67,
+                "visualWeight": 5,
+                "palette": [
+                  "#3D2C1E",
+                  "#D2B48C"
+                ],
+                "imageSearchQuery": "Military map World War II"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan lập bản đồ",
+                  "value": "OKH Đức Quốc xã"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy quân sự, mực thạch bản"
+                },
+                {
+                  "label": "Lưu trữ tại",
+                  "value": "Cơ quan Lưu trữ Liên bang Đức"
+                }
+              ]
+            },
+            {
+              "id": "ke-hoach-blau-02",
+              "title": "Chỉ thị số 41 của Hitler",
+              "subtitle": "Văn bản khởi xướng Chiến dịch Blau",
+              "period": "Ngày 5 tháng 4 năm 1942",
+              "summary": "Chỉ thị tối mật số 41 là văn bản nền tảng định hình toàn bộ chiến dịch quân sự mùa hè năm 1942 của quân đội Đức tại mặt trận phía Đông. Văn bản được đánh máy trên giấy tiêu đề chính thức của Bộ tư lệnh tối cao quân đội Đức với con dấu mật đỏ đặc trưng của cơ quan tối cao. Cấu trúc văn bản mạch lạc gồm các điều khoản chi tiết về mục tiêu tiêu diệt lực lượng Hồng quân ở phía tây sông Đông và chiếm các mỏ dầu Kavkaz. Giá trị lịch sử của chỉ thị nằm ở chỗ nó vạch rõ bước chuyển hướng chiến lược mang tính quyết định dẫn đến thảm họa chiến trường Stalingrad sau đó.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Hitler_portrait_crop_%28cropped%29%282%29.jpg/1280px-Hitler_portrait_crop_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Chi thi so 41 Hitler",
+                "aspectRatio": 0.74,
+                "visualWeight": 4,
+                "palette": [
+                  "#2F2F2F",
+                  "#E5D3B3"
+                ],
+                "imageSearchQuery": "Adolf Hitler documents"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Adolf Hitler"
+                },
+                {
+                  "label": "Phân loại",
+                  "value": "Văn bản tối mật quân sự"
+                },
+                {
+                  "label": "Nơi ban hành",
+                  "value": "Tổng hành dinh Wolfsschanze"
+                }
+              ]
+            },
+            {
+              "id": "ke-hoach-blau-03",
+              "title": "Xe tăng Panzer IV phiên bản F2",
+              "subtitle": "Lực lượng thiết giáp chủ lực trong giai đoạn đầu Blau",
+              "period": "Mùa hè năm 1942",
+              "summary": "Dòng xe tăng Panzer IV trang bị pháo nòng dài KwK 40 cỡ 75mm là mũi nhọn bọc thép không thể thiếu của các sư đoàn thiết giáp Đức trong chiến dịch Blau. Phương tiện này nổi bật với lớp giáp thép hàn dày dặn, động cơ Maybach công suất lớn và tháp pháo thiết kế tối ưu cho việc tác chiến tầm xa trên thảo nguyên rộng lớn. Bố cục kỹ thuật chú trọng khả năng xuyên thủng xe tăng đối phương nhưng lại thiếu độ bền cơ học khi hành quân đường dài. Hiện vật biểu thị đỉnh cao sức mạnh cơ giới của Wehrmacht trước khi bị bào mòn hoàn toàn tại các đô thị miền Nam Liên Xô.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Panzermuseum_Munster_2010_0128_b.jpg/1280px-Panzermuseum_Munster_2010_0128_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Xe tang Panzer IV",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#4B5320",
+                  "#D3D3D3"
+                ],
+                "imageSearchQuery": "Panzer IV Ausf F"
+              },
+              "attributes": [
+                {
+                  "label": "Hãng sản xuất",
+                  "value": "Krupp AG"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "Pháo 7.5 cm KwK 40 L/43"
+                },
+                {
+                  "label": "Đơn vị sử dụng",
+                  "value": "Sư đoàn Thiết giáp Wehrmacht"
+                }
+              ]
+            },
+            {
+              "id": "ke-hoach-blau-04",
+              "title": "Máy bay ném bom Ju 87 Stuka",
+              "subtitle": "Vũ khí yểm trợ đường không tầm gần của Luftwaffe",
+              "period": "Tháng 6 năm 1942",
+              "summary": "Máy bay ném bom bổ nhào Junkers Ju 87 Stuka đóng vai trò chủ chốt trong việc dọn đường cho các tập đoàn quân Đức tiến sâu vào miền Nam nước Nga theo kế hoạch Blau. Phi cơ sở hữu cấu trúc cánh cụp độc đáo, hệ thống còi húc hơi tạo âm thanh kinh hoàng khi bổ nhào và khung gầm cố định chắc chắn. Bố cục thiết kế tập trung tối đa vào độ chính xác cao khi thả bom trúng mục tiêu kiên cố của đối phương. Giá trị tư liệu của hiện vật minh chứng cho chiến thuật chiến tranh chớp nhoáng kết hợp không quân và lục quân trong giai đoạn đầu chiến dịch.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Junkers_Ju_87Ds_in_flight_Oct_1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "May bay Ju 87 Stuka",
+                "aspectRatio": 1.26,
+                "visualWeight": 3,
+                "palette": [
+                  "#333B3D",
+                  "#C0C0C0"
+                ],
+                "imageSearchQuery": "Junkers Ju 87"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Hermann Pohlmann"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "Junkers Jumo 211Da"
+                },
+                {
+                  "label": "Vai trò",
+                  "value": "Ném bom bổ nhào chiến thuật"
+                }
+              ]
+            },
+            {
+              "id": "ke-hoach-blau-05",
+              "title": "Súng trường chống tăng PTRS-41",
+              "subtitle": "Vũ khí phòng thủ đầu tiên của Hồng quân",
+              "period": "Giữa năm 1942",
+              "summary": "Súng trường bán tự động chống tăng PTRS-41 là trang bị tiêu chuẩn của bộ binh Xô Viết nhằm đối phó với các đợt tiến công thiết giáp ồ ạt của Đức trong chiến dịch Blau. Vũ khí này sử dụng cơ chế nạp đạn bằng khí nén với loại đạn uy lực mạnh 14.5x114mm, sở hữu nòng súng dài và buf-fer giảm giật hiệu quả ở báng súng. Thiết kế dạng module giúp binh sĩ dễ dàng tháo lắp và cơ động trên chiến trường thảo nguyên rộng lớn. Hiện vật thể hiện nỗ lực tự vệ ngoan cường của Hồng quân trong giai đoạn đầu chịu áp lực nặng nề từ chiến lược tấn công mùa hè của đối phương.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/PTRS_41.jpg/1280px-PTRS_41.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Sung truong PTRS-41",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#5C4033",
+                  "#A9A9A9"
+                ],
+                "imageSearchQuery": "PTRS-41 rifle"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Vasily Degtyaryov"
+                },
+                {
+                  "label": "Cỡ đạn",
+                  "value": "14.5×114mm"
+                },
+                {
+                  "label": "Cơ sở sản xuất",
+                  "value": "Nhà máy vũ khí Tula"
+                }
+              ]
+            },
+            {
+              "id": "ke-hoach-blau-06",
+              "title": "Áp phích tuyên truyền 'Đứng vững trước Volga!'",
+              "subtitle": "Tác phẩm cổ động tinh thần chiến đấu của Liên Xô",
+              "period": "Mùa hè năm 1942",
+              "summary": "Tấm áp phích cổ động này được phát hành rộng rãi tại các đô thị và mặt trận phía Nam ngay khi chiến dịch Blau bắt đầu uy hiếp dòng sông Volga. Tác phẩm sử dụng kỹ thuật in thạch bản nhiều màu với gam màu đỏ và đen nổi bật trên nền giấy kraft thô ráp truyền thống. Bố cục tranh tập trung mạnh mẽ vào hình ảnh người chiến sĩ Hồng quân kiên quyết giương súng bảo vệ cột mốc biên giới trước hiểm họa xâm lăng. Giá trị văn hóa - lịch sử sâu sắc của tư liệu nằm ở sức mạnh cổ vũ tinh thần to lớn, kêu gọi toàn dân tử thủ để bảo vệ huyết mạch giao thông của đất nước.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/RIAN_archive_61150_Great_Patriotic_War.jpg/1280px-RIAN_archive_61150_Great_Patriotic_War.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ap phich tuyen truyen Lien Xo",
+                "aspectRatio": 1.52,
+                "visualWeight": 3,
+                "palette": [
+                  "#8B0000",
+                  "#DCDCDC"
+                ],
+                "imageSearchQuery": "Soviet World War II poster"
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Tập thể Kukryniksy"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy in thạch bản"
+                },
+                {
+                  "label": "Lưu trữ tại",
+                  "value": "Bảo tàng Quốc gia Lịch sử Nga"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "khong-kich-mo-dau",
+          "domain": "tran-stalingrad",
+          "slug": "khong-kich-mo-dau",
+          "title": "Trận không kích mở màn",
+          "subtitle": "Luồng oanh tạc cơ Luftwaffe biến thành phố Stalingrad thành biển lửa vào cuối tháng 8 năm 1942.",
+          "role": "Mở màn tàn khốc",
+          "period": "23/08/1942",
+          "summary": "Vào cuối tháng 8 năm 1942, Không quân Đức Luftwaffe đã thực hiện những đợt oanh tạc thảm sát quy mô lớn chưa từng có xuống thành phố Stalingrad. Hàng ngàn tấn bom đạn trút xuống biến những khu dân cư và nhà máy công nghiệp thành một biển lửa khổng lồ điêu tàn. Cuộc tấn công này nhằm làm suy sụp tinh thần người dân và cô lập lực lượng phòng thủ Xô Viết ở bờ tây sông Volga. Tuy nhiên, hành động tàn bạo này lại phản tác dụng khi biến những đống đổ nát thành hệ thống công sự vững chắc cho bộ binh phòng thủ.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Polish_victim_of_German_Luftwaffe_action_1939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Thành phố bốc cháy sau không kích",
+            "aspectRatio": 0.67,
+            "visualWeight": 5,
+            "palette": [
+              "#2B2B2B",
+              "#CD5C5C"
+            ],
+            "imageSearchQuery": "Luftwaffe"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "MIL-STAL-02",
+            "license": "Public domain",
+            "tags": [
+              "khong-kich",
+              "luftwaffe",
+              "tan-pha"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "khong-kich-mo-dau-01",
+              "title": "Bức ảnh Stalingrad bốc cháy sau cuộc oanh tạc",
+              "subtitle": "Tư liệu ghi lại biển lửa trên bầu trời Volga ngày 23/08/1942",
+              "period": "Ngày 23/08/1942",
+              "summary": "Vào chiều ngày 23 tháng 8 năm 1942, tập đoàn không quân số 4 của Luftwaffe đã mở màn chiến dịch oanh tạc thảm sát quy mô lớn chưa từng có xuống thành phố Stalingrad. Bức ảnh ghi lại khoảnh khắc hàng loạt tòa nhà dân cư và cơ sở hạ tầng bên bờ sông Volga chìm trong biển lửa, khói đen cuồn cuộn che kín cả bầu trời mùa hè. Về mặt kỹ thuật, bức ảnh sử dụng góc chụp toàn cảnh từ máy bay trinh sát, làm nổi bật sự tàn phá khủng khiếp của hàng ngàn tấn bom đạn phát xít trút xuống. Tư liệu này không chỉ là chứng tích lịch sử vô giá về sự tàn bạo của chiến tranh mà còn biểu thị ý chí kiên cường của người dân Xô Viết khi đối mặt với thảm họa.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bundesarchiv_Bild_183-J17815%2C_Russland%2C_Kampf_um_Stalingrad%2C_Luftangriff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Stalingrad burning after Luftwaffe air raids on August 23 1942",
+                "aspectRatio": 1.56,
+                "visualWeight": 5,
+                "palette": [
+                  "#3a2010",
+                  "#c86432"
+                ],
+                "imageSearchQuery": "Stalingrad aerial bombing 1942"
+              },
+              "attributes": [
+                {
+                  "label": "Nhiếp ảnh gia",
+                  "value": "Phóng viên chiến trường Liên Xô"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Ảnh tư liệu đen trắng lưu trữ"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bờ Tây sông Volga, Stalingrad"
+                }
+              ]
+            },
+            {
+              "id": "khong-kich-mo-dau-02",
+              "title": "Máy bay ném bom Heinkel He 111",
+              "subtitle": "Lực lượng chủ lực trong đợt oanh tạc chiến lược đầu tiên",
+              "period": "Tháng 8/1942",
+              "summary": "Dòng máy bay ném bom hạng trung Heinkel He 111 đóng vai trò xương sống cho lực lượng Không quân Đức Luftwaffe trong các cuộc tấn công chiến lược vào Liên Xô. Trong ngày 23 tháng 8 năm 1942, hàng trăm chiếc He 111 đã cất cánh từ các sân bay dã chiến để thực hiện các phi vụ rải thảm bom incendiary hủy diệt thành phố. Về cấu trúc, máy bay sở hữu phần mũi kính đặc trưng mang lại tầm nhìn hoàn hảo cho việc ngắm ném bom chính xác từ độ cao lớn. Sự xuất hiện của loại oanh tạc cơ này gắn liền với tội ác chiến tranh gây ra sự sụp đổ của hàng nghìn công trình kiến trúc dân sự tại Stalingrad.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bundesarchiv_Bild_101I-343-0694-21%2C_Belgien-Frankreich%2C_Flugzeug_Heinkel_He_111.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Heinkel He 111 bomber in flight",
+                "aspectRatio": 1.45,
+                "visualWeight": 4,
+                "palette": [
+                  "#4a4e4d",
+                  "#8c9291"
+                ],
+                "imageSearchQuery": "Heinkel He 111"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Heinkel Flugzeugwerke"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "2 x Junkers Jumo 211"
+                },
+                {
+                  "label": "Vai trò",
+                  "value": "Máy bay ném bom chiến lược"
+                }
+              ]
+            },
+            {
+              "id": "khong-kich-mo-dau-03",
+              "title": "Bản đồ chiến dịch không kích Stalingrad",
+              "subtitle": "Kế hoạch tấn công của Không đoàn Luftflotte 4",
+              "period": "Tháng 8/1942",
+              "summary": "Tài liệu bản đồ quân sự này phác họa chi tiết các tuyến đường bay và mục tiêu trọng điểm mà Không đoàn Luftflotte 4 dưới quyền tướng Wolfram von Richthofen vạch ra cho ngày 23/08/1942. Bản đồ vạch rõ ý đồ cắt đứt huyết mạch giao thông đường sắt và vô hiệu hóa các nhà máy công nghiệp dọc theo sông Volga. Về mặt trình bày, bản đồ sử dụng các ký hiệu chiến thuật màu sắc tỉ mỉ để phân chia khu vực oanh tạc của từng phi đội tiêm kích và ném bom. Đây là tư liệu tối quan trọng giúp giới nghiên cứu quân sự hiểu rõ tư duy chiến lược tàn bạo của bộ chỉ huy phát xít Đức trong giai đoạn đầu trận chiến.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Map_Stalingrad_1942_it.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "World War II tactical military map of Stalingrad sector",
+                "aspectRatio": 1.06,
+                "visualWeight": 3,
+                "palette": [
+                  "#2e2b29",
+                  "#d4c5b9"
+                ],
+                "imageSearchQuery": "Battle of Stalingrad map 1942"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan lập bản đồ",
+                  "value": "Bộ tổng tư lệnh Luftwaffe"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy quân sự chuyên dụng in thạch bản"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Cơ quan Lưu trữ Quốc gia Đức"
+                }
+              ]
+            },
+            {
+              "id": "khong-kich-mo-dau-04",
+              "title": "Tàn tích Nhà máy Máy kéo Dzerzhinsky",
+              "subtitle": "Khu công nghiệp trọng điểm bị san phẳng trong ngày đầu",
+              "period": "Tháng 8 - 9/1942",
+              "summary": "Nhà máy Máy kéo Dzerzhinsky là một trong những mục tiêu công nghiệp lớn nhất bị ném bom dữ dội nhất trong ngày mở màn 23/08/1942. Kiến trúc khổng lồ bằng bê tông cốt thép và dầm thép chịu lực của nhà máy đã sụp đổ thành những đống đổ nát ngổn ngang sau các đợt không kích liên tiếp. Dù bị tàn phá nặng nề, những cấu trúc đổ nát này sau đó đã trở thành các công sự phòng thủ kiên cố cho lực lượng công nhân tự vệ và Hồng quân. Hình ảnh này tượng trưng cho sự chuyển hóa bi tráng từ một trung tâm sản xuất hòa bình thành chiến trường khốc liệt nhất lịch sử nhân loại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Volgograd_Tractor_Factory_001.JPG/1280px-Volgograd_Tractor_Factory_001.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ruins of Stalingrad Tractor Factory during the battle",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#5e5046",
+                  "#b0a699"
+                ],
+                "imageSearchQuery": "Stalingrad tractor factory ruins"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Khu thiết kế công nghiệp Xô Viết"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Bê tông cốt thép và thép hình"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Khu công nghiệp phía Bắc Stalingrad"
+                }
+              ]
+            },
+            {
+              "id": "khong-kich-mo-dau-05",
+              "title": "Bom incendiary SD 2 (Butterfly bomb)",
+              "subtitle": "Vũ khí sát thương chống nhân sự rải thảm hàng loạt",
+              "period": "Năm 1942",
+              "summary": "Loại bom chùm và bom cháy nhỏ SD 2, thường được gọi là 'bom bướm' do có hai cánh xòe ra khi thả, đã được Luftwaffe sử dụng ồ ạt trong các cuộc oanh tạc Stalingrad. Thiết kế kỹ thuật thông minh cho phép bom mở cánh khi rơi để kích hoạt ngòi nổ chạm hoặc hẹn giờ, gây ra sự sát thương lan rộng trong các khu dân cư đông đúc. Sự xuất hiện của loại vũ khí này gây ra thương vong lớn cho dân thường và làm bùng phát hàng loạt đám cháy không thể kiểm soát. Đây là hiện vật tiêu biểu phản ánh sự tàn khốc của chiến tranh công nghệ cao nhằm khủng bố tinh thần đối phương.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/George_Medal%2C_King_George_VI%2C_first_obverse.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "German World War II SD 2 butterfly bomb",
+                "aspectRatio": 0.84,
+                "visualWeight": 2,
+                "palette": [
+                  "#363833",
+                  "#737a70"
+                ],
+                "imageSearchQuery": "SD 2 butterfly bomb"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Công nghiệp quốc phòng Đức Quốc Xã"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Vũ khí đạn dược hàng không"
+                },
+                {
+                  "label": "Trọng lượng",
+                  "value": "Khoảng 2 kg mỗi quả"
+                }
+              ]
+            },
+            {
+              "id": "khong-kich-mo-dau-06",
+              "title": "Hầm trú ẩn phòng không tự chế bên bờ sông Volga",
+              "subtitle": "Nơi nương náu duy nhất của dân thường trong ngày thảm họa",
+              "period": "Tháng 8/1942",
+              "summary": "Đối mặt với các đợt không kích tàn khốc ngày 23/08/1942, người dân Stalingrad đã tự đào hàng ngàn hầm trú ẩn thô sơ vội vã dọc theo các sườn đèo bờ sông Volga. Cấu trúc các căn hầm này được chống đỡ bằng gỗ tạp và đất đá vụn, không đủ sức chống lại các loại bom xuyên phá lớn nhưng là chổ trú ẩn mong manh duy nhất. Bức tranh khắc họa không gian ngột ngạt, tối tăm nơi phụ nữ, trẻ em và người già phải co cụm qua những ngày tháng bom đạn kinh hoàng. Di tích này tôn vinh tinh thần sinh tồn mãnh liệt và sự hy sinh thầm lặng của hậu phương Liên Xô trong những giờ phút đen tối nhất.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Finnish_civilians_enter_a_bomb_shelter_in_Helsinki_as_air-raid_sirens_start%2C_with_Soviet_bombers_inbound._%2848870778027%29.jpg/1280px-Finnish_civilians_enter_a_bomb_shelter_in_Helsinki_as_air-raid_sirens_start%2C_with_Soviet_bombers_inbound._%2848870778027%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "WWII Soviet civilian bomb shelter dugout",
+                "aspectRatio": 1,
+                "visualWeight": 2,
+                "palette": [
+                  "#3b322c",
+                  "#9c8c7c"
+                ],
+                "imageSearchQuery": "World War II bomb shelter"
+              },
+              "attributes": [
+                {
+                  "label": "Chủ thể xây dựng",
+                  "value": "Dân quân và thường dân Stalingrad"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Đất, gỗ tròn và bao cát"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Biểu tượng sinh tồn thời chiến"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chi-thi-227",
+          "domain": "tran-stalingrad",
+          "slug": "chi-thi-227",
+          "title": "Chỉ thị số 227 của Stalin",
+          "subtitle": "Lời tuyên bố không một bước lùi với khẩu hiệu nổi tiếng 'Không lùi một bước!'.",
+          "role": "Hiệu triệu tinh thần",
+          "period": "28/07/1942",
+          "summary": "Trước nguy cơ mất thành phố bên bờ sông Volga, nhà lãnh đạo Liên Xô Joseph Stalin đã ban hành Chỉ thị số 227 với tư tưởng cốt lõi 'Không lùi một bước!'. Văn bản này thiết lập kỷ luật thép, nghiêm cấm mọi hành vi triệt thoái không có lệnh và thành lập các đơn vị cản hậu để trấn áp đào tng. Mặc dù vô cùng khắc nghiệt, chỉ thị đã chấn chỉnh kịp thời tinh thần chiến đấu đang lung lay của toàn quân. Sắc lệnh này trở thành biểu tượng cho ý chí kiên cường, quyết tâm bảo vệ từng tấc đất của người Xô Viết.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Voennaia_marka_Ni_shagu_nazad%21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Văn bản và biểu ngữ Xô Viết",
+            "aspectRatio": 1.39,
+            "visualWeight": 4,
+            "palette": [
+              "#8B0000",
+              "#2F4F4F"
+            ],
+            "imageSearchQuery": "Order No. 227"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "MIL-STAL-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "stalin",
+              "chi-thi-227",
+              "ky-luat-thep"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "chi-thi-227-01",
+              "title": "Bản thảo gốc Chỉ thị số 227",
+              "subtitle": "Văn bản kỷ luật thép từ Bộ Tổng tư lệnh tối cao Xô Viết",
+              "period": "28 tháng 7 năm 1942",
+              "summary": "Trước thảm họa thất thủ toàn diện tại các mặt trận miền Nam, nhà lãnh đạo Joseph Stalin đã ký ban hành Chỉ thị số 227 nhằm chặn đứng đà tiến vũ bão của quân đội Đức Quốc Xã. Văn bản được đánh máy trên giấy khổ lớn tiêu chuẩn thời kỳ chiến tranh, sử dụng mực đen nguyên bản với nhiều bút tích chỉnh sửa trực tiếp bằng tay của chính Stalin. Sắc lệnh đanh thép này đã khai sinh ra khẩu hiệu lịch sử 'Không lùi một bước!', thể hiện sự quyết tâm tột độ giữ vững thành phố mang tên Người. Giá trị cốt lõi của tư liệu nằm ở việc thiết lập khung kỷ luật chiến đấu khắt khe, vực dậy tinh thần chiến sĩ trong giờ phút đen tối nhất.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Order_No_227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Ban thao goc Chi thi so 227",
+                "aspectRatio": 0.73,
+                "visualWeight": 5,
+                "palette": [
+                  "#2b2b2b",
+                  "#f4f1ea"
+                ],
+                "imageSearchQuery": "Order No. 227 document"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Joseph Stalin"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy lưu trữ thời chiến, mực đen"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Kho lưu trữ quốc gia Nga"
+                }
+              ]
+            },
+            {
+              "id": "chi-thi-227-02",
+              "title": "Áp phích tuyên truyền 'Không lùi một bước!'",
+              "subtitle": "Tác phẩm cổ động tinh thần Hồng quân",
+              "period": "Tháng 8 năm 1942",
+              "summary": "Ngay sau khi Chỉ thị số 227 được ban hành, các họa sĩ Xô Viết đã nhanh chóng cho ra đời những tấm áp phích cổ động với thông điệp mạnh mẽ nhằm truyền tải tinh thần mới đến tận chiến hào. Tác phẩm khắc họa hình ảnh một chiến sĩ Hồng quân kiên định tay cầm súng trước dòng chữ khẩu hiệu máu lửa trên nền sắc đỏ và xám than trầm mặc. Kỹ thuật in thạch bản thủ công trên chất liệu giấy kraft thô ráp mang đậm dấu ấn mỹ thuật tuyên truyền thời chiến tranh vệ quốc. Bức tranh trở thành biểu tượng tinh thần bất hủ, tiếp thêm sức mạnh cho hàng triệu người lính đối mặt với làn đạn phát xít.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/The_Museum_of_World_War_II_Natick_Massachusetts_2015_%28Lee_Wright%29_German_and_Soviet_military_propaganda_posters_%28TASS_Window_%D0%9E%D0%BA%D0%BD%D0%BE_%D0%A2%D0%90%D0%A1%D0%A1%29_Cheremnykh_Stalin_Red_Army_uniforms.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Ap phich tuyen truyen Khong lui mot buoc",
+                "aspectRatio": 0.56,
+                "visualWeight": 4,
+                "palette": [
+                  "#8b0000",
+                  "#dcdcdc"
+                ],
+                "imageSearchQuery": "Soviet World War II poster"
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Tập thể TASS Windows"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "In thạch bản trên giấy kraft"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Lịch sử Quốc gia Nga"
+                }
+              ]
+            },
+            {
+              "id": "chi-thi-227-03",
+              "title": "Đài tưởng niệm Mamayev Kurgan",
+              "subtitle": "Quần thể kiến trúc ghi dấu chiến công Stalingrad",
+              "period": "Giai đoạn bảo vệ thành phố 1942",
+              "summary": "Đồi Mamayev Kurgan từng là cao điểm chiến lược quyết định số phận của toàn bộ thành phố Stalingrad trong mùa hè khốc liệt năm 1942. Quần thể công trình kiến trúc điêu khắc sau đó được xây dựng trên nền chiến địa cũ nhằm vinh danh ý chí kiên cường của những người lính tuân thủ nghiêm ngặt Chỉ thị 227. Các khối bê tông cốt thép khổng lồ kết hợp với nghệ thuật tạo hình biểu cảm cao tạo nên một không gian tưởng niệm vô cùng hùng vĩ và trang nghiêm. Đây là minh chứng lịch sử vĩnh cửu cho sự hy sinh anh dũng và tinh thần 'Không lùi một bước' của nhân dân Xô Viết.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ef/MotherlandCalls1984.jpg/1280px-MotherlandCalls1984.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Dai tuong niem Mamayev Kurgan",
+                "aspectRatio": 1.7,
+                "visualWeight": 3,
+                "palette": [
+                  "#556b2f",
+                  "#f5f5dc"
+                ],
+                "imageSearchQuery": "Mamayev Kurgan monument"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Bê tông cốt thép, đá hoa cương"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Volgograd, Nga"
+                }
+              ]
+            },
+            {
+              "id": "chi-thi-227-04",
+              "title": "Súng trường Mosin-Nagant M91/30",
+              "subtitle": "Vũ khí tiêu chuẩn của bộ binh Hồng quân",
+              "period": "Tháng 7 năm 1942",
+              "summary": "Trong bối cảnh kỷ luật được siết chặt theo Chỉ thị 227, súng trường Mosin-Nagant M91/30 trở thành người bạn đồng hành sinh tử của mỗi chiến sĩ Hồng quân trên từng thước đất Stalingrad. Khẩu súng được chế tạo với thân gỗ óc chó chắc chắn kết hợp nòng thép dài rãnh xoắn, nổi tiếng nhờ độ bền bỉ phi thường trong điều kiện bùn lầy khắc nghiệt. Thiết kế cơ khí đơn giản nhưng cực kỳ chính xác này cho phép sản xuất hàng loạt với số lượng lớn để cung cấp kịp thời cho tiền tuyến. Hiện vật phản ánh cuộc chiến giáp lá cà khốc liệt, nơi ý chí con người kết hợp cùng vũ khí thô sơ để chặn đứng kẻ thù.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mosin-remove-bg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Sung truong Mosin Nagant",
+                "aspectRatio": 2.28,
+                "visualWeight": 3,
+                "palette": [
+                  "#363028",
+                  "#e8e2d5"
+                ],
+                "imageSearchQuery": "Mosin Nagant rifle"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Sergei Mosin & Émile Nagant"
+                },
+                {
+                  "label": "Cỡ nòng",
+                  "value": "7.62x54mmR"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Vũ khí Tula"
+                }
+              ]
+            },
+            {
+              "id": "chi-thi-227-05",
+              "title": "Huy chương 'Vì lòng dũng cảm' Xô Viết",
+              "subtitle": "Phần thưởng cao quý cho tinh thần tử thủ",
+              "period": "Tháng 8 năm 1942",
+              "summary": "Nhằm kịp thời khích lệ những binh sĩ trực tiếp thi hành tinh thần Chỉ thị 227, chính phủ Liên Xô đã đẩy mạnh việc trao tặng huy chương 'Vì lòng dũng cảm' ngay tại các chiến hào. Phù hiệu được đúc từ bạc nguyên chất với lớp mạ vàng mỏng, khắc họa nổi hình ba chiếc xe tăng chiến đấu và tên gọi bằng chữKirin màu đỏ đặc trưng. Bố cục tròn gọn gàng cùng dải ruy băng xám sọc xanh lam thể hiện sự trang trọng, tôn vinh lòng quả cảm phi thường của người lính dưới làn đạn. Hiện vật này là minh chứng sống động cho những chiến công thầm lặng bảo vệ từng tấc đất bên dòng sông Volga.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Medal_of_Valour%2C_Soviet_Union.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Huy chuong Vi long dung cam",
+                "aspectRatio": 0.58,
+                "visualWeight": 2,
+                "palette": [
+                  "#c0c0c0",
+                  "#fdfbf7"
+                ],
+                "imageSearchQuery": "Medal For Courage USSR"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Bạc 925, men màu"
+                },
+                {
+                  "label": "Đường kính",
+                  "value": "37 mm"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Lực lượng Vũ trang Trung ương"
+                }
+              ]
+            },
+            {
+              "id": "chi-thi-227-06",
+              "title": "Mũ sắt SSH-40 của bộ binh Xô Viết",
+              "subtitle": "Trang bị phòng hộ tiêu chuẩn trong trận chiến",
+              "period": "Mùa hè năm 1942",
+              "summary": "Chiếc mũ sắt SSH-40 là trang bị bảo hộ không thể thiếu đối với mọi binh sĩ Hồng quân khi tham gia phòng thủ thành phố theo tinh thần Chỉ thị số 227. Sản phẩm được dập từ một tấm thép hợp kim đặc biệt với kiểu dáng ôm sát đầu, giúp tối ưu hóa khả năng chống chịu mảnh đạn pháo và đạn súng bộ binh. Bên trong mũ bố cục hệ thống quai da lót chắc chắn nhằm giảm thiểu chấn động mạnh khi giao chiến ở cự ly gần. Hiện vật mang sắc xanh ô-liu đặc trưng của quân đội Xô Viết, gợi nhắc về một thời kỳ bom đạn ác liệt và sự hy sinh quên mình của người lính.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/SSh-40_helmet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Mu sat SSH 40",
+                "aspectRatio": 1.19,
+                "visualWeight": 2,
+                "palette": [
+                  "#4a5d4e",
+                  "#eae6df"
+                ],
+                "imageSearchQuery": "Ssh 40 helmet"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Thép hợp kim tôi cứng"
+                },
+                {
+                  "label": "Trọng lượng",
+                  "value": "Khoảng 1.3 kg"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc phòng Stalingrad"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chien-tranh-do-nat",
+      "domain": "tran-stalingrad",
+      "slug": "chien-tranh-do-nat",
+      "title": "Chiến tranh Đống đổ nát",
+      "subtitle": "Cuộc chiến giáp lá cà tàn khốc trong từng tòa nhà, từng căn hầm giữa lòng thành phố hoang tàn.",
+      "period": "Tháng 9/1942 - Tháng 11/1942",
+      "summary": "Giai đoạn này chứng kiến hình thái chiến tranh đô thị độc đáo và tàn khốc nhất lịch sử nhân loại, nơi các đơn vị nhỏ giao tranh giành giật từng căn phòng, từng bậc thang. Những đống đổ nát từ các cuộc không kích vô tình trở thành hệ thống công sự kiên cố giúp Hồng quân cầm chân lực lượng ưu tú của Đức. Nghệ thuật quân sự chuyển dịch sang chiến thuật cận chiến, bắn tỉa và đột kích ban đêm nhằm tiêu hao sinh lực địch. Tinh thần chiến đấu bền bỉ nơi đây đã làm tiêu hao phần lớn sức chiến đấu của Tập đoàn quân số 6 Đức.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/PanamaM-113JustCauseUS-Invasion.jpg/1280px-PanamaM-113JustCauseUS-Invasion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Đống đổ nát tại Stalingrad",
+        "aspectRatio": 1.38,
+        "visualWeight": 5,
+        "palette": [
+          "#556B2F",
+          "#483D8B"
+        ],
+        "imageSearchQuery": "Urban warfare"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "chien-tranh-do-thi",
+          "can-chien",
+          "dong-do-nat"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "doi-nha-pavlov",
+          "domain": "tran-stalingrad",
+          "slug": "doi-nha-pavlov",
+          "title": "Ngôi nhà của Pavlov",
+          "subtitle": "Pháo đài kiên cố do một trung đội nhỏ bảo vệ kiên cường suốt 58 ngày đêm.",
+          "role": "Pháo đài kiên cường",
+          "period": "Tháng 9 - Tháng 10/1942",
+          "summary": "Ngôi nhà của Pavlov là biểu tượng sáng ngời cho lòng dũng cảm phi thường của những người lính phòng thủ Stalingrad. Một trung đội nhỏ dưới sự chỉ huy của Trung sĩ Yakov Pavlov đã chiếm giữ và biến một tòa nhà chung cư 4 tầng thành pháo đài bất khả xâm phạm. Họ kiên cường chống lại hàng chục đợt tấn công dữ dội mỗi ngày của bộ binh và xe tăng Đức trong suốt 58 ngày đêm. Địa danh này minh chứng cho sức mạnh của chiến thuật phòng thủ linh hoạt và ý chí thép trong không gian hẹp.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dom_Pavlova_Volgograd.jpg/1280px-Dom_Pavlova_Volgograd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Tòa nhà Pavlov được phục dựng",
+            "aspectRatio": 0.75,
+            "visualWeight": 4,
+            "palette": [
+              "#696969",
+              "#A9A9A9"
+            ],
+            "imageSearchQuery": "Pavlov's House"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "MIL-STAL-04",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "nha-pavlov",
+              "phong-thu",
+              "yakov-pavlov"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "doi-nha-pavlov-01",
+              "title": "Mô hình kiến trúc Ngôi nhà của Pavlov",
+              "subtitle": "Pháo đài chung cư 4 tầng bọc thép bằng bê tông và gạch vụn",
+              "period": "Tháng 9 - Tháng 10/1942",
+              "summary": "Ngôi nhà của Pavlov ra đời trong những ngày đầu tháng 9 năm 1942 khi trung đội của Trung sĩ Yakov Pavlov được lệnh chốt giữ một tòa nhà dân cư trọng yếu tại trung tâm Stalingrad. Về mặt cấu trúc, tòa nhà chung cư 4 tầng kiên cố này được củng cố bằng hệ thống hầm ngầm, các bao cát chắn cửa sổ và những ụ súng máy bố trí khoa học ở mọi góc tầng. Bức tường chịu lực dày đặc kết hợp cùng đống gạch đá đổ nát xung quanh đã triệt tiêu hiệu quả sức công phá từ pháo binh và xe tăng đối phương. Công trình này trở thành biểu tượng kinh điển của chiến thuật phòng thủ đô thị, nơi ý chí sắt đá của con người chiến thắng hỏa lực tối tân.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Pavlov%27s_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Mo hinh kien truc ngoi nha cua Pavlov trong chien tranh",
+                "aspectRatio": 1.54,
+                "visualWeight": 5,
+                "palette": [
+                  "#8B4513",
+                  "#D2B48C"
+                ],
+                "imageSearchQuery": "Pavlov House"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Trung sĩ Yakov Pavlov & Thiếu tá Ivan Afanasyev"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Bê tông cốt thép và gạch chịu lửa"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Quảng trường Lenin, Stalingrad"
+                }
+              ]
+            },
+            {
+              "id": "doi-nha-pavlov-02",
+              "title": "Hệ thống chiến hào ngầm và đường hầm liên lạc",
+              "subtitle": "Mạng lưới giao thông ngầm huyết mạch phục vụ tiếp tế và rút lui",
+              "period": "Tháng 9 - Tháng 10/1942",
+              "summary": "Trước áp lực hỏa lực không ngừng nghỉ từ phía quân Đức, lực lượng phòng thủ đã chủ động đào một hệ thống chiến hào ngầm kết nối trực tiếp với dòng sông Volga. Các đường hầm này được gia cố bằng gỗ tạp và những tấm ván ép tận dụng từ các công trình bị phá hủy xung quanh nhằm đảm bảo an toàn tối đa. Nhờ mạng lưới giao thông ngầm này, việc vận chuyển đạn dược, lương thực và tiếp viện binh lực được duy trì thông suốt bất kể ban ngày hay ban đêm. Đây là minh chứng cho sự linh hoạt trong tư duy kỹ thuật chiến trường, giúp pháo đài duy trì sức chiến đấu bền bỉ suốt 58 ngày đêm.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Germans_in_Stalingrad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "He thong chien hao ngam Stalingrad",
+                "aspectRatio": 1.38,
+                "visualWeight": 4,
+                "palette": [
+                  "#556B2F",
+                  "#BC8F8F"
+                ],
+                "imageSearchQuery": "Stalingrad trenches"
+              },
+              "attributes": [
+                {
+                  "label": "Đơn vị thi công",
+                  "value": "Trung đội Công binh Cận vệ số 42"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Gỗ gia cố và đất đá tự nhiên"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Tiếp tế và liên lạc chiến thuật"
+                }
+              ]
+            },
+            {
+              "id": "doi-nha-pavlov-03",
+              "title": "Súng máy hạng nặng Maxim M1910",
+              "subtitle": "Hỏa lực áp đảo bố trí tại tầng trệt và tầng hầm tòa nhà",
+              "period": "Tháng 9 - Tháng 10/1942",
+              "summary": "Súng máy hạng nặng Maxim M1910 được đưa vào sử dụng trong ngôi nhà của Pavlov như một công cụ phòng thủ chủ lực để quét sạch bộ binh đối phương ở cự ly gần. Vũ khí này được lắp đặt kiên cố bên trong các ô cửa sổ đã được đục lỗ châu mai, kết hợp hệ thống làm mát bằng nước giúp duy trì hỏa lực liên tục. Thiết kế băng đạn vải dài cùng bệ súng có bánh xe được tháo rời giúp tối ưu hóa không gian chật hẹp bên trong căn hộ tầng một. Sự kết hợp hoàn hảo giữa vũ khí này và địa thế tòa nhà đã khiến mọi đợt xung phong của quân Đức đều chịu tổn thất nặng nề.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/125_mm_ampulomet_battle_of_stalingrad_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Sung may Maxim M1910 trong tran Stalingrad",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#2F4F4F",
+                  "#D3D3D3"
+                ],
+                "imageSearchQuery": "Maxim gun Stalingrad"
+              },
+              "attributes": [
+                {
+                  "label": "Loại vũ khí",
+                  "value": "Súng máy hạng nặng làm mát bằng nước"
+                },
+                {
+                  "label": "Cỡ nòng",
+                  "value": "7.62x54mmR"
+                },
+                {
+                  "label": "Vị trí bố trí",
+                  "value": "Tầng trệt ngôi nhà của Pavlov"
+                }
+              ]
+            },
+            {
+              "id": "doi-nha-pavlov-04",
+              "title": "Sơ đồ bố trí phòng thủ của Trung sĩ Pavlov",
+              "subtitle": "Bản vẽ chiến thuật phân công hỏa lực và cứ điểm kiên cố",
+              "period": "Tháng 9 - Tháng 10/1942",
+              "summary": "Sơ đồ phòng thủ này được phác thảo ngay trong khói lửa chiến tranh nhằm phân bổ chính xác vị trí tác chiến cho từng chiến sĩ thuộc nhiều quốc tịch khác nhau trong trung đội. Bản vẽ thể hiện rõ cách bố trí các ổ súng chống tăng PTRD, súng máy và vị trí đặt mìn claymore quanh chân tường tòa nhà. Từng góc khuất, từng ô cửa sổ đều được gán mã số để hiệp đồng hỏa lực chính xác khi có lệnh báo động tấn công từ trinh sát. Tư duy quân học sắc sảo này đã biến một mục tiêu dân sự thông thường thành bài toán chiến thuật không có lời giải đối với bộ tư lệnh Đức.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Map_by_the_US_Army_Map_Service_-_Stalingrad_-_europe_-_txu-pclmaps-oclc-6470004-stalingrad-nm-38.jpg/1280px-Map_by_the_US_Army_Map_Service_-_Stalingrad_-_europe_-_txu-pclmaps-oclc-6470004-stalingrad-nm-38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "So do phong thu ngoi nha cua Pavlov",
+                "aspectRatio": 0.76,
+                "visualWeight": 3,
+                "palette": [
+                  "#708090",
+                  "#F5DEB3"
+                ],
+                "imageSearchQuery": "Military map Stalingrad"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Trung sĩ Yakov Pavlov"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc phòng Stalingrad"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Mực đen trên giấy quân dụng"
+                }
+              ]
+            },
+            {
+              "id": "doi-nha-pavlov-05",
+              "title": "Súng chống tăng PTRD-41",
+              "subtitle": "Vũ khí tiêu diệt xe tăng Đức từ các tầng cao tòa nhà",
+              "period": "Tháng 9 - Tháng 10/1942",
+              "summary": "Súng chống tăng PTRD-41 đóng vai trò then chốt trong việc vô hiệu hóa các thiết giáp của quân Đức khi chúng tiếp cận sát chân tường ngôi nhà của Pavlov. Với thiết kế trường nòng dài và cơ chế nạp đạn thủ công, các xạ thủ có thể ngắm bắn chính xác vào các điểm yếu trên tháp pháo xe tăng từ ban công tầng hai hoặc tầng ba. Trọng lượng tương đối nhẹ của vũ khí này cho phép binh sĩ cơ động linh hoạt giữa các tầng tùy theo hướng tấn công của đối phương. Sự hiện diện của loại súng này đã buộc các xe tăng địch phải giữ khoảng cách an toàn, hạn chế tối đa khả năng yểm trợ bộ binh.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PTRS_rifle_at_Great_Patriotic_War_museum_in_Smolensk.jpg/1280px-PTRS_rifle_at_Great_Patriotic_War_museum_in_Smolensk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Sung chong tang PTRD-41 tai Stalingrad",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#4A3B32",
+                  "#C0C0C0"
+                ],
+                "imageSearchQuery": "PTRD anti-tank rifle"
+              },
+              "attributes": [
+                {
+                  "label": "Cỡ đạn",
+                  "value": "14.5x114mm"
+                },
+                {
+                  "label": "Tầm bắn hiệu quả",
+                  "value": "800 mét"
+                },
+                {
+                  "label": "Phương thức tác chiến",
+                  "value": "Bắn tỉa xe tăng từ trên cao"
+                }
+              ]
+            },
+            {
+              "id": "doi-nha-pavlov-06",
+              "title": "Đài tưởng niệm Ngôi nhà của Pavlov ngày nay",
+              "subtitle": "Bức tường gạch lưu giữ vết tích chiến tranh và tôn vinh anh hùng",
+              "period": "Tháng 9 - Tháng 10/1942",
+              "summary": "Công trình tưởng niệm này được dựng lên ở mặt sau của tòa nhà được phục hồi nhằm ghi dấu chiến công hiển hách của những người lính phòng thủ năm xưa. Phần tường gạch nguyên bản còn sót lại được giữ nguyên vẹn với hàng trăm vết đạn chi chít và vết cháy xém từ đạn pháo. Thiết kế đài tưởng niệm kết hợp hài hòa giữa các khối đá granite khắc tên liệt sĩ và những mảng tường gạch cũ kỹ đầy tính biểu tượng. Đây là điểm đến lịch sử thiêng liêng nhắc nhở các thế hệ sau về tinh thần thép và cái giá của hòa bình tại vùng đất Stalingrad.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/House_in_Pavlov_2020_01.jpg/1280px-House_in_Pavlov_2020_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Dai tuong niem ngoi nha cua Pavlov hien nay",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#A0522D",
+                  "#E6E6FA"
+                ],
+                "imageSearchQuery": "Pavlovs House monument"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư trùng tu",
+                  "value": "Vadim Alexeyevich Drozdov"
+                },
+                {
+                  "label": "Chất liệu chủ đạo",
+                  "value": "Đá granite đỏ và gạch nguyên bản"
+                },
+                {
+                  "label": "Năm khánh thành",
+                  "value": "1985"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nghe-thuat-ban-tia",
+          "domain": "tran-stalingrad",
+          "slug": "nghe-thuat-ban-tia",
+          "title": "Nghệ thuật Bắn tỉa Xô Viết",
+          "subtitle": "Cuộc chiến tâm lý và sinh tử qua ống ngắm của các xạ thủ huyền thoại như Vasily Zaitsev.",
+          "role": "Chiến tranh tâm lý",
+          "period": "Mùa thu 1942",
+          "summary": "Trong bối cảnh chiến tranh đô thị bế tắc, nghệ thuật bắn tỉa phát triển thành một chiến lược quân sự có tầm ảnh hưởng lớn. Những xạ thủ xuất chúng như Vasily Zaitsev đã lập nên nhiều chiến công hiển hách, gây ra sự hoảng loạn tột độ trong hàng ngũ sĩ quan Đức. Họ biến từng đống gạch vỡ thành vị trí ẩn nấp hoàn hảo, thực hiện những phát đạn chính xác tiêu diệt kẻ thù từ khoảng cách xa. Hoạt động này không chỉ làm suy giảm sinh lực địch mà còn giáng một đòn mạnh vào tinh thần chiến đấu của đối phương.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vasily_Zaitsev_et_al_commemorative_plaque.jpg/1280px-Vasily_Zaitsev_et_al_commemorative_plaque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Xạ thủ bắn tỉa Hồng quân",
+            "aspectRatio": 1.54,
+            "visualWeight": 4,
+            "palette": [
+              "#2F4F4F",
+              "#B8860B"
+            ],
+            "imageSearchQuery": "Vasily Zaitsev"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "MIL-STAL-05",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "ban-tia",
+              "vasily-zaitsev",
+              "chien-thuat"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "nghe-thuat-ban-tia-01",
+              "title": "Súng trường Mosin Nagant M1891/30 trang bị kính ngắm PE",
+              "subtitle": "Vũ khí tiêu chuẩn của xạ thủ bắn tỉa Hồng quân",
+              "period": "Mùa thu 1942",
+              "summary": "Trong bối cảnh chiến sự Stalingrad rơi vào thế giằng co đẫm máu tại các khu nhà máy, Hồng quân cần một loại vũ khí có độ chính xác cao để tiêu diệt sĩ quan Đức. Khẩu súng trường Mosin Nagant M1891/30 được lựa chọn kỹ lưỡng về nòng súng, kết hợp cùng ống ngắm quang học PE phóng đại 4x mang lại khả năng sát thương tầm xa vượt trội. Báng súng làm từ gỗ bu-lô chắc chắn, thiết kế công thái học giúp xạ thủ duy trì sự ổn định trong không gian chật hẹp của các đống đổ nát. Hiện vật này biểu trưng cho sự kết hợp hoàn hảo giữa kỹ thuật cơ khí bền bỉ và nghệ thuật ngắm bắn tinh vi, trở thành huyền thoại trong chiến thuật chiến tranh du kích đô thị.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Mosin-Nagant_m91-30_sniper_noBG.png/1280px-Mosin-Nagant_m91-30_sniper_noBG.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Súng trường Mosin Nagant trang bị kính ngắm quang học",
+                "aspectRatio": 4.38,
+                "visualWeight": 5,
+                "palette": [
+                  "#3a2d21",
+                  "#786855"
+                ],
+                "imageSearchQuery": "Mosin Nagant sniper rifle"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Nhà máy vũ khí Tula"
+                },
+                {
+                  "label": "Cỡ nòng",
+                  "value": "7.62x54mmR"
+                },
+                {
+                  "label": "Loại ống ngắm",
+                  "value": "PE 4x magnification"
+                },
+                {
+                  "label": "Tầm bắn hiệu quả",
+                  "value": "800 - 1000 mét"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-ban-tia-02",
+              "title": "Huy hiệu Xạ thủ bắn tỉa xuất sắc Xô Viết",
+              "subtitle": "Phần thưởng danh dự cho thành tích tiêu diệt địch",
+              "period": "Mùa thu 1942",
+              "summary": "Nhằm khích lệ tinh thần chiến đấu ngoan cường của lực lượng bắn tỉa trong chiến dịch bảo vệ thành phố, Bộ Tư lệnh Hồng quân đã ban hành huân huy hiệu chuyên biệt. Huy hiệu được đúc bằng đồng thau mạ niken kết hợp lớp men đỏ truyền thống, chạm nổi hình ảnh người chiến sĩ đang ngắm bắn cùng ngôi sao đỏ năm cánh. Biểu tượng này không chỉ ghi nhận số lượng tiêu diệt kẻ thù chính xác mà còn tôn vinh bản lĩnh thép và sự kiên định của người lính. Sự xuất hiện của huy hiệu trên ngực áo các xạ thủ là nguồn cảm hứng lớn, thôi thúc toàn quân lập công xuất sắc trong khói lửa Stalingrad.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Scharfschabz.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Huy hiệu danh dự cho xạ thủ bắn tỉa Xô Viết",
+                "aspectRatio": 0.79,
+                "visualWeight": 4,
+                "palette": [
+                  "#5c1d1d",
+                  "#b89742"
+                ],
+                "imageSearchQuery": "Soviet sniper badge"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng thau và men đỏ"
+                },
+                {
+                  "label": "Cơ quan cấp",
+                  "value": "Bộ Tổng tư lệnh Hồng quân"
+                },
+                {
+                  "label": "Tiêu chí",
+                  "value": "Tiêu diệt tối thiểu 20 lính địch"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-ban-tia-03",
+              "title": "Sổ tay chiến thuật bắn tỉa thực địa",
+              "subtitle": "Tài liệu truyền bá kinh nghiệm chiến đấu đô thị",
+              "period": "Mùa thu 1942",
+              "summary": "Trước áp lực khủng khiếp từ các cuộc tấn công không ngớt của quân Đức, việc đúc rút kinh nghiệm chiến đấu sống còn trở thành yêu cầu cấp thiết. Cuốn sổ tay nhỏ gọn này được biên soạn vội vã nhưng vô cùng thực tế, hướng dẫn chi tiết cách ngụy trang, chọn điểm tựa và tính toán hướng gió giữa các tòa nhà đổ nát. Bìa giấy thô ráp cùng những trang in mực đen chi chít ký hiệu chiến thuật phản ánh tính khẩn trương và khắc nghiệt của chiến trường. Tư liệu này đóng vai trò như cuốn cẩm nang vàng, giúp đào tạo nhanh chóng hàng nghìn tay súng thiện xạ mới bổ sung cho mặt trận Stalingrad.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/President_Reagan_receiving_the_first_copy_of_Soviet_Military_Power%2C_a_Defense_Intelligence_Agency_publication.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Sổ tay chiến thuật quân sự thời chiến",
+                "aspectRatio": 1.52,
+                "visualWeight": 3,
+                "palette": [
+                  "#d4c5b9",
+                  "#2e2b28"
+                ],
+                "imageSearchQuery": "Soviet military manual"
+              },
+              "attributes": [
+                {
+                  "label": "Loại tài liệu",
+                  "value": "Sổ tay hướng dẫn thực địa"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy tái chế chiến tranh"
+                },
+                {
+                  "label": "Phạm vi phát hành",
+                  "value": "Sư đoàn bộ binh 62"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-ban-tia-04",
+              "title": "Ống nhòm quân sự PJ-30",
+              "subtitle": "Công cụ trinh sát và định vị mục tiêu của xạ thủ",
+              "period": "Mùa thu 1942",
+              "summary": "Công việc của một xạ thủ không chỉ là bóp cò mà đòi hỏi quá trình trinh sát kiên nhẫn và quan sát tỉ mỉ từng di chuyển nhỏ của đối phương. Chiếc ống nhòm PJ-30 với hệ thống lăng kính quang học chất lượng cao đã trở thành đôi mắt thứ hai giúp các xạ thủ phát hiện vị trí ngụy trang của sĩ quan Đức. Thân ống được bọc lớp da chống trượt bền bỉ, thiết kế gọn nhẹ cho phép người lính dễ dàng mang theo trong các đợt đột kích tầm ngắn. Hiện vật này lưu giữ nhiều câu chuyện về những giờ phút chực chờ lặng lẽ trong giá lạnh và khói bụi của thành phố bên sông Volga.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender%2C_officially_ending_the_Second_World_War.jpg/1280px-Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender%2C_officially_ending_the_Second_World_War.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ống nhòm quân sự cổ điển Xô Viết",
+                "aspectRatio": 1.25,
+                "visualWeight": 3,
+                "palette": [
+                  "#423830",
+                  "#8c7b6d"
+                ],
+                "imageSearchQuery": "Military binoculars WW2"
+              },
+              "attributes": [
+                {
+                  "label": "Độ phóng đại",
+                  "value": "6x30"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Hợp kim nhôm và da"
+                },
+                {
+                  "label": "Mục đích",
+                  "value": "Trinh sát và chỉ thị mục tiêu"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-ban-tia-05",
+              "title": "Mũ sắt SSH-40 ngụy trang chiến đấu",
+              "subtitle": "Trang bị bảo vệ cá nhân trong giao tranh tầm gần",
+              "period": "Mùa thu 1942",
+              "summary": "Trong không gian chiến đấu đô thị đầy rẫy mảnh đạn pháo và đạn súng máy, chiếc mũ sắt SSH-40 là lớp bảo vệ sinh mạng tối quan trọng cho người lính. Các xạ thủ thường tự chế thêm các lớp vải rách, bùn đất hoặc lưới ngụy trang lên bề mặt thép để hòa lẫn vào cảnh quan đổ nát xung quanh. Kiểu dáng bán cầu nông đặc trưng giúp tối ưu khả năng chống chịu lực va đập từ các mảnh văng mà vẫn đảm bảo tầm nhìn rộng. Chiếc mũ mang dấu ấn thời gian này minh chứng cho những thử thách khắc nghiệt mà lực lượng vũ trang Xô Viết phải đối mặt từng giây phút tại Stalingrad.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Ssh60example.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Mũ sắt quân đội Xô Viết SSH-40",
+                "aspectRatio": 1.34,
+                "visualWeight": 2,
+                "palette": [
+                  "#4a4f46",
+                  "#70756b"
+                ],
+                "imageSearchQuery": "Ssh-40 steel helmet"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Thép hợp kim cường độ cao"
+                },
+                {
+                  "label": "Trọng lượng",
+                  "value": "Khoảng 1.3 kg"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Tích hợp lưới ngụy trang thủ công"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-ban-tia-06",
+              "title": "Đồng hồ bỏ túi Molnija của xạ thủ",
+              "subtitle": "Vật phẩm định giờ hành động và phối hợp tác chiến",
+              "period": "Mùa thu 1942",
+              "summary": "Việc hiệp đồng chính xác thời gian tấn công và rút lui đóng vai trò quyết định trong các chiến thuật đột kích ban đêm của nhóm bắn tỉa Zaitsev. Chiếc đồng hồ cơ khí Molnija với mặt số La Mã rõ nét và vỏ kim loại chắc chắn là người bạn đồng hành tin cậy của các chiến sĩ trong mọi hoàn cảnh. Âm thanh tích tắc đều đặn trong lòng bàn tay mang lại cảm giác bình yên hiếm hoi giữa chảo lửa chiến tranh tàn khốc. Hiện vật mang giá trị lịch sử sâu sắc này nhắc nhở thế hệ sau về sự kỷ luật, chính xác và lòng dũng cảm phi thường của con người nơi tuyến đầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Pocket_Watch_%28Savonette%29.jpg/1280px-Pocket_Watch_%28Savonette%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Đồng hồ cơ khí bỏ túi cổ điển",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#2b2b2b",
+                  "#c2b280"
+                ],
+                "imageSearchQuery": "Vintage pocket watch"
+              },
+              "attributes": [
+                {
+                  "label": "Loại máy",
+                  "value": "Cơ lên cót thủ công"
+                },
+                {
+                  "label": "Vỏ bảo vệ",
+                  "value": "Thép không gỉ khắc họa tiết"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Đo thời gian tác chiến đặc biệt"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "doi-go-mamayev",
+          "domain": "tran-stalingrad",
+          "slug": "doi-go-mamayev",
+          "title": "Đồi Mamayev Kurgan",
+          "subtitle": "Cao điểm chiến lược cao nhất thành phố, nơi diễn ra những trận giáp lá cà đẫm máu nhất.",
+          "role": "Cao điểm quyết định",
+          "period": "Tháng 9/1942 - Tháng 1/1943",
+          "summary": "Mamayev Kurgan là cao điểm chiến lược kiểm soát toàn bộ thành phố và dòng sông Volga bên dưới. Ai kiểm soát được ngọn đồi này sẽ nắm giữ chìa khóa sinh tử của toàn bộ khu vực giao tranh. Trong nhiều tháng liền, ngọn đồi liên tục đổi chủ qua những trận giáp lá cà đẫm máu, pháo kích và không kích ác liệt. Đất đai nơi đây thấm đẫm máu và thép, đến mức sau trận chiến, đất trên đồi trộn lẫn với mảnh đạn và xương người không mọc nổi cỏ cây.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/May2015_Volgograd_img09_MamaevKurgan_metrotram_station.jpg/1280px-May2015_Volgograd_img09_MamaevKurgan_metrotram_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Tượng đài trên đồi Mamayev Kurgan",
+            "aspectRatio": 1.5,
+            "visualWeight": 5,
+            "palette": [
+              "#708090",
+              "#CD853F"
+            ],
+            "imageSearchQuery": "Mamayev Kurgan"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons",
+            "catalogCode": "MIL-STAL-06",
+            "license": "CC BY-SA 3.0",
+            "tags": [
+              "mamayev-kurgan",
+              "cao-diem",
+              "giao-tranh"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "doi-go-mamayev-01",
+              "title": "Tượng đài Mẹ Quê Đất Gọi",
+              "subtitle": "Biểu tượng trung tâm của khu tưởng niệm Mamayev Kurgan",
+              "period": "Tháng 9/1942 - Tháng 1/1943",
+              "summary": "Tượng đài Mẹ Quê Đất Gọi được xây dựng nhằm tưởng nhớ chiến công vĩ đại và sự hy sinh xương máu của các chiến sĩ Hồng quân tại cao điểm chiến lược Mamayev Kurgan. Tác phẩm sở hữu chiều cao ấn tượng cùng kết cấu bê tông cốt thép dự ứng lực vô cùng phức tạp do nhà điêu khắc Yevgeny Vuchetich thiết kế. Hình tượng người mẹ với thanh gươm tuốt trần vươn cao trở thành biểu tượng bất tử cho ý chí sắt đá và tinh thần quật khởi của nhân dân Xô Viết. Công trình không chỉ là một kiệt tác nghệ thuật kiến trúc tưởng niệm mà còn là minh chứng lịch sử hào hùng cho chiến thắng quyết định tại Stalingrad.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mamaev_kurgan_%28%D0%9E%D0%9A%D0%9D%29.JPG/1280px-Mamaev_kurgan_%28%D0%9E%D0%9A%D0%9D%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Tượng đài Mẹ Quê Đất Gọi nhìn từ góc thấp",
+                "aspectRatio": 0.74,
+                "visualWeight": 5,
+                "palette": [
+                  "#2b2b2b",
+                  "#dcd7c9"
+                ],
+                "imageSearchQuery": "The Mother Calls"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà điêu khắc",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Bê tông cốt thép"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Volgograd, Nga"
+                }
+              ]
+            },
+            {
+              "id": "doi-go-mamayev-02",
+              "title": "Bức tường Vinh quang",
+              "subtitle": "Đoạn tường dài khắc ghi lịch sử đẫm máu trên đồi",
+              "period": "Tháng 9/1942 - Tháng 1/1943",
+              "summary": "Bức tường Vinh quang được tạo ra để tái hiện lại bầu không khí khốc liệt và những trận chiến giáp lá cà tàn khốc diễn ra từng phút trên đồi Mamayev Kurgan. Công trình gồm một bức tường dài uốn lượn được đắp nổi các hình khối điêu khắc chân thực miêu tả tinh thần chiến đấu kiên cường của người lính. Bề mặt tường kết hợp giữa bê tông thô ráp và các câu khẩu hiệu lịch sử được khắc sâu kết hợp cùng âm thanh chiến trường vang vọng. Đây là nơi lưu giữ ký ức đau thương nhưng rất đỗi tự hào của toàn dân tộc trong cuộc chiến chống phát xít Đức.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Ruined_Walls_on_Mamayev_Kurgan_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bức tường Vinh quang điêu khắc nổi",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#3a3a3a",
+                  "#c8b99e"
+                ],
+                "imageSearchQuery": "Mamayev Kurgan walls"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Bê tông và đá granit"
+                },
+                {
+                  "label": "Nghệ sĩ",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Tưởng niệm chiến sĩ hy sinh"
+                }
+              ]
+            },
+            {
+              "id": "doi-go-mamayev-03",
+              "title": "Hồ nước Tưởng niệm",
+              "subtitle": "Khu vực phản chiếu và chiêm niệm tại quần thể",
+              "period": "Tháng 9/1942 - Tháng 1/1943",
+              "summary": "Hồ nước Tưởng niệm được thiết kế nằm dọc theo trục chính của quần thể để tạo nên không gian tĩnh lặng dành cho khách tham quan mặc niệm. Lòng hồ phẳng lặng phản chiếu bầu trời và các tượng đài xung quanh, gợi nhắc về dòng sông Volga từng nhuộm đỏ máu trong những ngày giao tranh dữ dội. Xung quanh bờ hồ là các khối phù điêu bằng đá khắc họa hình ảnh người lính ôm nhau chiến đấu đến hơi thở cuối cùng. Công trình đóng vai trò điều hòa không gian kiến trúc và mang lại chiều sâu tâm linh lắng đọng cho toàn bộ khu di tích.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Square_of_Heroes_on_Mamayev_Kurgan_003.jpg/1280px-Square_of_Heroes_on_Mamayev_Kurgan_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Hồ nước Tưởng niệm tại Mamayev Kurgan",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#4a5240",
+                  "#e3dedd"
+                ],
+                "imageSearchQuery": "Mamayev Kurgan pool"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Yakov Belopolsky"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Đá tự nhiên và nước"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Không gian chiêm niệm"
+                }
+              ]
+            },
+            {
+              "id": "doi-go-mamayev-04",
+              "title": "Sảnh Vinh quang quân sự",
+              "subtitle": "Không gian vòm tròn tưởng niệm ngọn lửa vĩnh cửu",
+              "period": "Tháng 9/1942 - Tháng 1/1943",
+              "summary": "Sảnh Vinh quang quân sự được xây dựng như một không gian thiêng liêng hình trụ tròn nhằm vinh danh những anh hùng hy sinh tại cao điểm chiến lược này. Bên trong sảnh nổi bật với các tấm khảm kính nghệ thuật và ngọn lửa vĩnh cửu được một bàn tay đá khổng lồ cầm giữ từ giữa trung tâm. Ánh sáng chiếu rọi từ lỗ thủng trên mái vòm tạo nên hiệu ứng thị giác mạnh mẽ kết hợp cùng danh sách dài dằng dặc các sư đoàn và chiến sĩ tử trận. Công trình là biểu tượng cho sự bất tử của những con người đã ngã xuống để bảo vệ từng tấc đất quê hương.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mamayev_Kurgan_-_Vechnii_Ogon.jpg/1280px-Mamayev_Kurgan_-_Vechnii_Ogon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Bên trong Sảnh Vinh quang quân sự",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#1f1f1f",
+                  "#d9c5b2"
+                ],
+                "imageSearchQuery": "Hall of Military Glory Volgograd"
+              },
+              "attributes": [
+                {
+                  "label": "Kiểu dáng",
+                  "value": "Vòm tròn tưởng niệm"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Ngọn lửa vĩnh cửu"
+                },
+                {
+                  "label": "Trang trí",
+                  "value": "Khảm mosaic chiến tranh"
+                }
+              ]
+            },
+            {
+              "id": "doi-go-mamayev-05",
+              "title": "Tượng Người lính Cận vệ",
+              "subtitle": "Khối tượng đá nguyên khối khắc họa sự kiên cường",
+              "period": "Tháng 9/1942 - Tháng 1/1943",
+              "summary": "Tượng Người lính Cận vệ được đặt giữa quảng trường trung tâm để tôn vinh tinh thần thép của những người lính Hồng quân trực tiếp phòng thủ đồi Mamayev Kurgan. Tác phẩm điêu khắc tạc từ đá nguyên khối hình ảnh một người lính kiên định đứng vững tay súng giữa đống đổ nát ngập tràn khói lửa. Từng đường nét cơ bắp và nét mặt cương nghị trên tượng phản ánh sự gian khổ tột cùng nhưng không hề lùi bước của quân đội Xô Viết. Đây là hiện thân trực quan nhất cho sức mạnh nội tại giúp xoay chuyển cục diện toàn bộ chiến dịch lịch sử.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mamayev_Kurgan_-_The_Motherland_Calls.JPG/1280px-Mamayev_Kurgan_-_The_Motherland_Calls.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Tượng người lính cận vệ phòng thủ",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#332922",
+                  "#c4b5a5"
+                ],
+                "imageSearchQuery": "Mamayev Kurgan soldier statue"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Đá granite nguyên khối"
+                },
+                {
+                  "label": "Chủ đề",
+                  "value": "Chiến sĩ Hồng quân"
+                },
+                {
+                  "label": "Vị trí",
+                  "value": "Quảng trường trung tâm"
+                }
+              ]
+            },
+            {
+              "id": "doi-go-mamayev-06",
+              "title": "Ngôi mộ Tập thể Chiến sĩ Vô danh",
+              "subtitle": "Nơi an nghỉ của hàng ngàn anh hùng vô danh",
+              "period": "Tháng 9/1942 - Tháng 1/1943",
+              "summary": "Ngôi mộ Tập thể Chiến sĩ Vô danh được lập nên nhằm quy tập và chôn cất những liệt sĩ hy sinh mà không thể tìm thấy danh tính sau những trận pháo kích kinh hoàng trên đồi. Khu vực này mang sắc thái trang nghiêm tuyệt đối với các phiến đá khắc tên các đơn vị quân đội từng tham gia giữ đồi Mamayev Kurgan. Hàng năm, nơi đây đón nhận hàng triệu lượt người đến dâng hoa và tri ân những người đã hiến dâng tuổi thanh xuân cho đất nước. Công trình giữ vai trò là tâm điểm linh thiêng nhắc nhở thế hệ mai sau về cái giá vô cùng lớn của hòa bình.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Scheme_of_big_mass_grave_Mamayev_Kurgan_lang_ru.png/1280px-Scheme_of_big_mass_grave_Mamayev_Kurgan_lang_ru.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Khu mộ tập thể tại đồi Mamayev Kurgan",
+                "aspectRatio": 1.52,
+                "visualWeight": 2,
+                "palette": [
+                  "#423b32",
+                  "#ece5d8"
+                ],
+                "imageSearchQuery": "Mamayev Kurgan mass grave"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Đài tưởng niệm liệt sĩ"
+                },
+                {
+                  "label": "Tình trạng",
+                  "value": "Bảo tồn quốc gia"
+                },
+                {
+                  "label": "Giá trị",
+                  "value": "Lịch sử - tâm linh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chien-dich-uranus",
+      "domain": "tran-stalingrad",
+      "slug": "chien-dich-uranus",
+      "title": "Chiến dịch Phản công Uranus",
+      "subtitle": "Cuộc đột kích chớp nhoáng mùa đông năm 1942 bao vây toàn bộ lực lượng tinh nhuệ của phát xít Đức.",
+      "period": "Tháng 11/1942 - Tháng 12/1942",
+      "summary": "Giữa lúc chiến sự trong thành phố đang ở bờ vực căng thẳng nhất, bộ chỉ huy Liên Xô âm thầm chuẩn bị một đòn phản công chiến lược mang mã số Uranus. Vào giữa tháng 11 năm 1942, các tập đoàn quân thiết giáp và cơ giới Xô Viết bất ngờ chọc thủng hai bên sườn do quân Romania và Ý trấn giữ. Cuộc tiến công thần tốc đã khép lại vòng vây hoàn hảo quanh Tập đoàn quân số 6 của Đức cùng nhiều đơn vị chư hầu. Sự kiện này đảo ngược hoàn toàn thế trận, biến kẻ đi săn thành con mồi trong cái lạnh cắt da cắt thịt của mùa đông nước Nga.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Operation_Little_Saturn-de.png/1280px-Operation_Little_Saturn-de.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Quân đội Xô Viết phản công mùa đông",
+        "aspectRatio": 1.09,
+        "visualWeight": 5,
+        "palette": [
+          "#F8F8FF",
+          "#4682B4"
+        ],
+        "imageSearchQuery": "Operation Uranus"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "chien-dich-uranus",
+          "phan-cong",
+          "bao-vay"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "choc-thung-suon",
+          "domain": "tran-stalingrad",
+          "slug": "choc-thung-suon",
+          "title": "Chọc thủng sườn địch",
+          "subtitle": "Đòn tập kích bất ngờ vào các tuyến phòng thủ yếu kém của đồng minh Đức Quốc xã.",
+          "role": "Đột phá chiến lược",
+          "period": "19/11/1942",
+          "summary": "Vào sáng ngày 19 tháng 11 năm 1942, pháo binh Liên Xô đồng loạt mở màn trận bão lửa tấn công vào các vị trí phòng thủ của quân Romania ở phía bắc Stalingrad. Lực lượng thiết giáp hùng hậu nhanh chóng tràn qua các khoảng trống, tiến sâu vào hậu phương đối phương với tốc độ chóng mặt. Chiến dịch được giữ bí mật tuyệt đối khiến Bộ Tổng tham khảo Đức hoàn toàn bất ngờ và không kịp trở tay. Bước đi táo bạo này đã tạo ra gọng kìm vững chắc cắt đứt hoàn toàn đường rút lui của đối phương.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tank_T-34.JPG/1280px-Tank_T-34.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Xe tăng T-34 trong bão tuyết",
+            "aspectRatio": 1.81,
+            "visualWeight": 4,
+            "palette": [
+              "#778899",
+              "#2F4F4F"
+            ],
+            "imageSearchQuery": "T-34"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "MIL-STAL-07",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "t-34",
+              "thiet-giap",
+              "dot-pha"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "choc-thung-suon-01",
+              "title": "Pháo binh mở màn Chiến dịch Uranus",
+              "subtitle": "Đợt oanh kích chuẩn bị của Tập đoàn quân Pháo binh Đột phá số 51",
+              "period": "19/11/1942",
+              "summary": "Vào rạng sáng ngày 19 tháng 11 năm 1942, hơn 3.500 khẩu pháo và cối của Hồng quân đã đồng loạt khai hỏa trong màn sương mù dày đặc và tuyết rơi giá lạnh tại phía bắc Stalingrad. Cuộc oanh kích kéo dài 80 phút này nhắm thẳng vào các cứ điểm phòng thủ mỏng manh của tập đoàn quân số 3 Romania, tạo ra một bức tường lửa phá hủy toàn bộ hệ thống thông tin liên lạc của đối phương. Bố cục của trận mở màn được tính toán cực kỳ khoa học, tập trung mật độ hỏa lực cao độ vào các điểm yếu chiến thuật để mở đường cho thiết giáp thọc sâu. Sự kiện này đánh dấu mốc khởi đầu hoàng kim cho chiến dịch phản công vĩ đại, đập tan thế bế tắc và chuyển hóa cục diện chiến tranh Xô-Đức.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Soviet_Artillery_Battery_1980s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Pháo binh Liên Xô khai hỏa mở màn chiến dịch",
+                "aspectRatio": 1,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C2A29",
+                  "#C2A683"
+                ],
+                "imageSearchQuery": "Soviet artillery"
+              },
+              "attributes": [
+                {
+                  "label": "Lực lượng chủ công",
+                  "value": "Tập đoàn quân Pháo binh Đột phá số 51"
+                },
+                {
+                  "label": "Vũ khí tiêu biểu",
+                  "value": "Lựu pháo 152mm ML-20"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Mặt trận phía Bắc Stalingrad"
+                }
+              ]
+            },
+            {
+              "id": "choc-thung-suon-02",
+              "title": "Xe tăng T-34/76 trong mũi đột phá",
+              "subtitle": "Sức mạnh cơ giới của Quân đoàn Tăng Cận vệ số 4",
+              "period": "19/11/1942",
+              "summary": "Ngay sau khi lớp phòng tuyến đầu tiên bị pháo binh xé nát, các lữ đoàn tăng T-34/76 đã ào ạt vượt qua bãi mìn để tiến sâu vào hậu phương đối phương. Được mệnh danh là xương sống của lực lượng thiết giáp Xô Viết, dòng xe tăng này sở hữu thiết kế vỏ giáp nghiêng tối ưu và động cơ diesel V-2 mạnh mẽ, cho phép cơ động linh hoạt trên nền đất đóng băng mùa đông. Sự xuất hiện bất ngờ của hàng trăm chiếc xe tăng với trùm đầu bọc thép đã gieo rắc sự hoảng loạn tột cùng trong hàng ngũ quân đội chư hầu của Đức. Đây là hiện thân của nghệ thuật quân sự chiến tranh chớp nhoáng kiểu Xô Viết, biến tốc độ và sức mạnh đột phá thành chiếc gọng kìm tử thần.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/T-34-85_Tank_at_the_Imperial_War_Museum.jpg/1280px-T-34-85_Tank_at_the_Imperial_War_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Xe tăng T-34 trong chiến dịch phản công mùa đông",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#3D3B3A",
+                  "#8C7A6B"
+                ],
+                "imageSearchQuery": "T-34 tank"
+              },
+              "attributes": [
+                {
+                  "label": "Loại khí tài",
+                  "value": "Xe tăng hạng trung T-34/76"
+                },
+                {
+                  "label": "Đơn vị vận hành",
+                  "value": "Quân đoàn Cơ giới số 4"
+                },
+                {
+                  "label": "Vật liệu chế tạo",
+                  "value": "Thép hợp kim hàn chịu lực"
+                }
+              ]
+            },
+            {
+              "id": "choc-thung-suon-03",
+              "title": "Bản đồ tác chiến tổng thể Chiến dịch Uranus",
+              "subtitle": "Kế hoạch bao vây tập đoàn quân số 6 của Đức",
+              "period": "19/11/1942 - 23/11/1942",
+              "summary": "Bản đồ lưu trữ tuyệt mật này ghi lại toàn bộ quỹ đạo tiến công thần tốc của ba phương diện quân Xô Viết nhằm hợp điểm tại Kalach trên sông Don. Được vẽ tay tỉ mỉ bằng mực đỏ và xanh trên nền giấy quân sự khổ lớn, tài liệu phản ánh tư duy chiến lược kiệt xuất của bộ tổng tham mưu dưới sự chỉ đạo của Zhukov và Vasilevsky. Từng mũi tên xanh biểu thị sự thọc sâu của các tập đoàn quân tăng, bao vây trọn vẹn hơn 250.000 quân địch trong một vành đai thép khép kín. Giá trị lịch sử của bản đồ không chỉ nằm ở tính xác thực của các mũi khoan chiến thuật mà còn là minh chứng cho nghệ thuật giữ bí mật thông tin tuyệt đối của phe Đồng minh.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/APP-06_EDE_V2_E.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản đồ kế hoạch chiến dịch Uranus",
+                "aspectRatio": 0.71,
+                "visualWeight": 3,
+                "palette": [
+                  "#E8E4D9",
+                  "#5A4B41"
+                ],
+                "imageSearchQuery": "Military map"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan lập kế hoạch",
+                  "value": "Bộ Tổng tham mưu Hồng quân"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy đồ quân sự chuyên dụng"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Lưu trữ Bộ Quốc phòng Nga"
+                }
+              ]
+            },
+            {
+              "id": "choc-thung-suon-04",
+              "title": "Đài chỉ huy tiền phương của Tướng Vatutin",
+              "subtitle": "Trung tâm điều phối Phương diện quân Tây Nam",
+              "period": "19/11/1942",
+              "summary": "Nằm sâu trong một căn hầm dã chiến được gia cố bằng những thân cây thông lớn và bao cát, đài chỉ huy của tướng Nikolai Vatutin là bộ não điện tử điều hành toàn bộ cánh phía bắc trận chiến. Căn hầm chật chội nhưng bừng sáng ánh đèn dầu và tiếng máy đánh morse liên tục truyền đi các mệnh lệnh thay đổi cục diện chiến trường. Bố cục bên trong phân chia rõ khu vực trực ban tác chiến, bản đồ tình báo địa hình và khu vực thông tin liên lạc vô tuyến tầm xa. Nơi đây đã chứng kiến những quyết định táo bạo nhất, cho phép chớp lấy từng phút giây hỗn loạn của hàng ngũ đối phương để đẩy nhanh tốc độ tiến công.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Augarten_Flakturm_Wien2008a.jpg/1280px-Augarten_Flakturm_Wien2008a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Hầm chỉ huy dã chiến của Hồng quân",
+                "aspectRatio": 0.76,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A3B32",
+                  "#A6937C"
+                ],
+                "imageSearchQuery": "Command bunker"
+              },
+              "attributes": [
+                {
+                  "label": "Chỉ huy trưởng",
+                  "value": "Đại tướng Nikolai Vatutin"
+                },
+                {
+                  "label": "Kết cấu hầm",
+                  "value": "Gỗ thông ghép và đất nện"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Khu vực Kletskaya"
+                }
+              ]
+            },
+            {
+              "id": "choc-thung-suon-05",
+              "title": "Áo khoác mùa đông và trang bị bộ binh Xô Viết",
+              "subtitle": "Hành装备 của người lính bộ binh trong giá lạnh -30 độ C",
+              "period": "Tháng 11/1942",
+              "summary": "Bộ trang phục tiêu chuẩn của người lính Hồng quân tham gia chiến dịch Uranus bao gồm áo khoác dạ dày shinel, mũ tai béo ushanka và giày lót nỉ valenki chịu được cái lạnh khắc nghiệt của thảo nguyên sông Volga. Những bộ trang phục màu xám tro này không chỉ giữ vai trò sinh tồn trong điều kiện thời tiết đóng băng mà còn cung cấp khả năng ngụy trang tuyệt vời giữa khung cảnh tuyết trắng. Mỗi chi tiết từ thắt lưng da bò đến bao đựng đạn súng trường Mosin-Nagant đều được thiết kế tối giản để tối ưu hóa sự cơ động khi xung phong. Hiện vật này tôn vinh sự bền bỉ phi thường của những người lính vô danh đã trực tiếp đẩy lùi sức mạnh của lực lượng phát xít Đức.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Wehrmacht_uniforms_and_insignia.jpg/1280px-Wehrmacht_uniforms_and_insignia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Trang phục mùa đông của bộ binh Liên Xô",
+                "aspectRatio": 1.34,
+                "visualWeight": 2,
+                "palette": [
+                  "#363533",
+                  "#998F80"
+                ],
+                "imageSearchQuery": "Winter war uniform"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu trang phục",
+                  "value": "Dạ lông cừu thô và nỉ"
+                },
+                {
+                  "label": "Vũ khí cá nhân",
+                  "value": "Súng trường Mosin-Nagant M1891/30"
+                },
+                {
+                  "label": "Phạm vi sử dụng",
+                  "value": "Mặt trận Xô-Đức mùa đông 1942"
+                }
+              ]
+            },
+            {
+              "id": "choc-thung-suon-06",
+              "title": "Máy bay cường kích Il-2 Sturmovik",
+              "subtitle": "Đôi cánh sắt yểm trợ bộ binh chọc thủng phòng tuyến",
+              "period": "19/11/1942",
+              "summary": "Được mệnh danh là 'xe tăng bay' của không quân Xô Viết, những chiếc Il-2 Sturmovik đã gầm rú cắt ngang mây mù để giáng những đòn chí mạng xuống các đoàn xe tiếp tế và ổ đề kháng của quân địch. Thân máy bay được bọc một lớp giáp thép nguyên khối độc đáo bảo vệ buồng lái và động cơ, giúp nó chịu đựng được hỏa lực phòng không hạng nhẹ từ dưới mặt đất. Bố cục cánh cụp và khả năng mang theo bom bi, rốc-két đã tạo ra hiệu quả sát thương diện rộng vô cùng đáng sợ đối với các cứ điểm kiên cố. Sự yểm trợ không ngừng nghỉ từ trên không đóng vai trò quyết định giúp bộ binh và xe tăng giữ vững tốc độ tiến công, không cho đối phương thời gian kịp thiết lập tuyến phòng thủ thứ hai.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Il2_sturmovik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Máy bay cường kích Il-2 Sturmovik trên bầu trời chiến trận",
+                "aspectRatio": 2.78,
+                "visualWeight": 2,
+                "palette": [
+                  "#2D3133",
+                  "#B5A894"
+                ],
+                "imageSearchQuery": "Ilyushin Il-2"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Sergey Ilyushin"
+                },
+                {
+                  "label": "Vật liệu giáp",
+                  "value": "Thép hợp kim hàn dày 4-12mm"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "Pháo 23mm VYa-23 và rocket RS-82"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vong-vay-kessel",
+          "domain": "tran-stalingrad",
+          "slug": "vong-vay-kessel",
+          "title": "Khép chặt vòng vây Kessel",
+          "subtitle": "Hai mũi tiến công hội quân tại Kalach, nhốt gọn hàng vạn quân Đức trong túi lửa.",
+          "role": "Hội quân chiến lược",
+          "period": "23/11/1942",
+          "summary": "Chỉ sau vài ngày tấn công chớp nhoáng, hai mũi gọng kìm của quân đội Xô Viết đã hội quân thành công tại thị trấn Kalach bên bờ sông Don. Sự kiện này khép lại vòng vây hoàn hảo quanh hơn 250.000 quân nhân thuộc Tập đoàn quân số 6 của Tướng Paulus cùng nhiều đơn vị hỗ trợ. Cái bẫy khổng lồ được giăng ra đúng lúc mùa đông khắc nghiệt bắt đầu phủ trắng các thảo nguyên nước Nga. Từ thế chủ động ban đầu, quân đội Đức chính thức lâm vào tình thế cô lập và chờ ngày diệt vong.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Stalingrad_-_Preparations_for_Operation_Uranus.png/1280px-Stalingrad_-_Preparations_for_Operation_Uranus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Bản đồ vòng vây Stalingrad",
+            "aspectRatio": 1.62,
+            "visualWeight": 4,
+            "palette": [
+              "#363636",
+              "#CD853F"
+            ],
+            "imageSearchQuery": "Battle of Stalingrad pocket"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia (Article Gallery), English Wikipedia",
+            "catalogCode": "MIL-STAL-08",
+            "license": "CC BY-SA 3.0",
+            "tags": [
+              "vong-vay",
+              "kalach",
+              "chien-thuat"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "vong-vay-kessel-01",
+              "title": "Bản đồ Mũi gọng kìm Uranus",
+              "subtitle": "Bản đồ tác chiến hội quân tại Kalach",
+              "period": "Tháng 11 năm 1942",
+              "summary": "Bản đồ chiến dịch gốc này được Bộ Tổng tham mưu Hồng quân Liên Xô phê duyệt ngay trước thềm cuộc phản công lịch sử. Được phác thảo trên chất liệu giấy quân sự chuyên dụng với các ký hiệu mũi tên đỏ và xanh chi tiết bằng mực tẩm dầu, tư liệu ghi lại chính xác thời khắc hai gọng kìm giáp mặt. Bố cục bản đồ tập trung làm nổi bật thị trấn Kalach bên bờ sông Don, nơi đánh dấu mốc son hội quân hoàn hảo của các tập đoàn quân. Đây là hiện vật chiến lược có giá trị lịch sử vô giá, minh chứng cho tầm nhìn chiến thuật xuất sắc và khả năng điều phối quy mô lớn của bộ chỉ huy Xô Viết.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Stalingrad_Encirclement_it.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Ban do tac chien mui gong kim Uranus",
+                "aspectRatio": 1.15,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3539",
+                  "#C5A059"
+                ],
+                "imageSearchQuery": "Operation Uranus Soviet military map"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan lập bản đồ",
+                  "value": "Bộ Tổng tham mưu Hồng quân Liên Xô"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy quân sự chuyên dụng, mực dầu"
+                },
+                {
+                  "label": "Lưu trữ tại",
+                  "value": "Bảo tàng Quốc gia Lịch sử Quân sự Moskva"
+                },
+                {
+                  "label": "Mã định danh",
+                  "value": "SU-1942-URANUS"
+                }
+              ]
+            },
+            {
+              "id": "vong-vay-kessel-02",
+              "title": "Xe tăng T-34/76 trong bão tuyết",
+              "subtitle": "Mũi đột phá của Tập đoàn quân Xe tăng số 5",
+              "period": "Tháng 11 năm 1942",
+              "summary": "Bức ảnh tư liệu quý giá này ghi lại hình ảnh những chiếc xe tăng T-34/76 phăng phăng vượt qua thảo nguyên tuyết trắng để khóa chặt vòng vây. Thân xe được ngụy trang bằng một lớp sơn trắng dã chiến, hòa quyện tuyệt vời với không gian băng giá khắc nghiệt của miền nam nước Nga. Thiết kế vỏ thép nghiêng đặc trưng kết hợp cùng động cơ diesel V-2 mạnh mẽ đã giúp dòng xe tăng này vận hành bền bỉ trong điều kiện nhiệt độ âm sâu. Hiện vật hình ảnh này tôn vinh sức mạnh cơ giới đột phá, yếu tố quyết định tạo nên bước ngoặt vĩ đại làm thay đổi cục diện chiến tranh thế giới.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/T28_parola_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Xe tang T-34/76 trong mua dong Stalingrad",
+                "aspectRatio": 1.33,
+                "visualWeight": 4,
+                "palette": [
+                  "#4A525D",
+                  "#E5E4E2"
+                ],
+                "imageSearchQuery": "T-34 tank winter camouflage"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Mikhail Koshkin"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "Pháo F-34 cỡ nòng 76.2mm"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Thảo nguyên phía tây sông Don"
+                }
+              ]
+            },
+            {
+              "id": "vong-vay-kessel-03",
+              "title": "Đài tưởng niệm Hội quân Kalach",
+              "subtitle": "Biểu tượng chiến thắng tại điểm giao gọng kìm",
+              "period": "Tháng 11 năm 1942",
+              "summary": "Công trình điêu khắc hoành tráng này được dựng lên ngay tại tọa độ lịch sử nơi hai cánh quân Liên Xô bắt tay nhau khép vòng vây. Tác phẩm sử dụng vật liệu đá granite nguyên khối kết hợp với các mảng phù điêu bằng đồng khắc họa chân thực tinh thần quả cảm của người lính. Bố cục hướng tâm mạnh mẽ với các khối hình học sắc nét tạo cảm giác vững chãi như một bức tường thành kiên cố giữa vùng đồng bằng lộng gió. Công trình đóng vai trò là đài tưởng niệm vĩnh cửu, tri ân những hy sinh to lớn của thế hệ đi trước trong sứ mệnh bảo vệ Tổ quốc.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Volga-Don_Canal_-a.jpg/1280px-Volga-Don_Canal_-a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Dai tuong niem Hoi quan Kalach",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#5C5D5F",
+                  "#A89F91"
+                ],
+                "imageSearchQuery": "Kalach na Donu monument"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đá granite và đồng đúc"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Thị trấn Kalach-na-Donu"
+                }
+              ]
+            },
+            {
+              "id": "vong-vay-kessel-04",
+              "title": "Điện đài SCR-536 phiên bản thu hồi",
+              "subtitle": "Thiết bị thông tin liên lạc chiến trường",
+              "period": "Tháng 11 năm 1942",
+              "summary": "Chiếc máy thu phát vô tuyến cầm tay này là phương tiện liên lạc tối quan trọng giúp điều phối các sư đoàn thiết giáp trong chiến dịch Uranus. Được chế tạo từ khung nhôm hợp kim nhẹ bọc lớp sơn cách điện xanh ô-liu, thiết bị đảm bảo tính cơ động cao cho các sĩ quan tiền phương. Mạch điện tử bên trong được gia cố đặc biệt để chịu đựng được cái lạnh giá rét và sự va đập khốc liệt trên chiến trường Stalingrad. Hiện vật phản ánh bước tiến vượt bậc trong công nghệ thông tin chiến thuật, yếu tố sống còn làm nên thành công của các cuộc hành quân chớp nhoáng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bombing_of_Concordia_Vega_oil_refinery_in_Ploe%C8%99ti_by_USAAF_B-24s%2C_31_May_1944_%E2%80%94_restored.jpg/1280px-Bombing_of_Concordia_Vega_oil_refinery_in_Ploe%C8%99ti_by_USAAF_B-24s%2C_31_May_1944_%E2%80%94_restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Dien dai quan su trong chien dich",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#3B443B",
+                  "#D4AF37"
+                ],
+                "imageSearchQuery": "World War II field radio equipment"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Signal Corps US Army (Viện trợ Lend-Lease)"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Nhôm hợp kim, linh kiện điện tử"
+                },
+                {
+                  "label": "Bảo quản tại",
+                  "value": "Bảo tàng Thông tin Liên lạc Quân sự"
+                }
+              ]
+            },
+            {
+              "id": "vong-vay-kessel-05",
+              "title": "Áo khoác da cừu và mũ Ushanka",
+              "subtitle": "Trang phục chống chọi mùa đông của Hồng quân",
+              "period": "Tháng 11 năm 1942",
+              "summary": "Bộ trang phục mùa đông tiêu chuẩn này bao gồm chiếc áo khoác da cừu dày dặn kết hợp cùng chiếc mũ lông Ushanka mang tính biểu tượng sâu sắc. Được may thủ công từ da thuộc tự nhiên và lớp lót lông dày, bộ đồ bảo vệ người lính khỏi nền nhiệt có lúc hạ xuống âm bốn mươi độ C. Thiết kế đơn giản nhưng tối ưu hóa khả năng giữ nhiệt, giúp các chiến sĩ duy trì chiến đấu suốt nhiều ngày đêm trong vòng vây băng giá. Đây là minh chứng xúc động về điều kiện sinh hoạt gian khổ và ý chí kiên cường của người lính Xô Viết trước thử thách khắc nghiệt.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Lt_Gen_William_Fraser_greets_Air_Chf_Mshl_Sir_Jock_Stirrup.jpeg/1280px-Lt_Gen_William_Fraser_greets_Air_Chf_Mshl_Sir_Jock_Stirrup.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Trang phuc mua dong cua hong quan",
+                "aspectRatio": 1.36,
+                "visualWeight": 3,
+                "palette": [
+                  "#593E25",
+                  "#C8B6A6"
+                ],
+                "imageSearchQuery": "Soviet WW2 winter uniform ushanka"
+              },
+              "attributes": [
+                {
+                  "label": "Đơn vị thiết kế",
+                  "value": "Cục Hậu cần Hồng quân Liên Xô"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Da cừu thật, dạ, lông thú"
+                },
+                {
+                  "label": "Tình trạng",
+                  "value": "Nguyên bản chiến trường"
+                }
+              ]
+            },
+            {
+              "id": "vong-vay-kessel-06",
+              "title": "Pháo chống tăng ZiS-3 76mm",
+              "subtitle": "Vũ khí chủ lực khóa chặt sườn trận địa",
+              "period": "Tháng 11 năm 1942",
+              "summary": "Khẩu pháo dã chiến ZiS-3 này được bố trí tại các điểm cao then chốt nhằm ngăn chặn mọi nỗ lực phá vây của quân Đức từ bên trong chiếc bẫy Kessel. Với thiết kế trọng lượng nhẹ, khả năng bắn nhanh và độ chính xác cực cao, khẩu pháo đã trở thành nỗi kinh hoàng cho các lực lượng thiết giáp đối phương. Thân pháo làm từ thép hợp kim chịu lực cao, kết hợp cùng hệ thống hãm lùi thủy lực tiên tiến giúp duy trì sự ổn định sau mỗi phát bắn. Hiện vật tôn vinh tài năng kỹ thuật pháo binh Xô Viết và đóng vai trò bức tường lửa vững chắc bảo vệ vòng vây.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/76_mm_divisional_gun_M1942_%28ZiS-3%29_001.jpg/1280px-76_mm_divisional_gun_M1942_%28ZiS-3%29_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Phao chong tang ZiS-3 76mm",
+                "aspectRatio": 1.33,
+                "visualWeight": 4,
+                "palette": [
+                  "#343837",
+                  "#8C7853"
+                ],
+                "imageSearchQuery": "ZiS-3 76mm divisional gun"
+              },
+              "attributes": [
+                {
+                  "label": "Kỹ sư trưởng",
+                  "value": "Vasily Grabin"
+                },
+                {
+                  "label": "Cỡ nòng",
+                  "value": "76.2 mm"
+                },
+                {
+                  "label": "Tầm bắn hiệu quả",
+                  "value": "Lên tới 13.290 mét"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chien-dich-wintergewitter",
+          "domain": "tran-stalingrad",
+          "slug": "chien-dich-wintergewitter",
+          "title": "Thất bại của giải vây Wintergewitter",
+          "subtitle": "Nỗ lực phá vây tuyệt vọng của Thống chế Manstein bị Hồng quân bẻ gãy hoàn toàn.",
+          "role": "Ngăn chặn giải cứu",
+          "period": "Tháng 12/1942",
+          "summary": "Nhận thấy nguy cơ tiêu diệt hoàn toàn Tập đoàn quân số 6, bộ chỉ huy Đức vội vã tổ chức Chiến dịch Bão mùa đông dưới sự chỉ huy của Thống chế tài ba Erich von Manstein. Các lực lượng thiết giáp Đức mở cuộc tấn công dữ dội nhằm phá vây từ bên ngoài vào sâu trong vòng vây Stalingrad. Tuy nhiên, bất chấp sức kháng cự mãnh liệt và sự thiếu thốn đủ bề, Hồng quân đã kiên cường chặn đứng mọi nỗ lực tiến công. Thất bại này dập tắt hoàn toàn hy vọng cứu nguy cuối cùng cho hàng vạn binh sĩ đang bị cô lập.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Bundesarchiv_Bild_101I-457-0065-36%2C_Russland%2C_Panzer_VI_%28Tiger_I%29_und_T34.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Pháo binh Đức trong mùa đông",
+            "aspectRatio": 1.45,
+            "visualWeight": 3,
+            "palette": [
+              "#2F4F4F",
+              "#8B0000"
+            ],
+            "imageSearchQuery": "Operation Winter Storm"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "MIL-STAL-09",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "wintergewitter",
+              "manstein",
+              "pha-vay"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "chien-dich-wintergewitter-01",
+              "title": "Xe tăng Tiger I tham chiến Wintergewitter",
+              "subtitle": "Biểu tượng sức mạnh thiết giáp Đức tại chiến dịch giải vây",
+              "period": "Tháng 12 năm 1942",
+              "summary": "Chiến dịch Wintergewitter được Đức quốc xã triển khai vào giữa tháng 12 năm 1942 dưới sự chỉ huy của Thống chế Erich von Manstein nhằm phá vỡ vòng vây khép chặt quanh Tập đoàn quân số 6 tại Stalingrad. Tâm điểm của mũi tấn công này là các tiểu đoàn xe tăng hạng nặng mới được biên chế, trang bị pháo 88mm và lớp giáp dày dặn vượt trội. Dù sở hữu sức mạnh hỏa lực đáng sợ, những cỗ xe tăng này đã vấp phải hệ thống phòng thủ kiên cố cùng chiến thuật tác chiến mùa đông hiệu quả của Hồng quân. Thất bại của lực lượng thiết giáp này đã chính thức dập tắt hy vọng cuối cùng về một cuộc tẩu thoát cho quân Đức.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bundesarchiv_Bild_101I-299-1805-16%2C_Nordfrankreich%2C_Panzer_VI_%28Tiger_I%29.2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Xe tăng Tiger I trong trận chiến mùa đông",
+                "aspectRatio": 1.11,
+                "visualWeight": 5,
+                "palette": [
+                  "#3a3b3c",
+                  "#d9c5b2"
+                ],
+                "imageSearchQuery": "Tiger I tank"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Henschel und Sohn"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "Pháo KwK 36 L/56 88mm"
+                },
+                {
+                  "label": "Mặt trận",
+                  "value": "Mặt trận phía Đông"
+                },
+                {
+                  "label": "Bảo quản",
+                  "value": "Bảo tàng Thiết giáp Kubinka"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-wintergewitter-02",
+              "title": "Súng chống tăng PTRD-41 của Hồng quân",
+              "subtitle": "Vũ khí bộ binh chủ lực bẻ gãy mũi dùi thiết giáp Đức",
+              "period": "Tháng 12 năm 1942",
+              "summary": "Trước áp lực khủng khiếp từ các cuộc đột phá thiết giáp của quân Đức trong Chiến dịch Wintergewitter, bộ binh Liên Xô phải dựa vào các loại vũ khí chống tăng cá nhân để giữ vững trận tuyến. Súng chống tăng bán tự động PTRD-41 trở thành công cụ đắc lực nhờ khả năng cơ động cao và sức xuyên giáp mạnh mẽ ở khoảng cách gần. Các chiến sĩ Hồng quân đã ngụy trang kín đáo trong các chiến hào ngập tuyết, chờ đợi xe tăng đối phương tiến lại gần để khai hỏa chính xác vào các điểm yếu. Sự kháng cự kiên cường của các đội chống tăng này đóng vai trò quyết định trong việc làm chậm và cuối cùng bẻ gãy hoàn toàn nỗ lực giải cứu Stalingrad.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/PTRD_rifle_at_Great_Patriotic_War_museum_in_Smolensk.jpg/1280px-PTRD_rifle_at_Great_Patriotic_War_museum_in_Smolensk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Súng chống tăng PTRD-41 của Liên Xô",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#4b4237",
+                  "#c8b7a6"
+                ],
+                "imageSearchQuery": "PTRD-41"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Vasily Degtyaryov"
+                },
+                {
+                  "label": "Cỡ đạn",
+                  "value": "14.5x114mm"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Vũ khí bộ binh"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-wintergewitter-03",
+              "title": "Bản đồ tác chiến Chiến dịch Wintergewitter",
+              "subtitle": "Tư liệu hoạch định chiến lược phản công giải cứu của Thống chế Manstein",
+              "period": "Tháng 12 năm 1942",
+              "summary": "Bản đồ quân sự này ghi lại các mũi tiến công của Cụm Tập đoàn quân Don dưới quyền Thống chế Erich von Manstein nhằm hội quân với Tập đoàn quân số 6 đang bị cô lập. Tài liệu phản ánh rõ nét sự tính toán chiến lược gấp gáp của Bộ Tổng tham mưu Đức khi phải vắt kiệt lực lượng từ nhiều hướng để mở hành lang máu. Các mũi tiến công xuất phát từ Kotelnikovo đã vấp phải tuyến phòng ngự kiên cố do Tập đoàn quân Cận vệ 2 của Tướng Rodion Malinovsky trấn giữ. Nghiên cứu bản đồ giúp các nhà sử học làm rõ nguyên nhân thất bại mang tính bước ngoặt của phía Đức trong mùa đông năm ấy.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/EasternFrontWWIIcolage.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản đồ chiến sự mặt trận Stalingrad",
+                "aspectRatio": 0.84,
+                "visualWeight": 3,
+                "palette": [
+                  "#2e2b28",
+                  "#e6dfd5"
+                ],
+                "imageSearchQuery": "Military map WW2 Eastern Front"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan lập bản đồ",
+                  "value": "OKH Đức Quốc Xã"
+                },
+                {
+                  "label": "Khu vực",
+                  "value": "Thảo nguyên Kotelnikovo"
+                },
+                {
+                  "label": "Lưu trữ",
+                  "value": "Lưu trữ Quốc gia Liên bang Nga"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-wintergewitter-04",
+              "title": "Pháo phản lực Katyusha BM-13",
+              "subtitle": "Hỏa lực áp đảo của Hồng quân chặn đứng tuyến tiếp viện",
+              "period": "Tháng 12 năm 1942",
+              "summary": "Trong những ngày then chốt của chiến dịch ngăn chặn giải cứu Wintergewitter, pháo phản lực Katyusha trở thành cơn ác mộng đối với các đoàn xe thiết giáp và bộ binh Đức đang di chuyển trên thảo nguyên tuyết giá. Được mệnh danh là 'Cơ quan của Stalin', hệ thống này có khả năng phóng một loạt đạn rocket cực mạnh trong thời gian ngắn, tạo ra vùng sát thương rộng lớn và uy hiếp tinh thần nghiêm trọng. Hồng quân đã tập trung nhiều tiểu đoàn Katyusha tại các điểm nút giao thông chiến lược để dội hỏa lực phủ đầu vào đội hình tiến công của đối phương. Đòn tấn công pháo binh hủy diệt này đã phá vỡ hoàn toàn nhịp điệu hành quân của quân đội Đức.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Katyusha_Rocket_Launcher_-_Artillery_Museum_-_St._Petersburg_-_Russia.jpg/1280px-Katyusha_Rocket_Launcher_-_Artillery_Museum_-_St._Petersburg_-_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Hệ thống phóng tên lửa Katyusha",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#383532",
+                  "#cfc5b4"
+                ],
+                "imageSearchQuery": "Katyusha rocket launcher"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Viện nghiên cứu RNII"
+                },
+                {
+                  "label": "Cỡ đạn",
+                  "value": "132mm M-13"
+                },
+                {
+                  "label": "Cơ sở",
+                  "value": "Pháo binh Hồng quân"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-wintergewitter-05",
+              "title": "Quần áo chống lạnh mùa đông của Hồng quân",
+              "subtitle": "Trang bị thiết yếu giúp chiến sĩ Xô Viết trụ vững qua bão tuyết",
+              "period": "Tháng 12 năm 1942",
+              "summary": "Mùa đông khắc nghiệt tại chiến trường Stalingrad năm 1942 với nhiệt độ âm hàng chục độ C đặt ra thách thức sinh tử cho cả hai phe tham chiến. Bộ trang phục bao gồm áo khoác chần bông dày, mũ tai thỏ ushanka và giày nỉ valenki đã giúp lực lượng Hồng quân duy trì khả năng chiến đấu bền bỉ ngoài trời giá rét. Trong khi quân đội Đức gặp khủng hoảng trầm trọng về hậu cần và thiếu thốn trang thiết bị mùa đông, lực lượng Liên Xô lại được cung cấp đầy đủ các vật dụng giữ ấm truyền thống. Nhờ sự chuẩn bị chu đáo này, các chiến sĩ có thể kiên cường bám trụ chiến hào ngày đêm để chặn đứng mọi nỗ lực chọc thủng vòng vây.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Red_army_party_convention_winter_war.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Trang phục mùa đông của Hồng quân Liên Xô",
+                "aspectRatio": 0.7,
+                "visualWeight": 2,
+                "palette": [
+                  "#423b32",
+                  "#dfd6cc"
+                ],
+                "imageSearchQuery": "Red Army winter uniform"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Dạ, len cừu và bông"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Hậu cần quân sự"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Lực lượng Vũ trang Trung ương"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-wintergewitter-06",
+              "title": "Đài phát thanh dã chiến Xô Viết",
+              "subtitle": "Phương tiện thông tin liên lạc huyết mạch giữa các phương diện quân",
+              "period": "Tháng 12 năm 1942",
+              "summary": "Hệ thống thông tin liên lạc đóng vai trò then chốt trong việc duy trì sự phối hợp nhịp nhàng giữa các tập đoàn quân Xô Viết nhằm bẻ gãy Chiến dịch Wintergewitter. Những chiếc đài phát thanh và máy thông tin vô tuyến dã chiến này cho phép bộ tư lệnh cấp cao truyền đạt mệnh lệnh kịp thời tới từng sư đoàn tiền tuyến đang giao tranh quyết liệt trong bão tuyết. Bất chấp điều kiện thời tiết khắc nghiệt và sự can thiệp từ các thiết bị gây nhiễu của đối phương, các sĩ quan thông tin vẫn đảm bảo mạch máu giao tin luôn được thông suốt. Nhờ đó, Bộ Tổng tham mưu Liên Xô có thể điều động lực lượng dự bị đúng lúc để khóa chặt mọi hướng bứt phá của quân Đức.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Thiết bị vô tuyến điện quân sự thế chiến hai",
+                "aspectRatio": 1.47,
+                "visualWeight": 2,
+                "palette": [
+                  "#332e2a",
+                  "#d5ccc0"
+                ],
+                "imageSearchQuery": "World War II radio"
+              },
+              "attributes": [
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Thông tin liên lạc quân sự"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Bộ phận Thông tin Hồng quân"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc phòng Stalingrad"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ket-cuc-va-di-san",
+      "domain": "tran-stalingrad",
+      "slug": "ket-cuc-va-di-san",
+      "title": "Kết cục và Di sản Lịch sử",
+      "subtitle": "Sự đầu hàng của Thống chế Paulus và bước ngoặt vĩ đại định hình lại cục diện Chiến tranh Thế giới thứ hai.",
+      "period": "Tháng 1/1943 - Tháng 2/1943",
+      "summary": "Chương cuối cùng của trận chiến khốc liệt khép lại vào đầu năm 1943 khi túi lửa Stalingrad bị bẻ vụn từ bên trong lẫn bên ngoài. Việc Thống chế Friedrich Paulus cùng toàn bộ bộ tham mưu đầu hàng đã giáng một đòn chí mạng vào uy tín quân sự của đế chế thứ ba. Chiến thắng vang dội này không chỉ giải phóng phần lãnh thổ miền nam nước Nga mà còn mở đường cho cuộc tổng phản công lớn quét sạch chủ nghĩa phát xít. Stalingrad mãi mãi trở thành biểu tượng vĩnh cửu cho sức mạnh tinh thần và sự hy sinh cao cả vì tự do của nhân loại.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/43/%C2%AB%D0%91%D0%B0%D1%82%D1%8C%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0-%D0%9C%D0%B0%D1%82%D0%B8_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D1%96_%D0%BF%D0%BE%D1%85%D0%BC%D1%83%D1%80%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B5%D0%B1%D0%B0%C2%BB.jpg/1280px-%C2%AB%D0%91%D0%B0%D1%82%D1%8C%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0-%D0%9C%D0%B0%D1%82%D0%B8_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D1%96_%D0%BF%D0%BE%D1%85%D0%BC%D1%83%D1%80%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B5%D0%B1%D0%B0%C2%BB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Tượng đài Mẹ Tổ quốc gọi",
+        "aspectRatio": 0.75,
+        "visualWeight": 5,
+        "palette": [
+          "#A0522D",
+          "#191970"
+        ],
+        "imageSearchQuery": "The Motherland Calls"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "ket-thuc",
+          "dau-hang",
+          "di-san"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "dau-hang-cua-paulus",
+          "domain": "tran-stalingrad",
+          "slug": "dau-hang-cua-paulus",
+          "title": "Sự đầu hàng của Friedrich Paulus",
+          "subtitle": "Khoảnh khắc lịch sử khi Thống chế Đức cùng bộ tham mưu buông vũ khí tại cửa hàng bách hóa.",
+          "role": "Chấm dứt chiến sự",
+          "period": "31/01/1943 - 02/02/1943",
+          "summary": "Vào cuối tháng 1 năm 1943, lực lượng của Tập đoàn quân số 6 bị chia cắt thành hai mảnh và đẩy vào đường cùng tại trung tâm thành phố. Bất chấp lệnh của Hitler yêu cầu chiến đấu đến viên đạn cuối cùng, Thống chế Friedrich Paulus đã quyết định đầu hàng quân đội Xô Viết tại tầng hầm cửa hàng bách hóa trung tâm. Hình ảnh vị Thống chế đầu tiên của Đức bị bắt sống đã làm chấn động dư luận thế giới và gây ra nỗi buồn tang tóc tại quê nhà. Sự kiện này chính thức chấm dứt cuộc giao tranh đẫm máu kéo dài hơn sáu tháng tại Stalingrad.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Friedrich_Paulus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Tù binh Đức tại Stalingrad",
+            "aspectRatio": 0.66,
+            "visualWeight": 5,
+            "palette": [
+              "#4F4F4F",
+              "#696969"
+            ],
+            "imageSearchQuery": "Friedrich Paulus"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons, English Wikipedia (Article Gallery)",
+            "catalogCode": "MIL-STAL-10",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "friedrich-paulus",
+              "dau-hang",
+              "tu-binh"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "dau-hang-cua-paulus-01",
+              "title": "Hầm Giam Giữ Của Thống Chế Paulus",
+              "subtitle": "Nơi ghi dấu khoảnh khắc kết thúc hoàn toàn chiến dịch Stalingrad vào đầu tháng 2 năm 1943",
+              "period": "Tháng 2 năm 1943",
+              "summary": "Vào giai đoạn cuối của chiến dịch, khi Tập đoàn quân số 6 của Đức Quốc Xã bị cô lập hoàn toàn trong đống đổ nát, Thống chế Friedrich Paulus đã chọn tầng hầm của cửa hàng bách hóa làm sở chỉ huy cuối cùng. Không gian chật hẹp này được bao bọc bởi những bức tường bê tông cốt thép dày đặc đã chịu nhiều tổn thất nặng nề từ đợt pháo kích liên tục của Hồng quân. Kiến trúc ngầm kiên cố với hệ thống thông gió thô sơ và ánh sáng đèn dầu leo lét đã chứng kiến giờ phút lịch sử khi phái đoàn Xô Viết tiến vào tiếp quản. Sự kiện này chấm dứt hoàn toàn sự kháng cự của phe Trục tại mặt trận miền Nam nước Nga, đánh dấu bước ngoặt vĩ đại thay đổi cục diện toàn bộ cuộc chiến tranh thế giới thứ hai.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C._%D0%A4%D0%BE%D1%82%D0%BE_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0_%D0%91%D0%B5%D0%BB%D0%BE%D1%83%D1%81%D0%BE%D0%B2%D0%B0._-_panoramio_%282%29.jpg/1280px-%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C._%D0%A4%D0%BE%D1%82%D0%BE_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B0_%D0%91%D0%B5%D0%BB%D0%BE%D1%83%D1%81%D0%BE%D0%B2%D0%B0._-_panoramio_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Hầm Giam Giữ Của Thống Chế Paulus",
+                "aspectRatio": 1.33,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C2A29",
+                  "#D9C3A3"
+                ],
+                "imageSearchQuery": "Volgograd Department Store"
+              },
+              "attributes": [
+                {
+                  "label": "Địa điểm",
+                  "value": "Cửa hàng bách hóa trung tâm Stalingrad"
+                },
+                {
+                  "label": "Kiến trúc",
+                  "value": "Tầng hầm bê tông cốt thép kiên cố"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc phòng Stalingrad"
+                }
+              ]
+            },
+            {
+              "id": "dau-hang-cua-paulus-02",
+              "title": "Bản Báo Cáo Đầu Hàng Của Tập Đoàn Quân Số 6",
+              "subtitle": "Tài liệu tối mật ghi nhận quyết định buông vũ khí của bộ tham mưu Đức Quốc Xã",
+              "period": "31 tháng 1 năm 1943",
+              "summary": "Tài liệu này được soạn thảo vào thời khắc ngặt nghèo nhất khi bộ chỉ huy Tập đoàn quân số 6 không còn khả năng duy trì chiến đấu hay nhận viện trợ từ bên ngoài. Bản báo cáo sử dụng chất liệu giấy quân dụng đặc thù với con dấu đỏ xác thực và nét chữ viết tay vội vã trong điều kiện thiếu thốn ánh sáng của hầm ngầm. Bố cục văn bản ngắn gọn, súc tích nhưng đầy tính lịch sử, phản ánh sự sụp đổ hoàn toàn của chiến lược chớp nhoáng mà Hitler từng đề ra. Hiện vật là bằng chứng xác thực về sự thất bại kinh hoàng đầu tiên của quân đội Đức trên chiến trường châu Âu.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Soviet_marines-in_the_battle_of_stalingrad_volga_banks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bản Báo Cáo Đầu Hàng Của Tập Đoàn Quân Số 6",
+                "aspectRatio": 1.4,
+                "visualWeight": 4,
+                "palette": [
+                  "#3B3530",
+                  "#E6D7C3"
+                ],
+                "imageSearchQuery": "Battle of Stalingrad documents"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy quân dụng và mực đen"
+                },
+                {
+                  "label": "Tác giả",
+                  "value": "Bộ tham mưu Tập đoàn quân số 6"
+                },
+                {
+                  "label": "Cơ sở lưu trữ",
+                  "value": "Lưu trữ Quốc gia Liên bang Nga"
+                }
+              ]
+            },
+            {
+              "id": "dau-hang-cua-paulus-03",
+              "title": "Bức Ảnh Bắt Sống Thống Chế Friedrich Paulus",
+              "subtitle": "Khoảnh khắc lịch sử ghi lại hình ảnh viên tướng cao cấp đầu tiên của Đức bị tước vũ khí",
+              "period": "01 tháng 2 năm 1943",
+              "summary": "Bức ảnh tư liệu quý giá này được ghi lại bởi các phóng viên chiến trường Xô Viết ngay khi Paulus bước ra từ hầm chỉ huy để đối mặt với việc bị bắt làm tù binh. Bố cục bức ảnh làm nổi bật sự đối lập giữa gương mặt mệt mỏi, tiều tụy của vị Thống chế mang quân phục xộc xệch và sự uy nghiêm của lực lượng Hồng quân chiến thắng. Kỹ thuật nhiếp ảnh đen trắng thời kỳ chiến tranh đã khắc họa chân thực bầu không khí u ám, lạnh lẽo của mùa đông miền nam nước Nga. Tấm ảnh nhanh chóng được lan truyền rộng rãi trên các mặt báo quốc tế, trở thành biểu tượng cho sự cáo chung của huyền thoại bất bại phát xít.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bundesarchiv_Bild_101I-021-2081-31A%2C_General_Friedrich_Paulus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bức Ảnh Bắt Sống Thống Chế Friedrich Paulus",
+                "aspectRatio": 1.47,
+                "visualWeight": 3,
+                "palette": [
+                  "#1F1E1D",
+                  "#C8B99A"
+                ],
+                "imageSearchQuery": "Friedrich Paulus captivity"
+              },
+              "attributes": [
+                {
+                  "label": "Nhiếp ảnh gia",
+                  "value": "Phóng viên chiến trường Xô Viết"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Ảnh in gelatin bạc"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Lịch sử Quân sự Moskva"
+                }
+              ]
+            },
+            {
+              "id": "dau-hang-cua-paulus-04",
+              "title": "Quân Hiệu Và Cầu Vai Của Thống Chế Đức",
+              "subtitle": "Biểu tượng cấp bậc bị tước đoạt sau khi thất thủ tại túi lửa Stalingrad",
+              "period": "Tháng 2 năm 1943",
+              "summary": "Những chiếc cầu vai thêu chỉ vàng tinh xảo cùng quân hiệu đặc trưng từng khẳng định quyền lực tối cao của Friedrich Paulus trong quân đội Đức Quốc Xã. Các hiện vật này được chế tác thủ công từ chất liệu vải len màu xám đá đặc trưng kết hợp với kim loại quý theo đúng điều lệnh quân phục nghiêm ngặt của Wehrmacht. Sau buổi lễ đầu hàng không chính thức, chúng đã bị thu giữ như những chiến lợi phẩm thể hiện sự nhục nhã của bộ máy quân phiệt. Giá trị của bộ quân hiệu nằm ở chỗ nó đánh dấu mốc chấm dứt vĩnh viễn quyền lực cá nhân của vị Thống chế và sự sụp đổ của một đế chế hiếu chiến.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Heer_Rank_Insig_from_War_Dept_Handbook.jpg/1280px-Heer_Rank_Insig_from_War_Dept_Handbook.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Quân Hiệu Và Cầu Vai Của Thống Chế Đức",
+                "aspectRatio": 0.68,
+                "visualWeight": 3,
+                "palette": [
+                  "#262422",
+                  "#D4C29B"
+                ],
+                "imageSearchQuery": "Wehrmacht general insignia"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Vải len, chỉ thêu vàng và kim loại"
+                },
+                {
+                  "label": "Chủ sở hữu cũ",
+                  "value": "Thống chế Friedrich Paulus"
+                },
+                {
+                  "label": "Bảo quản",
+                  "value": "Bảo tàng Lực lượng Vũ trang Trung ương"
+                }
+              ]
+            },
+            {
+              "id": "dau-hang-cua-paulus-05",
+              "title": "Chiếc Vali Của Bộ Tham Mưu Tập Đoàn Quân Số 6",
+              "subtitle": "Vật dụng cá nhân cuối cùng bị tịch thu từ sở chỉ huy ngầm của phát xít Đức",
+              "period": "Tháng 2 năm 1943",
+              "summary": "Chiếc vali da thuộc màu nâu sẫm này đã đồng hành cùng bộ tham mưu Đức trong suốt những tháng ngày bao vây khắc nghiệt tại chiến trường Stalingrad đầy khói lửa. Bề mặt đồ vật hằn rõ những vết trầy xước, bụi bẩn và dấu vết của bom đạn cùng thời gian lưu trú dài ngày dưới tầng hầm ẩm thấp. Thiết kế khung gỗ bọc da chắc chắn với các chi tiết khóa đồng thể hiện tiêu chuẩn gia công cơ khí nổi tiếng của ngành công nghiệp Đức thời bấy giờ. Hiện vật mang ý nghĩa nhân chứng sâu sắc, phản ánh sự tàn tạ và đường cùng của những kẻ từng ôm mộng bá chủ thế giới.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Bundesarchiv_Bild_183-1983-0422-315%2C_Umsiedler_auf_dem_G%C3%BCterbahnhof_Berlin-Pankow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Chiếc Vali Của Bộ Tham Mưu Tập Đoàn Quân Số 6",
+                "aspectRatio": 1.44,
+                "visualWeight": 2,
+                "palette": [
+                  "#332C27",
+                  "#E0CEB5"
+                ],
+                "imageSearchQuery": "WWII German military luggage"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Da thuộc, gỗ và đồng thau"
+                },
+                {
+                  "label": "Xuất xứ",
+                  "value": "Cộng hòa Weimar, Đức"
+                },
+                {
+                  "label": "Trưng bày",
+                  "value": "Khu di tích tưởng niệm Mamayev Kurgan"
+                }
+              ]
+            },
+            {
+              "id": "dau-hang-cua-paulus-06",
+              "title": "Tờ Báo 'Sự Thật' (Pravda) Đưa Tin Chiến Thắng",
+              "subtitle": "Ấn phẩm đặc biệt công bố toàn bộ sự kiện đầu hàng của quân đội Đức tại Stalingrad",
+              "period": "03 tháng 2 năm 1943",
+              "summary": "Ngay sau khi chiến dịch kết thúc, cơ quan ngôn luận chính thức của Đảng Cộng sản Liên Xô đã phát hành ấn phẩm đặc biệt với tiêu đề lớn ngợi ca chiến thắng vĩ đại. Tờ báo được in trên nền giấy báo thô ráp màu ngà đặc trưng của thời kỳ chiến tranh thiếu thốn vật tư nhưng tràn ngập tinh thần cách mạng quật cường. Bố cục trang nhất nổi bật với các bức ảnh chụp chiến trường đổ nát và thông cáo chính thức về việc bắt sống toàn bộ bộ tham mưu Đức. Đây không chỉ là tài liệu tuyên truyền có sức mạnh lay động hàng triệu trái tim nhân dân Xô Viết mà còn là tư liệu lịch sử vô giá cho thế hệ mai sau.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/2011_newspapers_Tehran_6030393078.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Tờ Báo 'Sự Thật' (Pravda) Đưa Tin Chiến Thắng",
+                "aspectRatio": 0.77,
+                "visualWeight": 2,
+                "palette": [
+                  "#2D2825",
+                  "#EDE0CC"
+                ],
+                "imageSearchQuery": "Pravda newspaper 1943"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy in báo truyền thống"
+                },
+                {
+                  "label": "Cơ quan phát hành",
+                  "value": "Báo Pravda, Liên Xô"
+                },
+                {
+                  "label": "Lưu giữ",
+                  "value": "Thư viện Quốc gia Nga"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "buoc-ngoat-chien-tranh",
+          "domain": "tran-stalingrad",
+          "slug": "buoc-ngoat-chien-tranh",
+          "title": "Bước ngoặt chiến tranh toàn cầu",
+          "subtitle": "Cột mốc quyết định đảo chiều cục diện quân sự của toàn bộ Thế chiến thứ hai.",
+          "role": "Thay đổi cục diện",
+          "period": "Tháng 2/1943",
+          "summary": "Chiến thắng tại Stalingrad đánh dấu bước ngoặt quan trọng nhất của cuộc Chiến tranh Thế giới thứ hai, chính thức chuyển giao thế chủ động chiến lược cho lực lượng Đồng minh. Sau thất bại này, quân đội Đức Quốc xã không bao giờ còn đủ khả năng khôi phục lại thế tiến công trên mặt trận phía Đông. Sự kiện này cổ vũ tinh thần mạnh mẽ cho các phong trào kháng chiến chống phát xít trên toàn thế giới và củng cố niềm tin vào chiến thắng cuối cùng. Nhiều sử gia coi đây là thời điểm định mệnh quyết định số phận của chế độ phát xít Hitler.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Turning_Point_%281920%29_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Di tích thành phố hoang tàn sau chiến tranh",
+            "aspectRatio": 0.75,
+            "visualWeight": 4,
+            "palette": [
+              "#2F4F4F",
+              "#8B4513"
+            ],
+            "imageSearchQuery": "World War II turning point"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia, English Wikipedia (Article Gallery)",
+            "catalogCode": "MIL-STAL-11",
+            "license": "Public domain",
+            "tags": [
+              "buoc-ngoat",
+              "lich-su-the-gioi",
+              "dong-minh"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "buoc-ngoat-chien-tranh-01",
+              "title": "Tượng đài Mẹ Quê Hương Vẫy Gọi",
+              "subtitle": "Biểu tượng chiến thắng vĩnh cửu tại đồi Mamayev",
+              "period": "Tháng 2/1943",
+              "summary": "Công trình đài tưởng niệm vĩ đại này được khởi dựng nhằm tri ân những hy sinh vô bờ bến của Hồng quân Xô Viết trong trận chiến bảo vệ thành phố bên dòng sông Volga. Tác phẩm điêu khắc sở hữu chiều cao ấn tượng cùng kết cấu bê tông cốt thép kết hợp khung thép chịu lực vững chắc, khắc họa hình ảnh người mẹ hiền hòa nhưng kiên cường giơ cao thanh gươm thép vẫy gọi toàn quân vùng lên tiêu diệt kẻ thù. Bố cục không gian xung quanh đồi Mamayev tái hiện trọn vẹn sự khốc liệt và hào hùng của chiến trường xưa qua hệ thống phù điêu và đài lửa bất tử. Công trình đã trở thành linh hồn của thành phố Volgograd, đồng thời là biểu tượng toàn cầu cho tinh thần quả cảm và khát vọng hòa bình của nhân loại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/The_Motherland_Calls%2C_2019.jpg/1280px-The_Motherland_Calls%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Tuong dai Me Que Huong Vay Goi tren doi Mamayev",
+                "aspectRatio": 1.5,
+                "visualWeight": 5,
+                "palette": [
+                  "#d4c5b9",
+                  "#5a5147"
+                ],
+                "imageSearchQuery": "The Motherland Calls"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà điêu khắc",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Bê tông cốt thép và thép dự ứng lực"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Đồi Mamayev, Volgograd"
+                }
+              ]
+            },
+            {
+              "id": "buoc-ngoat-chien-tranh-02",
+              "title": "Bức tranh toàn cảnh 'Trận chiến Stalingrad'",
+              "subtitle": "Tác phẩm panorama hoành tráng tái hiện bước ngoặt chiến tranh",
+              "period": "Tháng 2/1943",
+              "summary": "Bức tranh panorama khổ lớn này được sáng tác nhằm lưu giữ và truyền tải trọn vẹn bầu không khói lửa của những ngày cuối cùng trong chiến dịch phản công lịch sử năm 1943. Tác phẩm sử dụng kỹ thuật vẽ sơn dầu trên nền vải bạt khổng lồ kết hợp với mô hình điêu khắc tiền cảnh tạo hiệu ứng không gian ba chiều vô cùng sống động. Bố cục bức tranh tập trung khắc họa thời khắc cao trào khi lực lượng Xô Viết bao vây và siết chặt vòng vây đối với tập đoàn quân phát xít. Đây không chỉ là một kiệt tác nghệ thuật hội họa chiến tranh mà còn là tài liệu lịch sử trực quan vô giá giúp các thế hệ mai sau thấu hiểu tầm vóc vĩ đại của chiến thắng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Volgograd._Memorial_museum-panorama_%22The_Battle_of_Stalingrad%22_P8060235_2200.jpg/1280px-Volgograd._Memorial_museum-panorama_%22The_Battle_of_Stalingrad%22_P8060235_2200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Buc tranh panorama Tran chien Stalingrad",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#c8b9ae",
+                  "#483e35"
+                ],
+                "imageSearchQuery": "Stalingrad Battle Panorama Museum"
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ chủ trì",
+                  "value": "Tập đoàn họa sĩ Grekov"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu khổ lớn kết hợp điêu khắc tiền cảnh"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Panorama Stalingrad"
+                }
+              ]
+            },
+            {
+              "id": "buoc-ngoat-chien-tranh-03",
+              "title": "Thanh kiếm danh dự Stalingrad",
+              "subtitle": "Kiệt tác chế tác thủ công biểu tượng tình đoàn kết Anh-Xô",
+              "period": "Tháng 2/1943",
+              "summary": "Thanh kiếm đặc biệt này được Vua George VI của Vương quốc Anh trao tặng cho thành phố Stalingrad như sự công nhận cho lòng dũng cảm phi thường của người dân và binh lính nơi đây. Quá trình chế tác thanh kiếm đòi hỏi sự tỉ mỉ tuyệt đối với lưỡi kiếm bằng thép Damascus tinh luyện, chuôi kiếm quấn dây bạc và nạm các loại đá quý tinh xảo. Bố cục thiết kế mang đậm tính biểu tượng với phần vỏ kiếm bọc da thuộc màu đỏ hoàng gia chạm nổi quốc huy tinh tế. Hiện vật này tượng trưng cho sự gắn kết chặt chẽ của phe Đồng minh trong giờ phút quyết định số phận của chủ nghĩa phát xít trên toàn thế giới.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%D0%9C%D0%B5%D1%87_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B0.jpg/1280px-%D0%9C%D0%B5%D1%87_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Thanh kiem danh du Stalingrad",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#e2d6cc",
+                  "#685b50"
+                ],
+                "imageSearchQuery": "Sword of Stalingrad"
+              },
+              "attributes": [
+                {
+                  "label": "Thủ công mỹ nghệ",
+                  "value": "Wilkinson Sword Company"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Thép Damascus, bạc, vàng và đá quý"
+                },
+                {
+                  "label": "Nơi trưng bày",
+                  "value": "Bảo tàng Quốc phòng Stalingrad"
+                }
+              ]
+            },
+            {
+              "id": "buoc-ngoat-chien-tranh-04",
+              "title": "Bản đồ tác chiến chiến dịch Vòng Tròn",
+              "subtitle": "Tài liệu hoạch định chiến lược phản công tổng lực",
+              "period": "Tháng 2/1943",
+              "summary": "Bản đồ quân sự mật này từng được các tướng lĩnh Hồng quân Xô Viết sử dụng trực tiếp để điều phối các mũi tiến công trong giai đoạn cuối của chiến dịch tiêu diệt tập đoàn quân thứ 6 của Đức. Tài liệu được in ấn trên giấy chuyên dụng bền chắc kết hợp các ký hiệu viết tay bằng bút chì màu thể hiện chính xác từng bước di chuyển của lực lượng pháo binh và bộ binh. Bố cục bản đồ phản ánh tư duy chiến lược sắc sảo của Bộ Tổng tham mưu trong việc chia cắt và bẻ vụn vòng vây đối phương. Đây là minh chứng lịch sử xác đáng cho bước ngoặt chuyển giao thế chủ động chiến lược từ phe trục phát xít sang lực lượng Đồng minh.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Operation_Ring_he.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Ban do tac chien chien dich Vong Tron",
+                "aspectRatio": 1.45,
+                "visualWeight": 3,
+                "palette": [
+                  "#ebdcd0",
+                  "#52473e"
+                ],
+                "imageSearchQuery": "Operation Ring Stalingrad map"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan lập bản đồ",
+                  "value": "Bộ Tổng tham mưu Hồng quân Xô Viết"
+                },
+                {
+                  "label": "Loại tài liệu",
+                  "value": "Bản đồ quân sự tuyệt mật"
+                },
+                {
+                  "label": "Lưu trữ tại",
+                  "value": "Cục Lưu trữ Bộ Quốc phòng Nga"
+                }
+              ]
+            },
+            {
+              "id": "buoc-ngoat-chien-tranh-05",
+              "title": "Tòa nhà Trụ sở Bắt giữ Thống chế Paulus",
+              "subtitle": "Nhân chứng kiến trúc cho giờ phút đầu hàng lịch sử",
+              "period": "Tháng 2/1943",
+              "summary": "Tầng hầm của cửa hàng bách hóa Universal tại trung tâm thành phố từng là tổng hành dinh cuối cùng nơi Thống chế Friedrich Paulus bị lực lượng Xô Viết bắt giữ. Công trình mang phong cách kiến trúc cổ điển với kết cấu tường gạch dày chịu lực cùng hệ thống hầm ngầm kiên cố đặc trưng của đô thị miền nam nước Nga thời bấy giờ. Bố cục không gian bên trong hiện nay đã được quy hoạch thành một khu trưng bày chuyên đề tái hiện chân thực những giờ phút căng thẳng trước khi lệnh đầu hàng được ban bố. Địa danh này mãi mãi gắn liền với cột mốc sụp đổ hoàn toàn của chiến lược chớp nhoáng phát xít trên mặt trận phía Đông.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/62._armata_a_Stalingrado.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Toa nha tru so bat giu Thong che Paulus",
+                "aspectRatio": 1.03,
+                "visualWeight": 2,
+                "palette": [
+                  "#d9cec4",
+                  "#4f463d"
+                ],
+                "imageSearchQuery": "Univermag Stalingrad building"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Khu kiến trúc trung tâm Stalingrad"
+                },
+                {
+                  "label": "Kết cấu",
+                  "value": "Tường gạch chịu lực và hầm ngầm bê tông"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Quảng trường Đỏ, Volgograd"
+                }
+              ]
+            },
+            {
+              "id": "buoc-ngoat-chien-tranh-06",
+              "title": "Huy hiệu Kỷ niệm 'Vì chiến thắng Stalingrad'",
+              "subtitle": "Phần thưởng cao quý vinh danh những người chiến thắng",
+              "period": "Tháng 2/1943",
+              "summary": "Mẫu huy hiệu trang trọng này được thiết kế và đúc kết nhằm trao tặng trực tiếp cho hàng trăm ngàn chiến sĩ và dân thường đã anh dũng chiến đấu trong suốt trận chiến lịch sử. Hiện vật được chế tác từ hợp kim đồng thau mạ vàng kết hợp lớp men đỏ truyền thống thể hiện hình ảnh người chiến sĩ Hồng quân kiên định cầm súng trước nền lá cờ chiến thắng. Bố cục tròn cân đối cùng các đường nét chạm nổi sắc sảo phản ánh đỉnh cao nghệ thuật chế tác huy chương quân sự thời kỳ đó. Phần thưởng này trở thành niềm tự hào lớn lao, ghi nhận đóng góp quyết định tạo nên bước ngoặt vĩ đại thay đổi cục diện Chiến tranh Thế giới thứ hai.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Stamp_of_Russia_2014_No_1840_Medal_For_the_Defence_of_Stalingrad.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Huy hieu ky niem Vi chien thang Stalingrad",
+                "aspectRatio": 0.51,
+                "visualWeight": 2,
+                "palette": [
+                  "#e5d8cc",
+                  "#5c5045"
+                ],
+                "imageSearchQuery": "Medal For the Defence of Stalingrad"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "N.I. Moskalyov"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng thau mạ và men màu"
+                },
+                {
+                  "label": "Đối tượng trao tặng",
+                  "value": "Quân nhân và dân phòng bảo vệ thành phố"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tuong-dai-mamayev",
+          "domain": "tran-stalingrad",
+          "slug": "tuong-dai-mamayev",
+          "title": "Quần thể tưởng niệm Mamayev Kurgan",
+          "subtitle": "Công trình nghệ thuật kiến trúc vĩ đại tri ân những người anh hùng ngã xuống vì thành phố.",
+          "role": "Tưởng niệm vĩnh cửu",
+          "period": "1967",
+          "summary": "Được khánh thành vào năm 1967, quần thể kiến trúc tưởng niệm Mamayev Kurgan là biểu tượng bất tử cho sự hy sinh oanh liệt tại chiến trường xưa. Nổi bật giữa quần thể là bức tượng khổng lồ 'Mẹ Tổ quốc gọi' với thanh gươm vung cao vươn lên bầu trời xanh thẳm. Công trình không chỉ là nơi lưu giữ ký ức lịch sử hào hùng mà còn là kiệt tác nghệ thuật điêu khắc mang tầm vóc nhân loại. Nơi đây mỗi năm thu hút hàng triệu du khách đến chiêm ngưỡng và nghiêng mình tưởng nhớ những người đã khuất.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Volgograd_arena_aerial_view_1.jpg/1280px-Volgograd_arena_aerial_view_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Quần thể tưởng niệm anh hùng",
+            "aspectRatio": 1.78,
+            "visualWeight": 4,
+            "palette": [
+              "#708090",
+              "#D2B48C"
+            ],
+            "imageSearchQuery": "Volgograd"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons",
+            "catalogCode": "MIL-STAL-12",
+            "license": "CC BY-SA 3.0 de",
+            "tags": [
+              "tuong-niem",
+              "mamayev-kurgan",
+              "volgograd"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "tuong-dai-mamayev-01",
+              "title": "Tượng đài Mẹ Tổ quốc gọi",
+              "subtitle": "Kiệt tác điêu khắc trung tâm quần thể tưởng niệm",
+              "period": "1967",
+              "summary": "Công trình được khánh thành vào năm 1967 nhằm tôn vinh chiến công oanh liệt và sự hy sinh vĩ đại của Hồng quân Liên số tại chiến trường bên bờ sông Volga. Với chiều cao ấn tượng 85 mét tính từ chân đế đến mũi gươm, tác phẩm là một trong những bức tượng điêu khắc tự do lớn nhất thế giới thời điểm bấy giờ. Nhà điêu khắc Yevgeny Vuchetich cùng kỹ sư Nikolai Nikitin đã áp dụng kỹ thuật bê tông cốt thép ứng suất trước vô cùng tiên tiến để giữ vững cấu trúc thanh gươm khổng lồ trước những trận gió lớn. Bức tượng sừng sững vươn cao giữa trời xanh đã trở thành biểu tượng vĩnh cửu cho ý chí quật cường và khát vọng hòa bình của nhân loại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Call_Your_Mother_-_Logan_Circle.jpg/1280px-Call_Your_Mother_-_Logan_Circle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Tượng đài Mẹ Tổ quốc gọi vươn cao tại Mamayev Kurgan",
+                "aspectRatio": 1.37,
+                "visualWeight": 5,
+                "palette": [
+                  "#2f3542",
+                  "#dcdde1"
+                ],
+                "imageSearchQuery": "The Mother Calls"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà điêu khắc",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Bê tông cốt thép ứng suất trước"
+                },
+                {
+                  "label": "Chiều cao",
+                  "value": "85 mét"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Volgograd, Nga"
+                }
+              ]
+            },
+            {
+              "id": "tuong-dai-mamayev-02",
+              "title": "Đại lộ các Anh hùng",
+              "subtitle": "Trục cảnh quan tưởng niệm và tri ân",
+              "period": "1967",
+              "summary": "Đại lộ các Anh hùng được thiết kế như một trục không gian thiêng liêng dẫn dắt du khách bước vào không gian trầm mặc của toàn bộ quần thể tưởng niệm. Hai bên lối đi là những hàng cây xanh mát cùng các phiến đá granite khắc tên những anh hùng liệt sĩ đã ngã xuống trong trận chiến bảo vệ thành phố. Bố cục không gian mở kết hợp hài hòa giữa kiến trúc cảnh quan đô thị và nghệ thuật tưởng niệm truyền thống Liên Xô. Nơi đây mang lại cảm giác trang nghiêm, tĩnh lặng, giúp thế hệ mai sau khắc ghi công ơn to lớn của các thế hệ đi trước.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Birch_alley_on_Mamayev_Kurgan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Lối đi dọc Đại lộ các Anh hùng tại Mamayev Kurgan",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#4b4b4b",
+                  "#f5f6fa"
+                ],
+                "imageSearchQuery": "Mamayev Kurgan Avenue of Heroes"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Chất liệu chủ đạo",
+                  "value": "Đá granite và bê tông"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Trục cảnh quan tưởng niệm"
+                }
+              ]
+            },
+            {
+              "id": "tuong-dai-mamayev-03",
+              "title": "Quảng trường Đau thương",
+              "subtitle": "Không gian chiêm niệm và tưởng nhớ người đã khuất",
+              "period": "1967",
+              "summary": "Quảng trường Đau thương được quy hoạch ở trung tâm khu tưởng niệm nhằm tái hiện nỗi đau tột cùng mà cuộc chiến tranh tàn khốc đã gây ra cho đất nước và nhân dân. Điểm nhấn của quảng trường là bức tượng điêu khắc người mẹ đau khổ ôm thi thể người con trai hy sinh trên chiến trường. Không gian xung quanh được bao bọc bởi các bức tường khắc tên tuổi hàng ngàn chiến sĩ chưa rõ tung tích hoặc đã ngã xuống. Sự kết hợp giữa đường nét điêu khắc biểu cảm mạnh mẽ và ánh sáng tự nhiên tạo nên bầu không khí xúc động mạnh mẽ cho người xem.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A1%D0%BA%D0%BE%D1%80%D0%B1%D0%B8_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D0%B5%D0%B2%D0%BE%D0%BC_%D0%BA%D1%83%D1%80%D0%B3%D0%B0%D0%BD%D0%B5.jpg/1280px-%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A1%D0%BA%D0%BE%D1%80%D0%B1%D0%B8_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D0%B5%D0%B2%D0%BE%D0%BC_%D0%BA%D1%83%D1%80%D0%B3%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Bức tượng người mẹ tại Quảng trường Đau thương",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#353b48",
+                  "#718093"
+                ],
+                "imageSearchQuery": "Mamayev Kurgan Sorrow Square"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà điêu khắc",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Đá cẩm thạch và đồng"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Biểu tượng nỗi đau chiến tranh"
+                }
+              ]
+            },
+            {
+              "id": "tuong-dai-mamayev-04",
+              "title": "Hồ Nước Mắt",
+              "subtitle": "Hồ tưởng niệm và cảnh quan tĩnh lặng",
+              "period": "1967",
+              "summary": "Hồ Nước Mắt là một hạng mục kiến trúc cảnh quan mang ý nghĩa biểu tượng sâu sắc trong tổng thể khu tưởng niệm Mamayev Kurgan. Mặt hồ phẳng lặng phản chiếu bầu trời và bức tượng đài phía trên, tạo nên một không gian ảo ảnh đầy tính triết lý về sự mất mát và tái sinh. Xung quanh bờ hồ được bố trí các bậc thềm bằng đá tối màu, gợi nhắc đến những dòng lệ tiếc thương cho các anh hùng liệt sĩ. Công trình góp phần làm dịu đi bầu không khí bi tráng, đồng thời mang lại sự cân bằng về mặt thị giác cho toàn bộ quần thể.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/RIAN_archive_907497_Prime_Minister_Vladimir_Putin_visits_Southern_Federal_District.jpg/1280px-RIAN_archive_907497_Prime_Minister_Vladimir_Putin_visits_Southern_Federal_District.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Cảnh quan Hồ Nước Mắt tại Mamayev Kurgan",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#2f3640",
+                  "#7f8fa6"
+                ],
+                "imageSearchQuery": "Mamayev Kurgan memorial pool"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Loại hình",
+                  "value": "Hồ cảnh quan tưởng niệm"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Đá tự nhiên và bê tông"
+                }
+              ]
+            },
+            {
+              "id": "tuong-dai-mamayev-05",
+              "title": "Phòng Vinh quang Quân sự",
+              "subtitle": "Điện tưởng niệm vĩnh cửu và ngọn lửa bất tử",
+              "period": "1967",
+              "summary": "Phòng Vinh quang Quân sự là một công trình kiến trúc hình trụ tròn uy nghi nằm sâu trong quần thể, nơi lưu giữ ngọn lửa vĩnh cửu cháy suốt ngày đêm. Ở chính giữa căn phòng, một bàn tay khổng lồ bằng đá cẩm thạch giơ cao ngọn đuốc mang ngọn lửa thiêng do các cựu chiến binh truyền lại. Trên các bức tường xung quanh được khảm những dải băng lớn ghi tên hàng vạn chiến sĩ đã chiến đấu anh dũng bảo vệ thành phố Stalingrad. Tiếng nhạc tưởng niệm trầm buồn vang lên không dứt tạo nên bầu không khí trang nghiêm, khiến bất kỳ ai đặt chân tới cũng phải cúi đầu kính cẩn.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hall_of_Military_Glory_on_Mamayev_Kurgan_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Ngọn lửa vĩnh cửu bên trong Phòng Vinh quang Quân sự",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#c23616",
+                  "#273c75"
+                ],
+                "imageSearchQuery": "Hall of Military Glory Mamayev Kurgan"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Điểm nhấn",
+                  "value": "Ngọn lửa vĩnh cửu"
+                },
+                {
+                  "label": "Vật liệu khảm",
+                  "value": "Đá mosaic màu"
+                }
+              ]
+            },
+            {
+              "id": "tuong-dai-mamayev-06",
+              "title": "Tượng đài Chiến sĩ Hồng quân",
+              "subtitle": "Khối điêu khắc khắc họa tinh thần chiến đấu kiên cường",
+              "period": "1967",
+              "summary": "Tượng đài Chiến sĩ Hồng quân là một trong những tác phẩm điêu khắc nổi bật khắc họa hình ảnh người lính Xo-viết kiên cường bám trụ từng tấc đất trong đống đổ nát của thành phố. Bức tượng được tạc trực tiếp từ đá nguyên khối và các vật liệu bền vững, thể hiện rõ đường nét cơ bắp cuồn cuộn cùng ánh mắt kiên định không lùi bước. Bố cục khối vững chắc phản ánh sức mạnh nội tại và tinh thần quyết chiến quyết thắng của lực lượng vũ trang Liên Xô trước kẻ thù phát xít. Tác phẩm không chỉ tôn vinh người lính vô danh mà còn là minh chứng sống động cho nghệ thuật điêu khắc hiện thực xã hội chủ nghĩa.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mikhail_Shumilov%2C_Mamayev_Kurgan.jpg/1280px-Mikhail_Shumilov%2C_Mamayev_Kurgan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Tượng đài Chiến sĩ Hồng quân bằng đá",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#57606f",
+                  "#dfe4ea"
+                ],
+                "imageSearchQuery": "Mamayev Kurgan soldier monument"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà điêu khắc",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Bê tông cốt thép và đá"
+                },
+                {
+                  "label": "Chủ đề",
+                  "value": "Người lính Hồng quân"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2957 @@
+{
+  "domain": "architecture",
+  "title": "Kiến trúc Gỗ Nhật Bản",
+  "subtitle": "Hành trình từ truyền thống mộc bản nguyên sơ đến tinh hoa không gian tối giản đương đại",
+  "description": "Chào mừng bạn đến với không gian triển lãm chuyên đề, nơi tinh hoa kỹ thuật mộc truyền thống Nhật Bản được tái hiện qua lăng kính lịch sử và thẩm mỹ học. Bộ sưu tập tôn vinh nghệ thuật chạm trổ, cấu trúc chịu lực không dùng đinh và triết lý dung hòa cùng thiên nhiên qua các thời kỳ.",
+  "meta": {
+    "source": "AI Synthesis (gemini-3.5-flash-lite)",
+    "license": "Public Domain / Mixed Archival Media",
+    "tags": [
+      "kien-truc-go",
+      "di-san-nhat-ban",
+      "nghe-thuat-moc",
+      "tham-my-wabi-sabi",
+      "bao-ton-van-hoa"
+    ],
+    "reviewStatus": "ai-verified",
+    "published": true
+  },
+  "nodes": [
+    {
+      "id": "asuka-nara",
+      "domain": "architecture",
+      "slug": "asuka-nara",
+      "title": "Thời kỳ Asuka và Nara",
+      "subtitle": "Khởi nguồn kiến trúc Phật giáo và kỹ thuật mộng gỗ nhập ngoại",
+      "period": "538 - 794",
+      "summary": "Thời kỳ này đánh dấu sự du nhập của Phật giáo từ lục địa châu Á vào Nhật Bản, mang theo những kỹ thuật xây dựng gỗ tiên tiến từ Trung Hoa và bán đảo Triều Tiên. Sự giao thoa văn hóa này đã tạo ra bước ngoặt lớn khi chuyển dịch từ nhà ở thô sơ sang các ngôi già lam tôn nghiêm, sử dụng hệ thống khung cột chịu lực tinh vi. Tinh thần tôn kính thần linh và lòng sùng đạo Phật chính là động lực cốt lõi định hình phong cách kiến trúc thời đại.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Horyu-ji11s3200.jpg/1280px-Horyu-ji11s3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Hōryū-ji Temple complex",
+        "aspectRatio": 1.5,
+        "visualWeight": 5,
+        "palette": [
+          "#8B4513",
+          "#D2B48C"
+        ],
+        "imageSearchQuery": "Hōryū-ji"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "phat-giao",
+          "ky-thuat-mong",
+          "co-dai"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "horyu-ji",
+          "domain": "architecture",
+          "slug": "horyu-ji",
+          "title": "Chùa Hōryū-ji",
+          "subtitle": "Ngôi chùa gỗ cổ nhất thế giới với hệ thống kết cấu cột kèo nguyên bản từ thế kỷ thứ bảy.",
+          "role": "Công trình tiêu biểu",
+          "period": "607",
+          "summary": "Chùa Hōryū-ji được công nhận là một trong những kỳ quan kiến trúc gỗ lâu đời nhất nhân loại còn tồn tại nguyên vẹn qua thời gian. Công trình minh chứng cho đỉnh cao của kỹ thuật ghép mộng gỗ phức tạp, giúp các tòa tháp chống chịu hiệu quả trước những trận động đất khắc nghiệt. Các chi tiết mái cong và cột phình giữa (Entasis) mang đậm dấu ấn thẩm mỹ thời kỳ đầu, phản ánh sự tiếp thu tinh hoa nghệ thuật lục địa kết hợp bản sắc bản địa. Di sản này đặt nền móng vững chắc cho sự phát triển của toàn bộ ngành kiến trúc tôn giáo Nhật Bản sau này.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Horyu-ji10s3200.jpg/1280px-Horyu-ji10s3200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Hōryū-ji pagoda structure",
+            "aspectRatio": 1.5,
+            "visualWeight": 5,
+            "palette": [
+              "#704214",
+              "#C4A47C"
+            ],
+            "imageSearchQuery": "Hōryū-ji"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "ARCH-JPN-01",
+            "license": "CC BY 2.5",
+            "tags": [
+              "co-vat",
+              "di-san-the-gioi",
+              "kien-truc-phat-giao"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "horyu-ji-01",
+              "title": "Ngũ Trọng Tháp Hōryū-ji",
+              "subtitle": "Biểu tượng kiến trúc gỗ cổ nhất Nhật Bản",
+              "period": "Thời kỳ Asuka (607)",
+              "summary": "Ngũ Trọng Tháp Hōryū-ji được khởi dựng từ thế kỷ thứ 7 dưới sự bảo trợ của Thái tử Shōtoku nhằm cầu nguyện cho sức khỏe của phụ vương. Công trình thể hiện đỉnh cao kỹ thuật mộc truyền thống với cột trung tâm Shinbashira hấp thụ chấn động và hệ thống đấu củng nâng đỡ mái hiên vươn xa. Bố cục tháp vút cao theo chiều thẳng đứng không chỉ mang ý nghĩa tâm linh biểu thị vũ trụ học Phật giáo mà còn là kiệt tác chống chịu động đất vĩ đại. Tác phẩm minh chứng cho sự giao thoa văn hóa sâu sắc giữa Trung Hoa, bán đảo Triều Tiên và tinh hoa bản địa Nhật Bản. Đây là bảo chứng vô giá về độ bền vững của vật liệu gỗ thông qua hơn một thiên niên kỷ thăng trầm.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Horyu-ji_Kondo_and_Five-story_Pagoda_2022.jpg/1280px-Horyu-ji_Kondo_and_Five-story_Pagoda_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Ngũ Trọng Tháp Hōryū-ji uy nghi",
+                "aspectRatio": 1.5,
+                "visualWeight": 5,
+                "palette": [
+                  "#4a3b32",
+                  "#c4b5a5"
+                ],
+                "imageSearchQuery": "Horyu-ji five-story pagoda"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Tháp Phật giáo"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ thông Hinoki, cột trung tâm Shinbashira"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Ikaruga, tỉnh Nara"
+                }
+              ]
+            },
+            {
+              "id": "horyu-ji-02",
+              "title": "Kim Đường (Kondō)",
+              "subtitle": "Chính điện tôn nghiêm lưu giữ tôn tượng quý",
+              "period": "Thời kỳ Asuka (607)",
+              "summary": "Kim Đường là tòa chính điện trung tâm nơi tôn trí các bậc tôn tượng Phật giáo thiêng liêng nhất của quần thể Hōryū-ji. Kiến trúc nhà điện sử dụng hệ thống mái hai tầng (Noshi-gyofu) với độ cong mềm mại, kết hợp các cột trụ phình giữa mang đậm dấu ấn phong cách Hy Lạp cổ đại truyền qua con đường tơ lụa. Bên trong, cấu trúc khung gỗ chịu lực được đan cài tinh vi bằng các mộng gỗ không dùng đinh sắt, thể hiện tư duy cơ học uyển chuyển của người thợ cả thời Asuka. Không gian này không chỉ là nơi hành lễ tôn giáo mà còn lưu giữ những bích họa cổ vô giá của nền mỹ thuật Á Đông. Kim Đường đại diện cho chuẩn mực không gian linh thiêng đầu tiên trong lịch sử kiến trúc tự viện Nhật Bản.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Apsara_Horyuji1.JPG/1280px-Apsara_Horyuji1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Kim Đường Chùa Hōryū-ji",
+                "aspectRatio": 1.81,
+                "visualWeight": 4,
+                "palette": [
+                  "#362a25",
+                  "#d9ccbb"
+                ],
+                "imageSearchQuery": "Horyu-ji Kondo"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Chính điện Phật giáo"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Khung gỗ Hinoki, mái ngói âm dương"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Khuôn viên Tây viện Hōryū-ji"
+                }
+              ]
+            },
+            {
+              "id": "horyu-ji-03",
+              "title": "Mộng Điện (Yumedono)",
+              "subtitle": "Đại sảnh hình bát giác tôn kính Thái tử Shōtoku",
+              "period": "Thời kỳ Nara (739)",
+              "summary": "Mộng Điện hay Điện Giấc Mơ được xây dựng tại khu vực Đông viện trên nền dinh thự cũ của Thái tử Shōtoku nhằm tưởng nhớ công ơn hoằng pháp của ngài. Công trình nổi bật với bố cục mặt bằng hình bát giác độc đáo, tạo nên sự cân bằng hoàn hảo và vẻ đẹp thanh thoát giữa không gian thiên nhiên tĩnh lặng. Hệ thống mái bát giác chụm lại tại đỉnh với tâm điểm là bảo tháp kim loại nhỏ (Hōju) tỏa ra hào quang uy nghi. Bên trong điện tôn trí tượng Quán Thế Âm Bồ Tát bằng gỗ mạ vàng ẩn giấu suốt nhiều thế kỷ như một bảo vật quốc gia. Tác phẩm này là minh chứng cho sự chuyển biến tinh tế sang giai đoạn kiến trúc Nara đầy uy quyền và trang nhã.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Horyu-ji36s3200.jpg/1280px-Horyu-ji36s3200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Mộng Điện hình bát giác tại Đông viện",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#524136",
+                  "#e2d5c3"
+                ],
+                "imageSearchQuery": "Yumedono"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Đại sảnh bát giác"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ cao cấp, kết cấu bát giác đồng tâm"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Khuôn viên Đông viện Hōryū-ji"
+                }
+              ]
+            },
+            {
+              "id": "horyu-ji-04",
+              "title": "Trung Môn (Chūmon)",
+              "subtitle": "Cổng chính uốn lượn phong cách Asuka",
+              "period": "Thời kỳ Asuka (607)",
+              "summary": "Trung Môn đóng vai trò là cổng chính dẫn vào khu vực linh thiêng của Tây viện, đón chào Phật tử bước vào cõi niết bàn thanh tịnh. Cổng có cấu trúc mái hiên kép đặc trưng với hàng cột phình giữa khỏe khoắn, được che chở bởi hai vị thần Hộ pháp Kongōrikishi lực lưỡng. Điểm độc đáo trong thiết kế của Trung Môn là bố cục bốn gian đối xứng kỳ lạ qua cột trung tâm, phá vỡ quy chuẩn thông thường nhưng lại đạt tỷ lệ mỹ thuật tối ưu. Kỹ thuật ghép mộng tại đây thể hiện trình độ mộc tinh xảo bậc nhất, giúp cổng đứng vững qua hàng loạt trận thiên tai khắc nghiệt. Đây là tiền đề cho nghệ thuật tạo cổng chào trong các quần thể tự viện đời sau.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/H%C5%8Dry%C5%AB-ji_Ch%C5%ABmon%2C_June_7th%2C_2019.jpg/1280px-H%C5%8Dry%C5%AB-ji_Ch%C5%ABmon%2C_June_7th%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Trung Môn cổ kính của Hōryū-ji",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#2e241f",
+                  "#c8b9a6"
+                ],
+                "imageSearchQuery": "Horyu-ji Chumon"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Cổng chào tự viện"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ thông Hinoki, mái ngói truyền thống"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Lối vào Tây viện Hōryū-ji"
+                }
+              ]
+            },
+            {
+              "id": "horyu-ji-05",
+              "title": "Hành lang mái vát (Kairō)",
+              "subtitle": "Hệ thống bao quanh không gian tôn nghiêm",
+              "period": "Thời kỳ Asuka (607)",
+              "summary": "Hành lang mái vát bao bọc toàn bộ khu vực Tây viện, tạo thành ranh giới thiêng liêng phân chia thế giới trần tục và cõi Phật đài. Thiết kế hành lang sử dụng các nhịp cột đều đặn với khoảng cách chuẩn mực, tạo hiệu ứng thị giác nhịp nhàng trải dài theo không gian tự viện. Mái ngói vuốt cong nhẹ nhàng cùng sắc màu gỗ mộc mạc làm tôn lên vẻ đẹp thâm trầm của các công trình trung tâm như tháp và Kim Đường. Kỹ thuật dựng cột trên nền đá tảng tự đẽo giúp công trình linh hoạt thích ứng với các chuyển động địa chất nhỏ. Công trình không chỉ mang công năng giao thông che nắng mưa mà còn là yếu tố định hình không gian kiến trúc tổng thể.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Toshodaiji_Nara_Nara_pref04s5s4290.jpg/1280px-Toshodaiji_Nara_Nara_pref04s5s4290.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Hành lang gỗ uốn lượn Hōryū-ji",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#42332a",
+                  "#d2c3b2"
+                ],
+                "imageSearchQuery": "Horyu-ji Kairo"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Hành lang bao quanh"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Cột gỗ kê trên đá tảng tự nhiên"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bao quanh Tây viện Hōryū-ji"
+                }
+              ]
+            },
+            {
+              "id": "horyu-ji-06",
+              "title": "Kim Sư Tử Điện (Kōdō)",
+              "subtitle": "Giảng đường hoành tráng cho chư tăng học đạo",
+              "period": "Thời kỳ Heian (990)",
+              "summary": "Kim Sư Tử Điện hay Giảng đường là nơi chư tăng tụng kinh, thảo luận giáo lý và nghiên cứu kinh điển Phật giáo qua các thời kỳ. Dù được tái thiết vào thời kỳ Heian sau một trận hỏa hoạn lớn, tòa giảng đường vẫn bảo lưu trọn vẹn tinh thần kiến trúc truyền thống từ thời Asuka. Không gian bên trong mở rộng tối đa với ít vách ngăn nhằm phục vụ các buổi đại lễ và thuyết pháp quy mô lớn của tự viện. Hệ thống kèo gỗ chịu lực bên trên được bào gọt công phu, thể hiện sự tiếp nối liền mạch của kỹ nghệ mộc cổ điển Nhật Bản. Công trình hoàn thiện bức tranh toàn diện về một quần thể tự viện Phật giáo hoàn chỉnh và linh thiêng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kodo_Sawaki_Zazen.jpg/1280px-Kodo_Sawaki_Zazen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Giảng đường Kōdō uy nghiêm",
+                "aspectRatio": 0.7,
+                "visualWeight": 2,
+                "palette": [
+                  "#3d3027",
+                  "#cbbdb0"
+                ],
+                "imageSearchQuery": "Horyu-ji Kodo"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Giảng đường tự viện"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Khung gỗ chịu lực, mái ngói nặng"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Khuôn viên Tây viện Hōryū-ji"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "todai-ji",
+          "domain": "architecture",
+          "slug": "todai-ji",
+          "title": "Chùa Tōdai-ji",
+          "subtitle": "Biểu tượng quyền lực Phật giáo triều đình với Đại điện bằng gỗ lớn bậc nhất thế giới.",
+          "role": "Công trình biểu tượng",
+          "period": "752",
+          "summary": "Đại Phật điện của chùa Tōdai-ji là minh chứng hùng hồn cho quy mô hoành tráng và năng lực tổ chức kỹ thuật của nhà nước Nhật Bản thế kỷ thứ tám. Việc dựng lên một công trình gỗ khổng lồ như vậy đòi hỏi nguồn lực khổng lồ cùng sự phối hợp tuyệt đối của hàng ngàn thợ mộc lành nghề. Hệ thống chịu lực bên trong sử dụng các cột gỗ thông nguyên khối kết hợp khung vì kèo chắc chắn để nâng đỡ phần mái nặng nề. Công trình không chỉ là nơi tôn nghiêm linh thiêng mà còn thể hiện đỉnh cao kỹ nghệ mộc quy mô đại chúng của thời kỳ Nara.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/1280px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Todai-ji Great Buddha Hall",
+            "aspectRatio": 1.25,
+            "visualWeight": 5,
+            "palette": [
+              "#5C4033",
+              "#A0522D"
+            ],
+            "imageSearchQuery": "Tōdai-ji"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "ARCH-JPN-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "dai-phat-dien",
+              "nara",
+              "go-lon"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "todai-ji-01",
+              "title": "Đại Phật Điện Tōdai-ji",
+              "subtitle": "Tòa nhà bằng gỗ lớn nhất thế giới dưới thời Nara",
+              "period": "Thời kỳ Nara (752)",
+              "summary": "Đại Phật Điện (Daibutsuden) được khởi công xây dựng dưới sự bảo trợ của Thiên hoàng Shōmu vào giữa thế kỷ thứ 8 nhằm cầu nguyện cho sự an định của quốc gia trước thiên tai và dịch bệnh. Công trình sở hữu quy mô gỗ đồ sộ với bộ khung chịu lực phức tạp, kết hợp các cột gỗ thông cổ thụ đường kính lớn cùng hệ đẩu cống (tokyo) đa tầng nâng đỡ phần mái xòe rộng. Điểm đặc sắc trong kết cấu là sự phối hợp nhịp nhàng giữa kỹ thuật ghép gỗ không dùng đinh (kigumi) và hệ vì kèo phân bổ lực đều khắp mặt bằng. Mặc dù từng bị hỏa hoạn và tái thiết qua nhiều thời kỳ, kiến trúc Đại Phật Điện vẫn là biểu tượng trường tồn của năng lực tổ chức thi công và đỉnh cao kỹ nghệ mộc Nhật Bản. Tòa điện không chỉ phản ánh đức tin Phật giáo sâu sắc mà còn thể hiện uy quyền tuyệt đối của triều đình Nara.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nara_Todai-ji_Daibutsuden_Interior_Model.jpg/1280px-Nara_Todai-ji_Daibutsuden_Interior_Model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Toàn cảnh Đại Phật Điện Todai-ji",
+                "aspectRatio": 1.66,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C1A0E",
+                  "#D9A05B"
+                ],
+                "imageSearchQuery": "Todai-ji Daibutsuden"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình kiến trúc",
+                  "value": "Phật điện (Kondō)"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ hinoki, gỗ thông, hệ đẩu cống đa tầng"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Nara, Nhật Bản"
+                },
+                {
+                  "label": "Kích thước nguyên bản",
+                  "value": "Rộng 86m, sâu 50m, cao 47m"
+                }
+              ]
+            },
+            {
+              "id": "todai-ji-02",
+              "title": "Tượng Đại Phật Rushana",
+              "subtitle": "Pho tượng đồng mạ vàng khổng lồ trong lòng kết cấu gỗ",
+              "period": "Thời kỳ Nara (752)",
+              "summary": "Tượng Đại Phật Rushana (Tỳ Lô Giá Na) được đúc theo chiếu chỉ của Thiên hoàng Shōmu, đại diện cho tâm điểm của vũ trụ Phật giáo Hoa Nghiêm tông. Quá trình đúc tượng đòi hỏi sự kết hợp giữa kỹ nghệ đúc đồng quy mô chưa từng có và việc dựng một khung mái gỗ bao che khổng lồ để bảo vệ hiện vật trong suốt quá trình đúc. Bệ tòa sen bằng đồng đúc tinh xảo phía dưới đỡ lấy thân tượng cao hơn 15 mét, tạo nên một sự tương tác không gian hoàn hảo với các cột trụ gỗ xung quanh. Dù trải qua nhiều lần trùng tu do chiến sự và hỏa hoạn, phần bệ tòa sen và một số mảng đúc nguyên bản vẫn lưu giữ những nét chạm khắc Phật pháp vô giá. Pho tượng là minh chứng cho sự hòa quyện giữa nghệ thuật điêu khắc kim loại và nghệ thuật tổ chức không gian kiến trúc gỗ Nara.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Daibutsu_Grand_bouddha_-_T%C5%8Ddai-ji_-_Nara.jpg/1280px-Daibutsu_Grand_bouddha_-_T%C5%8Ddai-ji_-_Nara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Tượng Đại Phật Rushana bên trong điện",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#1F1610",
+                  "#B8860B"
+                ],
+                "imageSearchQuery": "Todai-ji Daibutsu"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng mạ vàng, bệ đá cẩm thạch"
+                },
+                {
+                  "label": "Chiều cao",
+                  "value": "Xấp xỉ 15 mét"
+                },
+                {
+                  "label": "Chủ đề nghệ thuật",
+                  "value": "Phật Tỳ Lô Giá Na (Vairocana)"
+                },
+                {
+                  "label": "Nơi lưu giữ",
+                  "value": "Đại Phật Điện, Chùa Tōdai-ji"
+                }
+              ]
+            },
+            {
+              "id": "todai-ji-03",
+              "title": "Nam Đại Môn Tōdai-ji",
+              "subtitle": "Cổng chính theo phong cách Đại Phật Mẫu (Daibutsuyō)",
+              "period": "Thời kỳ Nara / Tái thiết Kamakura (1199)",
+              "summary": "Nam Đại Môn là cổng ngoài lớn nhất của đại tòng lâm Tōdai-ji, đóng vai trò là cột mốc phân định không gian linh thiêng của chùa với thế giới bên ngoài. Tòa cổng hiện tại mang phong cách kiến trúc Daibutsuyō (Đại Phật Mẫu) do nhà sư Chōgen chủ trì tái thiết cuối thế kỷ 12, nhưng vẫn bảo tồn trọn vẹn tinh thần và tỷ lệ hình khối từ thời Nara. Đặc trưng kỹ thuật nằm ở hệ đẩu cống vươn xa 6 tầng (mutaikyō) đâm xuyên trực tiếp qua thân cột gỗ tròn khổng lồ mà không cần trần bao che, phô diễn toàn bộ vẻ đẹp mộc mạc của đà xà. Kết cấu lộ trần này tạo ra sức mạnh thị giác kinh ngạc và khả năng chống chịu gió bão cực tốt cho công trình. Nam Đại Môn là kiệt tác thể hiện sự kế thừa kỹ nghệ gỗ cổ điển Nara kết hợp tư duy kết cấu dũng mãnh thời trung thế.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/20190121_T%C5%8Ddai-ji_Great_South_Gate-1.jpg/1280px-20190121_T%C5%8Ddai-ji_Great_South_Gate-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Cổng Nam Đại Môn với hệ xà gỗ vươn tầng",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#3D2314",
+                  "#A0522D"
+                ],
+                "imageSearchQuery": "Todai-ji Nandaimon"
+              },
+              "attributes": [
+                {
+                  "label": "Phong cách kiến trúc",
+                  "value": "Daibutsuyō (Đại Phật Mẫu)"
+                },
+                {
+                  "label": "Kết cấu",
+                  "value": "Khung gỗ lộ trần, hệ xà đâm xuyên cột (Nuki)"
+                },
+                {
+                  "label": "Chiều cao cột",
+                  "value": "21 mét"
+                },
+                {
+                  "label": "Phân hạng di sản",
+                  "value": "Bảo vật quốc gia Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "todai-ji-04",
+              "title": "Kho báu Shōsō-in",
+              "subtitle": "Kiệt tác kho gỗ theo kỹ thuật Azekurazukuri",
+              "period": "Thời kỳ Nara (c. 756)",
+              "summary": "Kho báu Shōsō-in được xây dựng để lưu giữ các bảo vật quý giá của Thiên hoàng Shōmu sau khi ông qua đời, trở thành bảo tàng cổ nhất thế giới còn tồn tại. Công trình áp dụng kỹ thuật Azekurazukuri (kiến trúc xếp dầm gỗ tam giác) độc đáo, nơi các thanh gỗ bách Nhật (hinoki) vót hình lăng trụ vát góc được xếp chồng lên nhau mà không dùng đến một chiếc đinh sắt nào. Cơ chế co giãn tự nhiên của gỗ giúp nhà kho tự điều tiết độ ẩm: nở ra đóng kín khe hở khi trời mưa và thu lại cho không khí lưu thông khi trời khô ráo. Nhờ thiết kế sàn nâng cao tránh ẩm mốc cùng môi trường vi khí hậu tuyệt hảo, hàng ngàn hiện vật lụa, nhạc cụ, vũ khí quý hiếm thời Con đường Tơ lụa vẫn giữ được trạng thái hoàn hảo suốt 1.300 năm. Đây là đỉnh cao trí tuệ ứng dụng đặc tính sinh học của gỗ vào kiến trúc bảo tồn.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Shoso-in.jpg/1280px-Shoso-in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Kho gỗ Shosoin kiến trúc Azekurazukuri",
+                "aspectRatio": 2.24,
+                "visualWeight": 4,
+                "palette": [
+                  "#4A2E1B",
+                  "#C2B280"
+                ],
+                "imageSearchQuery": "Shosoin"
+              },
+              "attributes": [
+                {
+                  "label": "Kiểu kiến trúc",
+                  "value": "Azekurazukuri (Kho gỗ lăng trụ tam giác)"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Gỗ bách Nhật (Hinoki)"
+                },
+                {
+                  "label": "Số lượng bảo vật",
+                  "value": "Hơn 9.000 hiện vật Con đường Tơ lụa"
+                },
+                {
+                  "label": "Đặc tính kỹ thuật",
+                  "value": "Tự điều tiết độ ẩm tự nhiên"
+                }
+              ]
+            },
+            {
+              "id": "todai-ji-05",
+              "title": "Pháp Hoa Điện (Hokke-dō)",
+              "subtitle": "Công trình gỗ cổ nhất còn nguyên vẹn trong quần thể Tōdai-ji",
+              "period": "Thời kỳ Nara (c. 733 - 749)",
+              "summary": "Hokke-dō (còn gọi là Sangatsudō) là kiến trúc gỗ nguyên bản lâu đời nhất còn đứng vững trong quần thể Tōdai-ji, được xây dựng trước cả Đại Phật Điện. Điện thờ mang phong cách Nara thuần khiết với phần hậu điện (Shingon-dō) giữ nguyên hệ đẩu cống ba tầng đơn sơ nhưng cực kỳ chuẩn xác về tỷ lệ chịu lực. Mặt bằng ban đầu được thiết kế để tôn trí nhóm tượng đất sét nung và sơn mài khô vô giá, đòi hỏi không gian tĩnh lặng với hệ thống cửa sổ lấy sáng tự nhiên hạn chế nhằm bảo vệ màu nhuộm hiện vật. Sự kết nối giữa phần hậu điện thời Nara và phần bái điện thời Kamakura phía trước tạo nên một bố cục chuyển tiếp lịch sử độc nhất vô nhị. Công trình đại diện cho vẻ đẹp trầm mặc, trang nghiêm và tính chính xác tuyệt đối trong tư duy dựng khung gỗ thời kỳ Nara sơ khởi.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NaraTodaiji0252.jpg/1280px-NaraTodaiji0252.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Kiến trúc Pháp Hoa Điện Hokke-do",
+                "aspectRatio": 1.37,
+                "visualWeight": 3,
+                "palette": [
+                  "#2B1B10",
+                  "#8B5A2B"
+                ],
+                "imageSearchQuery": "Todai-ji Hokkedo"
+              },
+              "attributes": [
+                {
+                  "label": "Tên gọi khác",
+                  "value": "Tam Nguyệt Điện (Sangatsudō)"
+                },
+                {
+                  "label": "Thời gian dựng",
+                  "value": "Khoảng năm 733 – 749"
+                },
+                {
+                  "label": "Kết cấu mái",
+                  "value": "Mái hông xòe (Yosemune-zukuri)"
+                },
+                {
+                  "label": "Giá trị lịch sử",
+                  "value": "Kiến trúc gỗ gốc thời Nara duy nhất tại Tōdai-ji"
+                }
+              ]
+            },
+            {
+              "id": "todai-ji-06",
+              "title": "Nhị Nguyệt Điện (Nigatsu-dō)",
+              "subtitle": "Kiến trúc đền treo bên triền núi Đông",
+              "period": "Thời kỳ Nara (752)",
+              "summary": "Nigatsu-dō tọa lạc trên dốc núi phía Đông của Tōdai-ji, nổi tiếng là nơi diễn ra nghi lễ tẩy rửa Shuni-e (Lễ hội Đuốc Omizutori) huyền bí kéo dài hơn 1.200 năm qua. Để thích ứng với địa hình sườn dốc nguy hiểm, công trình áp dụng kết cấu Kakezukuri (kiến trúc sàn treo đỡ bằng cột sàn gỗ gụ vươn ra khoảng không). Hệ sàn đòn gánh nhô ra phía trước cùng hành lang có lan can gỗ bao quanh cho phép hàng ngàn tín đồ ngắm nhìn toàn cảnh thung lũng Nara. Bố cục mặt bằng chia làm không gian nội điện linh thiêng và ngoại điện rộng mở, phản ánh sự biến chuyển linh hoạt của kỹ nghệ mộc Nhật Bản khi giải quyết bài toán địa hình phức tạp. Nhị Nguyệt Điện không chỉ là một kiệt tác phong cảnh mà còn là biểu tượng bất tử của sự liên tục trong thực hành nghi lễ thiêng liêng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Nigatsudo.jpg/1280px-Nigatsudo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Nhị Nguyệt Điện Nigatsu-do dựng trên sườn núi",
+                "aspectRatio": 1.03,
+                "visualWeight": 2,
+                "palette": [
+                  "#1C120C",
+                  "#8B0000"
+                ],
+                "imageSearchQuery": "Todai-ji Nigatsudo"
+              },
+              "attributes": [
+                {
+                  "label": "Kiểu kết cấu",
+                  "value": "Kakezukuri (Sàn treo vươn dốc đá)"
+                },
+                {
+                  "label": "Nghi lễ đặc trưng",
+                  "value": "Shuni-e (Lễ hội Omizutori)"
+                },
+                {
+                  "label": "Vị trí địa lý",
+                  "value": "Sườn núi phía Đông chùa Tōdai-ji"
+                },
+                {
+                  "label": "Đặc điểm không gian",
+                  "value": "Hành lang gỗ ngắm cảnh toàn panorama"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shosoin",
+          "domain": "architecture",
+          "slug": "shosoin",
+          "title": "Kho báu Shōsō-in",
+          "subtitle": "Kiến trúc kho gỗ theo lối Log cabin bảo lưu hàng ngàn cổ vật quý giá suốt ngàn năm.",
+          "role": "Công trình lưu trữ",
+          "period": "756",
+          "summary": "Kho báu Shōsō-in áp dụng kỹ thuật xây dựng Azekura-zukuri độc đáo bằng các thanh gỗ hình tam giác xếp chồng khít lên nhau mà không cần dùng đinh. Thiết kế thông minh này cho phép các thớ gỗ tự động co giãn theo độ ẩm của môi trường, giữ cho không gian bên trong luôn khô ráo và thoáng khí. Nhờ phương pháp bảo quản tự nhiên xuất sắc này, hàng ngàn bảo vật từ con đường tơ lụa đã được gìn giữ gần như nguyên vẹn qua nhiều thế kỷ. Đây là thành tựu vĩ đại về mặt kỹ thuật môi trường trong lịch sử kiến trúc gỗ cổ đại.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Shosin-shouso.jpg/1280px-Shosin-shouso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Shosoin treasury building",
+            "aspectRatio": 1.44,
+            "visualWeight": 4,
+            "palette": [
+              "#654321",
+              "#8B7355"
+            ],
+            "imageSearchQuery": "Shōsō-in"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia, English Wikipedia (Article Gallery)",
+            "catalogCode": "ARCH-JPN-03",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "kho-bau",
+              "azekura-zukuri",
+              "bao-ton"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "shosoin-01",
+              "title": "Kho báu Shōsō-in (Chính xá)",
+              "subtitle": "Kho báu hoàng gia theo phong cách Azekura",
+              "period": "Thời kỳ Nara (756 SCN)",
+              "summary": "Kho báu Shōsō-in được xây dựng vào giữa thế kỷ thứ VIII nhằm lưu giữ các vật phẩm quý giá dâng cúng cho Đại Phật tại chùa Tōdai-ji sau khi Hoàng đế Shōmu băng hà. Công trình là minh chứng đỉnh cao cho nghệ thuật mộc cổ đại khi áp dụng hoàn toàn kỹ thuật Azekura-zukuri với các thanh gỗ lăng trụ tam giác xếp khít. Hệ thống vách gỗ độc đáo này hoạt động như một cơ chế điều hòa độ ẩm tự nhiên, tự động nở ra khi trời ẩm và co lại khi hanh khô. Nhờ phương pháp bảo tồn thông minh này, hàng nghìn cổ vật quý hiếm từ Con đường Tơ lụa đã được bảo vệ nguyên vẹn qua hơn một thiên niên kỷ. Đây là biểu tượng sáng ngời cho sự giao lưu văn hóa Á Đông và kỹ thuật xây dựng gỗ bền vững của Nhật Bản.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Daidairon_Jinbutsu_Zu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Toàn cảnh mặt tiền kho báu Shōsō-in",
+                "aspectRatio": 0.7,
+                "visualWeight": 5,
+                "palette": [
+                  "#4a3319",
+                  "#d4c5a9"
+                ],
+                "imageSearchQuery": "Shosoin Repository"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình công trình",
+                  "value": "Kho lưu trữ Hoàng gia"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ Hinoki, phong cách Azekura-zukuri"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Nara, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "shosoin-02",
+              "title": "Hệ thống vách gỗ Azekura",
+              "subtitle": "Chi tiết kết cấu vách gỗ lăng trụ tam giác",
+              "period": "Thời kỳ Nara (756 SCN)",
+              "summary": "Các bức tường của kho báu Shōsō-in không dùng vữa hay đất sét mà được cấu thành từ hàng loạt thanh gỗ có tiết diện hình tam giác đều xếp chồng lên nhau. Thiết kế này tạo ra các khe hở ẩn bên trong khi gỗ giãn nở, ngăn chặn hiệu quả độ ẩm và côn trùng xâm nhập vào không gian lưu trữ bên trong. Kỹ thuật ghép mộng góc tinh xảo tại các điểm giao nhau giúp tòa nhà chịu được động lực lớn mà không cần đinh sắt cố định. Sáng kiến này phản ánh tư duy thấu đáo của các kiến trúc sư cổ đại trong việc hòa hợp công năng bảo quản với vật liệu tự nhiên. Đến nay, chi tiết cấu trúc này vẫn được giảng dạy như một kỳ quan cơ học môi trường trong kiến trúc gỗ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Azekura-dukuri_JPN.JPG/1280px-Azekura-dukuri_JPN.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Chi tiết các thanh gỗ tam giác xếp chồng của Shōsō-in",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#5c4033",
+                  "#e6d7c3"
+                ],
+                "imageSearchQuery": "Azekura style architecture"
+              },
+              "attributes": [
+                {
+                  "label": "Đặc điểm kỹ thuật",
+                  "value": "Thanh gỗ lăng trụ tam giác tự khóa"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Gỗ bách Nhật Bản (Hinoki)"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Điều hòa độ ẩm và thông gió tự nhiên"
+                }
+              ]
+            },
+            {
+              "id": "shosoin-03",
+              "title": "Hệ thống cột trụ và sàn cao (Yuka)",
+              "subtitle": "Nền móng và chân cột chống ẩm",
+              "period": "Thời kỳ Nara (756 SCN)",
+              "summary": "Để bảo vệ các bảo vật hoàng gia khỏi hơi ẩm từ lòng đất, toàn bộ khối kiến trúc Shōsō-in được nâng đỡ trên một hệ thống cột trụ gỗ vững chãi. Sàn nhà được cách ly khỏi mặt đất bằng khoảng không gian thông thoáng cao hơn hai mét, giúp không khí đối lưu liên tục bên dưới công trình. Các chân cột được đặt tự nhiên trên những tảng đá tảng lớn mà không chôn sâu, giúp giảm thiểu tổn hại do rung chấn địa chất gây ra. Giải pháp nền móng này thể hiện tầm nhìn chiến lược trong việc tối ưu hóa tuổi thọ của công trình gỗ nguyên khối. Đây cũng là đặc điểm cốt lõi trong ngôn ngữ thiết kế kho tàng truyền thống của kiến trúc cung đình Nhật Bản cổ đại.",
+              "media": {
+                "url": "",
+                "alt": "Hệ thống cột trụ nâng đỡ sàn kho báu Shōsō-in",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#3b2f2f",
+                  "#c8b195"
+                ],
+                "imageSearchQuery": "Shosoin pillar floor"
+              },
+              "attributes": [
+                {
+                  "label": "Loại móng",
+                  "value": "Cột gỗ đặt trên tảng đá nền"
+                },
+                {
+                  "label": "Chiều cao sàn",
+                  "value": "Khoảng 2.5 mét so với mặt đất"
+                },
+                {
+                  "label": "Mục đích",
+                  "value": "Chống ẩm và thông gió tầng dưới"
+                }
+              ]
+            },
+            {
+              "id": "shosoin-04",
+              "title": "Tư liệu tơ lụa và thủ công mỹ nghệ",
+              "subtitle": "Hiện vật bảo quản bên trong kho báu",
+              "period": "Thời kỳ Nara (756 SCN)",
+              "summary": "Không gian bên trong Shōsō-in là nơi hội tụ của hàng ngàn tác phẩm nghệ thuật vô giá phản ánh sự phồn vinh của thời kỳ Nara và Con đường Tơ lụa. Các hiện vật bao gồm gốm sứ Ba Tư, thủy tinh La Mã, đàn tì bà khảm xà cừ và trang phục hoàng gia bằng tơ lụa nguyên chất. Nhờ vào vi khí hậu ổn định do cấu trúc Azekura duy trì, màu sắc và độ bền của các chất liệu hữu cơ này vẫn được giữ gìn gần như trọn vẹn. Bộ sưu tập không chỉ có giá trị lớn về mặt mỹ thuật mà còn là tài liệu lịch sử sống động về giao thương quốc tế thời cổ đại. Sự kết hợp hoàn hảo giữa kiến trúc và hiện vật đã biến Shōsō-in thành bảo tàng nguyên bản lâu đời nhất thế giới.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/1915_Todaiji.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Hộp gỗ và hiện vật cổ trong kho báu Shōsō-in",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#8b4513",
+                  "#f5deb3"
+                ],
+                "imageSearchQuery": "Todai-ji treasure artifact"
+              },
+              "attributes": [
+                {
+                  "label": "Nhóm hiện vật",
+                  "value": "Đồ thủ công mỹ nghệ Con đường Tơ lụa"
+                },
+                {
+                  "label": "Chất liệu hiện vật",
+                  "value": "Tơ lụa, gỗ đàn hương, đá quý, thủy tinh"
+                },
+                {
+                  "label": "Nguồn gốc",
+                  "value": "Nhật Bản, Trung Hoa, Ba Tư, Ấn Độ"
+                }
+              ]
+            },
+            {
+              "id": "shosoin-05",
+              "title": "Khuôn viên chùa Tōdai-ji và Shōsō-in",
+              "subtitle": "Bối cảnh cảnh quan quần thể di tích Nara",
+              "period": "Thời kỳ Nara (756 SCN)",
+              "summary": "Kho báu Shōsō-in tọa lạc trong khuôn viên thanh tịnh của chùa Tōdai-ji, trung tâm Phật giáo quyền lực bậc nhất dưới triều đại nhà Nara. Việc đặt kho báu ngay trong quần thể tự viện khẳng định mối quan hệ mật thiết giữa quyền lực thiên hoàng và giáo lý Phật pháp lúc bấy giờ. Cảnh quan xung quanh được bố trí hài hòa với những tán cây cổ thụ và thảm cỏ xanh, tạo nên một môi trường sinh thái ổn định bảo vệ công trình. Sự hiện diện của kho báu đóng vai trò như điểm nhấn lịch sử hoàn thiện bức tranh toàn cảnh về quy hoạch đô thị Heijō-kyō. Khu vực này hiện nay là một di sản văn hóa thế giới được UNESCO bảo vệ nghiêm ngặt.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Deers_having_rest_in_the_garden_surrounding_T%C5%8Ddai-ji_temple_complex._Nara%2C_Nara_Prefecture%2C_Kansai_Region%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Khuôn viên xanh mát xung quanh kho báu Shōsō-in",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#2e4033",
+                  "#d2b48c"
+                ],
+                "imageSearchQuery": "Todaiji complex"
+              },
+              "attributes": [
+                {
+                  "label": "Quần thể",
+                  "value": "Di sản thế giới UNESCO Tōdai-ji"
+                },
+                {
+                  "label": "Quy hoạch",
+                  "value": "Kiến trúc già lam Phật giáo cổ"
+                },
+                {
+                  "label": "Môi trường",
+                  "value": "Khu vực sinh thái rừng bán tự nhiên"
+                }
+              ]
+            },
+            {
+              "id": "shosoin-06",
+              "title": "Chi tiết mái lợp ngói Kawara",
+              "subtitle": "Hệ thống mái và kỹ thuật chống thấm đỉnh",
+              "period": "Thời kỳ Nara (756 SCN)",
+              "summary": "Mái của kho báu Shōsō-in được lợp bằng hệ thống ngói đất nung truyền thống kiểu Nhật, kết hợp các hàng ngói âm dương tạo đường nét thanh thoát. Độ dốc của mái được tính toán kỹ lưỡng để nước mưa thoát nhanh chóng, không bị đọng lại gây mục nát phần khung gỗ phía dưới. Các góc mái vươn rộng ra ngoài giúp che chắn phần vách gỗ Azekura khỏi ánh nắng gay gắt và những trận mưa lớn đặc trưng của khí hậu ôn đới hải dương. Sự tỉ mỉ trong thiết kế mái lợp hoàn thiện vẻ đẹp cân đối, uy nghiêm nhưng vô cùng thanh lịch của toàn bộ công trình. Chi tiết này minh chứng cho tư duy thiết kế toàn diện từ móng đến mái của các kiến trúc sư thời Nara.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dinkelsbuehl_Kirchturm_West.jpg/1280px-Dinkelsbuehl_Kirchturm_West.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Chi tiết ngói mái và kết cấu đỉnh mái Shōsō-in",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#4a4a4a",
+                  "#dfd3c3"
+                ],
+                "imageSearchQuery": "Japanese temple roof tile"
+              },
+              "attributes": [
+                {
+                  "label": "Kiểu ngói",
+                  "value": "Ngói đất nung âm dương (Kawara)"
+                },
+                {
+                  "label": "Độ dốc mái",
+                  "value": "Độ dốc lớn tối ưu thoát nước mưa"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Mái hiên vươn sâu bảo vệ vách gỗ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heian-kamakura",
+      "domain": "architecture",
+      "slug": "heian-kamakura",
+      "title": "Thời kỳ Heian và Kamakura",
+      "subtitle": "Sự hình thành phong cách Shinden-zukuri và bước chuyển sang kiến trúc võ sĩ",
+      "period": "794 - 1333",
+      "summary": "Giai đoạn này chứng kiến sự dịch chuyển từ ảnh hưởng lục địa sang việc bản địa hóa mạnh mẽ các loại hình kiến trúc phù hợp với khí hậu và thẩm mỹ Nhật Bản. Phong cách nhà ở Shinden-zukuri dành cho quý tộc ra đời, nhấn mạnh sự hòa hợp với khu vườn cảnh quan thông qua hệ thống hiên rộng và cửa lùa. Khi giai cấp võ sĩ (Samurai) lên nắm quyền, tinh thần giản dị, thực tế và kiên cường đã dần thay thế sự xa hoa, tạo tiền đề cho sự ra đời của phong cách Zen kết hợp cùng kiến trúc thiền viện.",
+      "importance": 4,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Phoenix_Hall%2C_Byodo-in%2C_November_2016_-01.jpg/1280px-Phoenix_Hall%2C_Byodo-in%2C_November_2016_-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Byodoin Phoenix Hall architecture",
+        "aspectRatio": 1.91,
+        "visualWeight": 4,
+        "palette": [
+          "#B8860B",
+          "#CD853F"
+        ],
+        "imageSearchQuery": "Byōdō-in"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "heian",
+          "kamakura",
+          "quy-toc"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "byodoin",
+          "domain": "architecture",
+          "slug": "byodoin",
+          "title": "Chùa Byōdō-in",
+          "subtitle": "Kiệt tác Phượng Hoàng Đường mô phỏng thiên đường Phật giáo nổi trên mặt hồ.",
+          "role": "Công trình kiến trúc cảnh quan",
+          "period": "1053",
+          "summary": "Phượng Hoàng Đường của chùa Byōdō-in là hiện thân hoàn hảo của phong cách kiến trúc Jodo uy nghi nhưng vô cùng thanh thoát thời kỳ cuối Heian. Bố cục công trình gồm một sảnh chính và hai hành lang hai bên vươn dài như đôi cánh phượng hoàng, soi bóng xuống hồ nước tĩnh lặng. Việc tận dụng tối đa cảnh quan tự nhiên để tôn vinh kiến trúc đã tạo nên một không gian tâm linh mang đậm chất thơ. Kỹ thuật chạm trổ tinh xảo trên gỗ cùng lớp sơn son thếp vàng càng làm nổi bật sự xa hoa mang tính biểu tượng của cõi cực lạc.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Byodo-in_Temple_%E5%B9%B3%E7%AD%89%E9%99%A2_-_panoramio.jpg/1280px-Byodo-in_Temple_%E5%B9%B3%E7%AD%89%E9%99%A2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Phoenix Hall Byodoin",
+            "aspectRatio": 1.33,
+            "visualWeight": 5,
+            "palette": [
+              "#DAA520",
+              "#8B4513"
+            ],
+            "imageSearchQuery": "Byōdō-in"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia (Article Gallery), English Wikipedia",
+            "catalogCode": "ARCH-JPN-04",
+            "license": "CC BY 3.0",
+            "tags": [
+              "phuong-hoang-duong",
+              "uji",
+              "thien-duong"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "byodoin-01",
+              "title": "Phượng Hoàng Đường (Amida-do)",
+              "subtitle": "Sảnh chính Chùa Byōdō-in",
+              "period": "Thời kỳ Heian (1053)",
+              "summary": "Được xây dựng vào năm 1053 dưới sự bảo trợ của Fujiwara no Yorimichi, Phượng Hoàng Đường ra đời nhằm hiện thực hóa ước nguyện vãng sinh về cõi Cực Lạc của phái Tịnh Độ tông. Công trình gây ấn tượng mạnh mẽ bởi bố cục đối xứng độc đáo gồm một sảnh chính trung tâm kết hợp với hai hành lang tả hữu vươn dài cùng một hành lang phía sau, tạo hình mô phỏng chim Phượng Hoàng đang sải cánh. Về kỹ thuật, kiến trúc sư đã khéo léo kết hợp kết cấu gỗ chịu lực truyền thống với hệ thống mái ngói nhẹ và hệ thống hiên mở bao quanh, giúp công trình nổi bật bồng bềnh trên mặt nước hồ chí. Đây là kiệt tác kiến trúc tiêu biểu lưu giữ trọn vẹn tinh hoa thẩm mỹ quý tộc thời kỳ cuối Heian, đồng thời định hình chuẩn mực nghệ thuật Phật giáo đương thời.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Byodoin_Phoenix_Hall_Uji_2009.jpg/1280px-Byodoin_Phoenix_Hall_Uji_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Phượng Hoàng Đường nhìn từ phía trước soi bóng xuống hồ nước",
+                "aspectRatio": 1.5,
+                "visualWeight": 5,
+                "palette": [
+                  "#8B263E",
+                  "#D4AF37"
+                ],
+                "imageSearchQuery": "Byodoin Phoenix Hall"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Kiến trúc Phật giáo Jodo"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ Hinoki, mái ngói truyền thống"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Uji, Kyoto, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "byodoin-02",
+              "title": "Tượng Phật A Di Đà Như Lai",
+              "subtitle": "Tác phẩm điêu khắc gỗ của nghệ nhân Jōchō",
+              "period": "Thời kỳ Heian (1053)",
+              "summary": "Tôn tượng Phật A Di Đà được chế tác trong bối cảnh hoàn thành Phượng Hoàng Đường, đánh dấu đỉnh cao của nghệ thuật tạc tượng phật giáo Nhật Bản. Tác phẩm là thành quả của kỹ thuật yosegi-zukuri tiên tiến, cho phép ghép nhiều thớ gỗ Hinoki lại với nhau để tạo nên một pho tượng lớn nhưng vô cùng nhẹ nhàng và tỉ mỉ. Bề mặt tượng được dát vàng lộng lẫy kết hợp với những đường nét điêu khắc khuôn mặt từ bi, ôn hòa và tỉ lệ cơ thể hài hòa tuyệt đối. Giá trị của tác phẩm không chỉ nằm ở kỹ thuật chế tác đỉnh cao mà còn thể hiện triết lý cứu độ chúng sinh của tư tưởng Tịnh Độ tông trong văn hóa quý tộc Heian.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Byodo-in_Uji03bs2640.jpg/1280px-Byodo-in_Uji03bs2640.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Tượng Phật A Di Đà dát vàng bên trong sảnh chính Byodoin",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#3D312A",
+                  "#E6C280"
+                ],
+                "imageSearchQuery": "Amida Nyorai Byodoin"
+              },
+              "attributes": [
+                {
+                  "label": "Nghệ sĩ",
+                  "value": "Nghệ nhân Jōchō"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ Hinoki dát vàng"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Phượng Hoàng Đường"
+                }
+              ]
+            },
+            {
+              "id": "byodoin-03",
+              "title": "Các vị Bồ Tát trên mây bay",
+              "subtitle": "Phù điêu gỗ trang trí vách tường",
+              "period": "Thời kỳ Heian (1053)",
+              "summary": "Loạt phù điêu các vị Bồ Tát trên mây bay được thiết kế để gắn xung quanh các bức tường cao bên trong Phượng Hoàng Đường nhằm tái hiện khung cảnh cõi Phật đón chào người vãng sinh. Ra đời dưới bàn tay tài hoa của xưởng điêu khắc Jōchō, các tác phẩm phản ánh nhu cầu tâm linh hướng về thế giới cực lạc thanh tịnh và hoan hỉ của giới quý tộc Heian. Mỗi pho tượng nhỏ thể hiện một vị Bồ Tát đang say sưa chơi nhạc cụ, múa ca hoặc dâng hoa trên những đám mây uốn lượn mềm mại. Kỹ thuật chạm khắc tinh xảo trên gỗ nhẹ giúp các khối hình nổi bật đầy sống động, đóng vai trò quan trọng trong việc hoàn thiện không gian nghệ thuật tổng thể của ngôi chùa.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/MET_DP-1062-001.jpg/1280px-MET_DP-1062-001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Phù điêu các vị Bồ Tát trên mây bay tại Byodoin",
+                "aspectRatio": 0.83,
+                "visualWeight": 3,
+                "palette": [
+                  "#594A42",
+                  "#C2A676"
+                ],
+                "imageSearchQuery": "Flying Apsaras Byodoin"
+              },
+              "attributes": [
+                {
+                  "label": "Số lượng",
+                  "value": "52 bức phù điêu gỗ"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ Hinoki chạm khắc sơn son"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Gắn tường nội thất"
+                }
+              ]
+            },
+            {
+              "id": "byodoin-04",
+              "title": "Chuông đồng Byōdō-in",
+              "subtitle": "Bảo vật chuông chùa thời kỳ Heian",
+              "period": "Thời kỳ Heian (Thế kỷ XI)",
+              "summary": "Chiếc chuông đồng tại chùa Byōdō-in được đúc trong cùng giai đoạn hưng thịnh của quần thể kiến trúc, nổi tiếng là một trong ba chiếc chuông đẹp nhất Nhật Bản. Bối cảnh chế tác chuông gắn liền với nhu cầu sinh hoạt tâm linh và tạo tiếng vang trầm ấm lan tỏa khắp không gian cảnh quan thanh tịnh của thung lũng Uji. Bề mặt chuông được chạm trổ tinh xảo với các họa tiết thiên thần bay, phượng hoàng và hoa văn phật giáo mang đậm phong cách thẩm mỹ thời Heian. Kỹ thuật đúc đồng truyền thống đạt độ hoàn mỹ cao giúp âm thanh của chuông ngân vang lâu, mang lại cảm giác bình yên và tĩnh lặng cho tâm hồn người nghe.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Byodoin-Bell-M1271.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Chiếc chuông đồng cổ kính khắc họa tiết tinh xảo tại Byodoin",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#2F3E46",
+                  "#84A98C"
+                ],
+                "imageSearchQuery": "Byodoin temple bell"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Bảo vật mỹ nghệ đồng"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Đúc khuôn thủ công truyền thống"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Pháp khí âm thanh Phật giáo"
+                }
+              ]
+            },
+            {
+              "id": "byodoin-05",
+              "title": "Vườn cảnh Jōdo-shiki",
+              "subtitle": "Khu vườn tịnh độ và hồ nước cảnh quan",
+              "period": "Thời kỳ Heian (1053)",
+              "summary": "Khu vườn cảnh quan của chùa Byōdō-in được quy hoạch theo phong cách Jōdo-shiki (vườn Tịnh Độ) nhằm mô phỏng cõi Phật ở Tây phương ngay trên mặt đất. Được thiết kế xoay quanh một hồ nước lớn hình chữ nhật với trung tâm là Phượng Hoàng Đường, khu vườn là minh chứng cho nghệ thuật kiến trúc cảnh quan kết hợp hài hòa với thiên nhiên của người Nhật thời Heian. Việc bố trí các hòn non bộ, thảm cỏ và cây xanh men theo bờ hồ không chỉ tạo góc nhìn phong thủy tuyệt đẹp mà còn phản chiếu hình ảnh ngôi chùa xuống mặt nước. Đây là hình mẫu kinh điển cho nghệ thuật thiết kế vườn truyền thống, ảnh hưởng sâu sắc đến các thế hệ kiến trúc sư cảnh quan sau này.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Byodoin_a099.jpg/1280px-Byodoin_a099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Hồ nước và vườn cảnh bao quanh Phượng Hoàng Đường",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#3B5249",
+                  "#A3B18A"
+                ],
+                "imageSearchQuery": "Byodoin garden pond"
+              },
+              "attributes": [
+                {
+                  "label": "Phong cách",
+                  "value": "Vườn cảnh Tịnh Độ (Jōdo-shiki)"
+                },
+                {
+                  "label": "Thành phần",
+                  "value": "Hồ nước, đảo đá, thảm thực vật"
+                },
+                {
+                  "label": "Di sản",
+                  "value": "Di tích Danh thắng Đặc biệt"
+                }
+              ]
+            },
+            {
+              "id": "byodoin-06",
+              "title": "Bảo tàng Hōshōkan",
+              "subtitle": "Công trình trưng bày hiện vật ngầm hiện đại",
+              "period": "Thời kỳ hiện đại (2001)",
+              "summary": "Bảo tàng Hōshōkan được xây dựng vào năm 2001 nhằm bảo quản và trưng bày an toàn các báu vật vô giá của chùa Byōdō-in tránh khỏi tác động của thời tiết. Bối cảnh ra đời của công trình là yêu cầu cấp thiết về một không gian lưu trữ đạt chuẩn quốc tế cho các di sản như chuông đồng gốc, các pho tượng Bồ Tát và hiện vật gỗ cổ. Về mặt kiến trúc, công trình được thiết kế ngầm một phần và sử dụng vật liệu kính kết hợp tường bê tông tối giản để hòa nhập hoàn hảo vào cảnh quan lịch sử xung quanh mà không làm lu mờ Phượng Hoàng Đường. Sự kết hợp giữa bảo tồn di sản cổ kính và tư duy kiến trúc đương đại đã tạo nên một điểm nhấn ý nghĩa cho toàn bộ quần thể.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Byodoin_Uji_Kyoto19s3s4410.jpg/1280px-Byodoin_Uji_Kyoto19s3s4410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Kiến trúc hiện đại của Bảo tàng Hoshokan tại Byodoin",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#4A4E69",
+                  "#9A8C98"
+                ],
+                "imageSearchQuery": "Hoshokan museum Byodoin"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Kowichi Otani"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Bê tông cốt thép, kính, đá"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Bảo tàng lưu trữ bảo vật"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "great-buddha-kamakura",
+          "domain": "architecture",
+          "slug": "great-buddha-kamakura",
+          "title": "Kamakura Daibutsu Hall ruins",
+          "subtitle": "Không gian điện thờ Phật lớn từng được che chở bởi hệ thống khung gỗ khổng lồ.",
+          "role": "Quần thể di tích",
+          "period": "1252",
+          "summary": "Mặc dù bức tượng đồng Đại Phật nổi tiếng vẫn sừng sững qua thời gian, hệ thống sảnh đường gỗ bao quanh đã nhiều lần bị tàn phá bởi bão tố và sóng thần. Các cuộc khai khảo khảo cổ đã hé lộ cấu trúc móng cột đá và hệ thống khung gỗ từng được quy hoạch vô cùng quy mô để bảo vệ tôn tượng. Kiến trúc này phản ánh giai đoạn giao thời khi quyền lực chính trị chuyển về Kamakura, mang theo tinh thần tôn giáo gắn liền với sự bảo trợ của tầng lớp võ tướng. Những dấu tích gỗ còn lại là tài liệu quý giá về kỹ thuật dựng khung nhà nhịp lớn thời trung cổ.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Templo_K%C5%8Dtoku-in%2C_Kamakura_-_2026_-_05.jpg/1280px-Templo_K%C5%8Dtoku-in%2C_Kamakura_-_2026_-_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Kamakura Buddha setting",
+            "aspectRatio": 1.5,
+            "visualWeight": 4,
+            "palette": [
+              "#4A5D4E",
+              "#8C7853"
+            ],
+            "imageSearchQuery": "Kōtoku-in"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "ARCH-JPN-05",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "kamakura",
+              "tuong-phat",
+              "khao-co-hoc"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "great-buddha-kamakura-01",
+              "title": "Đại Phật Điện Kotoku-in",
+              "subtitle": "Hệ thống móng cột và nền móng sảnh đường Đại Phật",
+              "period": "Thời kỳ Kamakura (1252)",
+              "summary": "Công trình được khởi dựng vào thế kỷ XIII nhằm tạo nên một không gian linh thiêng hoàn mỹ bao bọc tôn tượng Đại Phật bằng đồng nguyên khối. Về mặt kỹ thuật, nền móng sử dụng hệ thống đá tảng kiên cố kết hợp cùng các chân cột gỗ chịu lực lớn nhằm chống chọi lại điều kiện địa chất phức tạp vùng ven biển. Bố cục mặt bằng tuân thủ nghiêm ngặt nghệ thuật kiến trúc Phật giáo truyền thống với trục đối xứng và không gian mở rộng hướng ra sân hành lễ. Dấu tích còn lại ngày nay là minh chứng xác thực cho quy mô hoành tráng và kỹ thuật mộc đỉnh cao của thời kỳ giao thời Kamakura. Đây là tư liệu vô giá giúp các nhà khảo cổ học tái dựng lại diện mạo nguyên bản của một trong những đại công trình tôn giáo lớn nhất Nhật Bản trung cổ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/160211_Higashi_Honganji_Kyoto_Japan06s3.jpg/1280px-160211_Higashi_Honganji_Kyoto_Japan06s3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Nền móng đá cổ kính tại khu di tích Kotoku-in",
+                "aspectRatio": 1.5,
+                "visualWeight": 5,
+                "palette": [
+                  "#2b2621",
+                  "#d9c5b2"
+                ],
+                "imageSearchQuery": "Kotoku-in stone foundation"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình kiến trúc",
+                  "value": "Sảnh đường Phật giáo"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Khung gỗ nhịp lớn, móng đá tảng"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kamakura, Kanagawa, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "great-buddha-kamakura-02",
+              "title": "Chân cột đá nguyên khối",
+              "subtitle": "Hệ thống mộng đá nâng đỡ hệ khung gỗ chịu lực",
+              "period": "Thời kỳ Kamakura (1252)",
+              "summary": "Những khối đá tảng đục đẽo công phu này đóng vai trò cốt lõi trong việc cách ly cột gỗ khỏi độ ẩm từ lòng đất nhằm chống mục nát. Quá trình chế tác đòi hỏi sự tính toán vô cùng tỉ mỉ về trọng lực để phân bổ đều tải trọng của bộ mái gỗ khổng lồ xuống nền móng. Bề mặt các viên đá được ghè đẽo phẳng phiu với độ chính xác cao thể hiện trình độ kỹ thuật đá mỹ nghệ thời bấy giờ. Sự kết hợp giữa đá và gỗ trong cấu trúc này phản ánh tư duy thực tế và sự thấu hiểu vật liệu sâu sắc của các thợ cả Nhật Bản. Hiện vật góp phần làm sáng tỏ phương pháp dựng khung nhà nhịp lớn chưa từng có tiền lệ trong lịch sử kiến trúc khu vực.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%E5%B4%87%E7%A6%8F%E5%AF%BA%E8%B7%A1%E4%B8%AD%E5%B0%BE%E6%A0%B9%E3%81%AE%E5%A1%94%E7%A4%8E%E7%9F%B3.jpg/1280px-%E5%B4%87%E7%A6%8F%E5%AF%BA%E8%B7%A1%E4%B8%AD%E5%B0%BE%E6%A0%B9%E3%81%AE%E5%A1%94%E7%A4%8E%E7%9F%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Các khối chân cột đá cổ xưa tại di tích Kamakura",
+                "aspectRatio": 0.75,
+                "visualWeight": 4,
+                "palette": [
+                  "#3a332a",
+                  "#c8b39b"
+                ],
+                "imageSearchQuery": "Japanese temple礎石"
+              },
+              "attributes": [
+                {
+                  "label": "Chức năng",
+                  "value": "Đỡ cột gỗ, chống ẩm"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đá hoa cương địa phương"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Đục đẽo thủ công định hình"
+                }
+              ]
+            },
+            {
+              "id": "great-buddha-kamakura-03",
+              "title": "Cấu kiện mộng gỗ truyền thống",
+              "subtitle": "Mẫu khớp nối kỹ thuật chắp nối không dùng đinh",
+              "period": "Thời kỳ Kamakura",
+              "summary": "Hệ thống liên kết mộng gỗ tinh vi này là bí quyết giúp các kiến trúc sư thời Kamakura dựng nên những ngôi đại điện cao lớn mà không cần dùng đến đinh sắt. Các thợ mộc đã khéo léo tạo ra các khớp âm dương khít khao cho phép công trình linh hoạt dao động và hấp thụ năng lượng khi có động đất xảy ra. Vật liệu gỗ thông Hinoki tuyển chọn kỹ lưỡng mang lại độ bền cơ học cao cùng khả năng thích ứng tuyệt vời với khí hậu ẩm ướt. Kỹ thuật này không chỉ biểu trưng cho đỉnh cao của nghệ thuật mộc truyền thống mà còn minh chứng cho triết lý sống hòa hợp cùng thiên nhiên. Di tích cấu kiện này là nguồn cảm hứng lớn cho các nghiên cứu về cơ học kết cấu kiến trúc cổ đại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Timber_Mortising_Machine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Mô hình mộng gỗ truyền thống Nhật Bản",
+                "aspectRatio": 1.01,
+                "visualWeight": 3,
+                "palette": [
+                  "#423528",
+                  "#e6d5be"
+                ],
+                "imageSearchQuery": "Japanese wood joint"
+              },
+              "attributes": [
+                {
+                  "label": "Loại liên kết",
+                  "value": "Mộng âm dương Kansho"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Gỗ bách Nhật Bản (Hinoki)"
+                },
+                {
+                  "label": "Đặc tính",
+                  "value": "Đàn hồi chịu chấn động"
+                }
+              ]
+            },
+            {
+              "id": "great-buddha-kamakura-04",
+              "title": "Bậc thềm đá dẫn lên sảnh đường",
+              "subtitle": "Lối vào trang nghiêm hướng về tôn tượng Đại Phật",
+              "period": "Thời kỳ Kamakura (1252)",
+              "summary": "Bậc thềm đá nguyên khối dẫn vào Đại Phật Điện được sắp đặt ở vị trí trung tâm nhằm tôn vinh sự uy nghi của không gian Phật sự. Thiết kế bậc thang tuân theo tỷ lệ nhân trắc học nghiêm ngặt để tạo sự thoải mái tối đa cho dòng người hành hương đông đảo. Các phiến đá được mài giũa tỉ mỉ, giữ nguyên sắc thái tự nhiên qua nhiều thế kỷ phong hóa dưới mưa nắng. Chi tiết này đóng vai trò quan trọng trong việc định hình hướng di chuyển và trải nghiệm thị giác của người chiêm bái khi tiếp cận chính điện. Nó phản ánh tư duy quy hoạch không gian ngoại thất mang đậm dấu ấn kiến trúc tôn giáo trung cổ Nhật Bản.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Portrait_in_front_of_Kamakura_Daibutsu%2C_K%C5%8Dtoku-in%2C_Kamakura%2C_Japan_%281914_by_Elstner_Hilton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bậc thềm đá rêu phong tại di tích Kotoku-in",
+                "aspectRatio": 0.68,
+                "visualWeight": 3,
+                "palette": [
+                  "#33302b",
+                  "#b8a894"
+                ],
+                "imageSearchQuery": "Kotoku-in temple grounds"
+              },
+              "attributes": [
+                {
+                  "label": "Chức năng",
+                  "value": "Lối vào chính điện"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Đá tự nhiên nguyên khối"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Kiến trúc Phật giáo Kamakura"
+                }
+              ]
+            },
+            {
+              "id": "great-buddha-kamakura-05",
+              "title": "Mô hình mái ngói cổ truyền",
+              "subtitle": "Hệ thống lợp ngói âm dương phong cách Phật giáo",
+              "period": "Thời kỳ Kamakura",
+              "summary": "Mái ngói lợp theo lối âm dương đóng vai trò bảo vệ toàn bộ cấu trúc khung gỗ bên dưới khỏi những trận bão lớn vùng ven biển Sagami. Các viên ngói được nung ở nhiệt độ cao với màu sắc trầm mặc đặc trưng, tạo nên vẻ đẹp trang nghiêm và bền bỉ cùng thời gian. Kỹ thuật chồng ngói nhiều lớp kết hợp vữa đất sét giúp tăng khả năng chống thấm nước và cách nhiệt hiệu quả cho công trình. Hình khối mái cong nhẹ nhàng đặc trưng của thời kỳ này giảm bớt sự nặng nề của tổng thể khối tích kiến trúc lớn. Những mảnh vỡ ngói được khai quật là tư liệu quý giá để phục dựng chính xác diện mạo mái vòm của sảnh đường xưa.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg/1280px-Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Mái ngói cổ truyền thống Nhật Bản",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#2e2b27",
+                  "#ccbca7"
+                ],
+                "imageSearchQuery": "Japanese temple roof tile"
+              },
+              "attributes": [
+                {
+                  "label": "Loại ngói",
+                  "value": "Ngói âm dương (Kawara)"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đất nung thủ công"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Chống chịu bão biển"
+                }
+              ]
+            },
+            {
+              "id": "great-buddha-kamakura-06",
+              "title": "Khu vườn cảnh quan di tích",
+              "subtitle": "Không gian đệm hài hòa giữa di sản và thiên nhiên",
+              "period": "Thời kỳ Kamakura",
+              "summary": "Khu vườn bao bọc khu di tích sảnh đường được thiết kế theo tinh thần thiền định, tôn trọng tối đa địa hình tự nhiên sẵn có. Việc bố trí các thảm rêu xanh, cây cổ thụ và đá cảnh tạo ra một bầu không gian thanh tịnh phù hợp với tôn chỉ Phật giáo thời bấy giờ. Cảnh quan không chỉ làm nền tảng thẩm mỹ tôn lên vẻ đẹp uy nghiêm của Đại Phật mà còn giữ vai trò điều hòa vi khí hậu. Sự gắn kết chặt chẽ giữa công trình kiến trúc gỗ và thiên nhiên xung quanh là triết lý thiết kế cốt lõi của người Nhật. Khu vực này bảo tồn trọn vẹn bầu không khí lịch sử trầm lắng, thu hút đông đảo du khách và nhà nghiên cứu đến chiêm bái.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Ogo_Kotoku_kinder_garden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Khu vườn xanh mát xung quanh khu di tích",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#2a3328",
+                  "#c5d1b8"
+                ],
+                "imageSearchQuery": "Kotoku-in garden"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Vườn thiền đền chùa"
+                },
+                {
+                  "label": "Thành phần",
+                  "value": "Thảm rêu, đá cảnh, thông cổ"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Hòa hợp thiên nhiên"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zen-temples-kamakura",
+          "domain": "architecture",
+          "slug": "zen-temples-kamakura",
+          "title": "Thiền viện truyền thống Kamakura",
+          "subtitle": "Sự khởi đầu của phong cách đường nét tối giản theo trường phái Thiền tông.",
+          "role": "Trường phái kiến trúc",
+          "period": "1200",
+          "summary": "Sự du nhập của Thiền tông từ Trung Hoa đã mang đến một diện mạo hoàn toàn mới cho kiến trúc tu viện gỗ tại Nhật Bản. Các công trình thiền viện loại bỏ các chi tiết trang trí rườm rà, thay vào đó là sự chú trọng vào tính cân đối, sự mộc mạc và cấu trúc đường thẳng mạnh mẽ. Mái nhà dốc lớn lợp ngói hoặc tranh, kết hợp với hệ thống cửa gỗ đan lưới tinh tế tạo nên không gian tĩnh mịch phục vụ cho việc tu tập. Phong cách này đã đặt nền móng trực tiếp cho sự hình thành thẩm mỹ Wabi-sabi trong kiến trúc nội thất sau này.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Stairs_to_Sanmon%2C_Engaku-ji.jpg/1280px-Stairs_to_Sanmon%2C_Engaku-ji.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Zen temple architecture in Kamakura",
+            "aspectRatio": 1.5,
+            "visualWeight": 4,
+            "palette": [
+              "#363D31",
+              "#A39171"
+            ],
+            "imageSearchQuery": "Engaku-ji"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons, English Wikipedia (Article Gallery)",
+            "catalogCode": "ARCH-JPN-06",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "thien-tong",
+              "toi-gian",
+              "tu-vien"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "zen-temples-kamakura-01",
+              "title": "Chính điện Butsuden của Kencho-ji",
+              "subtitle": "Kiến trúc Thiền tông tinh hoa thời Kamakura",
+              "period": "Thời kỳ Kamakura (1253)",
+              "summary": "Công trình được xây dựng dưới sự bảo trợ của nhiếp chính Hojo Tokiyori nhằm truyền bá dòng Thiền Rinzai mới từ Tống triều sang Nhật Bản. Ngôi điện nổi bật với kết cấu khung gỗ cẩm lai và thông đỏ, sử dụng hệ thống đỡ mái dougong nhiều lớp vô cùng phức tạp kết hợp cùng phần mái lợp ngói cong thanh thoát. Không gian bên trong tập trung tối đa vào bàn thờ Phật trung tâm, bỏ hoàn toàn các chi tiết chạm trổ diêm dúa để tạo cảm giác trang nghiêm, tĩnh tại. Đây được xem là hình mẫu tiêu biểu cho sự giao thoa văn hóa kiến trúc Đông Á, đặt nền móng vững chắc cho phong cách Karayo tại xứ Phù Tang.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kenchoji_Sanmon_2009.jpg/1280px-Kenchoji_Sanmon_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Chính điện Butsuden Kenchoji",
+                "aspectRatio": 1.22,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C221E",
+                  "#D2B48C"
+                ],
+                "imageSearchQuery": "Kencho-ji Butsuden"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Chính điện Thiền viện"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ thông, ngói đen Karayo"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kamakura, Kanagawa"
+                }
+              ]
+            },
+            {
+              "id": "zen-temples-kamakura-02",
+              "title": "Tháp xá lợi Shariden của Engaku-ji",
+              "subtitle": "Kiến trúc bách bảo đường sắc sảo",
+              "period": "Thời kỳ Kamakura (1282)",
+              "summary": "Tháp xá lợi Shariden được dựng lên tại ngôi thiền viện Engaku-ji để lưu giữ bảo vật răng Phật được mang về từ nhà Tống. Công trình mang đậm dấu ấn kiến trúc Karayo thuần khiết với mái lợp ván gỗ Hinoki dốc đứng kết hợp cùng các khung cửa sổ cong hình vòm đặc trưng. Kỹ thuật mộng gỗ interlocking tinh xảo giúp toàn bộ công trình đứng vững qua nhiều thế kỷ động đất mà không cần dùng đến đinh kim loại. Ngôi tháp là minh chứng sống động cho nghệ thuật chế tác gỗ đỉnh cao của người thợ thủ công thời đại Kamakura.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Engaku-ji_Shariden_1.jpg/1280px-Engaku-ji_Shariden_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Tháp Shariden Engakuji",
+                "aspectRatio": 1.33,
+                "visualWeight": 4,
+                "palette": [
+                  "#3D2817",
+                  "#C4A47C"
+                ],
+                "imageSearchQuery": "Engaku-ji Shariden"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Tháp Xá Lợi"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ bách Hinoki, lợp ván gỗ"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kamakura, Kanagawa"
+                }
+              ]
+            },
+            {
+              "id": "zen-temples-kamakura-03",
+              "title": "Cổng Tammon tại Tokei-ji",
+              "subtitle": "Cổng vào truyền thống với kết cấu mái tranh",
+              "period": "Thời kỳ Kamakura (1285)",
+              "summary": "Cổng Tammon đóng vai trò là ranh giới thiêng liêng chào đón phật tử bước vào không gian tĩnh mịch của ngôi tu viện nổi tiếng chuyên bảo vệ phụ nữ. Được thiết kế theo phong cách tối giản với phần mái lợp tranh dày dặn, công trình phản ánh rõ nét tinh thần Wabi-sabi sơ khai gắn liền với thiên nhiên. Khung cột gỗ mộc tự nhiên không qua sơn phết cầu kỳ, tôn vinh vẻ đẹp nguyên bản của vật liệu xây dựng truyền thống. Cổng là biểu tượng cho sự hòa hợp tuyệt đối giữa kiến trúc tu viện và cảnh quan núi rừng Kamakura.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/T%C5%8Dkei-ji%2C_Main_Gate_001.jpg/1280px-T%C5%8Dkei-ji%2C_Main_Gate_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Cổng Tokeiji Tammon",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A3B32",
+                  "#E3DAC9"
+                ],
+                "imageSearchQuery": "Tokei-ji gate"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Cổng Tammon"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ nguyên bản, mái tranh"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kamakura, Kanagawa"
+                }
+              ]
+            },
+            {
+              "id": "zen-temples-kamakura-04",
+              "title": "Hành lang thiền viện Jufuku-ji",
+              "subtitle": "Đường nét hình học và không gian tịnh dưỡng",
+              "period": "Thời kỳ Kamakura (1200)",
+              "summary": "Hành lang kết nối các gian nhà tại Jufuku-ji được bố trí theo trục thẳng nghiêm ngặt, phản ánh trật tự kỷ luật khắt khe của tu sĩ Thiền tông. Cấu trúc mở với các cột gỗ vuông vắn hướng trực diện ra khu vườn rêu xanh mướt tạo nên sự liên thông linh hoạt giữa nội thất và ngoại cảnh. Hệ thống cửa lùa shoji bằng giấy mờ lọc ánh sáng tự nhiên một cách dịu nhẹ, mang lại bầu không gian thanh tịnh phục vụ thiền định. Đây là bước chuyển quan trọng trong nghệ thuật thiết kế không gian chuyển tiếp của kiến trúc nhà Phật.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/061105_Choho-ji_Kainan_Wakayama_pref_Japan06s8.jpg/1280px-061105_Choho-ji_Kainan_Wakayama_pref_Japan06s8.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Hành lang Jufukuji",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#332922",
+                  "#B0A695"
+                ],
+                "imageSearchQuery": "Jufuku-ji interior"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Hành lang tu viện"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ xẻ, giấy Shoji"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kamakura, Kanagawa"
+                }
+              ]
+            },
+            {
+              "id": "zen-temples-kamakura-05",
+              "title": "Tháp đá sáu mặt tại Jomyoji",
+              "subtitle": "Hạt nhân cảnh quan thiền viện",
+              "period": "Thời kỳ Kamakura (1188)",
+              "summary": "Tháp đá Rokudointo được đặt ở vị trí trọng điểm trong khuôn viên thiền viện Jomyoji nhằm định hình trục cảnh quan và không gian tâm linh. Dù làm từ đá, cấu trúc của ngọn tháp lại phỏng theo các nguyên lý tỷ lệ của kiến trúc tháp gỗ thời Tống. Bề mặt chạm khắc các biểu tượng Phật giáo tinh tế nhưng kiềm chế, hòa quyện hoàn hảo với các thảm rêu và cây cổ thụ xung quanh. Tác phẩm thể hiện tư duy thiết kế tổng thể, nơi kiến trúc gỗ và các yếu tố điêu khắc tự nhiên gắn kết chặt chẽ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ishiyamadera29n4272.jpg/1280px-Ishiyamadera29n4272.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Tháp đá Jomyoji",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#2B231F",
+                  "#C2B29B"
+                ],
+                "imageSearchQuery": "Jomyo-ji stone pagoda"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Tháp đá cảnh quan"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Đá hoa cương điêu khắc"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kamakura, Kanagawa"
+                }
+              ]
+            },
+            {
+              "id": "zen-temples-kamakura-06",
+              "title": "Hệ thống kèo mái tu viện Zenyu-ji",
+              "subtitle": "Kỹ thuật mộng gỗ chịu lực độc đáo",
+              "period": "Thời kỳ Kamakura (1250)",
+              "summary": "Chi tiết kết cấu khung kèo bên trong các ngôi thiền viện thời Kamakura thể hiện trình độ cơ học vượt bậc của các bậc thầy mộc Nhật Bản. Việc ứng dụng hệ thống khung gá phức tạp giúp phân tán đều trọng lực từ mái ngói nặng xuống hệ thống cột chịu lực chính. Mọi chi tiết mộng ngầm đều được đục đẽo chuẩn xác đến từng milimét mà không cần đến sự hỗ trợ của ke góc kim loại. Cấu trúc này không chỉ đảm bảo độ bền vững trước thiên tai mà còn tạo nên vẻ đẹp hình khối khỏe khoắn, nam tính cho toàn bộ công trình.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Foguang_Temple_5.JPG/1280px-Foguang_Temple_5.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Hệ thống kèo gỗ thiền viện",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#3D2E24",
+                  "#D4C5B9"
+                ],
+                "imageSearchQuery": "Japanese wooden bracket set"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Chi tiết kết cấu mái"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ thông đỏ, mộng gỗ"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kamakura, Kanagawa"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muromachi-azuchi-momoyama",
+      "domain": "architecture",
+      "slug": "muromachi-azuchi-momoyama",
+      "title": "Thời kỳ Muromachi và Azuchi-Momoyama",
+      "subtitle": "Sự thăng hoa của kiến trúc Shoin-zukuri và các tòa thành gỗ nguy nga",
+      "period": "1336 - 1603",
+      "summary": "Đây là giai đoạn đối lập nhưng vô cùng rực rỡ trong lịch sử nghệ thuật xây dựng Nhật Bản, chia thành hai dòng chảy lớn. Một mặt là sự tinh tế, tĩnh lặng của phong cách trà thất và kiến trúc Shoin dành cho giới thượng lưu trí thức; mặt khác là sự tráng lệ, đồ sộ của các lâu đài gỗ phòng thủ phục vụ các lãnh chúa Daimyo thời chiến quốc. Kỹ thuật mộc đạt tới độ tinh xảo cao độ, kết hợp giữa nghệ thuật hội họa trên vách giấy và cấu trúc không gian mở linh hoạt.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Himeji Castle main keep",
+        "aspectRatio": 1.5,
+        "visualWeight": 5,
+        "palette": [
+          "#F5F5F5",
+          "#2F4F4F"
+        ],
+        "imageSearchQuery": "Himeji Castle"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "lau-dai",
+          "shoin-zukuri",
+          "chien-quoc"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "himeji-castle",
+          "domain": "architecture",
+          "slug": "himeji-castle",
+          "title": "Lâu đài Himeji",
+          "subtitle": "Kiệt tác quân sự kết hợp đỉnh cao kỹ nghệ dựng khung gỗ và phòng thủ kiên cố.",
+          "role": "Công trình biểu tượng",
+          "period": "1609",
+          "summary": "Lâu đài Himeji, hay còn gọi là Bạch Lộ Thành, là đỉnh cao của nghệ thuật xây dựng lâu đài gỗ kết hợp tường trình thạch cao tại Nhật Bản. Trái tim của tổ hợp này là hai trụ cột gỗ thông khổng lồ chạy suốt từ móng lên tận mái nhà để gánh chịu toàn bộ trọng lượng. Hệ thống phòng thủ nhiều tầng với các đường đi phức tạp và cửa sổ châu mai minh chứng cho thiên tài kỹ thuật quân sự thời Azuchi-Momoyama. Công trình may mắn vẹn toàn qua các thảm họa, trở thành Di sản thế giới UNESCO và biểu tượng bất khuất của kiến trúc mộc truyền thống.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ch%C3%A2teau_de_Himeji02.jpg/1280px-Ch%C3%A2teau_de_Himeji02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Himeji Castle exterior woodwork",
+            "aspectRatio": 1.33,
+            "visualWeight": 5,
+            "palette": [
+              "#E0E0E0",
+              "#4A3B32"
+            ],
+            "imageSearchQuery": "Himeji Castle"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia (Article Gallery), English Wikipedia",
+            "catalogCode": "ARCH-JPN-07",
+            "license": "CC BY-SA 3.0",
+            "tags": [
+              "bach-lo-thanh",
+              "lau-dai-go",
+              "unesco"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "himeji-castle-01",
+              "title": "Tháp chính Donjon Himeji",
+              "subtitle": "Đại thiên thủ Majo-no-tenshu",
+              "period": "Thời kỳ Azuchi-Momoyama (1601 - 1609)",
+              "summary": "Được xây dựng dưới sự chỉ đạo của tướng quân Ikeda Terumasa, tháp chính Himeji ra đời như một tuyên ngôn về quyền lực và nghệ thuật quân sự thời chiến quốc muộn. Công trình sở hữu hệ thống kết cấu gỗ nhiều tầng phức tạp, nổi bật với hai trụ cột thông khổng lồ chạy từ móng lên tận mái để gánh toàn bộ tải trọng. Tường ngoài được trát lớp thạch cao trắng dày dặn có khả năng chống hỏa hoạn và chịu đựng thời tiết khắc nghiệt. Là kiệt tác kiến trúc phòng thủ kết hợp thẩm mỹ tinh tế, công trình đã được UNESCO công nhận là Di sản Thế giới vào năm 1993.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Shirasagi_Castle.JPG/1280px-Shirasagi_Castle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Toàn cảnh tháp chính Lâu đài Himeji sừng sững trên nền trời",
+                "aspectRatio": 0.75,
+                "visualWeight": 5,
+                "palette": [
+                  "#F5F2EB",
+                  "#2C3539"
+                ],
+                "imageSearchQuery": "Himeji Castle main keep"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Ikeda Terumasa"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ thông, Thạch cao trắng, Ngói âm dương"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Hyogo, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "himeji-castle-02",
+              "title": "Cổng Hishi-no-Mon",
+              "subtitle": "Cổng hình kim cương",
+              "period": "Thời kỳ Azuchi-Momoyama (1609)",
+              "summary": "Cổng Hishi-no-Mon là lối vào chính dẫn sâu vào khu phức hợp phòng thủ của lâu đài, đóng vai trò như một chốt chặn kiểm soát nghiêm ngặt. Cánh cổng gỗ lớn được gia cố bằng các mộng gỗ âm dương chắc chắn kết hợp cùng những chi tiết kim loại đúc thủ công tinh xảo. Trên đỉnh cổng là một vọng lâu nhỏ được chạm trổ hoa văn hình kim cương cách điệu đặc trưng của gia tộc Akamatsu. Công trình minh chứng cho đỉnh cao kỹ thuật mộc truyền thống trong việc tạo ra những điểm nghẽn chiến thuật hoàn hảo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Himeji_Himeji-jo_Keep_View_to_the_Hishi-mon_3.jpg/1280px-Himeji_Himeji-jo_Keep_View_to_the_Hishi-mon_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Cổng gỗ lớn Hishi-no-Mon với mái ngói và các chi tiết chạm trổ",
+                "aspectRatio": 1.35,
+                "visualWeight": 4,
+                "palette": [
+                  "#E8E4D9",
+                  "#4A3B32"
+                ],
+                "imageSearchQuery": "Hishi-no-mon Himeji"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Cổng thành phòng thủ Yaguramon"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Gỗ hinoki, Đồng thau, Ngói lợp"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Kiểm soát an ninh tuyến phòng thủ thứ nhất"
+                }
+              ]
+            },
+            {
+              "id": "himeji-castle-03",
+              "title": "Hành lang Obi-no-Magari",
+              "subtitle": "Hành lang phòng thủ gấp khúc",
+              "period": "Thời kỳ Azuchi-Momoyama (1609)",
+              "summary": "Hành lang Obi-no-Magari được thiết kế như một mê cung quân sự nhằm làm chậm tối đa bước tiến của kẻ thù xâm nhập vào nội thành. Cấu trúc lối đi được uốn lượn liên tục thành nhiều góc vuông gắt kết hợp với các bức tường trình bao quanh kiên cố. Dọc theo hành lang bố trí vô số khe ngắm bắn cung tên và lỗ ném đá được ngụy trang khéo léo dưới lớp vữa trắng. Đây là một sáng tạo độc đáo trong nghệ thuật quy hoạch không gian phòng thủ gỗ kết hợp địa hình tự nhiên.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Himeji_Castle_I-corridor.jpg/1280px-Himeji_Castle_I-corridor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Hành lang gấp khúc với tường trắng bảo vệ bên trong lâu đài",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#F0EDE6",
+                  "#3E4A41"
+                ],
+                "imageSearchQuery": "Himeji Castle corridors"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Đường mòn phòng thủ phức hợp"
+                },
+                {
+                  "label": "Kết cấu",
+                  "value": "Khung cột gỗ chịu lực kết hợp tường đất"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Thiết kế đánh lạc hướng và mai phục"
+                }
+              ]
+            },
+            {
+              "id": "himeji-castle-04",
+              "title": "Cửa sổ Châu mai Sama",
+              "subtitle": "Khe ngắm bắn chiến thuật",
+              "period": "Thời kỳ Azuchi-Momoyama (1609)",
+              "summary": "Hệ thống cửa sổ Sama được đục khoét trực tiếp qua các bức tường trát thạch cao dày của lâu đài để phục vụ mục đích chiến đấu tầm xa. Các khe ngắm này được thiết kế theo nhiều hình dạng hình học khác nhau bao gồm hình tròn, tam giác, hình chữ nhật và hình vuông. Việc đa dạng hóa hình thù giúp các cung thủ và lính hỏa mai dễ dàng khai hỏa mà không để lộ vị trí ẩn nấp bên trong. Chi tiết này thể hiện tư duy quân sự thực chiến vô cùng nhạy bén và khoa học của các kỹ sư thời bấy giờ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/090411_Himeji_Castle_Hyogo_pref_Japan01s10.jpg/1280px-090411_Himeji_Castle_Hyogo_pref_Japan01s10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Các lỗ châu mai hình học trên bức tường thạch cao trắng",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#FAF8F5",
+                  "#5C5148"
+                ],
+                "imageSearchQuery": "Himeji Castle loopholes"
+              },
+              "attributes": [
+                {
+                  "label": "Phân loại",
+                  "value": "Yazama (cho cung) và Teppo-zama (cho súng)"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Khung gỗ gia cố trong lòng tường thạch cao"
+                },
+                {
+                  "label": "Mật độ",
+                  "value": "Phân bố dày đặc ở các tầng thấp và tháp phụ"
+                }
+              ]
+            },
+            {
+              "id": "himeji-castle-05",
+              "title": "Trụ cột trung tâm Higashibashira",
+              "subtitle": "Trụ cột gỗ chống đỡ đại thiên thủ",
+              "period": "Thời kỳ Azuchi-Momoyama (1601 - 1609)",
+              "summary": "Trụ cột Higashibashira là một trong hai cột gỗ thông nguyên khối đóng vai trò huyết mạch chống đỡ toàn bộ năm tầng của tháp chính lâu đài. Do thân cây ban đầu không đủ độ cao, các thợ mộc tài hoa đã phải ghép nối nhiều đoạn gỗ thông lớn bằng hệ thống mộng vô cùng phức tạp. Trải qua hàng thế kỷ chịu đựng động đất và bão tố, cột trụ này vẫn đứng vững nhờ khả năng đàn hồi tự nhiên của vật liệu gỗ. Đây là minh chứng hùng hồn cho trình độ kỹ thuật mộc đỉnh cao và sự am hiểu sâu sắc về kết cấu vật liệu của người xưa.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Kofukuji_toukondo.jpg/1280px-Kofukuji_toukondo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Trụ cột gỗ thông khổng lồ bên trong tháp chính lâu đài",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#EFECE6",
+                  "#6B5B45"
+                ],
+                "imageSearchQuery": "Himeji Castle wooden pillar"
+              },
+              "attributes": [
+                {
+                  "label": "Loại gỗ",
+                  "value": "Thông Hinoki và Sugi nguyên khối"
+                },
+                {
+                  "label": "Kích thước",
+                  "value": "Cao gần 25 mét từ móng tới đỉnh mái"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Ghép mộng chịu lực đàn hồi cao"
+                }
+              ]
+            },
+            {
+              "id": "himeji-castle-06",
+              "title": "Ngói đầu hồi Shachihoko",
+              "subtitle": "Biểu tượng linh vật bảo vệ mái nhà",
+              "period": "Thời kỳ Azuchi-Momoyama (1609)",
+              "summary": "Được đặt ngự trị ở hai đầu đỉnh mái của tháp chính, cặp linh vật Shachihoko mô phỏng sinh vật thần thoại đầu rồng mình cá trong văn hóa phương Đông. Theo truyền thuyết, sinh vật này có khả năng triệu hồi nước để dập tắt mọi đám cháy đe dọa cấu trúc gỗ của lâu đài. Tác phẩm được nung từ đất sét chất lượng cao, tráng một lớp men xám mịn màng và cố định chắc chắn bằng khung xương gỗ bên trong. Đây không chỉ là một chi tiết kiến trúc mang tính tâm linh phong thủy mà còn là tác phẩm điêu khắc nghệ thuật rực rỡ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kumamoto_Castle_Keep_Tower_20221022-3.jpg/1280px-Kumamoto_Castle_Keep_Tower_20221022-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Tượng linh vật Shachihoko bằng sứ trên đỉnh mái ngói",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#E4E1DA",
+                  "#3A4750"
+                ],
+                "imageSearchQuery": "Himeji Castle Shachihoko"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Đất nung tráng men chống thấm"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Bùa hộ mệnh chống hỏa hoạn cho công trình gỗ"
+                },
+                {
+                  "label": "Vị trí",
+                  "value": "Đỉnh chóp hai đầu mái tháp chính"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kinkaku-ji",
+          "domain": "architecture",
+          "slug": "kinkaku-ji",
+          "title": "Chùa Kinkaku-ji",
+          "subtitle": "Kiến trúc Kim Cát Tự dát vàng rực rỡ phản chiếu mặt hồ giữa không gian thiên nhiên.",
+          "role": "Công trình hoàng gia",
+          "period": "1397",
+          "summary": "Kinkaku-ji kết hợp ba phong cách kiến trúc khác nhau trong cùng một tòa tháp ba tầng, thể hiện triết lý chiết trung của tướng quân Ashikaga Yoshimasa. Tầng đầu tiên mang phong cách nhà ở quý tộc Shinden, tầng thứ hai theo lối võ sĩ samurai, trong khi tầng trên cùng mô phỏng thiền viện Trung Hoa. Hai tầng trên được dát vàng lá lấp lánh nổi bật giữa khu vườn tản bộ dạo quanh ao hồ, tạo nên hiệu ứng thị giác ngoạn mục. Công trình là sự tuyên ngôn về quyền lực chính trị kết hợp cùng khát vọng vươn tới cõi Phật thanh tịnh.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg/1280px-Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Kinkaku-ji Golden Pavilion",
+            "aspectRatio": 0.67,
+            "visualWeight": 5,
+            "palette": [
+              "#FFD700",
+              "#228B22"
+            ],
+            "imageSearchQuery": "Kinkaku-ji"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "ARCH-JPN-08",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "kim-cat-tu",
+              "kyoto",
+              "dat-vang"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "kinkaku-ji-01",
+              "title": "Tòa tháp chính Kinkaku-ji",
+              "subtitle": "Kiến trúc ba tầng dát vàng tiêu biểu thời Muromachi",
+              "period": "Năm 1397 (Thời kỳ Muromachi)",
+              "summary": "Được xây dựng vào cuối thế kỷ XIV theo lệnh của Tướng quân Ashikaga Yoshimasa làm biệt điện nghỉ dưỡng, công trình nhanh chóng trở thành biểu tượng quyền lực tối cao của phủ tướng quân thời bấy giờ. Kiến trúc tòa tháp nổi bật với sự kết hợp độc đáo của ba phong cách khác nhau: tầng một theo lối cung điện Shinden-zukuri, tầng hai mang phong cách võ sĩ Buke-zukuri, và tầng ba phảng phất nét thiền viện Zen cách tân. Toàn bộ hai tầng trên được dát vàng lá rực rỡ, phản chiếu xuống mặt nước trong xanh của hồ Kyoko-chi tạo nên cảnh quan ngoạn mục. Tác phẩm thể hiện triết lý thẩm mỹ sâu sắc về sự hòa quyện giữa quyền lực thế tục và tinh thần Phật giáo thanh tịnh.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kinkaku-ji_in_November_2016_-02.jpg/1280px-Kinkaku-ji_in_November_2016_-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Toàn cảnh tòa tháp ba tầng Kinkaku-ji dát vàng soi bóng xuống hồ nước",
+                "aspectRatio": 0.75,
+                "visualWeight": 5,
+                "palette": [
+                  "#D4AF37",
+                  "#2C4A3E"
+                ],
+                "imageSearchQuery": "Kinkaku-ji pavilion"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Ashikaga Yoshimasa"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ Hinoki, dát vàng lá, ngói vảy cá"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kyoto, Nhật Bản"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Chiết trung Muromachi"
+                }
+              ]
+            },
+            {
+              "id": "kinkaku-ji-02",
+              "title": "Hồ nước Kyoko-chi và Đảo cảnh quan",
+              "subtitle": "Nghệ thuật kiến trúc cảnh quan vườn tản bộ Kaiyushiki",
+              "period": "Thế kỷ XIV (Thời kỳ Muromachi)",
+              "summary": "Hồ nước Kyoko-chi đóng vai trò trung tâm trong thiết kế cảnh quan tổng thể của khuôn viên chùa, nhằm tạo ra cõi tịnh độ ngay giữa trần gian. Bố cục mặt nước kết hợp khéo léo với các hòn đảo lớn nhỏ, ghềnh đá tự nhiên và cây cổ thụ tạo nên chiều sâu thị giác phong phú theo từng góc nhìn. Những phiến đá quý do các lãnh chúa thời bấy giờ tiến cúng được sắp đặt tỉ mỉ, tượng trưng cho các vị thần và hòn đảo tiên cảnh trong truyền thuyết. Đây là mẫu mực kinh điển của nghệ thuật làm vườn tản bộ dạo quanh ao hồ, phản ánh thế giới quan uha-sabi tinh tế của người Nhật.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ky%C5%8Dko-chi_Pond_at_Kinkaku-ji_Frozen_on_January_1%2C_2011.jpg/1280px-Ky%C5%8Dko-chi_Pond_at_Kinkaku-ji_Frozen_on_January_1%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Hồ Kyoko-chi và các hòn đảo đá trong khuôn viên Kinkaku-ji",
+                "aspectRatio": 1.33,
+                "visualWeight": 4,
+                "palette": [
+                  "#3B5323",
+                  "#8FBC8F"
+                ],
+                "imageSearchQuery": "Kyoko-chi pond"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Vườn cảnh quan Kaiyushiki"
+                },
+                {
+                  "label": "Yếu tố chủ đạo",
+                  "value": "Mặt nước, đá tiến cúng, thông cổ"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Khuôn viên Kinkaku-ji, Kyoto"
+                }
+              ]
+            },
+            {
+              "id": "kinkaku-ji-03",
+              "title": "Nhà trà Sekka-tei",
+              "subtitle": "Kiến trúc trà thất mộc mạc phong cách Wabi-sabi",
+              "period": "Năm 1649 (Thời kỳ Edo phục dựng)",
+              "summary": "Được xây dựng bổ sung trong khuôn viên Kinkaku-ji nhằm phục vụ nghệ thuật trà đạo vốn rất thịnh hành từ thời Muromachi muộn. Công trình là hiện thân hoàn hảo của triết lý Wabi-sabi, đề cao vẻ đẹp tự nhiên, thô mộc và không hoàn hảo qua việc sử dụng các vật liệu nguyên bản. Kết cấu khung gỗ mảnh mai kết hợp cùng tường trát bùn và các cột trụ làm từ gỗ thông chưa gọt vỏ tạo nên không gian ấm cúng, tĩnh lặng. Từ khung cửa sổ nhỏ của trà thất, khách thưởng trà có thể ngắm trọn vẹn vẻ đẹp lấp lánh của tòa tháp vàng ở khoảng cách xa đầy dụng ý nghệ thuật.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Joan_in_Urakuen%2C_Gomonsaki_Inuyama_Inuyama_City_2023.jpg/1280px-Joan_in_Urakuen%2C_Gomonsaki_Inuyama_Inuyama_City_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Nhà trà Sekka-tei với vật liệu mộc mạc trong vườn Kinkaku-ji",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#8B4513",
+                  "#D2B48C"
+                ],
+                "imageSearchQuery": "Sekka-tei tea house"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Trà thất Sukiya-zukuri"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Gỗ thông mộc, tre, tường đất"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Không gian hành lễ trà đạo"
+                }
+              ]
+            },
+            {
+              "id": "kinkaku-ji-04",
+              "title": "Cổng chính Mon",
+              "subtitle": "Cổng vào truyền thống kết cấu khung gỗ chịu lực",
+              "period": "Thế kỷ XIV (Thời kỳ Muromachi)",
+              "summary": "Cổng chính là ranh giới trang nghiêm chào đón du khách bước từ thế giới trần tục vào không gian linh thiêng của ngôi thiền viện. Công trình sử dụng hệ thống cột kèo gỗ vững chắc theo kỹ thuật mộc truyền thống không dùng đinh kim loại, thể hiện khả năng chịu lực tuyệt vời. Mái cổng lợp ngói dày với các đường cong uốn lượn nhẹ nhàng, mang đậm dấu ấn thẩm mỹ kiến trúc tôn giáo thời Muromachi. Chi tiết chạm khắc tinh xảo trên các xà ngang phản ánh tay nghề đỉnh cao của các thợ mộc bậc thầy thời bấy giờ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg/1280px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Cổng chính vào chùa Kinkaku-ji với kiến trúc gỗ cổ kính",
+                "aspectRatio": 1.51,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A3B32",
+                  "#696969"
+                ],
+                "imageSearchQuery": "Kinkaku-ji gate"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Cổng chùa truyền thống Mon"
+                },
+                {
+                  "label": "Kết cấu",
+                  "value": "Khung gỗ mộng ngầm"
+                },
+                {
+                  "label": "Mái",
+                  "value": "Ngói âm dương truyền thống"
+                }
+              ]
+            },
+            {
+              "id": "kinkaku-ji-05",
+              "title": "Tượng Phật Quan Âm (Kannon)",
+              "subtitle": "Tượng thờ linh thiêng tại tầng trên cùng của tháp",
+              "period": "Thế kỷ XIV (Thời kỳ Muromachi)",
+              "summary": "Bức tượng Phật Quan Âm nghìn tay nghìn mắt được tôn trí trang trọng tại gian điện chính của tầng ba tòa tháp Kinkaku-ji. Tác phẩm điêu khắc gỗ tinh tế này là linh hồn tâm linh của toàn bộ công trình, biểu trưng cho lòng từ bi cứu khổ cứu nạn. Không gian nội thất xung quanh tượng được dát vàng toàn bộ, tạo nên hiệu ứng hào quang rực rỡ khi ánh sáng chiếu vào. Đây là minh chứng rõ nét cho sự kết hợp đỉnh cao giữa nghệ thuật điêu khắc tôn giáo và kỹ thuật trang trí nội thất cung đình thời Muromachi.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kinkaku-ji_%28Brazil%2C_2017%29_69.jpg/1280px-Kinkaku-ji_%28Brazil%2C_2017%29_69.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Không gian nội thất và tượng thờ bên trong Kinkaku-ji",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#B8860B",
+                  "#191970"
+                ],
+                "imageSearchQuery": "Kinkaku-ji interior"
+              },
+              "attributes": [
+                {
+                  "label": "Chủ thể",
+                  "value": "Tượng Bồ Tát Quan Âm"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ tạc thếp vàng"
+                },
+                {
+                  "label": "Vị trí",
+                  "value": "Tầng 3 tháp Kinkaku-ji"
+                }
+              ]
+            },
+            {
+              "id": "kinkaku-ji-06",
+              "title": "Mái ngói vảy cá và Phượng hoàng đồng",
+              "subtitle": "Chi tiết trang trí đỉnh mái và hệ thống lợp ngói đặc trưng",
+              "period": "Phục dựng năm 1955 (Nguyên mẫu thế kỷ XIV)",
+              "summary": "Chi tiết đỉnh mái tòa tháp nổi bật với bức tượng chim phượng hoàng đúc bằng đồng dát vàng đang hướng vạt cánh về phía nam. Hệ thống mái lợp ngói vảy cá màu xám đậm tạo nên sự tương phản mạnh mẽ nhưng hài hòa với sắc vàng óng ả của các tầng tháp bên dưới. Kỹ thuật lợp ngói khít khao giúp công trình chống chọi bền bỉ trước điều kiện thời tiết khắc nghiệt của vùng Kyoto qua nhiều thế kỷ. Chi tiết này không chỉ mang giá trị thẩm mỹ cao mà còn thể hiện ước nguyện về sự trường tồn và thịnh vượng của vương triều.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Kinkaku-ji%2C_Ginkaku-ji_and_Daitoku-ji_-_KyotoTemples401.jpg/1280px-Kinkaku-ji%2C_Ginkaku-ji_and_Daitoku-ji_-_KyotoTemples401.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Chi tiết phượng hoàng đồng trên đỉnh mái Kinkaku-ji",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#DAA520",
+                  "#333333"
+                ],
+                "imageSearchQuery": "Kinkaku-ji roof"
+              },
+              "attributes": [
+                {
+                  "label": "Biểu tượng",
+                  "value": "Phượng hoàng đồng dát vàng"
+                },
+                {
+                  "label": "Vật liệu mái",
+                  "value": "Ngói gỗ kết hợp ngói vảy cá"
+                },
+                {
+                  "label": "Thời điểm phục dựng",
+                  "value": "Thập niên 1950"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ginkaku-ji",
+          "domain": "architecture",
+          "slug": "ginkaku-ji",
+          "title": "Chùa Ginkaku-ji và Trà thất",
+          "subtitle": "Cái nôi định hình văn hóa trà đạo và thẩm mỹ Wabi-sabi mộc mạc.",
+          "role": "Công trình văn hóa",
+          "period": "1482",
+          "summary": "Ginkaku-ji đại diện cho bước ngoặt thẩm mỹ hướng về sự tĩnh lặng, giản dị và tôn vinh vẻ đẹp bất hoàn hảo của vật liệu tự nhiên. Không gian trà thất tại đây loại bỏ mọi chi tiết xa hoa, sử dụng gỗ mộc chưa gọt giũa, tường đất sét và cửa trượt bằng giấy mờ Washi. Cách bài trí này khơi nguồn cho phong cách Shoin và Sukiya-zukuri, nơi con người tìm thấy sự bình yên trong tâm hồn giữa không gian nhỏ bé. Di sản này đã định hình sâu sắc bản sắc văn hóa và kiến trúc nhà ở truyền thống của người Nhật đến tận ngày nay.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ginkakuji_Kyoto03-r.jpg/1280px-Ginkakuji_Kyoto03-r.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Ginkaku-ji Silver Pavilion garden",
+            "aspectRatio": 1.5,
+            "visualWeight": 4,
+            "palette": [
+              "#708090",
+              "#556B2F"
+            ],
+            "imageSearchQuery": "Ginkaku-ji"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "ARCH-JPN-09",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "tra-dao",
+              "wabi-sabi",
+              "sukiya"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "ginkaku-ji-01",
+              "title": "Chùa Bạc Ginkaku-ji",
+              "subtitle": "Khu điện chính và Tòa lâu đài nhìn từ hồ nước",
+              "period": "Thời kỳ Muromachi, năm 1482",
+              "summary": "Công trình được tướng quân Ashikaga Yoshimasa cho xây dựng như một chốn lui về mang đậm triết lý Thiền tông, phản ánh tâm trạng bất ổn của thời kỳ loạn lạc. Kiến trúc kết hợp giữa phong cách nhà ở Shoin-zukuri và nét mộc mạc của tinh hoa Wabi-sabi. Bố cục không gian mở đối xứng tinh tế với cảnh quan hồ nước và vườn đá tạo nên một tổng thể hài hòa. Đây là di sản kiến trúc gỗ tiêu biểu định hình thẩm mỹ tối giản của văn hóa truyền thống Nhật Bản.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sunlight_through_clouds_and_view_of_Ginkaku-ji_Temple_from_above%2C_Kyoto%2C_Japan.jpg/1280px-Sunlight_through_clouds_and_view_of_Ginkaku-ji_Temple_from_above%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Toàn cảnh Ginkaku-ji",
+                "aspectRatio": 1.5,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3531",
+                  "#E6DFD5"
+                ],
+                "imageSearchQuery": "Ginkaku-ji"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Ashikaga Yoshimasa"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ Hinoki, vách đất sét, ngói lợp truyền thống"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kyoto, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "ginkaku-ji-02",
+              "title": "Tōgudō - Trà thất nguyên bản",
+              "subtitle": "Điện thờ Phật và phòng trà Jidō-sō",
+              "period": "Thời kỳ Muromachi, năm 1485",
+              "summary": "Tōgudō được dựng lên nhằm phục vụ cho các nghi lễ tôn giáo và thực hành trà đạo đầu tiên trong lịch sử kiến trúc. Gian phòng Dōjinsai bên trong được coi là nguyên mẫu của kiến trúc trà thất Sukiya-zukuri với chiếu tatami bốn chiếu rưỡi và khung cửa trượt giấy. Việc sử dụng vật liệu tự nhiên thô mộc không qua gọt giũa kỹ lưỡng nhằm tôn vinh vẻ đẹp tự nhiên và sự khiêm nhường. Không gian này đã đặt nền móng cho nghệ thuật thưởng trà tĩnh lặng của xứ sở hoa anh đào.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ginkaku-ji%2C_Togudo_Hall%2C_November_2016.jpg/1280px-Ginkaku-ji%2C_Togudo_Hall%2C_November_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Togudo building",
+                "aspectRatio": 0.75,
+                "visualWeight": 4,
+                "palette": [
+                  "#5C4033",
+                  "#F5F2EB"
+                ],
+                "imageSearchQuery": "Togudo Ginkaku-ji"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Trà thất cổ điển"
+                },
+                {
+                  "label": "Vật liệu chủ đạo",
+                  "value": "Gỗ thông mộc, giấy Washi, chiếu Tatami"
+                },
+                {
+                  "label": "Giá trị lịch sử",
+                  "value": "Nguyên mẫu Sukiya-zukuri"
+                }
+              ]
+            },
+            {
+              "id": "ginkaku-ji-03",
+              "title": "Kogetsudai và hướng nhìn thung lũng",
+              "subtitle": "Đài cát tạo hình và không gian vườn cảnh",
+              "period": "Thời kỳ Muromachi, thế kỷ XV",
+              "summary": "Kogetsudai là đài cát hình nón cụt đặc trưng được đắp nổi trong khu vườn cát trắng của chùa Ginkaku-ji, mang ý nghĩa tượng trưng sâu sắc trong nghệ thuật cảnh quan. Công trình điêu khắc từ cát này kết hợp hài hòa với kiến trúc gỗ xung quanh, tạo ra sự đối lập thú vị giữa hình khối nhân tạo và thiên nhiên hoang sơ. Thiết kế vườn phản ánh triết lý Thiền tông về sự vĩnh cửu và tính vô thường của vạn vật. Đây là điểm nhấn quan trọng trong nghệ thuật sân vườn khô Nhật Bản (Karesansui).",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kogetsudai_in_Jishoji_%28Ginkakuji%29_Temple.JPG/1280px-Kogetsudai_in_Jishoji_%28Ginkakuji%29_Temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Kogetsudai sand mound",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A4A4A",
+                  "#EAE6DF"
+                ],
+                "imageSearchQuery": "Kogetsudai"
+              },
+              "attributes": [
+                {
+                  "label": "Nghệ thuật",
+                  "value": "Karesansui (Vườn khô)"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Cát trắng Shirasuna tự nhiên"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Phản chiếu ánh trăng"
+                }
+              ]
+            },
+            {
+              "id": "ginkaku-ji-04",
+              "title": "Ginshadan - Biển cát bạc",
+              "subtitle": "Sân cát chải vân sóng phản chiếu ánh trăng",
+              "period": "Thời kỳ Muromachi, thế kỷ XV",
+              "summary": "Biển cát bạc Ginshadan là một khoảng sân rộng lớn được cào tỉ mỉ thành các đường sóng song song uốn lượn ôm sát lấy các công trình kiến trúc gỗ. Thiết kế này đóng vai trò như một tấm gương tự nhiên khuếch đại ánh sáng dịu nhẹ của mặt trăng chiếu vào các gian phòng. Kỹ thuật tạo hình cát đòi hỏi sự tỉ mỉ tuyệt đối từ các nghệ nhân làm vườn truyền thống qua nhiều thế hệ. Nó minh chứng cho sự hòa quyện hoàn hảo giữa nghệ thuật sắp đặt không gian và kiến trúc kiến tạo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ginshadan_Garden%2C_Ginkaku-ji_Temple%2C_Kyoto%2C_20240820_1042_4980.jpg/1280px-Ginshadan_Garden%2C_Ginkaku-ji_Temple%2C_Kyoto%2C_20240820_1042_4980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Ginshadan sand garden",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#3D3B3A",
+                  "#F0ECE1"
+                ],
+                "imageSearchQuery": "Ginshadan"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Sân vườn cảnh quan"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Cào vân cát thủ công"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Phản chiếu ánh sáng"
+                }
+              ]
+            },
+            {
+              "id": "ginkaku-ji-05",
+              "title": "Hondo - Chính điện Ginkaku-ji",
+              "subtitle": "Gian điện thờ chính lưu giữ các bảo vật Phật giáo",
+              "period": "Thời kỳ Edo phục dựng (nguyên bản Muromachi)",
+              "summary": "Hondo là tòa chính điện của quần thể Ginkaku-ji, nơi diễn ra các nghi lễ tôn giáo quan trọng và trưng bày nhiều tác phẩm nghệ thuật vô giá. Kiến trúc mái ngói nặng kết hợp với hệ thống khung cột gỗ chịu lực thủ công thể hiện kỹ nghệ mộc đỉnh cao của thời đại. Các bức vách nội thất được trang trí bằng các tác phẩm bích họa mực tàu tinh xảo do các họa sĩ danh tiếng thực hiện. Công trình là sự tiếp nối hoàn mỹ của dòng chảy kiến trúc Thiền tông qua các thế kỷ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ginkaku-ji_Kyoto_126.jpg/1280px-Ginkaku-ji_Kyoto_126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Main hall Ginkaku-ji",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#362B28",
+                  "#E8E2D5"
+                ],
+                "imageSearchQuery": "Ginkaku-ji Hondo"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc",
+                  "value": "Hệ khung gỗ truyền thống"
+                },
+                {
+                  "label": "Trang trí",
+                  "value": "Bích họa Fusuma-e"
+                },
+                {
+                  "label": "Tình trạng",
+                  "value": "Trùng tu di tích quốc gia"
+                }
+              ]
+            },
+            {
+              "id": "ginkaku-ji-06",
+              "title": "Cổng chính Mon",
+              "subtitle": "Lối vào khu di tích với hàng rào gỗ đặc trưng",
+              "period": "Thời kỳ Muromachi",
+              "summary": "Cổng chính và hệ thống hàng rào cây xanh kết hợp cấu trúc gỗ tạo nên ranh giới linh thiêng giữa thế giới bên ngoài và không gian thanh tịnh của thiền viện. Cổng được dựng hoàn toàn bằng gỗ tự nhiên với các mối nối mộng gỗ phức tạp không dùng đinh kim loại. Thiết kế đơn sơ nhưng vô cùng chắc chắn này phản ánh tinh thần trang nghiêm và kín đáo của kiến trúc Phật giáo Zen. Đây là điểm đón tiếp hàng triệu du khách đến chiêm ngưỡng di sản văn hóa thế giới mỗi năm.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gate_of_Jishoji_%28Ginkaku%29_Temple.JPG/1280px-Gate_of_Jishoji_%28Ginkaku%29_Temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Ginkaku-ji gate",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#40332B",
+                  "#EDE6DB"
+                ],
+                "imageSearchQuery": "Ginkaku-ji gate"
+              },
+              "attributes": [
+                {
+                  "label": "Loại cấu trúc",
+                  "value": "Cổng gỗ truyền thống Mon"
+                },
+                {
+                  "label": "Kỹ thuật mộc",
+                  "value": "Mộng gỗ không đinh"
+                },
+                {
+                  "label": "Vai trò",
+                  "value": "Ranh giới không gian"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edo-modern",
+      "domain": "architecture",
+      "slug": "edo-modern",
+      "title": "Thời kỳ Edo và Hiện đại",
+      "subtitle": "Sự phát triển của kiến trúc nhà dân Machiya và sự giao thoa cùng chủ nghĩa hiện đại",
+      "period": "1603 - Nay",
+      "summary": "Dưới thời kỳ Edo bình yên, kiến trúc gỗ Nhật Bản phát triển mạnh mẽ ở phân khúc đô thị với các dãy nhà phố Machiya và biệt thự nghỉ dưỡng hoàng gia tinh tế. Khi đất nước mở cửa vào thời kỳ Minh Trị, kỹ thuật mộc truyền thống bắt đầu đối mặt và dung hợp với các phương pháp xây dựng phương Tây. Ngày nay, các kiến trúc sư đương đại tiếp tục kế thừa tinh thần tối giản, tính linh hoạt của vật liệu gỗ để tạo ra những công trình mang tầm vóc toàn cầu.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Katsura_Rikyu_%283264799678%29.jpg/1280px-Katsura_Rikyu_%283264799678%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Katsura Imperial Villa architecture",
+        "aspectRatio": 2.01,
+        "visualWeight": 5,
+        "palette": [
+          "#D2B48C",
+          "#4A4A4A"
+        ],
+        "imageSearchQuery": "Katsura Imperial Villa"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "edo",
+          "machiya",
+          "duong-dai"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "katsura-imperial-villa",
+          "domain": "architecture",
+          "slug": "katsura-imperial-villa",
+          "title": "Biệt thự hoàng gia Katsura",
+          "subtitle": "Kiệt tác kiến trúc Sukiya-zukuri đạt đến đỉnh cao của sự tinh tế và hòa hợp thiên nhiên.",
+          "role": "Công trình kiệt xuất",
+          "period": "1645",
+          "summary": "Biệt thự hoàng gia Katsura được coi là biểu tượng cao quý nhất của phong cách kiến trúc Sukiya-zukuri, kết hợp hoàn hảo giữa nhà ở và cảnh quan vườn tản bộ. Công trình sử dụng các vật liệu tự nhiên chưa qua gọt giũa cầu kỳ nhằm tôn vinh vẻ đẹp nguyên bản của thớ gỗ và tre nứa. Thiết kế không gian mở linh hoạt với các tấm bình phong trượt cho phép nội thất và thiên nhiên bên ngoài hòa quyện làm một. Katsura đã truyền cảm hứng sâu sắc cho nhiều kiến trúc sư hiện đại phương Tây như Walter Gropius và Bruno Taut khiêm nhường học hỏi.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Katsura_Imperial_Villa_Aerial_Photograph_20200819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Katsura Imperial Villa garden view",
+            "aspectRatio": 1.33,
+            "visualWeight": 5,
+            "palette": [
+              "#8FBC8F",
+              "#CD853F"
+            ],
+            "imageSearchQuery": "Katsura Imperial Villa"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "ARCH-JPN-10",
+            "license": "CC BY 4.0",
+            "tags": [
+              "katsura",
+              "sukiya",
+              "hoang-gia"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "katsura-imperial-villa-01",
+              "title": "Khu nhà chính Shoin",
+              "subtitle": "Tổ hợp phòng tiếp khách trung tâm với sàn giật cấp",
+              "period": "Thời kỳ Edo (1645)",
+              "summary": "Được xây dựng vào giữa thế kỷ 17 dưới sự bảo trợ của hoàng tử Toshihito, khu nhà chính Shoin là hiện thân đỉnh cao của phong cách kiến trúc samurai kết hợp thiền tông. Công trình nổi bật với hệ thống sàn giật cấp tinh tế, cột gỗ tuyết tùng thô mộc và các vách ngăn fusuma trang trí họa tiết vẽ tay dát vàng lộng lẫy. Bố cục bất đối xứng giúp đón trọn ánh sáng tự nhiên và mở rộng tầm nhìn đa chiều ra cảnh quan hồ nước. Đây là nguyên mẫu kinh điển định hình tiêu chuẩn thẩm mỹ cho nội thất truyền thống Nhật Bản suốt nhiều thế kỷ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Katsura_Imperial_Villa_in_Spring.jpg/1280px-Katsura_Imperial_Villa_in_Spring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Khu nhà chính Shoin của Biệt thự hoàng gia Katsura",
+                "aspectRatio": 1.33,
+                "visualWeight": 5,
+                "palette": [
+                  "#f4ebd0",
+                  "#5c4033"
+                ],
+                "imageSearchQuery": "Katsura Imperial Villa shoin"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Hoàng tử Toshihito"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ tuyết tùng Nhật Bản, vách giấy washi"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kyoto, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "katsura-imperial-villa-02",
+              "title": "Nhà trà Shokin-tei",
+              "subtitle": "Không gian trà đạo ven hồ với mái lợp tranh mộc mạc",
+              "period": "Thời kỳ Edo (1645)",
+              "summary": "Nhà trà Shokin-tei được thiết kế làm điểm nhấn quan trọng nhất trong hệ thống các am trà tản bộ quanh khu vườn Katsura. Công trình gây ấn tượng mạnh mẽ nhờ sự tương phản thị giác giữa mái tranh dày dặn truyền thống và họa tiết ca-ro xanh trắng độc đáo trên các tấm bình phong bên trong. Kỹ thuật mộc tinh xảo cho phép các góc mở kết nối trực tiếp với dòng suối nhân tạo chảy qua gầm sàn. Am trà này phản ánh triết học wabi-sabi, tôn vinh vẻ đẹp khiêm nhường, tĩnh lặng và sự hòa hợp tuyệt đối với thiên nhiên.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Sh%C5%8Dkin-tei%2C_Katsura_Imperial_Villa%2C_Kyoto_%28%E6%9D%BE%E7%90%B4%E4%BA%AD%2C_%E6%A1%82%E9%9B%A2%E5%AE%AE%2C_%E4%BA%AC%E9%83%BD%29_%281967-05-09_by_Roger_W%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Nhà trà Shokin-tei ven hồ",
+                "aspectRatio": 1.49,
+                "visualWeight": 4,
+                "palette": [
+                  "#e6dfcc",
+                  "#4a5d4e"
+                ],
+                "imageSearchQuery": "Shokin-tei Katsura"
+              },
+              "attributes": [
+                {
+                  "label": "Phong cách",
+                  "value": "Sukiya-zukuri"
+                },
+                {
+                  "label": "Vật liệu mái",
+                  "value": "Cỏhoya lợp tranh truyền thống"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Phòng trà đạo hoàng gia"
+                }
+              ]
+            },
+            {
+              "id": "katsura-imperial-villa-03",
+              "title": "Hiên ngắm cảnh Veranda",
+              "subtitle": "Hệ thống sàn gỗ hướng thủy mở rộng không gian",
+              "period": "Thời kỳ Edo (1645)",
+              "summary": "Khu vực hiên ngắm cảnh ven hồ của biệt thự được thiết kế như một khoảng đệm thanh tĩnh giữa nội thất kín đáo và thiên nhiên phóng khoáng bên ngoài. Sàn gỗ lát các thanh đan thưa cho phép gió lùa và tạo âm thanh đặc trưng khi bước chân di chuyển, kết hợp cùng lan can tre đơn sơ nhưng vô cùng chắc chắn. Từ góc nhìn này, người thưởng ngoạn có thể ngắm trọn vẹn cảnh sắc trăng thanh gió mát phản chiếu trên mặt nước phẳng lặng. Giải pháp kiến trúc này đã định nghĩa lại ranh giới giữa không gian nhân tạo và cảnh quan tự nhiên.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Shoin.jpg/1280px-Shoin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Hiên ngắm cảnh hướng thủy của biệt thự",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#f7f3e9",
+                  "#705335"
+                ],
+                "imageSearchQuery": "Katsura Imperial Villa veranda"
+              },
+              "attributes": [
+                {
+                  "label": "Chi tiết kết cấu",
+                  "value": "Sàn gỗ treo trên mặt nước"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Gỗ thông và tre tự nhiên"
+                },
+                {
+                  "label": "Tầm nhìn",
+                  "value": "Vườn tản bộ và hồ trung tâm"
+                }
+              ]
+            },
+            {
+              "id": "katsura-imperial-villa-04",
+              "title": "Cầu đá và Đèn lồng vườn",
+              "subtitle": "Chi tiết cảnh quan kết nối các tiểu cảnh kiến trúc",
+              "period": "Thời kỳ Edo (1645)",
+              "summary": "Hệ thống cầu đá tự nhiên không qua gọt giũa và các trụ đèn lồng bằng đá rêu phong đóng vai trò dẫn lối cho người thưởng ngoạn khám phá khu vườn tản bộ quanh biệt thự. Các nghệ nhân cảnh quan đã khéo léo sắp đặt vị trí từng phiến đá nhằm điều chỉnh nhịp bước chân và góc nhìn của du khách đến từng công trình gỗ. Sự kết hợp giữa chất liệu đá trầm mặc và màu sắc ấm áp của các kiến trúc gỗ lân cận tạo nên một tổng thể hài hòa tuyệt mỹ. Đây là biểu tượng của nghệ thuật sắp đặt cảnh quan Nhật Bản, đề cao sự nguyên bản và trải nghiệm tĩnh tâm.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Shugaku-in_Imperial_Villa_-_Upper_Garden_pond.JPG/1280px-Shugaku-in_Imperial_Villa_-_Upper_Garden_pond.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Cầu đá và đèn lồng trong vườn Katsura",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#ded7c5",
+                  "#3b4a3f"
+                ],
+                "imageSearchQuery": "Katsura Imperial Villa garden bridge"
+              },
+              "attributes": [
+                {
+                  "label": "Nghệ thuật",
+                  "value": "Khu vườn tản bộ Kaiyushiki"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Đá tự nhiên và đồng thau"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Dẫn lối tâm hồn vào thiền định"
+                }
+              ]
+            },
+            {
+              "id": "katsura-imperial-villa-05",
+              "title": "Am trà Geppa-ro",
+              "subtitle": "Am trà tầng trên chuyên dụng ngắm trăng sáng",
+              "period": "Thời kỳ Edo (1645)",
+              "summary": "Nằm ở vị trí đắc địa trên cao, am trà Geppa-ro mang lại góc nhìn toàn cảnh tuyệt đẹp xuống toàn bộ hệ thống ao hồ và các khu nhà chính của biệt thự. Kiến trúc công trình mang đậm tính tối giản với hệ thống cửa lùa bằng giấy mờ tinh tế và mái hiên rộng để che chở khỏi ánh nắng gay gắt. Tên gọi của am trà gắn liền với truyền thống ngắm trăng (Tsukimi), nơi các nhà quý báu tụ họp để thưởng thức thi ca và nghệ thuật trà đạo. Cấu trúc gỗ nhẹ nhàng của am trà thể hiện sự tôn trọng tối đa đối với địa hình tự nhiên sẵn có.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Geppa-ro_poteau.jpg/1280px-Geppa-ro_poteau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Am trà Geppa-ro nhìn từ trên cao",
+                "aspectRatio": 0.66,
+                "visualWeight": 2,
+                "palette": [
+                  "#f2ebd9",
+                  "#614c38"
+                ],
+                "imageSearchQuery": "Geppa-ro Katsura"
+              },
+              "attributes": [
+                {
+                  "label": "Vị trí",
+                  "value": "Khu vực đồi cao trong khuôn viên"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Mái lợp ngói nhẹ và hiên mở"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Lầu ngắm trăng hoàng gia"
+                }
+              ]
+            },
+            {
+              "id": "katsura-imperial-villa-06",
+              "title": "Cổng chính Miyukimon",
+              "subtitle": "Cổng đón tiếp mang phong cách mộc mạc nguyên bản",
+              "period": "Thời kỳ Edo (1645)",
+              "summary": "Cổng Miyukimon là điểm dừng chân đầu tiên chào đón các vị khách quý bước vào không gian linh thiêng của Biệt thự hoàng gia Katsura. Công trình được dựng lên từ những thanh gỗ nguyên cây còn giữ nguyên lớp vỏ xù xì và mái lợp lá cọ dày dặn, thể hiện triết học thẩm mỹ rustic độc đáo. Sự khiêm nhường trong thiết kế cổng vào nhằm tạo ra sự chuyển biến tâm lý từ thế giới xô bồ bên ngoài vào chốn uy nghiêm tĩnh lặng bên trong. Chi tiết này minh chứng cho tài năng của các thợ mộc xưa khi biến vật liệu tầm thường thành một tác phẩm nghệ thuật cao quý.",
+              "media": {
+                "url": "",
+                "alt": "Cổng chính Miyukimon của biệt thự",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#eae2ce",
+                  "#423527"
+                ],
+                "imageSearchQuery": "Miyukimon Katsura"
+              },
+              "attributes": [
+                {
+                  "label": "Loại cổng",
+                  "value": "Cổng đón tiếp hoàng gia"
+                },
+                {
+                  "label": "Vật liệu thô",
+                  "value": "Gỗ nguyên vỏ và lá cọ"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Mộc mạc tối giản Sukiya"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kyoto-machiya",
+          "domain": "architecture",
+          "slug": "kyoto-machiya",
+          "title": "Nhà phố truyền thống Machiya",
+          "subtitle": "Mô hình nhà ống gỗ đô thị tối ưu không gian hẹp và tôn vinh lối sống thương gia.",
+          "role": "Kiến trúc đô thị",
+          "period": "1800",
+          "summary": "Machiya là kiểu nhà phố gỗ truyền thống đặc trưng của Kyoto, được thiết kế theo dạng nhà ống hẹp mặt tiền nhưng kéo dài vào sâu bên trong. Công trình kết hợp khéo léo giữa khu vực kinh doanh phía trước, không gian sinh hoạt gia đình ở giữa và khu vườn giếng trời (Tsubo-niwa) lấy ánh sáng phía sau. Hệ thống khung gỗ chịu lực kết hợp tường đất sét giúp điều hòa nhiệt độ tuyệt vời trong điều kiện khí hậu khắc nghiệt. Kiểu nhà này phản ánh tư duy tổ chức không gian cực kỳ thông minh và bền vững của tầng lớp thị dân thời Edo.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%E6%9D%B1%E6%9D%BE%E5%AE%B6%E4%BD%8F%E5%AE%85_%282%29.jpg/1280px-%E6%9D%B1%E6%9D%BE%E5%AE%B6%E4%BD%8F%E5%AE%85_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Kyoto traditional Machiya street",
+            "aspectRatio": 1.33,
+            "visualWeight": 4,
+            "palette": [
+              "#2F4F4F",
+              "#A0522D"
+            ],
+            "imageSearchQuery": "Machiya"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "ARCH-JPN-11",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "machiya",
+              "kyoto",
+              "nha-pho"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "kyoto-machiya-01",
+              "title": "Mặt tiền Machiya truyền thống Kyoto",
+              "subtitle": "Hệ thống mặt tiền gỗ hẹp với cửa lùa Koshi",
+              "period": "Thời kỳ Edo (1800)",
+              "summary": "Kiểu nhà phố Machiya ra đời nhằm đáp ứng nhu cầu thương mại và sinh hoạt của tầng lớp thị dân Kyoto dưới thời kỳ Edo, khi diện tích đất đô thị bị đánh thuế theo chiều rộng mặt tiền. Mặt tiền công trình nổi bật với hệ thống cửa lùa gỗ thanh mảnh gọi là Koshi, vừa đảm bảo sự riêng tư bên trong vừa cho phép thông gió và lấy sáng tự nhiên tối ưu. Kết cấu khung gỗ kết hợp tường trát bùn đặc trưng tạo nên sự linh hoạt trong cấu trúc tổng thể và khả năng chống chịu địa chấn hiệu quả. Công trình là biểu tượng cho nghệ thuật thích ứng không gian đô thị chật hẹp, phản ánh lối sống tinh tế và tư duy quy hoạch bền vững của người Nhật xưa.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Facade_of_a_dwelling_with_sudare%2C_wooden_balustrades_and_yellow_lamp%2C_Shinbashi-dori%2C_Gion%2C_Kyoto%2C_Japan.jpg/1280px-Facade_of_a_dwelling_with_sudare%2C_wooden_balustrades_and_yellow_lamp%2C_Shinbashi-dori%2C_Gion%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Mặt tiền nhà phố gỗ truyền thống Machiya tại Kyoto với hệ thống cửa lùa Koshi",
+                "aspectRatio": 1.5,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C221E",
+                  "#D5C5B2"
+                ],
+                "imageSearchQuery": "Kyoto Machiya facade"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Kiến trúc nhà phố thương mại"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Khung gỗ Hinoki và tường đất sét"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kyoto, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "kyoto-machiya-02",
+              "title": "Khu vườn giếng trời Tsubo-niwa",
+              "subtitle": "Không gian tiểu cảnh lấy sáng và điều hòa không khí",
+              "period": "Thời kỳ Edo (1800)",
+              "summary": "Được tích hợp vào sâu bên trong các dãy nhà Machiya hẹp dài, khu vườn giếng trời Tsubo-niwa ra đời như một giải pháp hoàn hảo để giải quyết bài toán thiếu ánh sáng và thông gió tự nhiên. Không gian này bố trí tinh tế các yếu tố đá tự nhiên, rêu xanh và đèn đá lồng ghép khéo léo giữa các gian phòng chính và nhà kho phía sau. Về mặt kỹ thuật, Tsubo-niwa hoạt động như một ống khói nhiệt, giúp lưu thông không khí mát mẻ dọc theo chiều dài ngôi nhà trong mùa hè oi bức. Giá trị văn hóa của khu vườn nằm ở triết học thiền định tối giản, mang thiên nhiên thu nhỏ vào trong lòng kiến trúc đô thị ngột ngạt.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Shima-Tsuboniwa.JPG/1280px-Shima-Tsuboniwa.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Khu vườn giếng trời Tsubo-niwa trong không gian nội thất Machiya",
+                "aspectRatio": 1.33,
+                "visualWeight": 4,
+                "palette": [
+                  "#1E2E22",
+                  "#E2DDD5"
+                ],
+                "imageSearchQuery": "Tsubo-niwa"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Kiến trúc cảnh quan nội thất"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Đá tự nhiên, rêu, gỗ tuyết tùng"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Thông gió và chiếu sáng tự nhiên"
+                }
+              ]
+            },
+            {
+              "id": "kyoto-machiya-03",
+              "title": "Cầu thang gỗ kết hợp tủ chứa đồ Inui-dan",
+              "subtitle": "Nghệ thuật tối ưu hóa không gian đa chức năng",
+              "period": "Thời kỳ Edo (1800)",
+              "summary": "Trong các ngôi nhà Machiya có diện tích hạn chế, hệ thống cầu thang kết hợp tủ chứa đồ Inui-dan được sáng tạo như một giải pháp đột phá về nội thất thông minh. Những bậc thang gỗ không chỉ dùng để di chuyển lên tầng lửng mà bên dưới còn khoét sâu thành các ngăn kéo, tủ đựng vật dụng sinh hoạt gia đình rất gọn gàng. Kỹ thuật mộc truyền thống không dùng đinh kim loại được ứng dụng triệt để để tạo ra các liên kết mộng gỗ vô cùng chắc chắn và thẩm mỹ. Chi tiết này minh chứng cho tài năng thủ công mỹ nghệ đỉnh cao của các thợ mộc Nhật Bản trong việc biến không gian hẹp thành không gian sống tiện nghi.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Oklahomacitybombing-DF-ST-98-01356.jpg/1280px-Oklahomacitybombing-DF-ST-98-01356.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Hệ thống cầu thang gỗ tích hợp tủ chứa đồ Inui-dan trong nhà Machiya",
+                "aspectRatio": 0.68,
+                "visualWeight": 3,
+                "palette": [
+                  "#3D2817",
+                  "#E6D7C3"
+                ],
+                "imageSearchQuery": "Tansu stairs"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Đồ mộc kiến trúc tích hợp"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Mộng gỗ truyền thống Kibigumi"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Gỗ thông đỏ Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "kyoto-machiya-04",
+              "title": "Không gian tiếp khách phía trước Mise-no-ma",
+              "subtitle": "Khu vực buôn bán và trưng bày hàng hóa truyền thống",
+              "period": "Thời kỳ Edo (1800)",
+              "summary": "Khu vực Mise-no-ma nằm ngay sát mặt tiền đường phố là không gian tiếp khách và giao thương cốt lõi của mỗi gia đình thương nhân Machiya. Thiết kế không gian mở với các tấm ván sàn có thể tháo lắp dễ dàng giúp chủ nhà nhanh chóng chuyển đổi từ khu vực kinh doanh ban ngày sang không gian sinh hoạt riêng tư vào ban đêm. Ánh sáng tràn vào qua hệ thống cửa lùa gỗ tạo nên bầu không khí ấm cúng, gần gũi nhưng vẫn giữ được sự trang trọng cần thiết cho việc giao thương. Đây là không gian lưu giữ dấu ấn rõ nét nhất của tầng lớp thương nhân thị dân thời kỳ Edo thịnh vượng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Kinkaku-ji_the_Golden_Temple_in_Kyoto_overlooking_the_lake_-_high_rez.JPG/1280px-Kinkaku-ji_the_Golden_Temple_in_Kyoto_overlooking_the_lake_-_high_rez.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Không gian thương mại phía trước Mise-no-ma của nhà Machiya",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A3B32",
+                  "#D9CEBA"
+                ],
+                "imageSearchQuery": "Machiya interior"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Không gian thương mại nội thất"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Sàn gỗ di động, khung trưng bày mở"
+                },
+                {
+                  "label": "Vị trí",
+                  "value": "Gian phòng đầu tiên giáp mặt phố"
+                }
+              ]
+            },
+            {
+              "id": "kyoto-machiya-05",
+              "title": "Hệ thống mái ngói và cấu trúc xà gỗ Mushimado",
+              "subtitle": "Chi tiết thông gió mái và nghệ thuật lợp ngói Kawara",
+              "period": "Thời kỳ Edo (1800)",
+              "summary": "Hệ thống mái của nhà Machiya được lợp bằng ngói Kawara màu xám đen đặc trưng kết hợp với các ô cửa sổ nhỏ hình con sâu gọi là Mushimado để thoát khói bếp và thông gió áp mái. Cấu trúc khung xà gỗ chịu lực bên dưới gác trực tiếp lên các cột cái mà không cần cố định cứng nhắc vào nền móng, giúp công trình dao động đàn hồi khi có động đất. Sự kết hợp giữa mái ngói nặng và hệ thống gỗ dẻo dai tạo nên khả năng cân bằng trọng lực tuyệt vời theo triết lý kiến trúc nương theo tự nhiên. Đây là đỉnh cao của kỹ thuật xây dựng đô thị chống chịu thiên tai trong lịch sử kiến trúc gỗ Nhật Bản.",
+              "media": {
+                "url": "",
+                "alt": "Chi tiết mái ngói Kawara và cửa sổ thông gió Mushimado của Machiya",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#2B2B2B",
+                  "#C9BEA8"
+                ],
+                "imageSearchQuery": "Mushimado window"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Kết cấu mái và hệ thống thông gió"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Ngói đất nung Kawara và khung gỗ thông"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Thoát khói, chống cháy và cách nhiệt"
+                }
+              ]
+            },
+            {
+              "id": "kyoto-machiya-06",
+              "title": "Phòng trà Zashiki hướng vườn",
+              "subtitle": "Không gian tĩnh lặng mang đậm tinh thần Wabi-sabi",
+              "period": "Thời kỳ Edo (1800)",
+              "summary": "Nằm ở khu vực sâu nhất của ngôi nhà Machiya, phòng trà Zashiki là không gian sinh hoạt tôn nghiêm nhất dành cho gia chủ và tiếp đón những vị khách quý. Căn phòng sử dụng vật liệu hoàn toàn từ tự nhiên với thảm chiếu tatami thơm mùi cỏhương, vách ngăn shoji giấy mờ và cột gỗ nguyên bản chưa gọt giũa quá kỹ. Tầm nhìn từ phòng Zashiki hướng thẳng ra khu vườn giếng trời Tsubo-niwa tạo nên sự giao hòa tuyệt đối giữa con người và cảnh quan thiên nhiên bốn mùa. Không gian này là hiện thân hoàn hảo của tinh thần thẩm mỹ Wabi-sabi, đề cao vẻ đẹp mộc mạc, khiêm nhường và vô thường của thời gian.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/View_from_our_tatami-floored_hostel_room_%286453339505%29.jpg/1280px-View_from_our_tatami-floored_hostel_room_%286453339505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Phòng trà truyền thống Zashiki nhìn ra khu vườn trong nhà Machiya",
+                "aspectRatio": 1.49,
+                "visualWeight": 2,
+                "palette": [
+                  "#363028",
+                  "#E8E1D5"
+                ],
+                "imageSearchQuery": "Tatami room view"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Phòng sinh hoạt truyền thống"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Chiếu Tatami, giấy Shoji, gỗ Tuyết tùng"
+                },
+                {
+                  "label": "Triết lý",
+                  "value": "Thẩm mỹ Wabi-sabi và thiền định"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "contemporary-wooden-architecture",
+          "domain": "architecture",
+          "slug": "contemporary-wooden-architecture",
+          "title": "Kiến trúc gỗ đương đại Nhật Bản",
+          "subtitle": "Sự bứt phá của công nghệ kỹ thuật số và triết lý mộc trong các công trình thế kỷ 21.",
+          "role": "Trường phái đương đại",
+          "period": "2020",
+          "summary": "Kiến trúc gỗ Nhật Bản bước sang trang mới trong thế kỷ 21 nhờ sự hỗ trợ của công nghệ cắt CNC chính xác và các loại gỗ kỹ thuật cao cấp (CLT). Các kiến trúc sư hàng đầu đã tạo ra những công trình công cộng và thương mại mang hình khối táo bạo nhưng vẫn giữ nguyên tinh thần tôn trọng tự nhiên. Sự kết hợp giữa nghệ thuật mộng gỗ truyền thống và tư duy kết cấu hiện đại giúp mở rộng biên giới ứng dụng của vật liệu gỗ trong đô thị tương lai. Đây là cầu nối vững chắc đưa di sản văn hóa ngàn năm tiến bước mạnh mẽ vào kỷ nguyên phát triển bền vững toàn cầu.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Japan_National_Stadium_C-gate_on_2021_July_28.jpg/1280px-Japan_National_Stadium_C-gate_on_2021_July_28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Modern wooden building architecture Japan",
+            "aspectRatio": 1.33,
+            "visualWeight": 5,
+            "palette": [
+              "#DEB887",
+              "#262626"
+            ],
+            "imageSearchQuery": "Tokyo Olympic Stadium"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "ARCH-JPN-12",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "duong-dai",
+              "clt",
+              "tuong-lai"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "contemporary-wooden-architecture-01",
+              "title": "Sân vận động Quốc gia Nhật Bản",
+              "subtitle": "Kiệt tác kết cấu gỗ và thép dưới góc nhìn đương đại",
+              "period": "Năm 2019",
+              "summary": "Công trình được khởi xây để phục vụ Thế vận hội Mùa hè Tokyo 2020 dưới sự chủ trì của kiến trúc sư lừng danh Kengo Kuma. Thiết kế lấy cảm hứng từ kiến trúc đền chùa truyền thống Nhật Bản, nổi bật với hệ thống mái hiên nhiều tầng xếp lớp sử dụng gỗ tự nhiên lấy từ 47 tỉnh thành. Kết cấu là sự lai tạo tinh tế giữa giàn khung thép nhẹ và những thanh gỗ thông đỏ địa phương, tạo ra luồng gió trời tự nhiên lưu thông khắp các khán đài. Công trình không chỉ là biểu tượng của tinh thần thể thao toàn cầu mà còn khẳng định khả năng phục hưng vật liệu gỗ truyền thống trong không gian đô thị siêu lớn.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Malaysia_-_Bukit_Jalil_Stadium_by_Bartosz_Sakwerda_%28cropped%29.jpg/1280px-Malaysia_-_Bukit_Jalil_Stadium_by_Bartosz_Sakwerda_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Góc nhìn cận cảnh hệ thống mái hiên gỗ đan xen của Sân vận động Quốc gia Nhật Bản",
+                "aspectRatio": 1.73,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C221E",
+                  "#D4BBA5"
+                ],
+                "imageSearchQuery": "Japan National Stadium exterior"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Kengo Kuma"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ tự nhiên và khung thép lai"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Shinjuku, Tokyo"
+                },
+                {
+                  "label": "Năm hoàn thành",
+                  "value": "2019"
+                }
+              ]
+            },
+            {
+              "id": "contemporary-wooden-architecture-02",
+              "title": "Tòa nhà GC Protti",
+              "subtitle": "Ứng dụng công nghệ cắt CNC và tấm gỗ CLT tiên tiến",
+              "period": "Năm 2010",
+              "summary": "Tác phẩm này ra đời như một trung tâm nghiên cứu và không gian hội thảo cho tập đoàn nha khoa GC, do xưởng Kengo Kuma & Associates thiết kế. Điểm đột phá của công trình là hệ thống dầm cột đan xen dạng lưới ba chiều dựa trên trò chơi đan gỗ truyền thống Cidori của trẻ em Nhật. Nhờ sự hỗ trợ của công nghệ máy tính và kỹ thuật cắt CNC, các thanh gỗ tuyết tùng nhỏ đã được lắp ghép hoàn hảo mà không cần dùng đến một chiếc đinh kim loại nào. Công trình đã mở ra một kỷ nguyên mới cho việc ứng dụng gỗ kỹ thuật cao cấp vào các tòa nhà thương mại hiện đại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Western_Hemisphere_LamAz.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Hệ thống lưới dầm gỗ đan chéo phức tạp bên trong tòa nhà GC Protti",
+                "aspectRatio": 1,
+                "visualWeight": 4,
+                "palette": [
+                  "#362B28",
+                  "#C8B19B"
+                ],
+                "imageSearchQuery": "GC Protti Museum"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Kengo Kuma"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ tuyết tùng đan lưới CNC"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Tokyo, Nhật Bản"
+                },
+                {
+                  "label": "Năm hoàn thành",
+                  "value": "2010"
+                }
+              ]
+            },
+            {
+              "id": "contemporary-wooden-architecture-03",
+              "title": "Cầu gỗ Yusuhara Wooden Bridge Museum",
+              "subtitle": "Nhịp cầu nghệ thuật nối liền văn hóa và cảnh quan núi rừng",
+              "period": "Năm 2010",
+              "summary": "Công trình được xây dựng tại vùng núi Yusuhara thuộc tỉnh Kochi nhằm kết nối hai cơ sở sinh hoạt cộng đồng bị chia cắt bởi thung lũng sâu. Lấy cảm hứng từ lối kiến trúc Dougumi truyền thống, Kengo Kuma đã tạo ra một khối cầu độc đáo dựa trên nguyên lý các thanh gỗ vươn dài tựa như tay đòn gánh. Không sử dụng trụ đỡ dưới lòng suối, nhịp cầu tựa vào một cột trụ trung tâm duy nhất đặt ở vách núi bằng hệ thống dầm gỗ công phu. Đây là minh chứng tuyệt vời cho triết lý kiến trúc hòa hợp với thiên nhiên, tôn vinh kỹ năng mộc đỉnh cao của các nghệ nhân vùng cao.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kengo_Kuma_at_Strelka_Institute.jpg/1280px-Kengo_Kuma_at_Strelka_Institute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Toàn cảnh cầu gỗ Yusuhara vắt ngang qua thung lũng xanh ngát",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#1F2B1A",
+                  "#B8C2B2"
+                ],
+                "imageSearchQuery": "Yusuhara Wooden Bridge"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Kengo Kuma"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ địa phương dầm console"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Kochi, Nhật Bản"
+                },
+                {
+                  "label": "Năm hoàn thành",
+                  "value": "2010"
+                }
+              ]
+            },
+            {
+              "id": "contemporary-wooden-architecture-04",
+              "title": "Đền thờ Nezu Shrine Gate Pavilion",
+              "subtitle": "Sự giao thoa tinh tế giữa truyền thống đền đài và vật liệu mới",
+              "period": "Năm 2015",
+              "summary": "Dự án phục dựng và mở rộng không gian phụ trợ này được thực hiện nhằm đáp ứng lượng du khách ngày càng tăng quanh quần thể di tích lịch sử lâu đời. Các kiến trúc sư đương đại đã áp dụng phương pháp xử lý gỗ chống cháy hiện đại nhưng vẫn giữ nguyên vẹn tỷ lệ hình học cổ điển của thời kỳ Edo. Sự kết hợp giữa những khối gỗ báchHinoki tuyển chọn và kỹ thuật mộng truyền thống giúp công trình chịu được điều kiện khắc nghiệt của thời tiết. Hiện vật này đóng vai trò quan trọng trong việc bảo tồn và truyền ngọn lửa nghề mộc truyền thống cho các thế hệ thợ cả trẻ tuổi.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nezu_Shrine_2010.jpg/1280px-Nezu_Shrine_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Cổng gỗ Hinoki với các chi tiết mộng chạm khắc tỉ mỉ",
+                "aspectRatio": 1.39,
+                "visualWeight": 3,
+                "palette": [
+                  "#422D22",
+                  "#E0C2A8"
+                ],
+                "imageSearchQuery": "Nezu Shrine gate"
+              },
+              "attributes": [
+                {
+                  "label": "Đơn vị thiết kế",
+                  "value": "Nihon Sekkei"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gỗ bách Hinoki chống cháy"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bunkyo, Tokyo"
+                },
+                {
+                  "label": "Năm hoàn thành",
+                  "value": "2015"
+                }
+              ]
+            },
+            {
+              "id": "contemporary-wooden-architecture-05",
+              "title": "Sân bay Shonai Temporary Terminal",
+              "subtitle": "Không gian công cộng ấm áp từ vật liệu gỗ tổng hợp",
+              "period": "Năm 2018",
+              "summary": "Nhà ga được cải tạo nhằm mang lại cảm giác thân thiện, thư thái cho du khách đặt chân đến vùng đất Shonai đầy tuyết trắng. Ban quản lý đã chọn gỗ tuyết tùng địa phương để dựng lên hệ thống vòm mái uốn lượn mềm mại như những dãy đồi nhấp nhô bên ngoài. Các kỹ sư đã áp dụng công nghệ ép gỗ chéo CLT để tạo ra các tấm bản lớn vừa có khả năng chịu lực vượt trội vừa cách nhiệt tối ưu. Công trình đã thay đổi hoàn toàn quan niệm về không gian sân bay công nghiệp lạnh lẽo, đưa cảm xúc con người trở về gần gũi với thiên nhiên.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Shonai_Airport_Terminal_and_Tower.JPG/1280px-Shonai_Airport_Terminal_and_Tower.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Hệ thống vòm trần gỗ uốn cong bên trong nhà ga Shonai",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#2D2A26",
+                  "#C2B5A3"
+                ],
+                "imageSearchQuery": "Shonai Airport terminal"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Shigeru Ban Architects"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Tấm gỗ CLT và tuyết tùng"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Yamagata, Nhật Bản"
+                },
+                {
+                  "label": "Năm hoàn thành",
+                  "value": "2018"
+                }
+              ]
+            },
+            {
+              "id": "contemporary-wooden-architecture-06",
+              "title": "Gian trưng bày Asakusa Culture Tourist Information Center",
+              "subtitle": "Tổ hợp kiến trúc gỗ nhiều tầng vươn mình giữa phố thị",
+              "period": "Năm 2012",
+              "summary": "Công trình mọc lên đối diện ngôi đền cổ Senso-ji nổi tiếng, tạo ra sự đối thoại thú vị giữa quá khứ nghìn năm và nhịp sống đô thị hiện đại. Kiến trúc sư Kengo Kuma đã chia nhỏ tòa nhà thành tám tầng hình nhà truyền thống xếp chồng lên nhau một cách lệch pha đầy nghệ thuật. Mặt tiền được bọc bởi những khung cửa chớp gỗ tuyết tùng vừa lọc ánh sáng tự nhiên vừa tạo điểm nhấn thị giác vô cùng độc đáo. Đây là biểu tượng cho thấy tiềm năng to lớn của vật liệu gỗ khi được đưa vào các công trình cao tầng nơi trung tâm thành phố chật hẹp.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Asakusa_Culture_Tourist_Information_Center_2016.jpg/1280px-Asakusa_Culture_Tourist_Information_Center_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mặt tiền các tầng gỗ xếp chồng độc đáo của Trung tâm thông tin du lịch Asakusa",
+                "aspectRatio": 0.68,
+                "visualWeight": 2,
+                "palette": [
+                  "#332822",
+                  "#D1BAA3"
+                ],
+                "imageSearchQuery": "Asakusa Culture Tourist Information Center"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Kengo Kuma"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Khung thép kết hợp chớp gỗ tuyết tùng"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Taito, Tokyo"
+                },
+                {
+                  "label": "Năm hoàn thành",
+                  "value": "2012"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

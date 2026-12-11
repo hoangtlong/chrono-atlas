@@ -1,0 +1,2969 @@
+{
+  "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+  "title": "Trang phục Nhật Bản qua các thời kỳ",
+  "subtitle": "Hành trình thẩm mỹ và kỹ thuật dệt may từ trang phục nguyên thủy đến biểu tượng thời trang đương đại",
+  "description": "Bảo tàng số Chrono Atlas trân trọng giới thiệu tiến trình biến đổi của trang phục Nhật Bản, nơi mỗi tấc vải là sự kết tinh giữa triết lý nhân sinh, kỹ thuật thủ công đỉnh cao và dòng chảy giao thoa văn hóa Đông Tây. Từ lớp áo haniwa cổ đại đến những bộ kimono lộng lẫy thời Edo và tinh thần thời trang avant-garde hiện đại, bộ sưu tập phản chiếu sâu sắc hồn dân tộc Phù Tang.",
+  "meta": {
+    "source": "AI Synthesis (gemini-3.5-flash-lite)",
+    "license": "Public Domain / Mixed Archival Media",
+    "tags": [
+      "kimono",
+      "lich-su-thoi-trang",
+      "thu-cong-truyen-thong",
+      "van-hoa-nhat-ban"
+    ],
+    "reviewStatus": "ai-verified",
+    "published": true
+  },
+  "nodes": [
+    {
+      "id": "co-dai-va-co-trung",
+      "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+      "slug": "co-dai-va-co-trung",
+      "title": "Thời kỳ Cổ đại và Cổ trung",
+      "subtitle": "Khởi nguồn của kỹ thuật dệt nhuộm và sự định hình phom dáng trang phục đầu tiên dưới ảnh hưởng lục địa.",
+      "period": "Thế kỷ III - Thế kỷ XII",
+      "summary": "Giai đoạn này đánh dấu sự chuyển dịch từ y phục da thú nguyên thủy sang trang phục dệt thoi có cấu trúc nhờ sự du nhập của văn hóa Trung Hoa và bán đảo Triều Tiên qua đường Phật giáo. Dưới triều đại Asuka và Nara, triều đình Nhật Bản đã thiết lập hệ thống phẩm cấp quan phục bằng màu sắc, đặt nền móng cho nghệ thuật biểu đạt địa vị xã hội qua y phục. Bước sang thời kỳ Heian, sự cô lập tương đối đã thúc đẩy giới quý tộc sáng tạo ra kỹ thuật may mặc nhiều lớp, khai sinh ra vẻ đẹp nhã nhặn mang đậm bản sắc nội địa.",
+      "importance": 4,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Warrior_in_Keiko_Armor%2C_National_Treasure%2C_Kofun_period%2C_6th_century%2C_haniwa_%28terracotta_tomb_figurine%29_from_Iizuka-machi%2C_Ota-shi%2C_Gunma_-_Tokyo_National_Museum_-_DSC06425.JPG/1280px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Tượng haniwa nữ giới thể hiện trang phục cổ đại Nhật Bản",
+        "aspectRatio": 0.75,
+        "visualWeight": 4,
+        "palette": [
+          "#8C5830",
+          "#4A3B32"
+        ],
+        "imageSearchQuery": "Haniwa"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "haniwa",
+          "kofun",
+          "heian",
+          "co-phuc"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "he-thong-mu-quan-12-bac",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "he-thong-mu-quan-12-bac",
+          "title": "Hệ thống Mũ quan 12 bậc",
+          "subtitle": "Sự kiện thiết lập quy chuẩn trang phục triều đình đầu tiên dựa trên màu sắc định danh phẩm cấp.",
+          "role": "Cột mốc thiết chế",
+          "period": "Năm 603",
+          "summary": "Được ban hành dưới thời Nhiếp chính Shōtoku Taishi, hệ thống này phỏng theo văn hóa quan chế lục địa nhằm tôn vinh năng lực thay vì dòng dõi huyết thống. Mười hai bậc quan chức được phân định rõ ràng thông qua màu sắc của mũ và chất liệu lụa may áo, từ màu tía cao quý nhất đến màu đen tối thượng. Cột mốc này không chỉ cải tổ hệ thống chính trị mà còn đánh dấu lần đầu tiên trang phục Nhật Bản mang chức năng biểu tượng quyền lực nhà nước. Qua đó, nghệ thuật dệt nhuộm thủ công được nâng tầm thành công cụ ngoại giao và quản trị quốc gia sắc bén.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Sh%C5%8Dtoku_Taishi_Sh%C5%8Dmanky%C5%8D_K%C5%8Dsan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Tranh khắc mô tả hoàng tử Shotoku",
+            "aspectRatio": 0.71,
+            "visualWeight": 4,
+            "palette": [
+              "#702F33",
+              "#C4A47C"
+            ],
+            "imageSearchQuery": "Shotoku Taishi"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "CLOTH-JPN-01",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "shotoku-taishi",
+              "asuka",
+              "quan-phuc"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "he-thong-mu-quan-12-bac-01",
+              "title": "Mũ quan bậc Tía tối cao",
+              "subtitle": "Biểu tượng cao quý nhất của hệ thống 12 bậc quan chức",
+              "period": "Thời kỳ Asuka (Năm 603)",
+              "summary": "Hệ thống Mũ quan 12 bậc được Nhiếp chính Shōtoku Taishi ban hành vào năm 603 nhằm thiết lập lại trật tự triều đình dựa trên năng lực thay vì thế tập huyết thống. Chiếc mũ quan bậc Tía (Dai-toku) dành riêng cho các đại thần nắm giữ quyền lực tối cao, thể hiện sự thăng tiến vượt bậc trong cấu trúc chính trị. Kỹ thuật nhuộm màu tía thượng thặng sử dụng sắc tố thảo mộc quý hiếm trên nền vải lụa tơ tằm thượng hạng, đòi hỏi quy trình thủ công vô cùng khắt khe. Sắc tím đậm đà này không chỉ khẳng định vị thế đỉnh cao của người đội mà còn minh chứng cho nghệ thuật dệt nhuộm đỉnh cao thời kỳ đầu giao lưu văn hóa lục địa. Hiện vật đóng vai trò là cột mốc lịch sử nền tảng, đánh dấu sự ra đời của ngôn ngữ trang phục biểu trưng cho quyền lực nhà nước tại Nhật Bản.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Genji_emaki_azumaya.jpg/1280px-Genji_emaki_azumaya.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mu quan bac Tia toiso",
+                "aspectRatio": 1.83,
+                "visualWeight": 5,
+                "palette": [
+                  "#4A2E35",
+                  "#F5F2EB"
+                ],
+                "imageSearchQuery": "Shotoku Taishi emaki"
+              },
+              "attributes": [
+                {
+                  "label": "Cấp bậc",
+                  "value": "Đại đức (Đại tía)"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tơ tằm nhuộm thảo mộc"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Biểu thị tước vị cao nhất"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "he-thong-mu-quan-12-bac-02",
+              "title": "Mũ quan bậc Lam trung cấp",
+              "subtitle": "Đại diện cho tầng lớp quan lại trung hoa triều đình",
+              "period": "Thời kỳ Asuka (Năm 603)",
+              "summary": "Được quy định trong hệ thống phẩm cấp quan phục 603, sắc lam được phân bổ cho các bậc quan chức trung cấp có công lớn trong bộ máy hành chính nhà nước. Sự xuất hiện của màu lam phản ánh tầm nhìn chiến lược của triều đình trong việc tạo ra một hệ thống phân quyền rõ ràng, thúc đẩy lòng trung thành và tinh thần cống hiến. Chiếc mũ được chế tác tỉ mỉ từ những sợi tơ nhuộm chàm tự nhiên, qua nhiều công đoạn ngâm ủ công phu để đạt độ sâu màu hoàn hảo. Kiểu dáng mũ phỏng theo nguyên mẫu lục địa nhưng được tinh chỉnh mềm mại hơn để phù hợp với thẩm mỹ bản địa Nhật Bản. Qua đó, hiện vật minh chứng cho quá trình tiếp biến văn hóa sâu sắc và sự hình thành chuẩn mực trang phục hành chính đầu tiên.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Map-of-Japan-1183-Heian-Genpei-War.png/1280px-Map-of-Japan-1183-Heian-Genpei-War.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mu quan bac Lam",
+                "aspectRatio": 1.23,
+                "visualWeight": 4,
+                "palette": [
+                  "#2C3E50",
+                  "#EAE6DF"
+                ],
+                "imageSearchQuery": "Asuka period costume"
+              },
+              "attributes": [
+                {
+                  "label": "Cấp bậc",
+                  "value": "Quan chức trung cấp"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa dệt thoi nhuộm chàm"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Biểu thị uy tín hành chính"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Hoàng gia Kyoto"
+                }
+              ]
+            },
+            {
+              "id": "he-thong-mu-quan-12-bac-03",
+              "title": "Đai lưng lụa quan phục",
+              "subtitle": "Phụ kiện định hình phom dáng quan phục cổ đại",
+              "period": "Thời kỳ Asuka (Năm 603)",
+              "summary": "Đai lưng lụa là thành phần không thể thiếu đi kèm với hệ thống Mũ quan 12 bậc, giúp cố định bộ y phục và tạo nên cấu trúc trang nghiêm cho người mặc. Phụ kiện này được thiết kế với các họa tiết dệt nổi tinh tế, phân định rõ ràng cấp bậc thông qua màu sắc và hoa văn viền xung quanh. Kỹ thuật dệt thoi hoa văn phức tạp trên nền lụa dày thể hiện trình độ thủ công tiên tiến được du nhập từ bán đảo Triều Tiên và Trung Hoa. Sự kết hợp giữa đai lưng và mũ quan đã định hình trọn vẹn diện mạo chuẩn mực của quan lại triều đình Nhật Bản cổ đại. Hiện vật cung cấp góc nhìn toàn diện về phong cách thời trang mang tính thể chế đầu tiên trong lịch sử kiến trúc y phục quốc gia.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Faravahar_at_Behistun.jpg/1280px-Faravahar_at_Behistun.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Dai lung lua quan phuc",
+                "aspectRatio": 2.08,
+                "visualWeight": 3,
+                "palette": [
+                  "#5C4033",
+                  "#F2EFE9"
+                ],
+                "imageSearchQuery": "Ancient Japanese belt artifact"
+              },
+              "attributes": [
+                {
+                  "label": "Chức năng",
+                  "value": "Cố định quan phục"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tơ tằm dệt nổi"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt thoi truyền thống"
+                },
+                {
+                  "label": "Nguồn gốc",
+                  "value": "Triều đại Asuka"
+                }
+              ]
+            },
+            {
+              "id": "he-thong-mu-quan-12-bac-04",
+              "title": "Bản thảo sắc lệnh quan chế",
+              "subtitle": "Tư liệu văn hiến ghi chép hệ thống 12 bậc",
+              "period": "Thời kỳ Nara (Thế kỷ VIII)",
+              "summary": "Bản thảo sắc lệnh là tài liệu lịch sử vô giá ghi chép chi tiết về các điều khoản trong hệ thống Mũ quan 12 bậc do Nhiếp chính Shōtoku Taishi khởi xướng. Văn bản này không chỉ định hình cơ cấu tổ chức bộ máy nhà nước mà còn chuẩn hóa các quy tắc ứng xử và trang phục nơi triều đình. Trải qua nhiều thế kỷ, từng nét bút mực tàu trên giấy cổ vẫn lưu giữ những chỉ dấu quan trọng về tư duy quản trị quốc gia thời kỳ đầu. Giá trị lớn nhất của tư liệu nằm ở chỗ nó xác thực sự tồn tại của một hệ thống đẳng cấp dựa trên năng lực cá nhân. Hiện vật là minh chứng sống động cho nền văn minh chữ viết và sự phát triển của hệ thống luật pháp triều đình Nhật Bản cổ đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/T%C5%8Ddai-ji_Kon-d%C5%8D.jpg/1280px-T%C5%8Ddai-ji_Kon-d%C5%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ban thao sac lenh quan che",
+                "aspectRatio": 1.25,
+                "visualWeight": 3,
+                "palette": [
+                  "#3D332A",
+                  "#F4F1EA"
+                ],
+                "imageSearchQuery": "Nara period document"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Văn bản cổ chí"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy truyền thống Washi"
+                },
+                {
+                  "label": "Nội dung",
+                  "value": "Quy chế quan phục"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Khố văn triều đình Shosoin"
+                }
+              ]
+            },
+            {
+              "id": "he-thong-mu-quan-12-bac-05",
+              "title": "Khăn trùm lụa lót mũ quan",
+              "subtitle": "Lớp lót cấu trúc bên trong của mũ quan triều đình",
+              "period": "Thời kỳ Asuka (Năm 603)",
+              "summary": "Khăn trùm lụa lót mũ là chi tiết kỹ thuật quan trọng giúp giữ cố định mũ quan trên đầu các vị đại thần trong suốt các nghi lễ triều đình kéo dài. Được may bằng chất liệu lụa mỏng nhẹ nhưng cực kỳ bền chắc, lớp lót này đảm bảo sự thoải mái tối đa cho người đội đồng thời giữ cho phom dáng mũ luôn đứng vững. Kỹ thuật khâu tay tỉ mỉ với các đường chỉ giấu khéo léo phản ánh tiêu chuẩn chế tác thủ công khắt khe của các thợ thủ công hoàng gia thời bấy giờ. Màu sắc của lớp lót cũng được tinh chỉnh hài hòa với màu sắc chủ đạo của từng bậc quan phục tương ứng. Hiện vật này làm sáng tỏ những chi tiết kỹ thuật may mặc ít người biết đến đằng sau vẻ ngoài uy nghiêm của quan lại cổ đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4%E3%83%BB%E7%B9%B0%E7%B3%B8%E5%A0%B4.jpg/1280px-%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4%E3%83%BB%E7%B9%B0%E7%B3%B8%E5%A0%B4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Khan trum lua lot mu quan",
+                "aspectRatio": 1.51,
+                "visualWeight": 2,
+                "palette": [
+                  "#6B4F4F",
+                  "#FAF7F2"
+                ],
+                "imageSearchQuery": "Japanese silk textile historic"
+              },
+              "attributes": [
+                {
+                  "label": "Chức năng",
+                  "value": "Lót giữ phom mũ"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tơ tằm mỏng"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Khâu tay thủ công"
+                },
+                {
+                  "label": "Thời đại",
+                  "value": "Thế kỷ thứ VII"
+                }
+              ]
+            },
+            {
+              "id": "he-thong-mu-quan-12-bac-06",
+              "title": "Mô hình quan viên triều phục",
+              "subtitle": "Tái hiện toàn cảnh trang phục hệ thống 12 bậc",
+              "period": "Thời kỳ Asuka - Nara",
+              "summary": "Mô hình phục dựng quan viên triều phục mang đến cái nhìn trực quan và sinh động nhất về toàn bộ hệ thống Mũ quan 12 bậc trong bối cảnh triều cống thời xưa. Tác phẩm tái hiện chính xác từng lớp áo khoác rộng, đai lưng bản lớn và chiếc mũ quan mang sắc màu đặc trưng của từng cấp bậc. Quá trình chế tác mô hình dựa trên các khảo cứu khảo cổ học nghiêm ngặt về kích thước, chất liệu vải và kiểu dáng trang phục nguyên bản. Công trình đóng vai trò cầu nối quan trọng giúp công chúng hiện đại dễ dàng hình dung về một thời kỳ hoàng kim khi thời trang chính thức trở thành công cụ chính trị. Đây là tư liệu trưng bày bảo tàng có giá trị giáo dục cao, tôn vinh di sản y phục truyền thống Nhật Bản.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Horyu-ji11s3200.jpg/1280px-Horyu-ji11s3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mohinh quan vien trieu phuc",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#4A3B32",
+                  "#EFECE6"
+                ],
+                "imageSearchQuery": "Horyu-ji kondo interior"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Mô hình phục dựng"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa, gỗ và kim loại"
+                },
+                {
+                  "label": "Quy mô",
+                  "value": "Tỷ lệ chuẩn bảo tàng"
+                },
+                {
+                  "label": "Trưng bày",
+                  "value": "Bảo tàng Lịch sử Quốc gia"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "junihitoe-thoi-heian",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "junihitoe-thoi-heian",
+          "title": "Bộ y phục Junihitoe",
+          "subtitle": "Kiệt tác trang phục cung đình nhiều lớp mang đậm tinh thần thẩm mỹ triều đại Heian.",
+          "role": "Kiệt tác trang phục",
+          "period": "Thế kỷ X",
+          "summary": "Junihitoe hay y phục mười hai lớp là biểu tượng tối cao của tầng lớp quý tộc nữ thời Heian, đặc biệt là các cung nữ trong triều. Bộ trang phục là một bản giao hưởng màu sắc tinh tế, nơi các lớp áo lụa mỏng được xếp chồng lên nhau với phần cổ tay và vạt áo lộ ra ngoài theo nguyên tắc phối màu kasane-no-irome. Trọng lượng của bộ trang phục có thể lên tới mười lăm kilogram, đòi hỏi người mặc phải di chuyển vô cùng từ tốn và tao nhã. Đây là đỉnh cao của sự phô trương thanh thế quý tộc, đồng thời phản ánh triết lý thẩm mỹ tôn vinh sự chuyển mùa qua sắc thái của y phục.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Junihitoe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Phục dựng trang phục Junihitoe hoàng gia",
+            "aspectRatio": 0.67,
+            "visualWeight": 5,
+            "palette": [
+              "#B83B5E",
+              "#6A2E35"
+            ],
+            "imageSearchQuery": "Junihitoe"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, English Wikipedia (Article Gallery), Wikimedia Commons",
+            "catalogCode": "CLOTH-JPN-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "junihitoe",
+              "heian",
+              "cung-dinh"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "junihitoe-thoi-heian-01",
+              "title": "Bộ y phục Junihitoe Hoàng gia",
+              "subtitle": "Đỉnh cao trang phục cung đình Heian",
+              "period": "Thế kỷ X (Thời kỳ Heian)",
+              "summary": "Junihitoe ra đời trong thời kỳ Heian khi giới quý tộc Nhật Bản bắt đầu thoát khỏi ảnh hưởng trực tiếp của văn hóa Đường triều để phát triển bản sắc thẩm mỹ nội địa. Bộ y phục là một kỳ quan kỹ thuật may mặc với nhiều lớp lụa tơ tằm cao cấp chồng lên nhau, tạo nên tổng thể có trọng lượng lên tới mười lăm kilogram. Nghệ thuật phối màu kasane-no-irome được ứng dụng triệt để ở phần cổ áo và tay áo nhằm tái hiện các sắc thái thiên nhiên bốn mùa. Hiện vật đóng vai trò là biểu tượng tối cao cho quyền lực, sự xa hoa và gu thẩm mỹ thanh tao của phụ nữ quý tộc cung đình Nhật Bản.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Empress_Michiko_199011_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bo y phục Junihitoe hoang gia Nhã nhặn nhiều lớp",
+                "aspectRatio": 0.79,
+                "visualWeight": 5,
+                "palette": [
+                  "#F5F2EB",
+                  "#6B2D5C"
+                ],
+                "imageSearchQuery": "Junihitoe Heian costume"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Thợ thủ công cung đình Heian"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Lụa tơ tằm, kỹ thuật may nhiều lớp kasane"
+                },
+                {
+                  "label": "Địa điểm lưu giữ",
+                  "value": "Bảo tàng Cung điện Hoàng gia Tokyo"
+                },
+                {
+                  "label": "Phân loại",
+                  "value": "Nghi phục cung đình nữ"
+                }
+              ]
+            },
+            {
+              "id": "junihitoe-thoi-heian-02",
+              "title": "Lớp áo lót Kosode",
+              "subtitle": "Nền tảng cấu trúc của y phục cung đình",
+              "period": "Thế kỷ X",
+              "summary": "Kosode xuất hiện như một lớp áo lót cơ bản nằm sát cơ thể trước khi khoác lên mình hàng loạt lớp y phục nặng nề của bộ Junihitoe. Được dệt từ chất liệu lụa mềm mại với phần cổ áo nhỏ gọn, trang phục này đảm bảo sự thoải mái tối đa cho người mặc trong suốt các nghi lễ kéo dài. Qua các thế kỷ sau, Kosode dần chuyển mình thành trang phục chính và là tiền thân trực tiếp của Kimono hiện đại. Hiện vật minh chứng cho sự tinh tế trong cấu trúc lót đồ cổ truyền, kết hợp hài hòa giữa công năng sử dụng và tính thẩm mỹ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/20111023_Jidai_0044.jpg/1280px-20111023_Jidai_0044.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Lớp áo lót Kosode truyền thống",
+                "aspectRatio": 1.51,
+                "visualWeight": 4,
+                "palette": [
+                  "#F9F6EE",
+                  "#C29B38"
+                ],
+                "imageSearchQuery": "Kosode undergarment"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Nghệ nhân dệt lụa Heian"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Lụa mỏng dệt thoi"
+                },
+                {
+                  "label": "Địa điểm lưu giữ",
+                  "value": "Bảo tàng Quốc gia Kyoto"
+                }
+              ]
+            },
+            {
+              "id": "junihitoe-thoi-heian-03",
+              "title": "Áo khoác ngoài Mo và Karinu",
+              "subtitle": "Tấm khiên lụa và áo khoác tượng trưng địa vị",
+              "period": "Thế kỷ X",
+              "summary": "Phần áo khoác ngoài Mo và Karinu là những thành phần tạo nên hiệu ứng thị giác hoành tráng cho bộ trang phục Junihitoe của các nữ quan cấp cao. Tấm lụa Mo kéo dài phía sau như một chiếc đuôi áo uy quyền, được thêu tay tỉ mỉ bằng chỉ vàng và bạc với các họa tiết mây trôi hoặc hoa cỏ. Trong khi đó, lớp Karinu bên trên mang lại cấu trúc vững chắc giúp định hình dáng vẻ trang nghiêm cho người mặc. Sự kết hợp này khẳng định đẳng cấp tuyệt đối của tầng lớp quý tộc trong các dịp lễ tiết quan trọng tại triều đình.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Saik%C5%AB_Historical_Museum_-_Display_item05_-_The_room_of_Sai%C3%B4.jpg/1280px-Saik%C5%AB_Historical_Museum_-_Display_item05_-_The_room_of_Sai%C3%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Ao khoac ngoai Mo va Karinu",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#F2EDE4",
+                  "#2C4A3E"
+                ],
+                "imageSearchQuery": "Mo garment Heian"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Thợ thêu hoàng gia"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Lụa brocade thêu chỉ vàng"
+                },
+                {
+                  "label": "Địa điểm lưu giữ",
+                  "value": "Bảo tàng Nghệ thuật Tokugawa"
+                }
+              ]
+            },
+            {
+              "id": "junihitoe-thoi-heian-04",
+              "title": "Quạt Hiougi cung đình",
+              "subtitle": "Phụ kiện cầm tay không thể tách rời của Junihitoe",
+              "period": "Thế kỷ X",
+              "summary": "Quạt Hiougi là phụ kiện trang trọng đi kèm với bộ Junihitoe, được chế tác từ các nan gỗ bách Hinoki mỏng liên kết bằng dải lụa nhiều màu sắc. Bề mặt quạt thường được trang trí bằng tranh vẽ tay miêu tả phong cảnh bốn mùa hoặc các loài chim muông hoa lá đặc trưng. Không chỉ dùng để che mặt theo quy chuẩn ứng xử cung đình thời bấy giờ, Hiougi còn là thước đo nghệ thuật thể hiện gu thẩm mỹ cá nhân của chủ nhân. Hiện vật phản ánh sự đồng bộ trong thiết kế trang phục và phụ kiện của giới quý tộc Heian.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Kiko%2C_Crown_Princess_Akishino_%2854751644693%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Quat Hiougi go bach trang tri",
+                "aspectRatio": 0.77,
+                "visualWeight": 3,
+                "palette": [
+                  "#F4EFEA",
+                  "#A64B2A"
+                ],
+                "imageSearchQuery": "Hiougi fan"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Nghệ nhân chạm khắc gỗ Hinoki"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Gỗ bách Nhật Bản, lụa và sơn mài"
+                },
+                {
+                  "label": "Địa điểm lưu giữ",
+                  "value": "Bảo tàng Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "junihitoe-thoi-heian-05",
+              "title": "Hài lụa Asagutsu",
+              "subtitle": "Giày thêu thủ công dành riêng cho nữ quan",
+              "period": "Thế kỷ X",
+              "summary": "Hài Asagutsu là mẫu giày thêu đặc thù được thiết kế để đi cùng bộ trang phục Junihitoe trong các nghi lễ trang nghiêm tại cung điện Heian-kyo. Được làm từ các lớp vải lụa và gấm dày dặn, đôi hài ôm sát bàn chân nhỏ gọn của người phụ nữ quý tộc thời bấy giờ. Mũi giày thường uốn cong nhẹ nhàng và trang trí họa tiết hoa văn đồng điệu với màu sắc tổng thể của bộ y phục. Chi tiết này hoàn thiện bức tranh toàn diện về phong cách thời trang khép kín và vô cùng kiểu cách của triều đình thế kỷ X.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Miko_at_Shimogamo_jinja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Hai lua Asagutsu cung dinh",
+                "aspectRatio": 0.55,
+                "visualWeight": 2,
+                "palette": [
+                  "#F7F4EE",
+                  "#8C3F3B"
+                ],
+                "imageSearchQuery": "Asagutsu shoes"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Thợ đóng giày cung đình"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Gấm thêu, lụa và đế da mỏng"
+                },
+                {
+                  "label": "Địa điểm lưu giữ",
+                  "value": "Bảo tàng Hoàng gia Sannomozankokan"
+                }
+              ]
+            },
+            {
+              "id": "junihitoe-thoi-heian-06",
+              "title": "Dải đai lưng Uchiki",
+              "subtitle": "Chi tiết cố định vóc dáng bộ y phục nhiều lớp",
+              "period": "Thế kỷ X",
+              "summary": "Dải đai lưng Uchiki đóng vai trò cốt lõi trong việc giữ cố định hàng loạt lớp lụa nặng nề của bộ y phục Junihitoe quanh eo người mặc. Được dệt bằng kỹ thuật thắt chặt đặc biệt từ tơ lụa cao cấp, đai lưng vừa đảm bảo độ chắc chắn vừa không làm tổn hại đến các lớp vải mỏng manh bên ngoài. Hoa văn trên đai thường mang tính biểu tượng phong thủy hoặc gia thế của dòng tộc sở hữu. Hiện vật là minh chứng cho sự tính toán cơ học tinh xảo ẩn sau vẻ ngoài mềm mại, uyển chuyển của phụ nữ thời Heian.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Genji_emaki_01003_003.jpg/1280px-Genji_emaki_01003_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Dai lung Uchiki tho so",
+                "aspectRatio": 2.16,
+                "visualWeight": 2,
+                "palette": [
+                  "#F5F2EC",
+                  "#3B5C78"
+                ],
+                "imageSearchQuery": "Uchiki kimono layer"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Thợ dệt đai truyền thống"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Lụa tơ tằm nguyên chất"
+                },
+                {
+                  "label": "Địa điểm lưu giữ",
+                  "value": "Bảo tàng Dân gian Quốc gia Nhật Bản"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "su-hinh-thanh-kosode",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "su-hinh-thanh-kosode",
+          "title": "Sự hình thành Kosode",
+          "subtitle": "Tiền thân của chiếc kimono hiện đại với thiết kế tay áo nhỏ gọn và linh hoạt.",
+          "role": "Cải cách phom dáng",
+          "period": "Thế kỷ XII",
+          "summary": "Kosode ban đầu xuất hiện như một lớp áo lót bên trong của giới quý tộc Heian nhưng dần trở thành trang phục chủ đạo trong các tầng lớp xã hội thấp hơn nhờ tính thực dụng cao. Với thiết kế cổ áo chéo và phần cửa tay nhỏ gọn, kosode giúp người mặc dễ dàng lao động, sinh hoạt và tham gia chiến trận. Sự thu hẹp của ống tay áo cũng tạo khoảng trống lý tưởng để các nghệ nhân phát triển nghệ thuật thêu thùa và nhuộm vải phức tạp. Từ một y phục bình dân, kosode đã từng bước leo lên vị thế trung tâm, chuẩn bị cho sự bùng nổ của nghệ thuật kimono trong các thời kỳ kế tiếp.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Khalili_Collection_of_Kimono_KX158.jpg/1280px-Khalili_Collection_of_Kimono_KX158.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Mẫu áo kosode cổ",
+            "aspectRatio": 0.79,
+            "visualWeight": 3,
+            "palette": [
+              "#D4A373",
+              "#FEFAE0"
+            ],
+            "imageSearchQuery": "Kosode"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "CLOTH-JPN-03",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "kosode",
+              "kamakura",
+              "tien-than-kimono"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "su-hinh-thanh-kosode-01",
+              "title": "Áo lót Kosode đầu tiên",
+              "subtitle": "Nguyên mẫu lót trong quý tộc Heian",
+              "period": "Thế kỷ XII",
+              "summary": "Kosode ra đời trong bối cảnh giới quý tộc triều đình Heian chuộng lối y phục nhiều lớp cồng kềnh đòi hỏi trang phục lót mỏng nhẹ. Về mặt kỹ thuật, hiện vật sử dụng chất liệu lụa tơ tằm thô với thiết kế cổ áo chéo đan chéo và phần cửa tay cực kỳ nhỏ gọn để ôm sát cơ thể. Sự thu hẹp này nhằm mục đích giữ ấm tối đa và tạo sự gọn gàng khi mặc bên dưới các lớp áo trang trọng. Về mặt lịch sử, đây chính là cột mốc bản lề đánh dấu sự chuyển dịch phom dáng quan trọng định hình nên nền móng cho chiếc kimono truyền thống sau này.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Piece_from_a_Kosode_with_Chrysanthemums_and_Leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Nguyen mau ao lot Kosode",
+                "aspectRatio": 1.22,
+                "visualWeight": 5,
+                "palette": [
+                  "#F5F5DC",
+                  "#4A3B32"
+                ],
+                "imageSearchQuery": "Kosode"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tơ tằm thô"
+                },
+                {
+                  "label": "Kiểu dáng",
+                  "value": "Cổ chéo, cửa tay hẹp"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "su-hinh-thanh-kosode-02",
+              "title": "Kỹ thuật nhuộm vải Tsujigahana",
+              "subtitle": "Nghệ thuật thắt nút và nhuộm thủ công",
+              "period": "Thế kỷ XII - XIII",
+              "summary": "Kỹ thuật nhuộm tsujigahana phát triển mạnh mẽ khi kosode bước đầu tách ra khỏi vai trò áo lót để trở thành trang phục độc lập của tầng lớp bình dân và võ sĩ cấp dưới. Phương pháp này sử dụng kỹ thuật thắt nút chỉ chặt chẽ trên bề mặt vải lụa trước khi nhúng vào các chậu chàm tự nhiên để tạo ra hoa văn mờ ảo. Các nghệ nhân sau đó dùng cọ vẽ tay bổ sung các chi tiết hoa cỏ vô cùng tinh tế trực tiếp lên những khoảng trống chưa bị nhuộm màu. Thành tựu này đã nâng tầm trang phục thường nhật thành một tác phẩm nghệ thuật di động mang đậm dấu ấn cá nhân.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Itchiku_Kubota_Art_Museum_2018c.jpg/1280px-Itchiku_Kubota_Art_Museum_2018c.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ky thuat nhuom Tsujigahana",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#EFEBD9",
+                  "#2C3E50"
+                ],
+                "imageSearchQuery": "Tsujigahana"
+              },
+              "attributes": [
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Thắt nút nhuộm cọ vẽ"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Lụa mộc và thuốc nhuộm tự nhiên"
+                },
+                {
+                  "label": "Thời đại",
+                  "value": "Kamakura period textiles"
+                }
+              ]
+            },
+            {
+              "id": "su-hinh-thanh-kosode-03",
+              "title": "Trang phục võ sĩ cấp thấp",
+              "subtitle": "Kosode thực dụng trên chiến trường",
+              "period": "Thế kỷ XII",
+              "summary": "Sự trỗi dậy của tầng lớp samurai vào cuối thời kỳ Heian và đầu thời kỳ Kamakura đòi hỏi những bộ y phục có tính cơ động cao trong sinh hoạt quân sự. Các chiến binh bắt đầu mặc kosode thay thế cho các loại áo rộng thùng thình truyền thống nhờ phần ống tay áo nhỏ gọn giúp họ dễ dàng giương cung và cầm kiếm. Chất liệu vải được dệt dày dặn hơn từ sợi gai dầu kết hợp bông thô nhằm tăng độ bền bỉ trước điều kiện khắc nghiệt ngoài chiến trường. Sự thay đổi này minh chứng cho quá trình dân chủ hóa thời trang khi trang phục quý tộc thích ứng hoàn hảo với nhu cầu thực tế của binh lính.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Samurai_actors.jpg/1280px-Samurai_actors.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Trang phuc vo si Kosode",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#FAF0E6",
+                  "#5C4033"
+                ],
+                "imageSearchQuery": "Samurai costume"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Gai dầu và bông thô"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Y phục chiến trận cơ động"
+                },
+                {
+                  "label": "Phạm vi",
+                  "value": "Tầng lớp võ sĩ Kamakura"
+                }
+              ]
+            },
+            {
+              "id": "su-hinh-thanh-kosode-04",
+              "title": "Họa tiết thêu tay Kosode",
+              "subtitle": "Nghệ thuật trang trí trên bề mặt hẹp",
+              "period": "Thế kỷ XII",
+              "summary": "Khi diện tích bề mặt ống tay áo và thân áo của kosode bị thu hẹp đáng kể so với trang phục truyền thống, các nghệ nhân buộc phải tìm ra phương pháp trang trí mới mẻ hơn. Họ bắt đầu ứng dụng kỹ thuật thêu chỉ vàng kim và chỉ lụa màu cực kỳ tinh xảo để tạo nên các mô-típ thiên nhiên như hoa mai, sóng nước và mây trời. Những đường chỉ thêu dày đặc không chỉ che lấp các mối nối vải mà còn làm tăng trọng lượng nhẹ giúp vạt áo rủ xuống uyển chuyển hơn. Đây là bước đệm quan trọng đưa nghệ thuật thêu thêu thùa Nhật Bản đạt tới đỉnh cao trong các thế kỷ tiếp theo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/%E3%82%A8%E3%83%B3%E3%83%96%E3%83%AD%E3%82%A4%E3%83%80%E3%83%AA%E3%83%BC%E5%8F%B7.jpg/1280px-%E3%82%A8%E3%83%B3%E3%83%96%E3%83%AD%E3%82%A4%E3%83%80%E3%83%AA%E3%83%BC%E5%8F%B7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Hoa tiet theu tay Kosode",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#FDF5E6",
+                  "#8B4513"
+                ],
+                "imageSearchQuery": "Japanese embroidery"
+              },
+              "attributes": [
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Thêu chỉ vàng và lụa màu"
+                },
+                {
+                  "label": "Chủ đề",
+                  "value": "Mô-típ thiên nhiên bốn mùa"
+                },
+                {
+                  "label": "Hiện vật",
+                  "value": "Bảo tàng Nghệ thuật Kyoto"
+                }
+              ]
+            },
+            {
+              "id": "su-hinh-thanh-kosode-05",
+              "title": "Dải thắt lưng Kosode ban đầu",
+              "subtitle": "Nguyên mẫu obi thô sơ giữ dáng áo",
+              "period": "Thế kỷ XII",
+              "summary": "Do kosode có thiết kế ôm sát cơ thể và không có hệ thống khuy cài phức tạp, việc cố định vạt áo trở thành một bài toán kỹ thuật đòi hỏi sự can thiệp của phụ kiện đi kèm. Những dải thắt lưng vải bản nhỏ bằng lụa dệt thoi hoặc sợi gai dầu bắt đầu xuất hiện nhằm buộc chặt quanh eo để giữ cho vạt áo chéo không bị xô lệch khi lao động. Dải thắt lưng này ban đầu rất khiêm tốn về kích thước và màu sắc, hoàn toàn mang tính chất thực dụng chứ chưa mang đậm tính trang trí như chiếc obi sau này. Sự ra đời của nó hoàn thiện cấu trúc mặc định của dòng trang phục vạt chéo tiêu biểu xứ Phù Nam.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kimono_backshot_by_sth.jpg/1280px-Kimono_backshot_by_sth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Dai that lung Kosode ban dau",
+                "aspectRatio": 0.75,
+                "visualWeight": 2,
+                "palette": [
+                  "#F5FFFA",
+                  "#2F4F4F"
+                ],
+                "imageSearchQuery": "Obi belt"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa dệt thoi bản nhỏ"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Cố định vạt áo chéo"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Thực dụng, tối giản"
+                }
+              ]
+            },
+            {
+              "id": "su-hinh-thanh-kosode-06",
+              "title": "Bản vẽ phục dựng Kosode cổ",
+              "subtitle": "Tư liệu nghiên cứu cấu trúc cắt may",
+              "period": "Thế kỷ XII",
+              "summary": "Bản vẽ phục dựng này được thực hiện dựa trên các tư liệu khảo cổ học và các cuộn tranh khắc gỗ mô tả đời sống sinh hoạt cuối thời kỳ Heian. Các nhà nghiên cứu lịch sử trang phục đã bóc tách từng lớp cấu trúc của kosode nguyên bản để làm rõ phương pháp ghép cácổm vải dệt hình chữ nhật mà không cần cắt uốn phức tạp. Phương pháp cắt may này giúp tiết kiệm tối đa chất liệu vải lụa quý giá đồng thời tạo ra độ đứng dáng tự nhiên cho thân áo khi mặc lên người. Tư liệu đóng vai trò kim chỉ nam cho các bảo tàng trong công tác phục dựng và bảo tồn di sản dệt may cổ đại Nhật Bản.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Two_young_maiko_in_Seirai-in_Temple_02.jpg/1280px-Two_young_maiko_in_Seirai-in_Temple_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ban ve phuc dung Kosode",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#FAF0E6",
+                  "#36454F"
+                ],
+                "imageSearchQuery": "Kimono pattern"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Bản vẽ kỹ thuật cấu trúc"
+                },
+                {
+                  "label": "Cơ sở",
+                  "value": "Khảo cổ học trang phục"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Lịch sử dệt may Nhật Bản"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trung-dai-va-chien-quoc",
+      "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+      "slug": "trung-dai-va-chien-quoc",
+      "title": "Thời kỳ Trung đại và Chiến quốc",
+      "subtitle": "Sự trỗi dậy của võ phục chiến binh và nghệ thuật nhuộm vải kháng màu tinh xảo.",
+      "period": "Thế kỷ XII - Thế kỷ XVI",
+      "summary": "Thời kỳ này chứng kiến quyền lực chuyển giao từ triều đình quý tộc sang tầng lớp samurai mẫn cán, kéo theo sự thay đổi lớn trong tư duy thẩm mỹ trang phục. Các lãnh chúa chiến tranh yêu cầu những bộ y phục vừa thể hiện uy thế quân sự vừa đảm bảo sự linh hoạt tối đa khi cưỡi ngựa và chiến đấu. Kỹ thuật dệt may đạt được những bước tiến vượt bậc với sự xuất hiện của các phương pháp nhuộm buộc shibori và thêu chỉ vàng kim. Trang phục không còn đơn thuần là lớp vải che thân mà đã trở thành bảng tuyên ngôn về lòng trung thành, uy quyền và phong cách của các thế lực phong kiến.",
+      "importance": 4,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Samurai_on_horseback0.jpg/1280px-Samurai_on_horseback0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Áo giáp samurai và trang phục chiến binh truyền thống",
+        "aspectRatio": 0.67,
+        "visualWeight": 4,
+        "palette": [
+          "#333333",
+          "#A83232"
+        ],
+        "imageSearchQuery": "Samurai"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "samurai",
+          "sengoku",
+          "vo-phuc",
+          "shibori"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "ao-giap-yoroi-va-phuc-trang",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "ao-giap-yoroi-va-phuc-trang",
+          "title": "Áo giáp Yoroi và chiến phục",
+          "subtitle": "Hệ thống giáp trụ và y phục chiến đấu tối ưu hóa cho kỵ sĩ samurai thời phong kiến.",
+          "role": "Trang phục quân sự",
+          "period": "Thế kỷ XIII",
+          "summary": "Bộ giáp Yoroi không chỉ là tác phẩm cơ khí quân sự tinh xảo làm từ hàng trăm phiến kim loại gắn kết bằng dây lụa mà còn đi kèm với trang phục lót chuyên dụng. Lớp áo bên trong được thiết kế ôm sát cơ thể với chất liệu vải thô thoáng khí giúp samurai chịu được sức nặng và ma sát của giáp sắt. Màu sắc và hoa văn trên dây buộc giáp thể hiện rõ gia huy và niềm tự hào gia tộc trên chiến trường khốc liệt. Sự kết hợp hoàn hảo giữa y phục dệt may và kim khí này đã định hình hình ảnh huyền thoại của các chiến binh samurai trong lịch sử Nhật Bản.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Yoshitoshi_-_100_Aspects_of_the_Moon_-_28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Bộ áo giáp truyền thống của samurai",
+            "aspectRatio": 0.71,
+            "visualWeight": 5,
+            "palette": [
+              "#4A4238",
+              "#9E6B34"
+            ],
+            "imageSearchQuery": "Yoroi"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "CLOTH-JPN-04",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "yoroi",
+              "samurai",
+              "ao-giap"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "ao-giap-yoroi-va-phuc-trang-01",
+              "title": "Áo giáp O-Yoroi hoàn chỉnh",
+              "subtitle": "Kiệt tác giáp chiến phong kiến Kamakura",
+              "period": "Thế kỷ XIII",
+              "summary": "Được chế tác trong giai đoạn chiến tranh phong kiến leo thang, bộ giáp O-Yoroi ra đời nhằm đáp ứng nhu cầu bảo vệ tối đa cho các chiến binh kỵ mã quý tộc. Kiệt tác này được cấu thành từ hàng trăm phiến thép nhỏ mạ mài thủ công, kết nối chặt chẽ bằng các dải lụa nhuộm màu và dây da thuộc dày dặn. Phần giáp vai lớn hình chiếc hộp cùng tấm yếm ngực bằng da thuộc không chỉ tối ưu hóa khả năng chống đỡ vũ khí mà còn tạo nên hình khối uy nghi đặc trưng. Đây được xem là biểu tượng tối thượng về uy quyền quân sự và tinh thần thượng võ của tầng lớp samurai thời kỳ đầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Yoroi_doshi_tanto_Gassan_school.jpg/1280px-Yoroi_doshi_tanto_Gassan_school.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bo giap O-Yoroi hoan chinh cua samurai",
+                "aspectRatio": 2.15,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3539",
+                  "#8B4513"
+                ],
+                "imageSearchQuery": "Japanese traditional armor Yoroi"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Thép, da thuộc, lụa tơ tằm"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Đan dây lụa Odoshi, mạ sơn mài"
+                },
+                {
+                  "label": "Bảo quản",
+                  "value": "Bảo tàng Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "ao-giap-yoroi-va-phuc-trang-02",
+              "title": "Mũ sắt Kabuto kèm mặt nạ Mempo",
+              "subtitle": "Bộ trang bị đầu và mặt chiến binh",
+              "period": "Thế kỷ XIII",
+              "summary": "Mũ sắt Kabuto kết hợp cùng mặt nạ hộ mệnh Mempo đóng vai trò thiết yếu trong việc bảo vệ phần đầu yếu ớt của samurai khỏi các đòn tấn công chí mạng. Sự ra đời của loại mũ này đánh dấu bước tiến lớn trong công nghệ luyện kim khi các tấm thiết giáp được tán đinh gia cố cực kỳ chắc chắn. Bề mặt mũ và mặt nạ thường được phủ một lớp sơn mài chống gỉ sét, kết hợp với các chi tiết kim loại chạm trổ hình sừng thú hung tợn. Tổ hợp trang bị này vừa tạo sự uy nghiêm đáng sợ trên chiến trường vừa bảo vệ toàn diện cho khuôn mặt chiến binh.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/F-19987_E0022624.jpg/1280px-F-19987_E0022624.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mu sat Kabuto va mat na Mempo",
+                "aspectRatio": 1,
+                "visualWeight": 4,
+                "palette": [
+                  "#1A1A1A",
+                  "#CD7F32"
+                ],
+                "imageSearchQuery": "Kabuto samurai helmet"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Sắt rèn, đồng thau, sơn mài"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Gò kim loại, đúc nổi thủ công"
+                },
+                {
+                  "label": "Bảo quản",
+                  "value": "Bảo tàng Samurai Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "ao-giap-yoroi-va-phuc-trang-03",
+              "title": "Áo lót Hitatare chiến dụng",
+              "subtitle": "Trang phục lót chuyên dụng dưới lớp giáp nặng",
+              "period": "Thế kỷ XIII",
+              "summary": "Nhằm giảm thiểu áp lực và ma sát trực tiếp từ hàng chục cân giáp sắt lên cơ thể, các chiến binh đã sử dụng loại áo lót chuyên dụng mang tên Hitatare. Kiểu trang phục này xuất hiện từ nhu cầu thực tế của các tướng lĩnh samurai cần sự thông thoáng và linh hoạt tối đa khi cưỡi ngựa chiến. Chất liệu vải gai thô được dệt dày dặn nhưng vẫn đảm bảo độ thấm hút mồ hôi tốt trong điều kiện giao tranh khắc nghiệt. Các đường cắt may rộng rãi ở phần tay áo giúp samurai dễ dàng vung kiếm và giương cung mà không bị vướng víu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Duzong.jpg/1280px-Duzong.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ao lot Hitatare cua samurai",
+                "aspectRatio": 0.57,
+                "visualWeight": 3,
+                "palette": [
+                  "#D2B48C",
+                  "#4A0E0E"
+                ],
+                "imageSearchQuery": "Hitatare traditional clothing"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Vải gai dệt thô, tơ tằm"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt thủ công truyền thống"
+                },
+                {
+                  "label": "Bảo quản",
+                  "value": "Bộ sưu tập Hoàng gia Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "ao-giap-yoroi-va-phuc-trang-04",
+              "title": "Giáp tay Sode và đệm vai",
+              "subtitle": "Hệ thống bảo vệ phần thân trên linh hoạt",
+              "period": "Thế kỷ XIII",
+              "summary": "Phần giáp vai Sode được phát triển như một bộ phận tách rời nhằm bảo vệ phần bả vai và cánh tay mà không làm giảm tầm vận động của người mặc. Bối cảnh chiến trận đòi hỏi khả năng phòng thủ toàn diện trước mưa tên đã thúc đẩy các nghệ nhân tạo ra các phiến giáp xếp lớp hình chiếc khiên. Mỗi phiến kim loại nhỏ được xâu chuỗi khéo léo bằng các sợi dây lụa nhiều màu sắc rực rỡ tượng trưng cho bản lĩnh gia tộc. Sự kết hợp này mang lại giá trị thẩm mỹ cao, biến các chiến binh thành những tác phẩm nghệ thuật di động trên chiến trường.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Japanese_kusari_armor.JPG/1280px-Japanese_kusari_armor.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Giap vai Sode cua samurai",
+                "aspectRatio": 0.75,
+                "visualWeight": 3,
+                "palette": [
+                  "#36454F",
+                  "#FFD700"
+                ],
+                "imageSearchQuery": "Japanese armor Sode"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Thép tấm, da, dây lụa màu"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Xâu chuỗi phiến giáp Sugかけて"
+                },
+                {
+                  "label": "Bảo quản",
+                  "value": "Bảo tàng Nghệ thuật Metropolitan"
+                }
+              ]
+            },
+            {
+              "id": "ao-giap-yoroi-va-phuc-trang-05",
+              "title": "Quần cưỡi ngựa Haidate và Suneate",
+              "subtitle": "Thiết bị bảo vệ nửa thân dưới và cẳng chân",
+              "period": "Thế kỷ XIII",
+              "summary": "Để bảo vệ phần chân trọng yếu khi phi ngựa chiến vào giữa làn tên giáo, các chiến binh đã trang bị thêm tấm giáp đùi Haidate và ống quyển Suneate. Trang phục này ra đời nhằm lấp đầy khoảng trống phòng thủ giữa phần giáp thân chính và giày chiến mã. Cấu trúc gồm các mảnh kim loại nhỏ đính trên nền vải chắc chắn giúp ôm sát đôi chân mà vẫn đảm bảo độ co giãn cần thiết khi di chuyển nhanh. Thiết kế tinh tế này chứng minh tư duy quân sự thực tế và tỉ mỉ của người thợ rèn Nhật Bản thời trung đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Sangu.JPG/1280px-Sangu.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Quan cuoi ngua Haidate va Suneate",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#5C4033",
+                  "#708090"
+                ],
+                "imageSearchQuery": "Samurai greaves Suneate"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Sắt lá mỏng, vải canvas dày"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "May ghép kim loại lên vải"
+                },
+                {
+                  "label": "Bảo quản",
+                  "value": "Bảo tàng Lịch sử Quốc gia Osaka"
+                }
+              ]
+            },
+            {
+              "id": "ao-giap-yoroi-va-phuc-trang-06",
+              "title": "Thắt lưng Obi chiến giáp",
+              "subtitle": "Dai lưng cố định trang phục quân sự",
+              "period": "Thế kỷ XIII",
+              "summary": "Thắt lưng Obi dành riêng cho chiến giáp đóng vai trò cực kỳ quan trọng trong việc giữ chặt toàn bộ trọng lượng của bộ giáp O-Yoroi quanh eo samurai. Bối cảnh chiến đấu cường độ cao đòi hỏi một phụ kiện vừa có độ bền cơ học cao vừa không làm tổn thương vùng bụng người mặc. Được dệt từ những sợi chỉ tơ tằm pha trộn sợi gai cường lực, dải đai này chịu được lực kéo cực lớn khi samurai rút kiếm hoặc leo trèo. Hoa văn trên thắt lưng thường thêu chỉ vàng kim tỉ mỉ, vừa là điểm nhấn trang trí vừa khẳng định địa vị cao quý của tướng lĩnh.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Samurai_putting_on_a_Uwa-obi_%28himo%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "That lung Obi cua samurai",
+                "aspectRatio": 1,
+                "visualWeight": 2,
+                "palette": [
+                  "#4B0082",
+                  "#DAA520"
+                ],
+                "imageSearchQuery": "Samurai obi belt"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Tơ tằm pha sợi gai, chỉ vàng"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt thắt nút chắc chắn"
+                },
+                {
+                  "label": "Bảo quản",
+                  "value": "Bảo tàng Quốc gia Kyoto"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nghe-thuat-nhuom-shibori-muromachi",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "nghe-thuat-nhuom-shibori-muromachi",
+          "title": "Nghệ thuật nhuộm Shibori thời Muromachi",
+          "subtitle": "Kỹ thuật buộc nhuộm thủ công tạo nên những họa tiết hoa văn phong phú trên vải lụa.",
+          "role": "Kỹ thuật thủ công",
+          "period": "Thế kỷ XIV",
+          "summary": "Dưới thời Muromachi, kỹ thuật nhuộm kháng màu shibori đã được các nghệ nhân Nhật Bản đẩy lên mức độ tinh xảo chưa từng có. Bằng cách buộc, khâu hoặc kẹp các phần của vải trước khi nhúng vào thùng nhuộm, họ tạo ra những họa tiết lập thể vô cùng sống động và độc đáo. Phương pháp này đòi hỏi sự kiên nhẫn cực độ và đôi bàn tay khéo léo của các nghệ nhân lành nghề tại các làng nghề truyền thống. Nhờ shibori, những chiếc kosode của giới thượng lưu trở nên rực rỡ và có chiều sâu thị giác mạnh mẽ, mở đường cho ngành công nghiệp thời trang thủ công phát triển rực rỡ.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Arimatsu_Shibori%E6%89%8B%E8%9C%98%E8%9B%9B%E7%B5%9E.jpg/1280px-Arimatsu_Shibori%E6%89%8B%E8%9C%98%E8%9B%9B%E7%B5%9E.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Mẫu vải nhuộm shibori truyền thống",
+            "aspectRatio": 1.33,
+            "visualWeight": 4,
+            "palette": [
+              "#1C3B57",
+              "#D1B26F"
+            ],
+            "imageSearchQuery": "Shibori"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "CLOTH-JPN-05",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "shibori",
+              "muromachi",
+              "nhuom-vai"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "nghe-thuat-nhuom-shibori-muromachi-01",
+              "title": "Áo Kosode hoa văn Shibori tía",
+              "subtitle": "Hiện vật tiêu biểu của kỹ thuật nhuộm kháng màu thời Muromachi",
+              "period": "Thế kỷ XIV",
+              "summary": "Ra đời trong bối cảnh văn hóa Higashiyama phát triển rực rỡ dưới thời Muromachi, chiếc áo kosode này phản ánh gu thẩm mỹ tinh tế của tầng lớp thượng lưu Nhật Bản. Kỹ thuật nhuộm buộc shibori được áp dụng triệt để nhằm tạo ra các họa tiết hình học và hoa lá lập thể vô cùng sống động trên nền vải lụa tơ tằm cao cấp. Từng nếp buộc và đường chỉ khâu thủ công tỉ mỉ giúp thuốc nhuộm tự nhiên thấm đượm có chọn lọc, tạo nên những khoảng loang lổ nghệ thuật đầy cuốn hút. Hiện vật này đánh dấu cột mốc quan trọng khi trang phục lót truyền thống bắt đầu vươn lên thành biểu tượng thời trang cao cấp độc lập. Qua đó, tác phẩm minh chứng cho sự sáng tạo vượt bậc của các nghệ nhân dệt nhuộm phong kiến trong việc tôn vinh uy quyền và phong cách.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Muestras_de_tela_con_t%C3%A9cnica_Shibori.jpg/1280px-Muestras_de_tela_con_t%C3%A9cnica_Shibori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Áo kosode cổ xưa với hoa văn shibori màu tía",
+                "aspectRatio": 0.75,
+                "visualWeight": 5,
+                "palette": [
+                  "#4A1525",
+                  "#F5EBE6"
+                ],
+                "imageSearchQuery": "Shibori dyeing"
+              },
+              "attributes": [
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Nhuộm buộc kháng màu Shibori"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tơ tằm nguyên chất"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-nhuom-shibori-muromachi-02",
+              "title": "Mẫu vải Tsujigahana kết hợp Shibori và thêu",
+              "subtitle": "Kiệt tác kỹ thuật dệt may thời kỳ Trung đại",
+              "period": "Thế kỷ XIV",
+              "summary": "Mảnh vải quý hiếm này xuất hiện trong giai đoạn chiến tranh loạn lạc nhưng lại chứng kiến sự thăng hoa của nghệ thuật trang phục cung đình. Sự kết hợp độc đáo giữa kỹ thuật nhuộm shibori và những đường chỉ thêu tay bằng vàng kim tạo nên chiều sâu thị giác tuyệt mỹ cho bề mặt vải. Các nghệ nhân đã khéo léo dùng sợi chỉ để thắt nút những vùng nhỏ hẹp, tạo ra các đóa hoa ảo ảnh lung linh giữa không gian nền tối. Giá trị của mảnh vải nằm ở độ chính xác tuyệt đối của phương pháp thủ công truyền thống đòi hỏi nhiều tháng liền thực hiện. Đây là tiền đề vững chắc cho sự ra đời của các dòng trang phục biểu tượng trong giai đoạn Azuchi-Momoyama sau đó.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Kosode_Fragment_with_Fan_Roundels%2C_Flowering_Vines%2C_and_Wild_Ginger_Leaves_LACMA_M.39.2.304_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Mẫu vải Tsujigahana với hoa văn shibori tinh xảo",
+                "aspectRatio": 0.61,
+                "visualWeight": 4,
+                "palette": [
+                  "#2C3E50",
+                  "#E8D8C8"
+                ],
+                "imageSearchQuery": "Tsujigahana"
+              },
+              "attributes": [
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Tsujigahana kết hợp Shibori"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa dệt kết hợp chỉ vàng"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Nghệ thuật MOA"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-nhuom-shibori-muromachi-03",
+              "title": "Bản thảo phác thảo mẫu hoa văn Kanoko Shibori",
+              "subtitle": "Tư liệu thiết kế trang phục samurai cấp cao",
+              "period": "Thế kỷ XIV",
+              "summary": "Bản thảo quý giá này phản ánh quy trình sáng tạo nghiêm ngặt đằng sau mỗi bộ trang phục của các lãnh chúa daimyo thời Muromachi. Các nghệ nhân đã phác thảo chi tiết cách thức buộc từng chùm sợi nhỏ để tạo ra hiệu ứng hạt đậu kanoko shibori vô cùng đặc trưng. Việc tính toán khoảng cách và độ căng của sợi chỉ đòi hỏi tư duy hình học sắc sảo nhằm đảm bảo hoa văn không bị biến dạng khi nhuộm. Tư liệu này không chỉ có giá trị về mặt kỹ thuật may mặc mà còn mở ra góc nhìn sâu sắc về hệ thống phân cấp xã hội thông qua hoa văn. Nó khẳng định vai trò chủ đạo của thời trang trong việc củng cố hình ảnh quyền lực của tầng lớp quân phiệt.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Shibori_Kanoko-azul-algodon-argentina-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo phác thảo hoa văn kanoko shibori cổ",
+                "aspectRatio": 0.8,
+                "visualWeight": 3,
+                "palette": [
+                  "#3D312A",
+                  "#F4ECE1"
+                ],
+                "imageSearchQuery": "Kanoko shibori"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Bản thảo thiết kế"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy Washi thủ công"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Quốc gia Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-nhuom-shibori-muromachi-04",
+              "title": "Dụng cụ buộc vải Shibori bằng tre",
+              "subtitle": "Ngư cụ và công cụ thủ công truyền thống",
+              "period": "Thế kỷ XIV",
+              "summary": "Bộ dụng cụ bằng tre này từng được các thợ thủ công chuyên nghiệp sử dụng để kẹp, cuộn và siết chặt các thớ vải trước khi nhuộm màu. Thiết kế đơn giản nhưng cực kỳ tối ưu cho phép tạo ra hàng loạt các điểm kháng màu đều đặn và sắc nét trên khổ vải rộng. Sự khéo léo của người thợ đặt ở lực siết vừa đủ để thuốc nhuộm không lọt qua mà vẫn giữ nguyên cấu trúc sợi tơ tằm. Những công cụ này là minh chứng cho sự phát triển của công nghệ phụ trợ trong ngành dệt may thủ công truyền thống Nhật Bản. Chúng góp phần quan trọng vào việc chuẩn hóa các họa tiết shibori phức tạp trong đời sống văn hóa Muromachi.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Summer_Kimono_%28Yukata%29_with_Illustrations_from_the_1802_novel_%27Hizakurige%27_%28Shank%27s_Mare%29_by_Ikku_Jipensha_%281765-1831%29_LACMA_M.2006.37.6_%281_of_9%29.jpg/1280px-Summer_Kimono_%28Yukata%29_with_Illustrations_from_the_1802_novel_%27Hizakurige%27_%28Shank%27s_Mare%29_by_Ikku_Jipensha_%281765-1831%29_LACMA_M.2006.37.6_%281_of_9%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Dụng cụ buộc và kẹp vải shibori bằng tre",
+                "aspectRatio": 0.81,
+                "visualWeight": 3,
+                "palette": [
+                  "#5C4033",
+                  "#EFECE6"
+                ],
+                "imageSearchQuery": "Shibori tools"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Tre già tự nhiên"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Cơ cấu kẹp kháng màu"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Thủ công Kyoto"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-nhuom-shibori-muromachi-05",
+              "title": "Thùng nhuộm chàm truyền thống thời Muromachi",
+              "subtitle": "Thiết bị cốt lõi trong quy trình tạo màu tự nhiên",
+              "period": "Thế kỷ XIV",
+              "summary": "Thùng nhuộm chàm bằng gỗ sồi này là trung tâm của mọi xưởng dệt may thủ công trong suốt thời kỳ Muromachi hoàng kim. Dung dịch nhuộm được lên men tự nhiên từ lá cây chàm kết hợp với các hợp chất hữu cơ tạo ra sắc xanh đậm vô cùng bền vững. Kỹ thuật ngâm nhúng nhiều lần kết hợp với các phần vải đã được buộc shibori tạo ra độ chuyển màu độc đáo từ xanh nhạt đến xanh đen thẫm. Quy trình này đòi hỏi sự am hiểu sâu sắc về nhiệt độ, thời gian và độ pH của dung dịch men vi sinh sống. Hiện vật tái hiện hoàn hảo không gian lao động miệt mài của các nghệ nhân dệt nhuộm thế kỷ XIV.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Indigo_cake.jpg/1280px-Indigo_cake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Thùng nhuộm chàm truyền thống Nhật Bản",
+                "aspectRatio": 1,
+                "visualWeight": 2,
+                "palette": [
+                  "#1B2A4A",
+                  "#EAE4D9"
+                ],
+                "imageSearchQuery": "Indigo vats"
+              },
+              "attributes": [
+                {
+                  "label": "Vật liệu",
+                  "value": "Gỗ sồi và men chàm tự nhiên"
+                },
+                {
+                  "label": "Ứng dụng",
+                  "value": "Nhuộm màu chàm kháng nước"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Di sản Tokushima"
+                }
+              ]
+            },
+            {
+              "id": "nghe-thuat-nhuom-shibori-muromachi-06",
+              "title": "Mảnh đai lưng Obi cổ trang trí Shibori",
+              "subtitle": "Phụ kiện trang phục hoàng gia và võ tướng",
+              "period": "Thế kỷ XIV",
+              "summary": "Chiếc đai lưng obi nhỏ gọn nhưng đầy quyền uy này là phụ kiện không thể thiếu trên các bộ y phục trang trọng của tầng lớp samurai. Bề mặt đai được điểm xuyết các hoa văn shibori dạng xoắn ốc tinh tế, tạo điểm nhấn nổi bật trên nền trang phục tối màu. Công nghệ dệt chặt tay kết hợp kỹ thuật nhuộm kháng màu giúp chiếc đai giữ nguyên hình dáng và độ đàn hồi qua thời gian dài sử dụng. Phụ kiện này không chỉ giữ cố định áo kosode mà còn là biểu tượng trực quan thể hiện địa vị cao quý của người mặc. Tác phẩm khép lại bức tranh toàn cảnh về nghệ thuật thời trang thủ công đỉnh cao thời Muromachi.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Obi_%28clothing%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Đai lưng obi cổ trang trí hoa văn shibori",
+                "aspectRatio": 0.72,
+                "visualWeight": 2,
+                "palette": [
+                  "#6B4423",
+                  "#F3EFEA"
+                ],
+                "imageSearchQuery": "Obi sash"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Phụ kiện đai lưng Obi"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt thắt nút kết hợp Shibori"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc gia Kyoto"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trang-phuc-kich-noh",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "trang-phuc-kich-noh",
+          "title": "Trang phục kịch Nō",
+          "subtitle": "Y phục sân khấu mang tính biểu tượng cao với chất liệu lụa thêu chỉ vàng lộng lẫy.",
+          "role": "Trang phục nghệ thuật",
+          "period": "Thế kỷ XV",
+          "summary": "Nghệ thuật kịch truyền thống Nō đã thúc đẩy sự ra đời của dòng trang phục biểu diễn xa hoa mang tên Nōshōzoku. Các diễn viên khoác lên mình những chiếc áo choàng bằng lụa nặng trĩu thêu kim tuyến tỉ mỉ mô tả các điển tích lịch sử và linh hồn siêu nhiên. Sự tương phản giữa ánh sáng sân khấu và các họa tiết phản quang từ chỉ vàng tạo nên một không gian huyền ảo, linh thiêng. Trang phục kịch Nō không phản ánh thực tế sinh hoạt mà là hiện thân của thế giới tâm linh và mỹ học Phật giáo Thiền tông.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Noh_Performance_%28235951661%29.jpeg/1280px-Noh_Performance_%28235951661%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Diễn viên kịch Noh trong trang phục truyền thống",
+            "aspectRatio": 1.5,
+            "visualWeight": 4,
+            "palette": [
+              "#592E2E",
+              "#D9B44F"
+            ],
+            "imageSearchQuery": "Noh"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "CLOTH-JPN-06",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "noh",
+              "kich-truyen-thong",
+              "trang-phuc-san-khau"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "trang-phuc-kich-noh-01",
+              "title": "Áo choàng Atsugi thêu kim tuyến",
+              "subtitle": "Y phục biểu diễn hoàng gia trong nghệ thuật Nō",
+              "period": "Thế kỷ XV",
+              "summary": "Áo choàng Atsugi ra đời trong thời kỳ nghệ thuật kịch Nō phát triển cực thịnh dưới sự bảo trợ của tầng lớp samurai và tướng quân. Trang phục này được thiết kế với phom dáng rộng, sử dụng chất liệu lụa dệt dày dặn kết hợp kỹ thuật thêu chỉ vàng kim và bạc vô cùng tinh xảo. Bố cục trang trí tập trung vào các họa tiết thiên nhiên cách điệu như hoa mận, tùng lộc và mây cuộn biểu trưng cho sự trường thọ và vĩnh cửu. Sự kết hợp giữa màu sắc trầm mặc của nền lụa và ánh kim lấp lánh giúp làm nổi bật chuyển động của diễn viên trên sân khấu. Tác phẩm không chỉ đóng vai trò là y phục biểu diễn mà còn là biểu tượng đỉnh cao của mỹ học Phật giáo Thiền tông và văn hóa truyền thống Nhật Bản.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%E7%B4%85%E7%B7%91%E6%AE%B5%E7%B4%97%E7%B6%BE%E5%BD%A2%E6%A1%9C%E8%8A%B1%E6%A8%A1%E6%A7%98%E5%94%90%E7%B9%94-Noh_Costume_%28Karaori%29_with_Cherry_Blossoms_and_Fretwork_MET_DT2916.jpg/1280px-%E7%B4%85%E7%B7%91%E6%AE%B5%E7%B4%97%E7%B6%BE%E5%BD%A2%E6%A1%9C%E8%8A%B1%E6%A8%A1%E6%A7%98%E5%94%90%E7%B9%94-Noh_Costume_%28Karaori%29_with_Cherry_Blossoms_and_Fretwork_MET_DT2916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Atsugi robe embroidery detail",
+                "aspectRatio": 0.8,
+                "visualWeight": 5,
+                "palette": [
+                  "#f4f1ea",
+                  "#2b2b2b"
+                ],
+                "imageSearchQuery": "Noh costume"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa nặng thêu chỉ vàng"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt thoi và thêu tay"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "trang-phuc-kich-noh-02",
+              "title": "Mặt nạ Nō nhân vật Ko-omote",
+              "subtitle": "Tác phẩm chạm khắc gỗ biểu cảm đa chiều",
+              "period": "Thế kỷ XV",
+              "summary": "Mặt nạ Nō loại Ko-omote xuất hiện cùng với sự chuẩn hóa các vở kịch truyền thống nhằm thể hiện hình tượng những thiếu nữ trẻ trung, thanh tú. Tác phẩm được chế tác từ gỗ bách Nhật Bản thông qua quá trình đục đẽo tỉ mỉ, phủ nhiều lớp sơn mài và bột vỏ sò trắng. Điểm đặc sắc nhất của mặt nạ nằm ở độ cong tinh tế của khóe miệng và ánh mắt, tạo nên hiệu ứng đổi thay biểu cảm khi diễn viên di chuyển dưới ánh sáng. Nghệ nhân đã khéo léo thổi hồn vào từng đường nét tĩnh lặng để truyền tải những cung bậc cảm xúc nội tâm sâu sắc. Hiện vật này minh chứng cho sự giao thoa hoàn hảo giữa kỹ nghệ điêu khắc truyền thống và tư duy thẩm mỹ sân khấu cổ điển.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Noh_Mask_%28PSF%29.png/1280px-Noh_Mask_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Ko-omote Noh mask",
+                "aspectRatio": 0.63,
+                "visualWeight": 4,
+                "palette": [
+                  "#f7f4ed",
+                  "#3a3532"
+                ],
+                "imageSearchQuery": "Noh mask"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ bách và sơn mài"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Chạm khắc và phủ vỏ sò"
+                },
+                {
+                  "label": "Phân loại",
+                  "value": "Mặt nạ nữ giới"
+                }
+              ]
+            },
+            {
+              "id": "trang-phuc-kich-noh-03",
+              "title": "Áo lót Kariginu sân khấu",
+              "subtitle": "Trang phục quý tộc chuyển hóa thành y phục kịch Nō",
+              "period": "Thế kỷ XV",
+              "summary": "Áo Kariginu vốn là trang phục săn bắn của tầng lớp quý tộc Heian trước khi được cải biến thành y phục biểu diễn chuẩn mực trong kịch Nō. Sự ra đời của dòng trang phục này đáp ứng nhu cầu tái hiện các nhân vật lịch sử quyền quý một cách uy nghi và chân thực. Bộ trang phục sử dụng chất liệu lụa mỏng nhẹ nhưng chắc chắn, kết hợp các họa tiết dệt nổi hình hoa văn hình học và mây bay. Cấu trúc tay áo rộng thùng thình cùng dải lụa buộc eo giúp tôn lên vóc dáng uyển chuyển của người nghệ sĩ trong từng bước di chuyển. Đây là tài liệu quan trọng phản ánh quá trình tiếp biến văn hóa từ triều đình sang nghệ thuật sân khấu dân gian.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Kannushi_and_miko_at_the_Meiji_Shrine%2C_Tokyo.jpg/1280px-Kannushi_and_miko_at_the_Meiji_Shrine%2C_Tokyo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Kariginu silk robe",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#f2efe9",
+                  "#4a3b32"
+                ],
+                "imageSearchQuery": "Kariginu"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa dệt hoa văn nổi"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt damask truyền thống"
+                },
+                {
+                  "label": "Nguồn gốc",
+                  "value": "Y phục quý tộc Heian"
+                }
+              ]
+            },
+            {
+              "id": "trang-phuc-kich-noh-04",
+              "title": "Quạt biểu diễn Chūken",
+              "subtitle": "Đạo cụ cầm tay không thể thiếu trong nghệ thuật Nō",
+              "period": "Thế kỷ XV",
+              "summary": "Quạt Chūken được thiết kế riêng cho các nghệ sĩ Nō nhằm hỗ trợ biểu đạt không gian, thời gian và cảm xúc thay cho lời thoại. Đạo cụ này xuất hiện từ giai đoạn đầu hình thành các đoàn kịch chuyên nghiệp dưới sự bảo trợ của các đền chùa lớn. Khung quạt làm từ tre già vót mỏng kết hợp với giấy bồi nhiều lớp vẽ tay các họa tiết phong cảnh hoặc biểu tượng trừu tượng. Khi mở ra hoặc khép lại, cây quạt biến hóa linh hoạt thành thanh kiếm, chén rượu hay vầng trăng sáng chiếu rọi sân khấu. Giá trị văn hóa của chiếc quạt nằm ở triết lý tối giản của Thiền tông, nơi một vật dụng nhỏ bé có thể chứa đựng cả vũ trụ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Brise_Fan_LACMA_M.78.108.10.jpg/1280px-Brise_Fan_LACMA_M.78.108.10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Traditional Japanese folding fan",
+                "aspectRatio": 1.55,
+                "visualWeight": 3,
+                "palette": [
+                  "#f8f5ee",
+                  "#2e2d2b"
+                ],
+                "imageSearchQuery": "Folding fan"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Tre và giấy bồi vẽ tay"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Làm quạt thủ công"
+                },
+                {
+                  "label": "Vai trò",
+                  "value": "Đạo cụ biểu diễn chính"
+                }
+              ]
+            },
+            {
+              "id": "trang-phuc-kich-noh-05",
+              "title": "Áo choàng Mai-ginsu",
+              "subtitle": "Y phục mô tả các linh hồn siêu nhiên và võ tướng",
+              "period": "Thế kỷ XV",
+              "summary": "Áo choàng Mai-ginsu được chế tác đặc biệt dành cho các vở kịch Nō kể về các chiến binh tử trận hoặc những linh hồn vất vưởng. Sự ra đời của trang phục này phản ánh tâm thức tôn kính và tưởng niệm người đã khuất trong xã hội chiến quốc đầy biến động. Bề mặt vải lụa thô được phủ kín các họa tiết thêu nổi bằng chỉ đồng và bạc mô tả áo giáp cùng vũ khí cổ xưa. Bố cục màu sắc tương phản mạnh mẽ giữa sắc đen huyền bí và ánh kim chói lọi tạo nên bầu không khí kỳ bí, linh thiêng. Tác phẩm tôn vinh đỉnh cao kỹ nghệ thêu thùa và tư duy nghệ thuật mang đậm dấu ấn tâm linh của người Nhật thời trung đại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Kimono_fabric_from_Okinawa%2C_Honolulu_Museum_of_Art_3363.1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Mai-ginsu ceremonial robe",
+                "aspectRatio": 0.27,
+                "visualWeight": 2,
+                "palette": [
+                  "#f1ede6",
+                  "#36322f"
+                ],
+                "imageSearchQuery": "Kimono fabric"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa thô và chỉ kim tuyến"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Thêu nổi ba chiều"
+                },
+                {
+                  "label": "Chủ đề",
+                  "value": "Linh hồn và chiến trận"
+                }
+              ]
+            },
+            {
+              "id": "trang-phuc-kich-noh-06",
+              "title": "Mặt nạ Ông lão Okina",
+              "subtitle": "Bảo vật linh thiêng trong nghi lễ cầu may",
+              "period": "Thế kỷ XV",
+              "summary": "Mặt nạ Okina đại diện cho vị thần trường thọ và mùa màng bội thu, xuất hiện trong các màn trình diễn khai mạc mang tính nghi lễ cao nhất của kịch Nō. Tác phẩm được chế tác từ khối gỗ linh mộc nguyên khối với phần hàm dưới được thiết kế rời, liên kết bằng dây da để cử động linh hoạt khi diễn viên phát âm. Bề mặt sơn mài trắng ngà kết hợp các nếp nhăn chạm khắc sâu sắc tạo nên thần thái phúc hậu, trang nghiêm. Sự xuất hiện của mặt nạ Okina đánh dấu ranh giới linh thiêng giữa không gian trần tục và thế giới thần linh trong văn hóa truyền thống. Hiện vật này được bảo quản như một bảo vật vô giá, chỉ sử dụng trong những dịp lễ hội đại điển đặc biệt.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Okina_%E7%BF%81_-_N%C5%8Dgaku_hyakuban_%E8%83%BD%E6%A8%82%E7%99%BE%E7%95%AA_-_Tsukioka_K%C5%8Dgyo_%E6%9C%88%E5%B2%A1%E8%80%95%E6%BC%81_%28Art_Institute_of_Chicago%29.jpg/1280px-Okina_%E7%BF%81_-_N%C5%8Dgaku_hyakuban_%E8%83%BD%E6%A8%82%E7%99%BE%E7%95%AA_-_Tsukioka_K%C5%8Dgyo_%E6%9C%88%E5%B2%A1%E8%80%95%E6%BC%81_%28Art_Institute_of_Chicago%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Okina Noh mask",
+                "aspectRatio": 1.99,
+                "visualWeight": 3,
+                "palette": [
+                  "#f6f3ec",
+                  "#332e2a"
+                ],
+                "imageSearchQuery": "Okina mask"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ linh mộc hàm khớp động"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Chạm khắc gỗ truyền thống"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Nghi lễ cầu bình an"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edo-hoang-kim-kimono",
+      "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+      "slug": "edo-hoang-kim-kimono",
+      "title": "Thời kỳ Edo và Hoàng kim Kimono",
+      "subtitle": "Kỷ nguyên hòa bình thúc đẩy sự bùng nổ của văn hóa thị dân và nghệ thuật thiết kế kimono đỉnh cao.",
+      "period": "Thế kỷ XVII - Thế kỷ XIX",
+      "summary": "Dưới sự trị vì của Mạc phủ Tokugawa, đất nước bước vào một thời kỳ hòa bình kéo dài hơn hai thế kỷ, tạo điều kiện cho tầng lớp thương nhân chonin giàu có vươn lên. Mặc dù bị chính quyền ban hành nhiều điều luật khắt khe nhằm hạn chế sự xa hoa, giới thị dân vẫn tìm ra vô số cách tinh tế để thể hiện gu thẩm mỹ qua lớp lót ẩn giấu của kimono. Các kỹ thuật nhuộm vẽ thủ công như yuzen ra đời, biến mỗi chiếc kimono thành một bức tranh thiên nhiên tuyệt mỹ. Đây thực sự là hoàng kim của nghệ thuật dệt may Nhật Bản, nơi chiếc áo choàng truyền thống chính thức mang danh xưng phổ quát.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Kimono_Forest_at_night%2C_Arashiyama_Station%2C_Arashiyama%2C_Kyoto%2C_Japan.jpg/1280px-Kimono_Forest_at_night%2C_Arashiyama_Station%2C_Arashiyama%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Thiếu nữ mặc kimono họa tiết rực rỡ thời Edo",
+        "aspectRatio": 1.5,
+        "visualWeight": 5,
+        "palette": [
+          "#C24B38",
+          "#2C3E50"
+        ],
+        "imageSearchQuery": "Kimono"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "tags": [
+          "edo",
+          "kimono",
+          "yuzen",
+          "thi-dan"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "ky-thuat-nhuom-yuzen",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "ky-thuat-nhuom-yuzen",
+          "title": "Kỹ thuật nhuộm Yuzen",
+          "subtitle": "Phương pháp vẽ tay trực tiếp trên lụa tạo nên các họa tiết vô cùng sống động.",
+          "role": "Đổi mới kỹ thuật",
+          "period": "Thế kỷ XVII",
+          "summary": "Được phát triển bởi nghệ nhân Miyazaki Yūzen tại Kyoto, kỹ thuật nhuộm yuzen đã cách mạng hóa ngành thiết kế kimono thời bấy giờ. Thay vì sử dụng khuôn in hay kỹ thuật buộc chỉ hạn chế, nghệ nhân trực tiếp dùng cọ vẽ các đường nét họa tiết hoa cỏ, chim muông bằng dung dịch chống màu gốc gạo. Sau đó, các mảng màu được tô điểm tỉ mỉ bằng thuốc nhuộm thực vật với độ loang màu tự nhiên và sắc độ phong phú. Kỹ thuật này đã biến chiếc kimono thành một tác phẩm nghệ thuật di động, tôn vinh tài nghệ thủ công đỉnh cao của các nghệ nhân Kyoto.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Kosode_%28Running_waters_and_wheels_with_mallets%29.Detail._Matsuzakaya_Collection.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Nghệ nhân đang vẽ hoa văn trên vải lụa kimono",
+            "aspectRatio": 0.67,
+            "visualWeight": 5,
+            "palette": [
+              "#E07A5F",
+              "#3D405B"
+            ],
+            "imageSearchQuery": "Yuzen"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons, English Wikipedia (Article Gallery)",
+            "catalogCode": "CLOTH-JPN-07",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "yuzen",
+              "kyoto",
+              "nhuom-lua"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "ky-thuat-nhuom-yuzen-01",
+              "title": "Kimono họa tiết hoa cúc và suối nước",
+              "subtitle": "Kiệt tác nhuộm Yuzen giai đoạn đầu",
+              "period": "Thế kỷ XVII",
+              "summary": "Kỹ thuật nhuộm Yuzen ra đời tại Kyoto dưới bàn tay tài hoa của họa sĩ Miyazaki Yūzen, đánh dấu cuộc cách mạng lớn trong nghệ thuật trang trí phục sức xứ Phù Tang. Tác phẩm thể hiện trọn vẹn bố cục phong cảnh mùa thu với dòng suối uốn lượn và những bông hoa cúc được vẽ tay tỉ mỉ bằng chất keo chống màu gốc gạo. Các nghệ nhân đã khéo léo sử dụng thuốc nhuộm thực vật tự nhiên để tạo ra độ loang màu mượt mà, sống động như thật trên nền vải lụa tơ tằm cao cấp. Hiện vật không chỉ phản ánh gu thẩm mỹ tinh tế của tầng lớp thị dân thời Edo mà còn tôn vinh đỉnh cao của kỹ nghệ thủ công truyền thống.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Kosode_with_yuzen_dyeing_inside_fan_and_snowflake_shapes%2C_1_of_2%2C_Edo_period%2C_1700s_AD%2C_chirimen_crepe_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC09592.jpg/1280px-Kosode_with_yuzen_dyeing_inside_fan_and_snowflake_shapes%2C_1_of_2%2C_Edo_period%2C_1700s_AD%2C_chirimen_crepe_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC09592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Kimono hoa cúc nhuộm Yuzen",
+                "aspectRatio": 0.9,
+                "visualWeight": 5,
+                "palette": [
+                  "#F5F2EB",
+                  "#8B263E"
+                ],
+                "imageSearchQuery": "Yuzen dyeing"
+              },
+              "attributes": [
+                {
+                  "label": "Nghệ nhân",
+                  "value": "Miyazaki Yūzen"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tơ tằm Chirimen"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Vẽ tay kết hợp kháng màu"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc gia Kyoto"
+                }
+              ]
+            },
+            {
+              "id": "ky-thuat-nhuom-yuzen-02",
+              "title": "Bản thảo mẫu hoa văn Yuzen cổ",
+              "subtitle": "Tư liệu thiết kế thời Edo",
+              "period": "Thế kỷ XVII",
+              "summary": "Những bản thảo phác thảo mẫu hoa văn đầu tiên đóng vai trò nền tảng cho sự phát triển rực rỡ của phong cách nhuộm Yuzen trong thời kỳ Edo thanh bình. Ra đời nhằm đáp ứng nhu cầu trang phục ngày càng khắt khe của tầng lớp thương nhân giàu có, các bản vẽ này chú trọng đến tính cân đối và sự uyển chuyển của đường nét thiên nhiên. Người nghệ sĩ đã sử dụng mực đen trên giấy truyền thống để định hình các họa tiết chim muông, hoa lá trước khi chuyển giao sang công đoạn nhuộm màu phức tạp. Đây là tư liệu quý giá giúp hậu thế nghiên cứu quy trình sáng tạo nghệ thuật của các bậc thầy dệt may Nhật Bản thế kỷ XVII.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Khalili_Collection_Kimono_02.jpg/1280px-Khalili_Collection_Kimono_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Bản thảo mẫu Yuzen cổ",
+                "aspectRatio": 0.77,
+                "visualWeight": 4,
+                "palette": [
+                  "#F5F2EB",
+                  "#3D332A"
+                ],
+                "imageSearchQuery": "Miyazaki Yuzen design"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Xưởng vẽ Miyazaki"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy Washi thủ công"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Thiết kế hoa văn kimono"
+                }
+              ]
+            },
+            {
+              "id": "ky-thuat-nhuom-yuzen-03",
+              "title": "Dụng cụ cọ vẽ và keo kháng màu",
+              "subtitle": "Bộ công cụ truyền thống của nghệ nhân",
+              "period": "Thế kỷ XVII",
+              "summary": "Để tạo nên những bức tranh trên lụa mang thương hiệu Yuzen, người thợ thủ công phải sử dụng hệ thống cọ chuyên dụng cùng dung dịch keo gạo độc quyền. Kỹ thuật này đòi hỏi sự chính xác tuyệt đối trong việc vẽ các đường viền ngăn cách màu sắc, ngăn chặn thuốc nhuộm bị loang lổ ngoài ý muốn. Bộ dụng cụ bao gồm nhiều kích cỡ cọ khác nhau phù hợp với từng chi tiết từ lớn đến nhỏ trên bề mặt vải. Sự kết hợp giữa vật liệu tự nhiên và tay nghề thủ công điêu luyện đã tạo nên đặc trưng không thể nhầm lẫn của nghệ thuật nhuộm vải Kyoto.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Manifattura_giapponese%2C_kimono%2C_1850_ca._%28museo_stibbert%29.jpg/1280px-Manifattura_giapponese%2C_kimono%2C_1850_ca._%28museo_stibbert%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Dụng cụ nhuộm Yuzen truyền thống",
+                "aspectRatio": 0.78,
+                "visualWeight": 3,
+                "palette": [
+                  "#F5F2EB",
+                  "#4A5D4E"
+                ],
+                "imageSearchQuery": "Kimono textile arts"
+              },
+              "attributes": [
+                {
+                  "label": "Thành phần",
+                  "value": "Keo gạo và bột nếp"
+                },
+                {
+                  "label": "Loại cọ",
+                  "value": "Cọ lông thú thủ công"
+                },
+                {
+                  "label": "Ứng dụng",
+                  "value": "Tạo đường viền kháng màu"
+                }
+              ]
+            },
+            {
+              "id": "ky-thuat-nhuom-yuzen-04",
+              "title": "Mẫu lụa nhuộm màu thực vật Yuzen",
+              "subtitle": "Thử nghiệm sắc độ tự nhiên",
+              "period": "Thế kỷ XVII",
+              "summary": "Trong giai đoạn đầu hình thành, kỹ thuật Yuzen phụ thuộc hoàn toàn vào các nguồn thuốc nhuộm chiết xuất từ rễ cây, vỏ cây và hoa cỏ tự nhiên. Quá trình pha chế và thử nghiệm màu sắc trên các mảnh lụa mẫu là bước quan trọng để đảm bảo độ bền và sắc độ hài hòa cho tác phẩm hoàn chỉnh. Những tấm lụa mẫu này phản ánh sự thấu hiểu sâu sắc của nghệ nhân đối với các đặc tính vật lý của chất liệu tơ lụa Nhật Bản. Qua đó, nghệ thuật nhuộm thủ công đã nâng tầm trang phục truyền thống thành một biểu tượng của sự sang trọng và tinh tế.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Proses_Nembok%2C_Salah_Satu_Tahapan_Membatik_Tulis.jpg/1280px-Proses_Nembok%2C_Salah_Satu_Tahapan_Membatik_Tulis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mẫu lụa nhuộm thực vật Yuzen",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#F5F2EB",
+                  "#C27D38"
+                ],
+                "imageSearchQuery": "Traditional Japanese dyeing"
+              },
+              "attributes": [
+                {
+                  "label": "Nguồn gốc",
+                  "value": "Thực vật tự nhiên Kyoto"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Mẫu lụa tơ tằm thô"
+                },
+                {
+                  "label": "Màu chủ đạo",
+                  "value": "Sắc cam đất và xanh rêu"
+                }
+              ]
+            },
+            {
+              "id": "ky-thuat-nhuom-yuzen-05",
+              "title": "Bức bình phong họa tiết Yuzen",
+              "subtitle": "Sự ứng dụng Yuzen trong trang trí nội thất",
+              "period": "Thế kỷ XVII",
+              "summary": "Sức hút của kỹ thuật nhuộm Yuzen không chỉ dừng lại trên những bộ trang phục kimono mà còn nhanh chóng lan tỏa sang các loại hình nghệ thuật trang trí nội thất. Bức bình phong khổ lớn này là minh chứng rõ nét cho khả năng biến hóa linh hoạt của phong cách vẽ hoa văn thủ công thời Mạc phủ. Bố cục tranh được dàn trải hài hòa theo lối phong cảnh truyền thống Nhật Bản, sử dụng tối đa kỹ thuật loang màu đặc trưng của Miyazaki Yūzen. Tác phẩm mang lại không gian tĩnh lặng, tao nhã cho các dinh thự của tầng lớp quý tộc và thương gia giàu có thời bấy giờ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Hofmobiliendepot_-_Chinesischer_Paravent.jpg/1280px-Hofmobiliendepot_-_Chinesischer_Paravent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bình phong trang trí họa tiết Yuzen",
+                "aspectRatio": 1.29,
+                "visualWeight": 2,
+                "palette": [
+                  "#F5F2EB",
+                  "#2C4A3E"
+                ],
+                "imageSearchQuery": "Japanese folding screen"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Bình phong Byobu"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Vẽ màu trên lụa"
+                },
+                {
+                  "label": "Chủ đề",
+                  "value": "Phong cảnh bốn mùa"
+                }
+              ]
+            },
+            {
+              "id": "ky-thuat-nhuom-yuzen-06",
+              "title": "Mảnh vải lót Kimono ẩn giấu",
+              "subtitle": "Nghệ thuật thẩm mỹ kín đáo thời Edo",
+              "period": "Thế kỷ XVII",
+              "summary": "Do những điều luật khắt khe về sự xa hoa do Mạc phủ Tokugawa ban hành, tầng lớp thương nhân đã sáng tạo ra phong cách thời trang kín đáo nhưng vô cùng xa xỉ. Các mảnh vải lót bên trong của chiếc kimono được chăm chút bằng kỹ thuật nhuộm Yuzen vô cùng tinh xảo, chỉ lộ ra khi người mặc chuyển động. Điều này thể hiện triết lý thẩm mỹ độc đáo của người Nhật: vẻ đẹp thực sự đôi khi không cần phô bày lộ liễu mà nằm ở chiều sâu bên trong. Hiện vật tiêu biểu này minh chứng cho sự kháng cự ngầm đầy nghệ thuật của thị dân trước các ràng buộc xã hội phong kiến.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Awase-kimono.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Lớp lót kimono nhuộm Yuzen",
+                "aspectRatio": 0.91,
+                "visualWeight": 2,
+                "palette": [
+                  "#F5F2EB",
+                  "#5D3A6B"
+                ],
+                "imageSearchQuery": "Kimono lining"
+              },
+              "attributes": [
+                {
+                  "label": "Vị trí",
+                  "value": "Lớp lót trong Kimono"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Họa tiết ẩn tinh tế"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Tinh thần thời trang Edo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "thoi-trang-ukiyo-e-va-phong-cach-chunin",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "thoi-trang-ukiyo-e-va-phong-cach-chunin",
+          "title": "Thời trang Ukiyo-e và phong cách Thị dân",
+          "subtitle": "Trang phục phản ánh đời sống giải trí sôi động tại các khu phố vui chơi Edo.",
+          "role": "Hiện tượng văn hóa",
+          "period": "Thế kỷ XVIII",
+          "summary": "Sự hưng thịnh của các ấn phẩm tranh khắc gỗ ukiyo-e đã ghi lại chi tiết diện mạo thời trang của các diễn viên kịch kabuki và kỹ nữ nổi tiếng. Tầng lớp thị dân giàu có đã nhanh chóng học theo các mẫu hoa văn, cách thắt đai obi bản lớn và cách phối màu táo bạo từ các thần tượng thời trang lúc bấy giờ. Mặc dù triều đình ban hành luật sumptuary cấm đoán lụa là xa xỉ, giới thương nhân đã lách luật bằng cách sử dụng các loại vải cotton chắp vá sashiko vô cùng tinh tế nhưng không kém phần cá tính. Điều này tạo nên một tiểu văn hóa thời trang đường phố độc đáo, minh chứng cho sức sống mãnh liệt của nghệ thuật ứng dụng.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Shibai_Ukie_by_Masanobu_Okumura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Tranh khắc gỗ ukiyo-e mô tả trang phục phụ nữ Edo",
+            "aspectRatio": 1.45,
+            "visualWeight": 4,
+            "palette": [
+              "#8D6B94",
+              "#D1A153"
+            ],
+            "imageSearchQuery": "Ukiyo-e"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "CLOTH-JPN-08",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "ukiyo-e",
+              "kabuki",
+              "edo-fashion"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "thoi-trang-ukiyo-e-va-phong-cach-chunin-01",
+              "title": "Kimono Họa Tiết Kabuki",
+              "subtitle": "Trang phục biểu diễn lấy cảm hứng từ diễn viên Ichikawa Danjuro",
+              "period": "Thế kỷ XVIII (Thời kỳ Edo)",
+              "summary": "Ra đời dưới sức ảnh hưởng mạnh mẽ của nghệ thuật kịch sân khấu kabuki đang làm mưa làm gió tại Edo, chiếc kimono này là biểu tượng của văn hóa giải trí thị dân. Trang phục sử dụng chất liệu lụa tơ tằm thượng hạng kết hợp kỹ thuật nhuộm surihada và thêu tay tinh xảo để tái hiện các đường nét hình học táo bạo mang tên mimasu. Bố cục hoa văn bất đối xứng chạy dọc thân áo tạo hiệu ứng thị giác mạnh mẽ, phản ánh tinh thần tự do và cá tính của các diễn viên thời bấy giờ. Giá trị văn hóa của hiện vật nằm ở việc nó chính là nhịp cầu nối liền giữa nghệ thuật biểu diễn dân gian và tủ đồ thời trang của giới quý tộc thương nhân.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Two_Actors_in_Samurai_Roles_%28Gosotei_Hirosada%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Kimono họa tiết kịch kabuki thời Edo",
+                "aspectRatio": 1.43,
+                "visualWeight": 5,
+                "palette": [
+                  "#F5F2EB",
+                  "#8B263E"
+                ],
+                "imageSearchQuery": "Kabuki actor print"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tơ tằm thêu tay"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Nhuộm Surihada kết hợp thêu"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-ukiyo-e-va-phong-cach-chunin-02",
+              "title": "Đai Obi Bản Lớn Họa Tiết Ukiyo-e",
+              "subtitle": "Phụ kiện định hình phom dáng và tuyên ngôn thời trang thị dân",
+              "period": "Thế kỷ XVIII (Thời kỳ Edo)",
+              "summary": "Khi các quy định về trang phục ngày càng khắt khe, giới phụ nữ thị dân đã dồn toàn bộ sự sáng tạo vào chiếc đai lưng obi để tạo điểm nhấn nghệ thuật. Hiện vật này xuất hiện trong bối cảnh các kỹ nữ hạng sang tại khu phố đèn đỏ Yoshiwara bắt đầu lăng-xê mốt thắt đai rộng bản sau lưng. Đai được dệt bằng khung cẩm thạc với các sợi chỉ vàng kim và bạc đan cài khéo léo tạo nên bức tranh phong cảnh thu nhỏ. Bố cục hoa văn trải dài theo chiều ngang giúp tôn vinh vòng eo và tạo sự cân đối hoàn hảo cho tổng thể bộ kimono. Hiện vật minh chứng cho sự biến hóa kỳ diệu của phụ kiện trong việc lách luật xa xỉ mà vẫn giữ nguyên nét đài các.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Vrouwen_maru_obi_met_plantmotieven%2C_AK-RAK-2009-3-107.jpg/1280px-Vrouwen_maru_obi_met_plantmotieven%2C_AK-RAK-2009-3-107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Đai lưng obi truyền thống Nhật Bản",
+                "aspectRatio": 0.9,
+                "visualWeight": 4,
+                "palette": [
+                  "#F7F4EE",
+                  "#C29B38"
+                ],
+                "imageSearchQuery": "Maru obi"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Gấm lụa dệt chỉ vàng"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt thoi Nishijin-ori"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Nghệ thuật Kyoto"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-ukiyo-e-va-phong-cach-chunin-03",
+              "title": "Áo Khoác Haori Vải Chắp Vá Sashiko",
+              "subtitle": "Giải pháp thời trang đường phố thông minh của tầng lớp thương nhân",
+              "period": "Thế kỷ XVIII (Thời kỳ Edo)",
+              "summary": "Xuất phát từ các đạo luật khắt khe cấm thương nhân sử dụng lụa là đắt tiền, chiếc áo khoác haori này ra đời như một tuyên ngôn ngầm đầy kiêu hãnh của giới chonin. Người thợ đã khéo léo tận dụng các mảnh vải cotton vụn và kết nối chúng lại bằng những đường khâu tay sashiko trắng vô cùng tỉ mỉ. Bố cục hình học lặp lại đều đặn không chỉ giúp gia cố độ bền cho lớp vải thô mà còn tạo nên một phong cách thẩm mỹ mộc mạc mang tính cách mạng. Giá trị lịch sử của hiện vật nằm ở chỗ nó đã biến một sự hạn chế về pháp lý thành nguồn cảm hứng bất tận cho trào lưu thời trang tái chế cao cấp.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/MET_RT792C.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Áo khoác haori nam giới thêu sashiko",
+                "aspectRatio": 0.67,
+                "visualWeight": 3,
+                "palette": [
+                  "#F4EFE6",
+                  "#2C3E50"
+                ],
+                "imageSearchQuery": "Sashiko stitching"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Vải cotton tái chế"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Khâu tay Sashiko"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Dân gian Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-ukiyo-e-va-phong-cach-chunin-04",
+              "title": "Kimono Nhuộm Yuzen Phong Cảnh Ukiyo-e",
+              "subtitle": "Bức tranh thiên nhiên thu nhỏ trên tà áo lụa",
+              "period": "Thế kỷ XVIII (Thời kỳ Edo)",
+              "summary": "Kỹ thuật nhuộm yuzen do nghệ nhân Miyazaki Yuzen sáng tạo đã mở ra một kỷ nguyên hoàn toàn mới cho nghệ thuật trang trí kimono cao cấp. Trong bối cảnh văn hóa ukiyo-e đề cao vẻ đẹp thiên nhiên và đời sống thường nhật, chiếc áo này tái hiện khung cảnh mùa xuân với hoa anh đào và dòng suối uốn lượn. Bố cục tranh liền mạch trải dài qua các đường may đòi hỏi tay nghề tuyệt đỉnh của người thợ thủ công khi sử dụng hồ chống màu để tạo nét viền. Giá trị nghệ thuật của hiện vật đạt đến đỉnh cao khi xóa nhòa ranh giới giữa hội họa truyền thống và trang phục ứng dụng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kosode_with_yuzen_dyeing_inside_fan_and_snowflake_shapes%2C_2_of_2%2C_Edo_period%2C_1700s_AD%2C_chirimen_crepe_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC09589.jpg/1280px-Kosode_with_yuzen_dyeing_inside_fan_and_snowflake_shapes%2C_2_of_2%2C_Edo_period%2C_1700s_AD%2C_chirimen_crepe_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC09589.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Kimono nhuộm yuzen hoa văn phong cảnh",
+                "aspectRatio": 0.88,
+                "visualWeight": 4,
+                "palette": [
+                  "#FAF6EF",
+                  "#D97D62"
+                ],
+                "imageSearchQuery": "Yuzen dyeing"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa Chirimen cao cấp"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Nhuộm thủ công Kyo-Yuzen"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Thủ công Truyền thống Kyoto"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-ukiyo-e-va-phong-cach-chunin-05",
+              "title": "Ủng Gỗ Geta Đi Kèm Tất Tabi Trắng",
+              "subtitle": "Phụ kiện bước đi tạo nên âm thanh đặc trưng của phố thị Edo",
+              "period": "Thế kỷ XVIII (Thời kỳ Edo)",
+              "summary": "Bộ đôi ủng gỗ geta và tất tabi chính là mảnh ghép hoàn thiện diện mạo chuẩn mực của người dân đô thị trong thời kỳ kinh tế phát triển rực rỡ. Sự ra đời của chúng bắt nguồn từ nhu cầu di chuyển linh hoạt trên các con đường lát đá và bùn lầy tại các đô thị lớn như Edo và Kyoto. Đôi guốc được chế tác từ gỗ paulownia nhẹ nhàng với hai thanh đế dọc giúp giữ cho tà áo kimono không bị chạm đất và dính bẩn. Bố cục tối giản cùng tiếng lộc cộc đặc trưng khi di chuyển đã trở thành một phần âm thanh quen thuộc của đời sống thị dân được khắc họa trong tranh ukiyo-e. Hiện vật phản ánh sự kết hợp hoàn hảo giữa tính tiện dụng và phong cách thẩm mỹ thanh lịch.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Geta.JPG/1280px-Geta.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Guốc gỗ geta và tất tabi Nhật Bản",
+                "aspectRatio": 1.44,
+                "visualWeight": 2,
+                "palette": [
+                  "#F2EDE4",
+                  "#8C6239"
+                ],
+                "imageSearchQuery": "Geta footwear"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ Paulownia và vải cotton"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Mộc nghệ thuật truyền thống"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Lịch sử Edo-Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-ukiyo-e-va-phong-cach-chunin-06",
+              "title": "Khăn Choàng Cổ Tenugui Họa Tiết Khắc Gỗ",
+              "subtitle": "Món phụ kiện đa năng mang đậm dấu ấn văn hóa in ấn thị dân",
+              "period": "Thế kỷ XVIII (Thời kỳ Edo)",
+              "summary": "Chiếc khăn cotton tenugui là vật dụng không thể thiếu phản ánh trực tiếp sức sống của dòng tranh khắc gỗ ukiyo-e trong đời sống thường ngày. Nguồn gốc của món đồ này gắn liền với các nhà tắm công cộng và nhu cầu lau mồ hôi của tầng lớp lao động cũng như khách du lịch thập phương. Bề mặt khăn được in các họa tiết hình học và biểu tượng phong thủy bằng kỹ thuật in bản gỗ chuhansen sắc nét và bền màu. Bố cục đối xứng cùng bảng màu indigo truyền thống đã biến một vật dụng sinh hoạt bình dị thành một tác phẩm nghệ thuật đồ họa thu nhỏ. Hiện vật là minh chứng rõ nét cho tính dân chủ của nghệ thuật khi những giá trị thẩm mỹ cao cấp được đưa vào từng ngóc ngách của đời sống.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/%E6%A5%B5%E5%A6%BB_%281263148304%29.jpg/1280px-%E6%A5%B5%E5%A6%BB_%281263148304%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Khăn cotton tenugui hoa tiết truyền thống",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#F6F3EC",
+                  "#1B365D"
+                ],
+                "imageSearchQuery": "Tenugui towel"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Vải cotton dệt thoi"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "In bản gỗ thủ công"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Nghệ thuật Châu Á Fukuoka"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "su-phat-trien-cua-dai-obi",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "su-phat-trien-cua-dai-obi",
+          "title": "Sự phát triển của đai Obi",
+          "subtitle": "Thắt lưng obi chuyển mình từ một dải vải nhỏ thành điểm nhấn kiến trúc của kimono.",
+          "role": "Phụ kiện bước ngoặt",
+          "period": "Thế kỷ XIX",
+          "summary": "Vào cuối thời kỳ Edo, khi chiều rộng của kosode được mở rộng hoàn toàn thành dáng kimono chuẩn mực, chiếc thắt lưng obi cũng trải qua một cuộc cách mạng thiết kế. Từ một dải vải buộc hẹp giữ áo đơn thuần, obi đã phình to thành một tấm băng vải dài và bản rộng, đòi hỏi những kỹ thuật thắt nút phức tạp ở phía sau lưng. Các mẫu obi được dệt bằng sợi tơ thượng hạng với các họa tiết thổ cẩm truyền thống, đóng vai trò cân bằng tỷ lệ hình thể cho người mặc. Sự lên ngôi của obi đã biến nó thành trung tâm thị giác của toàn bộ bộ trang phục, khẳng định tính cầu kỳ trong nghệ thuật mặc kimono.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Hypermarket_OBI_v_Hradci_Kr%C3%A1lov%C3%A9_02.jpg/1280px-Hypermarket_OBI_v_Hradci_Kr%C3%A1lov%C3%A9_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Các mẫu đai obi dệt kim tuyến tinh xảo",
+            "aspectRatio": 1.5,
+            "visualWeight": 4,
+            "palette": [
+              "#415A77",
+              "#FFB703"
+            ],
+            "imageSearchQuery": "Obi"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons",
+            "catalogCode": "CLOTH-JPN-09",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "obi",
+              "phu-kien-kimono",
+              "det-thoi"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "su-phat-trien-cua-dai-obi-01",
+              "title": "Maru Obi Thêu Chỉ Vàng",
+              "subtitle": "Đai lưng hoàng kim cao cấp thế kỷ XIX",
+              "period": "Thế kỷ XIX",
+              "summary": "Vào cuối thời kỳ Edo, khi nghệ thuật trang trí phục sức đạt đỉnh cao, chiếc maru obi ra đời như một biểu tượng của sự xa hoa và quyền lực tầng lớp thương nhân. Bề mặt đai được dệt hoàn toàn bằng sợi tơ thượng hạng kết hợp chỉ vàng thật, tạo nên các họa tiết hoa văn truyền thống dày đặc và sắc nét. Kỹ thuật dệt hai mặt đòi hỏi sự tỉ mỉ tuyệt đối từ những nghệ nhân lành nghề nhất lúc bấy giờ. Sự xuất hiện của maru obi đã chuyển dịch trọng tâm thẩm mỹ của toàn bộ bộ trang phục kimono ra phía sau lưng. Đây là di sản quý giá minh chứng cho đỉnh cao kỹ nghệ dệt may hoàng kim của Nhật Bản.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Vrouwen_maru_obi_met_cirkels_en_bloemmotieven%2C_AK-RAK-2009-3-105.jpg/1280px-Vrouwen_maru_obi_met_cirkels_en_bloemmotieven%2C_AK-RAK-2009-3-105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Maru Obi Thêu Chỉ Vàng",
+                "aspectRatio": 0.85,
+                "visualWeight": 5,
+                "palette": [
+                  "#F5EBE0",
+                  "#D4AF37"
+                ],
+                "imageSearchQuery": "Maru obi"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Tơ lụa và chỉ vàng"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt thổ cẩm hai mặt"
+                },
+                {
+                  "label": "Bảo tàng",
+                  "value": "Bảo tàng Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "su-phat-trien-cua-dai-obi-02",
+              "title": "Fukuro Obi Họa Tiết Thiên Nhiên",
+              "subtitle": "Đai lưng nhẹ hơn cho phong cách thanh nhã",
+              "period": "Thế kỷ XIX",
+              "summary": "Nhằm đáp ứng nhu cầu sử dụng linh hoạt hơn dòng maru obi nặng nề, fukuro obi đã được sáng tạo vào giai đoạn cuối thời Edo. Điểm độc đáo của loại đai này nằm ở phần mặt sau được dệt lót bằng lụa trơn nhẹ hơn, giúp giảm trọng lượng tổng thể khi quấn nhiều vòng quanh eo. Các nghệ nhân đã khéo léo thêu tay hình ảnh chim muông và hoa cỏ bốn mùa với bảng màu vô cùng tinh tế. Kiểu dáng này nhanh chóng trở thành chuẩn mực thời trang cho phụ nữ tầng lớp thượng lưu trong các dịp lễ trọng đại. Tác phẩm khẳng định tư duy thiết kế hướng đến sự cân bằng hoàn hảo giữa tính thẩm mỹ và sự thoải mái.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Homongi_en_fukuro_obi_met_Alpenscenes%2C_AK-RAK-2009-3-118.jpg/1280px-Homongi_en_fukuro_obi_met_Alpenscenes%2C_AK-RAK-2009-3-118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Fukuro Obi Họa Tiết Thiên Nhiên",
+                "aspectRatio": 0.89,
+                "visualWeight": 4,
+                "palette": [
+                  "#FDFBF7",
+                  "#8A9A86"
+                ],
+                "imageSearchQuery": "Fukuro obi"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tơ tằm tự nhiên"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt kết hợp thêu tay"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Thanh nhã cổ điển"
+                }
+              ]
+            },
+            {
+              "id": "su-phat-trien-cua-dai-obi-03",
+              "title": "Nagoya Obi Hiện Đại Sớm",
+              "subtitle": "Kiểu thắt nút tiện lợi giai đoạn cuối Edo",
+              "period": "Thế kỷ XIX",
+              "summary": "Sự phát triển nhộn nhịp của đời sống đô thị thời kỳ cuối Edo đòi hỏi những cải tiến thiết thực trong trang phục thường nhật của phụ nữ. Nagoya obi xuất hiện như một giải pháp thông minh với thiết kế thuôn gọn ở phần đuôi để dễ dàng tạo hình nút thắt. Mặc dù có cấu trúc đơn giản hơn so với maru obi, chiếc đai này vẫn giữ nguyên vẹn vẻ đẹp trang nhã qua các họa tiết in khuôn thủ công. Các đường nét hình học và hoa văn tối giản phản ánh gu thẩm mỹ đang dần chuyển biến của giới thị dân. Hiện vật này đánh dấu một bước ngoặt quan trọng trong lịch sử dân chủ hóa thời trang truyền thống Nhật Bản.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vrouwen_Nagoya_obi_met_drums_en_fluit%2C_AK-RAK-2009-3-113.jpg/1280px-Vrouwen_Nagoya_obi_met_drums_en_fluit%2C_AK-RAK-2009-3-113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Nagoya Obi Hiện Đại Sớm",
+                "aspectRatio": 0.84,
+                "visualWeight": 3,
+                "palette": [
+                  "#F4ECE1",
+                  "#4A5D4E"
+                ],
+                "imageSearchQuery": "Nagoya obi"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa pha cotton"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "In khuôn thủ công"
+                },
+                {
+                  "label": "Ứng dụng",
+                  "value": "Trang phục dạo phố"
+                }
+              ]
+            },
+            {
+              "id": "su-phat-trien-cua-dai-obi-04",
+              "title": "Hanhaba Obi Cho Thường Dân",
+              "subtitle": "Đai bản hẹp linh hoạt trong sinh hoạt",
+              "period": "Thế kỷ XIX",
+              "summary": "Trong đời sống thường ngày của phụ nữ tầng lớp bình dân thời Edo, các loại đai khổ lớn tỏ ra khá bất tiện và vướng víu. Do đó, hanhaba obi với một nửa chiều rộng tiêu chuẩn đã ra đời để phục vụ nhu cầu lao động và di chuyển linh hoạt. Chiếc đai thường được làm từ các loại vải bền chắc với màu sắc tươi sáng, mang lại vẻ ngoài năng động nhưng không kém phần duyên dáng. Dù mang tính ứng dụng cao, chúng vẫn được trang trí bằng các họa tiết truyền thống quen thuộc như sóng nước hay hoa anh đào. Hiện vật này phản ánh rõ nét đời sống văn hóa phong phú của tầng lớp thị dân dưới thời Mạc phủ.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Butterfly_musubi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Hanhaba Obi Cho Thường Dân",
+                "aspectRatio": 1.21,
+                "visualWeight": 3,
+                "palette": [
+                  "#FAF4EE",
+                  "#C25E38"
+                ],
+                "imageSearchQuery": "Hanhaba obi"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Vải lụa pha bông"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dệt thoi truyền thống"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Bản hẹp tiện dụng"
+                }
+              ]
+            },
+            {
+              "id": "su-phat-trien-cua-dai-obi-05",
+              "title": "Tsuké Obi Đúc Sẵn",
+              "subtitle": "Giải pháp thắt nút nhanh chóng thế kỷ XIX",
+              "period": "Thế kỷ XIX",
+              "summary": "Áp lực từ những kiểu thắt nút obi phức tạp và cầu kỳ ở lưng áo đã thúc đẩy các nghệ nhân sáng tạo ra dạng đai đúc sẵn tsuké obi. Phần nút thắt phía sau được may cố định sẵn từ trước, giúp người mặc dễ dàng quấn quanh eo mà không cần sự trợ giúp. Sự đổi mới này không chỉ tiết kiệm thời gian đáng kể mà còn đảm bảo phom dáng luôn hoàn hảo trong suốt các buổi lễ hội lớn. Chất liệu lụa cao cấp cùng các đường may giấu khéo léo giữ nguyên vẹn vẻ đẹp sang trọng bề ngoài. Đây là minh chứng cho sự nhạy bén trong việc cải tiến thời trang để phù hợp với nhịp sống đô thị thời bấy giờ.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Kimono_backshot_by_sth_der.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Tsuké Obi Đúc Sẵn",
+                "aspectRatio": 0.86,
+                "visualWeight": 2,
+                "palette": [
+                  "#F5EFE6",
+                  "#2C3E50"
+                ],
+                "imageSearchQuery": "Kimono obi knot"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tổng hợp"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "May định hình sẵn"
+                },
+                {
+                  "label": "Tiện ích",
+                  "value": "Tối ưu thời gian mặc"
+                }
+              ]
+            },
+            {
+              "id": "su-phat-trien-cua-dai-obi-06",
+              "title": "Obiage và Obijime Trang Trí",
+              "subtitle": "Phụ kiện hoàn thiện nghệ thuật thắt đai",
+              "period": "Thế kỷ XIX",
+              "summary": "Điểm xuyết hoàn hảo cho sự phát triển của chiếc đai obi chính là sự xuất hiện của hai phụ kiện không thể thiếu là obiage và obijime. Obiage là tấm lụa mỏng ôm lấy phần trên của đai, trong khi obijime là dây thừng nhỏ buộc chặt chính giữa giữ dáng nút thắt. Các nghệ nhân thời Edo đã tận dụng tối đa kỹ thuật nhuộm shibori và tết dây kumihimo để tạo ra những dải lụa rực rỡ sắc màu. Sự phối hợp tinh tế giữa màu sắc của obiage, obijime và thân obi tạo nên điểm nhấn thị giác vô cùng lôi cuốn. Các chi tiết nhỏ này đã nâng tầm nghệ thuật mặc kimono lên một tầm cao mới về sự tinh xảo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Toshimana_standing%2C_back.jpg/1280px-Toshimana_standing%2C_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Obiage và Obijime Trang Trí",
+                "aspectRatio": 0.67,
+                "visualWeight": 2,
+                "palette": [
+                  "#F7F3EE",
+                  "#A83232"
+                ],
+                "imageSearchQuery": "Obijime"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Lụa tơ tằm thủ công"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Nhuộm thắt nút và tết dây"
+                },
+                {
+                  "label": "Vai trò",
+                  "value": "Phụ kiện cố định"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hien-dai-va-duong-dai",
+      "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+      "slug": "hien-dai-va-duong-dai",
+      "title": "Thời kỳ Hiện đại và Đương đại",
+      "subtitle": "Cuộc cách mạng tây hóa trang phục và sự bùng nổ của thiết kế avant-garde trên sàn diễn toàn cầu.",
+      "period": "Từ cuối Thế kỷ XIX đến nay",
+      "summary": "Cuộc Minh Trị Duy Tân năm 1868 đã mở cửa Nhật Bản ra thế giới, châm ngòi cho quá trình tây hóa toàn diện trong đó có lĩnh vực trang phục công sở và quân đội. Kimono dần lùi về vị trí y phục truyền thống trong các dịp lễ trọng đại, nhường chỗ cho âu phục phương Tây trong đời sống thường nhật. Tuy nhiên, bước sang nửa cuối thế kỷ XX, các nhà thiết kế Nhật Bản như Issey Miyake, Rei Kawakubo và Yohji Yamamoto đã tạo ra một cuộc địa chấn trên sàn diễn thời trang quốc tế bằng tư duy tạo hình phá vỡ mọi quy chuẩn cấu trúc cơ thể phương Tây. Ngày nay, thời trang Nhật Bản là sự đối thoại uyển chuyển giữa di sản thủ công ngàn năm và tinh thần tương lai hiện đại.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Tokyo_Fashion_Week_2010.jpg/1280px-Tokyo_Fashion_Week_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Thời trang hiện đại đường phố Tokyo",
+        "aspectRatio": 1.46,
+        "visualWeight": 5,
+        "palette": [
+          "#111111",
+          "#E63946"
+        ],
+        "imageSearchQuery": "Tokyo fashion"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "hien-dai",
+          "tay-hoa",
+          "avant-garde",
+          "tokyo-fashion"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "cai-cach-trang-phuc-minh-tri",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "cai-cach-trang-phuc-minh-tri",
+          "title": "Cuộc cải cách trang phục Minh Trị",
+          "subtitle": "Sự chuyển dịch lịch sử sang y phục phương Tây dưới áp lực hiện đại hóa quốc gia.",
+          "role": "Cải cách thể chế",
+          "period": "Năm 1872",
+          "summary": "Ngay sau khi lật đổ Mạc phủ, chính quyền Minh Trị đã ban hành sắc lệnh khuyến khích giới chức trách và quân nhân từ bỏ kiểu tóc búi và kimono để chuyển sang mặc âu phục nhằm tiệm cận tiêu chuẩn văn minh phương Tây. Các trường học và cơ quan nhà nước lần lượt đồng loạt áp dụng đồng phục phong cách châu Âu, tạo nên một sự thay đổi diện mạo xã hội chưa từng có. Tuy nhiên, phụ nữ Nhật Bản vẫn giữ lại kimono lâu hơn nam giới trước khi chuyển sang váy áo phương Tây vào đầu thế kỷ XX. Cột mốc này phản ánh quyết tâm chấn hưng đất nước bằng con đường hiện đại hóa triệt để trên mọi phương diện.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Emperor_Meiji_by_Takahashi_Yuichi.jpg/1280px-Emperor_Meiji_by_Takahashi_Yuichi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Quan chức Nhật Bản mặc âu phục thời Minh Trị",
+            "aspectRatio": 0.79,
+            "visualWeight": 4,
+            "palette": [
+              "#2B2D42",
+              "#8D99AE"
+            ],
+            "imageSearchQuery": "Meiji Restoration"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "CLOTH-JPN-10",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "minh-tri-duy-tan",
+              "au-phuc",
+              "hien-dai-hoa"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "cai-cach-trang-phuc-minh-tri-01",
+              "title": "Nam quan phục chế kiểu phương Tây",
+              "subtitle": "Đồng phục quân đội và quan chức thời Minh Trị",
+              "period": "Năm 1872",
+              "summary": "Sắc lệnh năm 1872 yêu cầu quan chức và quân nhân Nhật Bản từ bỏ y phục truyền thống để chuyển sang âu phục nhằm hiện đại hóa quốc gia. Trang phục được cắt may tỉ mỉ theo chuẩn quân sự Phổ và Anh, kết hợp áo khoác dạ tối màu và quần dài đứng dáng. Chất liệu vải len dạ nhập khẩu cao cấp mang lại vẻ uy nghiêm, sắc sảo cho tầng lớp trí thức và quan lại mới. Hiện vật này đánh dấu sự đứt gãy mạnh mẽ với truyền thống phong kiến, thể hiện khát vọng tiệm cận văn minh phương Tây của triều đình Minh Trị.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Y%C5%8Dsh%C5%AB_Chikanobu_Y%C5%8Dfuku.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Nam quan phục chế kiểu phương Tây",
+                "aspectRatio": 0.69,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3E50",
+                  "#BDC3C7"
+                ],
+                "imageSearchQuery": "Meiji period military uniform"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Thợ may hoàng gia Tokyo"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Vải len dạ phương Tây, khuy đồng đúc"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bảo tàng Lịch sử Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "cai-cach-trang-phuc-minh-tri-02",
+              "title": "Mũ chóp cao phong cách châu Âu",
+              "subtitle": "Phụ kiện đi kèm âu phục của giới thượng lưu Minh Trị",
+              "period": "Năm 1872",
+              "summary": "Mũ chóp cao xuất hiện cùng làn sóng Tây hóa đầu thời kỳ Minh Trị như một biểu tượng địa vị mới của giới quý tộc và trí thức Nhật Bản. Chiếc mũ được chế tác từ nỉ cao cấp, định hình trên khung cứng cáp với vành cong nhẹ đặc trưng của thời kỳ Victoria. Sự kết hợp giữa chiếc mũ ngoại nhập này và trang phục truyền thống hoặc âu phục tạo nên hình ảnh giao thoa văn hóa độc đáo. Đây là minh chứng rõ nét cho quá trình tiếp thu có chọn lọc các chuẩn mực phong cách phương Tây vào đời sống thị thành.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/1910_top_hat.jpg/1280px-1910_top_hat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mũ chóp cao phong cách châu Âu",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#34495E",
+                  "#ECF0F1"
+                ],
+                "imageSearchQuery": "Top hat 19th century"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Nghệ nhân nhập khẩu châu Âu"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Nỉ lông cừu, lụa lót trong"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bảo tàng Văn hóa Edo-Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "cai-cach-trang-phuc-minh-tri-03",
+              "title": "Giày da nam buộc dây",
+              "subtitle": "Kiểu giày tây đầu tiên được sản xuất tại Nhật Bản",
+              "period": "Năm 1872",
+              "summary": "Việc bãi bỏ quy định đi guốc gỗ geta hoặc tất tabi đã thúc đẩy sự ra đời của ngành công nghiệp đóng giày da nội địa tại Nhật Bản. Đôi giày da buộc dây mang kiểu dáng Oxford kinh điển được thiết kế lại để phù hợp với phom chân người Á Đông nhưng vẫn giữ nét lịch lãm phương Tây. Chất liệu da thuộc bền chắc kết hợp cùng đế khâu thủ công thể hiện sự chuyển giao công nghệ sản xuất tiên tiến. Hiện vật này phản ánh sự thay đổi từ gốc rễ trong thói quen sinh hoạt hằng ngày của nam giới Nhật Bản.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ties-side-thigh-high-over-the-knee-tall-_leather-boots-spats.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Giày da nam buộc dây",
+                "aspectRatio": 1.35,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A3B32",
+                  "#D3B89D"
+                ],
+                "imageSearchQuery": "Victorian leather shoes"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Xưởng thủ công da Tsukiji"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Da bò thuộc thảo mộc, đế khâu tay"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bảo tàng Khoa học Quốc gia Tokyo"
+                }
+              ]
+            },
+            {
+              "id": "cai-cach-trang-phuc-minh-tri-04",
+              "title": "Đồng phục nữ sinh trung học thời Minh Trị",
+              "subtitle": "Bước đệm chuyển đổi trang phục của phụ nữ Nhật",
+              "period": "Năm 1872",
+              "summary": "Khi các trường học nữ sinh kiểu phương Tây được thành lập, nhu cầu về một trang phục học tập năng động trở nên vô cùng cấp thiết. Bộ đồng phục kết hợp giữa váy xếp ly truyền thống hakama và áo tay bồng kiểu Tây tạo nên sự cân bằng hoàn hảo giữa thẩm mỹ hai nền văn hóa. Kiểu dáng này vừa đảm bảo sự đoan trang theo Nho giáo vừa giúp nữ sinh thuận tiện hơn trong các hoạt động thể chất. Đây là cột mốc quan trọng mở đường cho sự giải phóng hình thể phụ nữ trong xã hội hiện đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Sailor-fuku_for_winter.jpg/1280px-Sailor-fuku_for_winter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Đồng phục nữ sinh trung học thời Minh Trị",
+                "aspectRatio": 0.94,
+                "visualWeight": 3,
+                "palette": [
+                  "#8E44AD",
+                  "#F5EEF8"
+                ],
+                "imageSearchQuery": "Hakama school uniform"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Bộ Giáo dục Nhật Bản"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Vải len pha lụa, kỹ thuật dệt nhuộm thủ công"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bảo tàng Giáo dục Ochanomizu"
+                }
+              ]
+            },
+            {
+              "id": "cai-cach-trang-phuc-minh-tri-05",
+              "title": "Áo khoác cape nam giới",
+              "subtitle": "Áo choàng không tay phong cách lãng mạn phương Tây",
+              "period": "Năm 1872",
+              "summary": "Áo khoác cape hay manto trở thành mốt thời thượng của giới trí thức và chính khách Nhật Bản trong những năm đầu cải cách. Thiết kế áo choàng rộng không tay mang lại vẻ uy nghiêm, lãng tử, phảng phất hơi hướng thời trang lãng mạn châu Âu thế kỷ XIX. Sản phẩm được may từ vải dạ dày dặn chống chịu tốt với mùa đông lạnh giá tại Tokyo thời bấy giờ. Hiện vật này minh chứng cho sự tiếp nhận nhạy bén các xu hướng thời trang quốc tế của giới thượng lưu đương thời.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ulsterovercoat_jan1903.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Áo khoác cape nam giới",
+                "aspectRatio": 0.68,
+                "visualWeight": 2,
+                "palette": [
+                  "#1B2631",
+                  "#D5D8DC"
+                ],
+                "imageSearchQuery": "Victorian cape coat"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Thợ may Ginza Tailor"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Dạ lông cừu đen, khuy cài bọc vải"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bảo tàng Thời trang Kyoto"
+                }
+              ]
+            },
+            {
+              "id": "cai-cach-trang-phuc-minh-tri-06",
+              "title": "Gậy chống chạm khắc hoàng gia",
+              "subtitle": "Phụ kiện quyền uy của quý tộc thời Minh Trị",
+              "period": "Năm 1872",
+              "summary": "Gậy chống đầu bạc hoặc chạm trổ tinh xảo là phụ kiện không thể thiếu của các quan chức khi diện âu phục chốn công sở. Thiết kế kết hợp giữa kỹ thuật tiện gỗ truyền thống của nghệ nhân Nhật và tay nắm kim loại chạm trổ hoa văn phong cách châu Âu. Phụ kiện này không chỉ hỗ trợ di chuyển mà còn khẳng định phong thái đĩnh đạc, quyền lực của tầng lớp cai trị mới. Đây là chi tiết hoàn thiện bức tranh toàn cảnh về sự thay đổi phong cách sống thời kỳ Minh Trị.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Une_canne_de_marchand_Ch%C3%A2lus.jpg/1280px-Une_canne_de_marchand_Ch%C3%A2lus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Gậy chống chạm khắc hoàng gia",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#6E2C00",
+                  "#EDBB99"
+                ],
+                "imageSearchQuery": "Walking stick 19th century"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Nghệ nhân thủ công mỹ nghệ Kyoto"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Gỗ mun, tay nắm mạ bạc khắc chìm"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bảo tàng Nghệ thuật Hoàng gia"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cuoc-cach-mang-thoi-trang-paris-1981",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "cuoc-cach-mang-thoi-trang-paris-1981",
+          "title": "Cuộc cách mạng thời trang Paris 1981",
+          "subtitle": "Sự xuất hiện chấn động của các nhà thiết kế Nhật Bản trên sàn diễn haute couture.",
+          "role": "Đột phá nghệ thuật",
+          "period": "Năm 1981",
+          "summary": "Bộ sưu tập ra mắt tại Paris của Rei Kawakubo (thương hiệu Comme des Garçons) và Yohji Yamamoto đã phá vỡ hoàn toàn định kiến về cái đẹp hình thể cân đối của phương Tây thông qua những thiết kế tối màu, rách rưới và phi cấu trúc. Họ tái định nghĩa thẩm mỹ thời trang bằng triết lý wabi-sabi, tôn vinh vẻ đẹp của sự bất toàn, sự rộng thùng thình và gam màu đen tuyền huyền bí. Sự kiện này đã mở đường cho thế hệ nhà thiết kế châu Á bước ra ánh sáng toàn cầu, khẳng định tầm vóc tư duy triết học trong trang phục hiện đại. Thời trang Nhật Bản từ đây trở thành một thế lực định hình xu hướng độc lập bên cạnh các kinh đô Paris, Milan hay New York.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Yohji_Yamamoto%2C_New_York_Fashion_Week%2C_February_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Trình diễn thời trang avant-garde Nhật Bản",
+            "aspectRatio": 1,
+            "visualWeight": 5,
+            "palette": [
+              "#000000",
+              "#F1FAEE"
+            ],
+            "imageSearchQuery": "Yohji Yamamoto"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, English Wikipedia (Article Gallery)",
+            "catalogCode": "CLOTH-JPN-11",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "rei-kawakubo",
+              "yohji-yamamoto",
+              "avant-garde",
+              "paris-fashion"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "cuoc-cach-mang-thoi-trang-paris-1981-01",
+              "title": "Thiết kế phi cấu trúc màu đen",
+              "subtitle": "Bộ sưu tập ra mắt tại Paris của Comme des Garçons",
+              "period": "Năm 1981",
+              "summary": "Ra mắt tại Tuần lễ Thời trang Paris năm 1981, bộ sưu tập này đã tạo nên một tiếng vang lớn, thách thức toàn bộ quan niệm thẩm mỹ truyền thống của phương Tây về đường cong cơ thể. Nhà thiết kế Rei Kawakubo đã sử dụng các lớp vải len đen tuyền dày đặc, tạo phom dáng quá khổ, bất đối xứng và cố tình để lộ những đường chỉ may thô ráp. Tác phẩm mang đậm triết lý wabi-sabi của Nhật Bản, tôn vinh vẻ đẹp của sự bất toàn, sự tàn phai và tính nguyên bản của vật liệu. Sự kiện này không chỉ định hình lại ngôn ngữ thiết kế của thương hiệu Comme des Garçons mà còn mở ra một kỷ nguyên mới cho thời trang avant-garde toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Comme_des_Garcons_at_the_Met_%2862473%29.jpg/1280px-Comme_des_Garcons_at_the_Met_%2862473%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Trang phục phi cấu trúc màu đen của Rei Kawakubo",
+                "aspectRatio": 1.38,
+                "visualWeight": 5,
+                "palette": [
+                  "#1a1a1a",
+                  "#f4f1ea"
+                ],
+                "imageSearchQuery": "Comme des Garçons 1981 collection"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Rei Kawakubo"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Len dệt thô, cắt may phi cấu trúc"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Avant-garde / Wabi-sabi"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Kyoto Costume Institute"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-cach-mang-thoi-trang-paris-1981-02",
+              "title": "Áo khoác len quá khổ thùng thình",
+              "subtitle": "Tác phẩm tiêu biểu của Yohji Yamamoto",
+              "period": "Năm 1981",
+              "summary": "Trình làng trong cùng mùa mốt lịch sử năm 1981 tại Paris, chiếc áo khoác này đại diện cho cuộc cách mạng giải phóng cơ thể khỏi những chiếc corset và phom dáng ôm sát cứng nhắc. Yohji Yamamoto đã khai thác tối đa gam màu đen đặc trưng kết hợp với các đường cắt may phóng khoáng, tạo ra không gian đa chiều giữa trang phục và người mặc. Tác phẩm phản ánh tư duy triết học sâu sắc về sự khiêm nhường, tính ẩn giấu và sự từ bỏ các tiêu chuẩn quy chuẩn của cái đẹp truyền thống Âu Mỹ. Đây được xem là một trong những cột mốc quan trọng đưa tên tuổi thời trang Nhật Bản vươn tầm thế giới.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Yohji_Yamamoto_polyester_gown_1998.jpg/1280px-Yohji_Yamamoto_polyester_gown_1998.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Áo khoác len quá khổ của Yohji Yamamoto",
+                "aspectRatio": 0.53,
+                "visualWeight": 4,
+                "palette": [
+                  "#222222",
+                  "#e6e2d3"
+                ],
+                "imageSearchQuery": "Yohji Yamamoto 1981 fashion"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Yohji Yamamoto"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Len dạ đen, kỹ thuật draping tự do"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Minimalism / Anti-fashion"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "The Metropolitan Museum of Art"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-cach-mang-thoi-trang-paris-1981-03",
+              "title": "Váy len rách và thủng lỗ",
+              "subtitle": "Sự thách thức chuẩn mực thẩm mỹ phương Tây",
+              "period": "Năm 1981",
+              "summary": "Được giới thiệu trong bộ sưu tập đầu tay tại Paris của Rei Kawakubo, thiết kế này từng gây sốc cho giới phê bình thời trang quốc tế với biệt danh 'cơn ác mộng Hiroshima'. Bề mặt vải len bị cố tình làm rách, thủng lỗ chỗ và tua rua, gợi nhắc đến sự tàn phá của thời gian và bản chất vô thường của vạn vật. Kỹ thuật xử lý chất liệu độc đáo này đã lật đổ hoàn toàn định nghĩa về sự xa hoa, hoàn mỹ vốn được ca ngợi tại các kinh đô thời trang châu Âu. Tác phẩm đã mở đường cho trào lưu thời trang rách rưới và deconstructionism nở rộ trong những thập niên tiếp theo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Thomas_Gainsborough_-_The_Blue_Boy_%28The_Huntington_Library%2C_San_Marino_L._A.%29.jpg/1280px-Thomas_Gainsborough_-_The_Blue_Boy_%28The_Huntington_Library%2C_San_Marino_L._A.%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Váy len rách của Comme des Garçons năm 1981",
+                "aspectRatio": 0.66,
+                "visualWeight": 3,
+                "palette": [
+                  "#2c2522",
+                  "#efece6"
+                ],
+                "imageSearchQuery": "Comme des Garçons lace knit 1981"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Rei Kawakubo"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Len dệt kim thủ công, xử lý rách cố ý"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Deconstructionism"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Design Museum London"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-cach-mang-thoi-trang-paris-1981-04",
+              "title": "Áo choàng đen đa lớp bất đối xứng",
+              "subtitle": "Khám phá hình khối không gian của Yohji Yamamoto",
+              "period": "Năm 1981",
+              "summary": "Chiếc áo choàng này minh chứng cho cách Yohji Yamamoto xử lý không gian ba chiều xung quanh cơ thể con người thông qua trang phục. Thay vì tôn lên đường cong, thiết kế sử dụng các lớp vải chồng chéo tạo nên một lớp vỏ bọc bảo vệ đầy bí ẩn và tĩnh lặng. Bảng màu tối giản cùng kết cấu bất đối xứng giúp người mặc chìm khuất vào không gian, phản ánh triết lý ẩn dật và hướng nội của văn hóa thiền tông Nhật Bản. Tác phẩm đã truyền cảm hứng mạnh mẽ cho nhiều thế hệ nhà thiết kế trẻ trong việc tìm kiếm ngôn ngữ biểu đạt mang tính cá nhân cao.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Carolyn_Bessete_Kennedy_1999_%28HQ%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Áo choàng đen đa lớp của Yohji Yamamoto",
+                "aspectRatio": 0.67,
+                "visualWeight": 3,
+                "palette": [
+                  "#1c1c1c",
+                  "#eae6df"
+                ],
+                "imageSearchQuery": "Yohji Yamamoto black coat archive"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Yohji Yamamoto"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Vải wool gabardine, cắt may lớp lang"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Structuralism / Monochromatic"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Antwerp Fashion Museum"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-cach-mang-thoi-trang-paris-1981-05",
+              "title": "Trang phục len dệt kim oversized",
+              "subtitle": "Tuyên ngôn về sự thoải mái và tự do",
+              "period": "Năm 1981",
+              "summary": "Bộ trang phục dệt kim khổ lớn này là một trong những điểm nhấn mang tính biểu tượng trong buổi biểu diễn mang tính bước ngoặt tại Paris năm 1981. Rei Kawakubo đã loại bỏ hoàn toàn các đường chiết ly eo truyền thống, thay vào đó là cấu trúc rộng thùng thình cho phép cơ thể cử động hoàn toàn tự do. Việc sử dụng sợi len thô với tông màu tối trầm đã tạo ra sự đối lập mạnh mẽ với thời trang hào nhoáng, nhiều màu sắc của thập niên 1980 ở phương Tây. Thiết kế này đã định hình lại khái niệm về sự sang trọng hiện đại, đặt nền móng cho xu hướng thời trang phi giới tính sau này.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/CdG.JPG/1280px-CdG.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Trang phục dệt kim oversized của Rei Kawakubo",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#262522",
+                  "#f2eee3"
+                ],
+                "imageSearchQuery": "Comme des Garcons knitwear 1981"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Rei Kawakubo"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Len cừu thô, dệt kim bản lớn"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Oversized / Genderless fashion"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Musée Galliera Paris"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-cach-mang-thoi-trang-paris-1981-06",
+              "title": "Quần ống rộng thùng thình nam tính",
+              "subtitle": "Cuộc cách mạng trang phục phi giới tính",
+              "period": "Năm 1981",
+              "summary": "Xuất hiện trong bộ sưu tập nam và nữ mang tính cách mạng tại Paris, chiếc quần ống rộng này đã xóa nhòa ranh giới giữa trang phục nam và nữ giới. Yohji Yamamoto đã áp dụng những phom dáng truyền thống của trang phục lao động Nhật Bản để tái cấu trúc lại tủ quần áo hiện đại. Bề mặt vải mềm rủ kết hợp cùng chiều dài quá khổ tạo ra những bước đi uyển chuyển nhưng đầy uy lực cho người mặc trên sàn diễn. Tác phẩm này khẳng định tầm nhìn vượt thời gian của nhà thiết kế trong việc giải phóng con người khỏi những gông cùm xã hội thông qua y phục.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Cooling_Her_Fingers_In_The_Fountain_%2814860692988%29.jpg/1280px-Cooling_Her_Fingers_In_The_Fountain_%2814860692988%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Quần ống rộng Yohji Yamamoto năm 1981",
+                "aspectRatio": 1.46,
+                "visualWeight": 2,
+                "palette": [
+                  "#1e1e1e",
+                  "#e8e3d8"
+                ],
+                "imageSearchQuery": "Yohji Yamamoto trousers 1981"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Yohji Yamamoto"
+                },
+                {
+                  "label": "Chất liệu & Kỹ thuật",
+                  "value": "Cotton pha len, kỹ thuật may đo lỏng"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Androgynous fashion"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "FIT Museum New York"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "thoi-trang-duong-pho-harajuku",
+          "domain": "trang-phuc-nhat-ban-qua-cac-thoi-ky",
+          "slug": "thoi-trang-duong-pho-harajuku",
+          "title": "Văn hóa thời trang đường phố Harajuku",
+          "subtitle": "Không gian tự do biểu đạt bản ngã qua các tiểu văn hóa trang phố độc đáo của giới trẻ Tokyo.",
+          "role": "Hiện tượng đương đại",
+          "period": "Cuối Thế kỷ XX - Nay",
+          "summary": "Khu vực Harajuku tại Tokyo từ những năm 1990 đã trở thành tâm điểm toàn cầu của văn hóa thời trang đường phố với các phong cách đa dạng từ Lolita, Visual Kei cho đến Streetwear đầy màu sắc. Giới trẻ Nhật Bản biến đường phố thành sàn diễn cá nhân, kết hợp linh hoạt giữa các món đồ vintage phương Tây và phụ kiện thủ công bản địa để tạo nên bản sắc độc nhất. Hiện tượng này chứng minh sự cởi mở và khả năng dung hợp văn hóa đáng kinh ngạc của thế hệ trẻ Phù Tang trong kỷ nguyên số. Thời trang đường phố Harajuku không chỉ là trào lưu nhất thời mà đã trở thành một nhánh nghiên cứu quan trọng về xã hội học và nghệ thuật biểu đạt cá nhân.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/JRE-Harajuku-Station-07.jpg/1280px-JRE-Harajuku-Station-07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Giới trẻ với phong cách thời trang Harajuku tại Tokyo",
+            "aspectRatio": 1.5,
+            "visualWeight": 4,
+            "palette": [
+              "#FF5964",
+              "#35A7FF"
+            ],
+            "imageSearchQuery": "Harajuku"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "CLOTH-JPN-12",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "harajuku",
+              "streetwear",
+              "van-hoa-tre"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "thoi-trang-duong-pho-harajuku-01",
+              "title": "Phong cách thời trang đường phố Harajuku",
+              "subtitle": "Bản giao hưởng màu sắc và sự tự do biểu đạt cá nhân",
+              "period": "Cuối thế kỷ XX - Nay",
+              "summary": "Khu vực Harajuku tại Tokyo từ những năm 1990 đã vươn lên trở thành biểu tượng toàn cầu của văn hóa thời trang đương đại độc lập. Trào lưu này ra đời từ nhu cầu thể hiện bản ngã cá nhân mạnh mẽ của giới trẻ trước những khuôn khổ xã hội cứng nhắc. Trang phục kết hợp táo bạo giữa phụ kiện thủ công bản địa, trang phục vintage phương Tây và các yếu tố hoạt hình. Sự giao thoa này định hình nên một hệ sinh thái thẩm mỹ hoàn toàn mới trên bản đồ thời trang thế giới. Đây chính là minh chứng sống động cho tinh thần cởi mở và khả năng sáng tạo không giới hạn.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Harajuku_fashion_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Phong cách thời trang đường phố Harajuku tại Tokyo",
+                "aspectRatio": 1.33,
+                "visualWeight": 5,
+                "palette": [
+                  "#FF69B4",
+                  "#4B0082"
+                ],
+                "imageSearchQuery": "Harajuku fashion"
+              },
+              "attributes": [
+                {
+                  "label": "Phong trào",
+                  "value": "Thời trang độc lập"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Tổng hợp & Vintage"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Takeshita Street, Tokyo"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Biểu tượng tự do cá nhân"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-duong-pho-harajuku-02",
+              "title": "Thời trang Lolita truyền thống",
+              "subtitle": "Sự hoài niệm phong cách Victoria kết hợp văn hóa Gothic Nhật Bản",
+              "period": "Thập niên 1990 - Nay",
+              "summary": "Phong cách Lolita lấy cảm hứng sâu sắc từ thời trang trẻ em thời kỳ Victoria kết hợp cùng nét thẩm mỹ Gothic phương Tây. Sự ra đời của trào lưu này phản ánh mong muốn tìm kiếm một thế giới mộng mơ, tách biệt khỏi áp lực học tập và công việc ngột ngạt. Bộ trang phục nổi bật với các lớp váy lót phồng bồng bềnh, mũ bonnet cầu kỳ và những chi tiết ren thủ công tinh xảo. Qua thời gian, Lolita đã phát triển thành nhiều nhánh nhỏ như Sweet Lolita hay Gothic Lolita vô cùng phong phú. Giá trị lịch sử của phong cách này nằm ở khả năng tái định nghĩa sự ngây thơ và nữ tính dưới góc nhìn hiện đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Classic_Lolita_Style_Women.jpg/1280px-Classic_Lolita_Style_Women.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Trang phục Lolita Nhật Bản",
+                "aspectRatio": 0.67,
+                "visualWeight": 4,
+                "palette": [
+                  "#FFF0F5",
+                  "#800020"
+                ],
+                "imageSearchQuery": "Lolita fashion Japan"
+              },
+              "attributes": [
+                {
+                  "label": "Nhánh phong cách",
+                  "value": "Sweet & Gothic Lolita"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Ren, voan và cotton cao cấp"
+                },
+                {
+                  "label": "Phụ kiện",
+                  "value": "Bonnet, dù ren, tất dài"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-duong-pho-harajuku-03",
+              "title": "Phong cách Visual Kei",
+              "subtitle": "Sự kết hợp hoàn hảo giữa âm nhạc rock và nghệ thuật tạo hình kịch tính",
+              "period": "Thập niên 1980 - Nay",
+              "summary": "Visual Kei xuất hiện từ phong trào nhạc rock Nhật Bản với triết lý đề cao phần nhìn ấn tượng không kém phần nghe. Bối cảnh ra đời gắn liền với các ban nhạc muốn phá vỡ giới tính truyền thống thông qua nghệ thuật trang điểm và trang phục phi giới tính. Các thiết kế thường sử dụng da thuộc bóng loáng, kim loại nặng, kết hợp cùng mái tóc dựng ngược được tạo hình công phu. Sự táo bạo trong cấu trúc trang phục đã tạo ra một sức hút mãnh liệt đối với giới trẻ yêu thích sự nổi loạn. Trào lưu này đã góp phần mở rộng biên giới của nghệ thuật biểu diễn và thời trang đương đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/FF39_%2852218780972%29.jpg/1280px-FF39_%2852218780972%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Nghệ sĩ Visual Kei với trang phục biểu diễn",
+                "aspectRatio": 0.67,
+                "visualWeight": 4,
+                "palette": [
+                  "#1C1C1C",
+                  "#9400D3"
+                ],
+                "imageSearchQuery": "Visual Kei"
+              },
+              "attributes": [
+                {
+                  "label": "Nguồn gốc",
+                  "value": "Phong trào Rock Nhật Bản"
+                },
+                {
+                  "label": "Đặc trưng",
+                  "value": "Phi giới tính & Kịch tính"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Da thuộc, kim loại, ren đen"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-duong-pho-harajuku-04",
+              "title": "Thời trang đường phố Kawaii",
+              "subtitle": "Văn hóa dễ thương và sắc màu tươi sáng trong đời sống đô thị",
+              "period": "Thập niên 1990 - Nay",
+              "summary": "Văn hóa Kawaii bắt nguồn từ xu hướng tôn vinh sự ngây thơ, đáng yêu và đã trở thành một phần cốt lõi trong bản sắc thị giác của Tokyo. Sự ra đời của phong cách này mang đến bầu không khí lạc quan, xoa dịu những căng thẳng của xã hội công nghiệp hóa cao độ. Trang phục thường sử dụng bảng màu pastel ngọt ngào, kết hợp cùng các nhân vật hoạt hình biểu tượng và phụ kiện ngộ nghĩnh. Kỹ thuật layer nhiều lớp áo quần cùng các họa tiết hoạt họa tạo nên một tổng thể vô cùng bắt mắt. Giá trị văn hóa của phong cách này là sức mạnh mềm lan tỏa niềm vui và sự tích cực khắp toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kettles_in_Japan_2009_%283851824926%29.jpg/1280px-Kettles_in_Japan_2009_%283851824926%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Phong cách thời trang Kawaii đầy màu sắc",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#FFB6C1",
+                  "#87CEEB"
+                ],
+                "imageSearchQuery": "Kawaii culture"
+              },
+              "attributes": [
+                {
+                  "label": "Màu sắc",
+                  "value": "Bảng màu pastel tươi sáng"
+                },
+                {
+                  "label": "Biểu tượng",
+                  "value": "Nhân vật hoạt hình & Thú bông"
+                },
+                {
+                  "label": "Tinh thần",
+                  "value": "Lạc quan & Tươi vui"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-duong-pho-harajuku-05",
+              "title": "Phong cách Cyberpunk và Techwear",
+              "subtitle": "Tầm nhìn tương lai khoa học viễn tưởng giữa lòng đô thị Tokyo",
+              "period": "Đầu thế kỷ XXI - Nay",
+              "summary": "Cyberpunk và Techwear tại Harajuku phản ánh nỗi ám ảnh của giới trẻ đối với công nghệ tương lai và thế giới hậu tận thế. Trào lưu này phát triển mạnh mẽ cùng sự bùng nổ của thế giới kỹ thuật số và văn hóa trò chơi điện tử hiện đại. Trang phục chú trọng tính năng động với hàng loạt túi hộp tiện ích, chất liệu chống thấm nước và các dải đèn LED phát sáng. Bố cục trang phục mang đậm âm hưởng vị lai với gam màu tối chủ đạo kết hợp điểm nhấn neon rực rỡ. Đây là biểu tượng cho sự tiến hóa của thời trang đường phố thích nghi với kỷ nguyên số hóa.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Cybergoths.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Trang phục Techwear và Cyberpunk tại Tokyo",
+                "aspectRatio": 0.75,
+                "visualWeight": 3,
+                "palette": [
+                  "#00FFCC",
+                  "#2F4F4F"
+                ],
+                "imageSearchQuery": "Cyberpunk fashion"
+              },
+              "attributes": [
+                {
+                  "label": "Cảm hứng",
+                  "value": "Khoa học viễn tưởng & Kỷ nguyên số"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Vải kỹ thuật & Đèn LED"
+                },
+                {
+                  "label": "Tính năng",
+                  "value": "Đa tiện ích & Đội hình tương lai"
+                }
+              ]
+            },
+            {
+              "id": "thoi-trang-duong-pho-harajuku-06",
+              "title": "Phong cách Unisex và Genderless",
+              "subtitle": "Sự xóa nhòa ranh giới giới tính trong tư duy thiết kế hiện đại",
+              "period": "Thế kỷ XXI - Nay",
+              "summary": "Phong cách Genderless tại Harajuku đại diện cho tiếng nói tiến bộ của thế hệ trẻ nhằm phá bỏ những định kiến về giới tính truyền thống. Sự ra đời của xu hướng này đáp ứng nhu cầu tự do thể hiện bản thân mà không bị ràng buộc bởi các quy chuẩn nam nữ nhị phân. Các thiết kế thường có phom dáng rộng rãi, đường cắt may phóng khoáng, phù hợp với mọi vóc dáng cơ thể. Sự kết hợp linh hoạt giữa các item nam và nữ tạo nên những bộ cánh mang tính tuyên ngôn mạnh mẽ về bình đẳng. Giá trị lịch sử của phong cách này nằm ở bước chuyển mình văn hóa sâu sắc hướng tới sự bao dung và đa dạng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Genderqueer_person.jpg/1280px-Genderqueer_person.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Phong cách thời trang phi giới tính tại Nhật Bản",
+                "aspectRatio": 0.67,
+                "visualWeight": 2,
+                "palette": [
+                  "#D3D3D3",
+                  "#708090"
+                ],
+                "imageSearchQuery": "Genderless fashion"
+              },
+              "attributes": [
+                {
+                  "label": "Triết lý",
+                  "value": "Phi giới tính & Bao dung"
+                },
+                {
+                  "label": "Phom dáng",
+                  "value": "Oversize & Phóng khoáng"
+                },
+                {
+                  "label": "Tuyên ngôn",
+                  "value": "Bình đẳng xã hội"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

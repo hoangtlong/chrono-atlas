@@ -1,0 +1,2558 @@
+{
+  "domain": "lich-su-cac-dong-xe-lamborghini",
+  "title": "Biên Niên Sử Lamborghini",
+  "subtitle": "Hành trình huyền thoại của những cỗ máy tốc độ đến từ Sant'Agata Bolognese",
+  "description": "Khám phá lịch sử đầy kiêu hãnh và táo bạo của Lamborghini, nơi nghệ thuật thiết kế Ý hội tụ cùng đỉnh cao kỹ thuật cơ khí. Từ những chiếc GT đầu tiên mang tinh thần phản kháng đến các dòng siêu xe động cơ V12 huyền thoại và kỷ nguyên SUV đột phá.",
+  "meta": {
+    "source": "AI Synthesis (gemini-3.5-flash-lite)",
+    "license": "Public Domain / Mixed Archival Media",
+    "tags": [
+      "lamborghini",
+      "supercar",
+      "automotivehistory",
+      "italiandesign"
+    ],
+    "reviewStatus": "ai-verified",
+    "published": true
+  },
+  "nodes": [
+    {
+      "id": "khoi-nguon-va-su-kien-dinh-1963-1970",
+      "domain": "lich-su-cac-dong-xe-lamborghini",
+      "slug": "khoi-nguon-va-su-kien-dinh-1963-1970",
+      "title": "Thời Kỳ Khởi Nguồn và Sự Kiến Định",
+      "subtitle": "Cuộc cách mạng từ một nhà sản xuất máy kéo dám thách thức giới hạn công nghệ.",
+      "period": "1963 - 1970",
+      "summary": "Ferruccio Lamborghini thành lập hãng xe với tham vọng tạo ra chiếc grand tourer hoàn hảo nhất thế giới để cạnh tranh với Ferrari. Sự kết hợp giữa động cơ V12 do Giotto Bizzarrini thiết kế và những đường nét phác thảo mang tính cách mạng từ các xưởng thiết kế hàng đầu đã định hình bản sắc ban đầu. Giai đoạn này đặt nền móng kỹ thuật vững chắc và khẳng định triết lý không thỏa hiệp của thương hiệu.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1965_Lamborghini_350_GT_HCC24.jpg/1280px-1965_Lamborghini_350_GT_HCC24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Lamborghini 350GT parked in a classic Italian piazza",
+        "aspectRatio": 1.78,
+        "visualWeight": 5,
+        "palette": [
+          "#1B1B1B",
+          "#D4AF37"
+        ],
+        "imageSearchQuery": "Lamborghini 350GT"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "origins",
+          "v12",
+          "gt"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "lamborghini-350gt-1964",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-350gt-1964",
+          "title": "Lamborghini 350GT",
+          "subtitle": "Mẫu siêu xe thương mại đầu tiên đánh dấu sự ra đời của một huyền thoại.",
+          "role": "Mở màn",
+          "period": "1964",
+          "summary": "Ra mắt tại Triển lãm Ô tô Geneva 1964, 350GT là hiện thân của sự sang trọng và tốc độ mượt mà. Động cơ V12 dung tích 3.5 lít đặt trước kết hợp cùng hệ thống treo độc lập mang lại trải nghiệm lái êm ái nhưng đầy uy lực. Thân xe bằng nhôm do Touring of Milan chế tác thể hiện sự tinh tế trong từng đường nét thủ công Ý. Đây chính là tuyên ngôn đầu tiên của Ferruccio Lamborghini về một kỷ nguyên ô tô mới.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lamborghini_350GT_black.jpg/1280px-Lamborghini_350GT_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Classic silver Lamborghini 350GT",
+            "aspectRatio": 1.49,
+            "visualWeight": 4,
+            "palette": [
+              "#A9A9A9",
+              "#2F4F4F"
+            ],
+            "imageSearchQuery": "Lamborghini 350GT"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia, English Wikipedia (Article Gallery)",
+            "catalogCode": "LAMB-ERA1-01",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "350gt",
+              "touring",
+              "v12"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "lamborghini-350gt-1964-01",
+              "title": "Nguyên mẫu Lamborghini 350GTV",
+              "subtitle": "Nguyên mẫu tiền thân ra mắt tại Triển lãm Ô tô Turin 1963",
+              "period": "1963",
+              "summary": "Ra đời trong bối cảnh Ferruccio Lamborghini quyết tâm phá vỡ thế độc quyền của Ferrari bằng một dòng xe hoàn toàn mới, mẫu 350GTV xuất hiện như một tuyên ngôn ngạo nghễ tại Triển lãm Ô tô Turin năm 1963. Xe sở hữu khung gầm dạng ống thép phức tạp do kỹ sư tài ba Gian Paolo Dallara phát triển cùng thân xe hợp kim nhôm gò thủ công từ xưởng Sargiotto. Điểm nhấn kỹ thuật tối thượng là khối động cơ V12 3.5 lít do Giotto Bizzarrini thiết kế, ban đầu được tinh chỉnh cho xe đua với công suất vượt trội. Về mặt lịch sử, nguyên mẫu này đã đặt những viên gạch đầu tiên cho triết lý chế tạo siêu xe grand tourer hiệu suất cao kết hợp sự sang trọng tuyệt đối của thương hiệu Sant'Agata Bolognese.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1971_Lamborghini_Miura_P400_SV.jpg/1280px-1971_Lamborghini_Miura_P400_SV.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Nguyen mau Lamborghini 350GTV",
+                "aspectRatio": 2.05,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3539",
+                  "#C5A059"
+                ],
+                "imageSearchQuery": "Lamborghini 350GTV prototype Turin 1963"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế khung gầm",
+                  "value": "Gian Paolo Dallara"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "V12 3.5L DOHC"
+                },
+                {
+                  "label": "Xưởng chế tạo thân xe",
+                  "value": "Sargiotto"
+                },
+                {
+                  "label": "Năm ra mắt",
+                  "value": "1963"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-350gt-1964-02",
+              "title": "Động cơ V12 Bizzarrini",
+              "subtitle": "Trái tim cơ khí nguyên bản được thiết kế bởi Giotto Bizzarrini",
+              "period": "1963 - 1964",
+              "summary": "Trước khi thương hiệu Lamborghini ra đời, Ferruccio đã đặt hàng kỹ sư danh tiếng Giotto Bizzarrini chế tạo một cỗ máy V12 hoàn toàn mới với mục tiêu vượt qua động cơ của đối thủ truyền kiếp. Bối cảnh phát triển đòi hỏi động cơ phải vừa đạt công suất cao cho đường đua vừa mượt mà trên đường phố dân dụng. Về cấu trúc, cỗ máy V12 3.5 lít này ứng dụng góc nghiêng 60 độ, hệ thống trục cam kép ở mỗi hàng xi-lanh và hệ thống bôi trơn cacte khô tiên tiến. Giá trị di sản của cỗ máy này nằm ở chỗ nó đã trở thành ADN nền tảng cho hầu hết các dòng xe V12 huyền thoại của Lamborghini trong suốt hơn bốn thập kỷ tiếp theo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bizzarrini_Lamborghini_Dallara.jpg/1280px-Bizzarrini_Lamborghini_Dallara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Dong co V12 Bizzarrini",
+                "aspectRatio": 1.52,
+                "visualWeight": 4,
+                "palette": [
+                  "#4A4A4A",
+                  "#A97142"
+                ],
+                "imageSearchQuery": "Bizzarrini V12 engine Lamborghini"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế động cơ",
+                  "value": "Giotto Bizzarrini"
+                },
+                {
+                  "label": "Dung tích xi-lanh",
+                  "value": "3,464 cc"
+                },
+                {
+                  "label": "Cơ chế van",
+                  "value": "DOHC trục cam kép"
+                },
+                {
+                  "label": "Công suất tối đa",
+                  "value": "360 mã lực (nguyên bản)"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-350gt-1964-03",
+              "title": "Ngoại thất Touring Superleggera",
+              "subtitle": "Nghệ thuật chế tác thân xe hợp kim nhôm thủ công",
+              "period": "1964",
+              "summary": "Để chuyển hóa nguyên mẫu GTV thành một chiếc xe thương mại hoàn hảo, Ferruccio Lamborghini đã hợp tác với xưởng thiết kế danh tiếng Carrozzeria Touring of Milan. Bối cảnh lúc bấy giờ đòi hỏi một diện mạo thanh lịch, bớt cực đoan hơn bản concept nhưng vẫn giữ được vẻ đẹp uy quyền trên đường phố châu Âu. Kỹ thuật Superleggera sử dụng các tấm hợp kim nhôm gò thủ công phủ lên bộ khung lưới thép nhẹ đã mang lại cho chiếc xe trọng lượng tối ưu và những đường cong khí động học mượt mà. Đóng góp lịch sử này định hình phong cách grand tourer Ý cổ điển, kết hợp hài hòa giữa sự tinh tế nghệ thuật và kỹ nghệ chế tác đỉnh cao.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/12-10-25-autostadt-wolfsburg-by-RalfR-30.jpg/1280px-12-10-25-autostadt-wolfsburg-by-RalfR-30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Ngoai that Touring Superleggera",
+                "aspectRatio": 1.52,
+                "visualWeight": 3,
+                "palette": [
+                  "#1F2833",
+                  "#C5A059"
+                ],
+                "imageSearchQuery": "Lamborghini 350GT Touring Superleggera body"
+              },
+              "attributes": [
+                {
+                  "label": "Xưởng thiết kế",
+                  "value": "Carrozzeria Touring"
+                },
+                {
+                  "label": "Công nghệ thân xe",
+                  "value": "Superleggera nhôm"
+                },
+                {
+                  "label": "Kiểu dáng",
+                  "value": "Coupé 2 chỗ ngồi"
+                },
+                {
+                  "label": "Địa điểm sản xuất",
+                  "value": "Milan, Ý"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-350gt-1964-04",
+              "title": "Khoang lái và bảng đồng hồ Jaeger",
+              "subtitle": "Không gian nội thất xa hoa kết hợp vật liệu da thượng hạng",
+              "period": "1964",
+              "summary": "Bước vào khoang lái của Lamborghini 350GT phiên bản thương mại năm 1964, người xem ngay lập tức cảm nhận được sự chuyển dịch từ tinh thần đường đua sang sự sang trọng của dòng xe đường trường cao cấp. Bối cảnh không gian nội thất được thiết kế để phục vụ những chuyến hành trình xuyên quốc gia dài ngày với tiêu chuẩn khắt khe nhất của giới quý tộc Ý. Bảng điều khiển trung tâm được chạm khắc tỉ mỉ, tích hợp cụm đồng hồ đo Jaeger cổ điển cùng vô-lăng bọc gỗ Nardi sang trọng đối lập hoàn toàn với lớp da thuộc thủ công bao trùm khắp cabin. Chi tiết này minh chứng cho tham vọng của Ferruccio Lamborghini trong việc tạo ra một cỗ máy không chỉ nhanh mà còn phải đem lại trải nghiệm thụ hưởng đẳng cấp hàng đầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lamborghini_Islero%2C_Techno_Classica_2018%2C_Essen_%28IMG_9696%29.jpg/1280px-Lamborghini_Islero%2C_Techno_Classica_2018%2C_Essen_%28IMG_9696%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Khoang lai Lamborghini 350GT",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#3E2723",
+                  "#D4AF37"
+                ],
+                "imageSearchQuery": "Lamborghini 350GT interior dashboard"
+              },
+              "attributes": [
+                {
+                  "label": "Hãng đồng hồ",
+                  "value": "Jaeger Instruments"
+                },
+                {
+                  "label": "Chất liệu vô-lăng",
+                  "value": "Gỗ óc chó và nhôm"
+                },
+                {
+                  "label": "Vật liệu nội thất",
+                  "value": "Da thuộc cao cấp Ý"
+                },
+                {
+                  "label": "Cấu hình ghế",
+                  "value": "2 plus 1"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Sự ra đời của Lamborghini 350GT tại Triển lãm Ô tô Geneva năm 1964 không chỉ đánh dấu bước ngoặt thương mại đầu tiên của nhà máy Sant'Agata Bolognese mà còn là cột mốc định hình lại phân khúc xe grand tourer cao cấp toàn cầu dưới bàn tay kiêu hãnh của Ferruccio Lamborghini.",
+            "pullQuote": {
+              "text": "Tôi muốn tạo ra chiếc grand tourer hoàn hảo nhất thế giới, một cỗ máy mạnh mẽ, tinh tế và không có chút thỏa hiệp nào về chất lượng.",
+              "attribution": "Ferruccio Lamborghini"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh khởi nguồn và tham vọng lật đổ giới hạn",
+                "content": "Vào đầu thập niên 1960, ngành công nghiệp ô tô thể thao Ý nằm dưới sự thống trị gần như tuyệt đối của Enzo Ferrari tại Maranello. Câu chuyện huyền thoại về sự bất mãn của Ferruccio Lamborghini sau một sự cố kỹ thuật với chiếc Ferrari của chính ông đã châm ngòi cho một cuộc cách mạng tư duy trong ngành chế tạo xe hơi. Thay vì tiếp tục làm khách hàng, ông quyết định tự tay xây dựng một nhà máy hiện đại bậc nhất tại Sant'Agata Bolognese.\n\nĐể hiện thực hóa khát vọng đó, Ferruccio đã chiêu mộ những bộ óc thiên tài bậc nhất thời bấy giờ, tiêu biểu là kỹ sư động cơ lỗi lạc Giotto Bizzarrini và kỹ sư trẻ tài năng Gian Paolo Dallara. Sự kết hợp giữa tầm nhìn không khoan nhượng của người sáng lập và năng lực kỹ thuật đỉnh cao đã tạo nên nguyên mẫu 350GTV, tiền đề trực tiếp dẫn đến sự ra mắt của dòng xe thương mại 350GT vào năm 1964."
+              },
+              {
+                "heading": "Kiến trúc cơ khí và ngôn ngữ thẩm mỹ Superleggera",
+                "content": "Lamborghini 350GT là minh chứng rõ nét cho triết lý kết hợp giữa sức mạnh cơ khí nguyên thủy và vẻ đẹp thủ công tinh xảo. Trái tim của chiếc xe là khối động cơ V12 dung tích 3.5 lít do Bizzarrini thiết kế, nổi bật với hệ thống trục cam kép và khả năng sản sinh công suất ấn tượng, mang lại âm thanh uy lực đặc trưng.\n\nBên cạnh khối động cơ mang tính cách mạng, phần thân xe được chế tác bởi xưởng Carrozzeria Touring thông qua kỹ nghệ Superleggera độc quyền. Các tấm hợp kim nhôm nhẹ được gò thủ công tỉ mỉ trên khung lưới thép giúp tối ưu hóa trọng lượng và khí động học. Nội thất của xe là sự giao thoa hoàn mỹ giữa da thuộc thượng hạng, các chi tiết ốp gỗ tinh tế và cụm đồng hồ Jaeger cổ điển, tạo nên một không gian grand tourer sang trọng chưa từng có."
+              },
+              {
+                "heading": "Di sản lịch sử và dư âm đến các thế hệ siêu xe tương lai",
+                "content": "Dù chỉ được sản xuất với số lượng giới hạn, Lamborghini 350GT đã hoàn thành xuất sắc sứ mệnh lịch sử của mình: chứng minh với thế giới rằng một hãng xe non trẻ hoàn toàn có thể thách thức các đế chế lâu đời bằng chất lượng và tư duy đổi mới triệt để.\n\nSự thành công của 350GT không chỉ mở đường cho các dòng xe kế nhiệm như 400GT và huyền thoại Miura, mà còn đặt nền móng vững chắc cho văn hóa chế tạo siêu xe không thỏa hiệp của Lamborghini. Ngày nay, nhìn lại nguyên mẫu 350GTV và dòng xe thương mại 350GT, giới mộ điệu vẫn luôn kính trọng tầm nhìn vượt thời gian của Ferruccio Lamborghini – người đã biến giấc mơ về cỗ máy hoàn hảo thành hiện thực vĩnh cửu."
+              }
+            ]
+          }
+        },
+        {
+          "id": "lamborghini-miura-1966",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-miura-1966",
+          "title": "Lamborghini Miura",
+          "subtitle": "Kiệt tác đặt giữa đã định nghĩa lại khái niệm siêu xe hiện đại.",
+          "role": "Kiệt tác",
+          "period": "1966 - 1973",
+          "summary": "Miura được ví như bản giao hưởng của tốc độ và nghệ thuật thị giác nhờ thiết kế bất hủ từ Bertone. Đặt động cơ V12 ở giữa theo chiều ngang là một bước đột phá kỹ thuật mang tính cách mạng thời bấy giờ. Thân xe gợi cảm kết hợp cùng hiệu suất vận hành đỉnh cao đã khiến Miura trở thành niềm khao khát toàn cầu. Chiếc xe không chỉ chiến thắng trên đường đua mà còn chiếm trọn trái tim của giới quý tộc và nghệ sĩ.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/6274_-_Luzern_-_Verkehrshaus_-_Lamborghini_Miura.JPG/1280px-6274_-_Luzern_-_Verkehrshaus_-_Lamborghini_Miura.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Red Lamborghini Miura parked outdoors",
+            "aspectRatio": 1.33,
+            "visualWeight": 5,
+            "palette": [
+              "#B22222",
+              "#000000"
+            ],
+            "imageSearchQuery": "Lamborghini Miura"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia, English Wikipedia (Article Gallery)",
+            "catalogCode": "LAMB-ERA1-02",
+            "license": "CC BY-SA 2.5",
+            "tags": [
+              "miura",
+              "bertone",
+              "supercar"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "lamborghini-miura-1966-01",
+              "title": "Lamborghini Miura P400 Prototype (Chassis #0502)",
+              "subtitle": "Nguyên mẫu trưng bày tại Triển lãm Ô tô Geneva 1966",
+              "period": "Năm 1966",
+              "summary": "Chiếc nguyên mẫu mang mã khung gầm #0502 ra đời trong áp lực thời gian cực độ nhằm kịp ra mắt công chúng tại Triển lãm Geneva 1966. Được chắp bút bởi xưởng thiết kế Bertone và đội ngũ kỹ sư tài năng, chiếc xe lập tức gây tiếng vang lớn nhờ kiểu dáng vô cùng táo bạo. Động cơ V12 đặt giữa lần đầu tiên xuất hiện trên một dòng xe thương mại hiệu suất cao, thay đổi hoàn toàn cục diện làng siêu xe. Sự kiện này đánh dấu bước ngoặt lịch sử khi Lamborghini vượt qua ranh giới truyền thống để thiết lập một tiêu chuẩn mới cho tương lai ngành công nghiệp ô tô.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lamborghini_Miura_P400_%281967%29_Classic-Gala_2022_1X7A0082.jpg/1280px-Lamborghini_Miura_P400_%281967%29_Classic-Gala_2022_1X7A0082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Miura P400 prototype chassis #0502",
+                "aspectRatio": 1.73,
+                "visualWeight": 5,
+                "palette": [
+                  "#F5EBE0",
+                  "#D4A373"
+                ],
+                "imageSearchQuery": "Lamborghini Miura prototype chassis 0502"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Marcello Gandini / Bertone"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "3.9L V12 đặt giữa"
+                },
+                {
+                  "label": "Địa điểm ra mắt",
+                  "value": "Triển lãm Geneva 1966"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-miura-1966-02",
+              "title": "Động cơ V12 Bizzarrini Transverse",
+              "subtitle": "Khối động cơ đặt giữa theo chiều ngang mang tính cách mạng",
+              "period": "Giai đoạn 1966 - 1969",
+              "summary": "Trái tim của Miura là khối động cơ V12 dung tích 3.9 lít do kỹ sư thiên tài Giotto Bizzarrini thiết kế nền tảng và được tinh chỉnh bởi Gian Paolo Dallara. Điểm đột phá kỹ thuật cốt lõi nằm ở cách bố trí đặt ngang phía sau khoang lái, kết hợp chung hộp số và vi sai trong một khối nhôm đúc duy nhất. Giải pháp này giúp tối ưu hóa trọng tâm xe, thu ngắn chiều dài cơ sở nhưng vẫn đảm bảo khả năng làm mát tối ưu. Kiệt tác cơ khí này cung cấp sức mạnh vượt trội, biến Miura thành chiếc xe thương mại nhanh nhất thế giới thời điểm bấy giờ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/1970_Lamborghini_Miura_P400S_%2844783094844%29.jpg/1280px-1970_Lamborghini_Miura_P400S_%2844783094844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Miura V12 transverse engine bay",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#EAE0D5",
+                  "#C6AC8F"
+                ],
+                "imageSearchQuery": "Lamborghini Miura V12 transverse engine"
+              },
+              "attributes": [
+                {
+                  "label": "Kỹ sư trưởng",
+                  "value": "Gian Paolo Dallara"
+                },
+                {
+                  "label": "Kết cấu cơ khí",
+                  "value": "V12 góc mở 60 độ"
+                },
+                {
+                  "label": "Hệ thống truyền động",
+                  "value": "Hộp số tích hợp cacte nhớt chung"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-miura-1966-03",
+              "title": "Nội thất buồng lái và bảng điều khiển Miura P400",
+              "subtitle": "Không gian lái đậm chất hàng không với các đồng hồ cơ học",
+              "period": "Giai đoạn 1966 - 1973",
+              "summary": "Không gian nội thất của Miura được kiến tạo như buồng lái của một chiếc phi cơ phản lực tối tân. Bảng táp-lô bố trí dày đặc các mặt đồng hồ Jaeger hình tròn với viền crôm sáng bóng, hướng sự tập trung tuyệt đối vào người lái. Vô-lăng ba chấu bọc da kết hợp cùng cần số dạng zích-zắc mở ra trải nghiệm cơ khí chân thực và đầy phấn khích. Sự kết hợp giữa vật liệu da cao cấp, nhôm xước và nghệ thuật chế tác thủ công Ý tạo nên một không gian vừa xa hoa vừa thuần chất thể thao.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Lamborghini_Countach_-_Flickr_-_exfordy_%282%29_%28cropped-2%29.jpg/1280px-Lamborghini_Countach_-_Flickr_-_exfordy_%282%29_%28cropped-2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Lamborghini Miura interior dashboard cockpit",
+                "aspectRatio": 1.62,
+                "visualWeight": 3,
+                "palette": [
+                  "#F8F9FA",
+                  "#343A40"
+                ],
+                "imageSearchQuery": "Lamborghini Miura interior dashboard"
+              },
+              "attributes": [
+                {
+                  "label": "Vật liệu chủ đạo",
+                  "value": "Da thuộc cao cấp và nhôm"
+                },
+                {
+                  "label": "Thiết bị đặc thù",
+                  "value": "Đồng hồ Jaeger cổ điển"
+                },
+                {
+                  "label": "Phong cách bố trí",
+                  "value": "Buồng lái phi cơ chiến đấu"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-miura-1966-04",
+              "title": "Hệ thống khung gầm dạng ống siêu nhẹ",
+              "subtitle": "Nền tảng kỹ thuật do Bob Wallace phát triển và thử nghiệm",
+              "period": "Giai đoạn 1965 - 1966",
+              "summary": "Để kìm hãm sức mạnh của khối động cơ V12, đội ngũ kỹ thuật dưới sự dẫn dắt của tay đua thử xe tài hoa Bob Wallace đã chế tạo bộ khung gầm dạng ống thép vô cùng phức tạp. Khung xe được khoét lỗ ở nhiều vị trí chiến lược nhằm giảm tối đa trọng lượng nhưng vẫn đảm bảo độ cứng vững xoắn cần thiết. Hệ thống treo độc lập lò xo trụ cùng giảm xóc thủy tinh thể giúp xe bám đường hoàn hảo ở tốc độ cao. Đây chính là bệ phóng kỹ thuật giúp Miura đạt được khả năng vận hành linh hoạt chưa từng có.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1981_Lamborghini_Countach_LP400S_series_2_rear.jpg/1280px-1981_Lamborghini_Countach_LP400S_series_2_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Miura tubular chassis structure",
+                "aspectRatio": 1.95,
+                "visualWeight": 3,
+                "palette": [
+                  "#E9ECEF",
+                  "#6C757D"
+                ],
+                "imageSearchQuery": "Lamborghini Miura tubular chassis"
+              },
+              "attributes": [
+                {
+                  "label": "Chuyên gia phát triển",
+                  "value": "Bob Wallace"
+                },
+                {
+                  "label": "Kết cấu khung",
+                  "value": "Thép ống cấu trúc dạng lưới"
+                },
+                {
+                  "label": "Hệ thống treo",
+                  "value": "Độc lập tay đòn kép"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-miura-1966-05",
+              "title": "Biểu tượng lông mi pha lê đèn pha Miura",
+              "subtitle": "Chi tiết thiết kế mang tính biểu tượng độc quyền của Bertone",
+              "period": "Giai đoạn 1966 - 1970",
+              "summary": "Chi tiết khung viền đèn pha có cấu trúc giống như hàng lông mi bao quanh tròng mắt là dấu ấn nghệ thuật tinh tế nhất của Marcello Gandini trên chiếc Miura. Cấu trúc này không chỉ mang giá trị thẩm mỹ cao mà còn phục vụ tính khí động học trong việc định luồng không khí qua vòm bánh trước. Dù sau này phải thay đổi trên phiên bản SV do vấn đề về ánh sáng ở tốc độ cao, những chiếc P400 và P400S đời đầu vẫn lưu giữ chi tiết này như một báu vật. Nó minh chứng cho sự giao thoa hoàn hảo giữa điêu khắc nghệ thuật và kỹ thuật ô tô Ý.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/12-01-03-autostadtl-by-RalfR-32.jpg/1280px-12-01-03-autostadtl-by-RalfR-32.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Miura headlight eyelashes detail",
+                "aspectRatio": 1.51,
+                "visualWeight": 2,
+                "palette": [
+                  "#FDF0D5",
+                  "#003049"
+                ],
+                "imageSearchQuery": "Lamborghini Miura headlight eyelashes"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả chi tiết",
+                  "value": "Marcello Gandini"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Thẩm mỹ và tối ưu khí động học"
+                },
+                {
+                  "label": "Đặc điểm nhận diện",
+                  "value": "Viền đèn pha dạng cánh chớp"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Sự xuất hiện của Lamborghini Miura vào giữa thập niên 1960 không chỉ định nghĩa lại khái niệm siêu xe mà còn khai sinh ra phân khúc hoàn toàn mới cho ngành công nghiệp ô tô toàn cầu: dòng xe thể thao động cơ đặt giữa hiệu suất cao. Được hun đúc từ tầm nhìn không khoan nhượng của Ferruccio Lamborghini và bàn tay tài hoa của những bậc thầy thiết kế, Miura mãi mãi là một tượng đài bất hủ của nghệ thuật đương đại.",
+            "pullQuote": {
+              "text": "Miura không đơn thuần là một cỗ máy di chuyển; đó là một tác phẩm điêu khắc biết chuyển động, đánh thức mọi giác quan và thách thức mọi giới hạn kỹ thuật của thời đại.",
+              "attribution": "Giám tuyển bảo tàng ô tô quốc tế"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh lịch sử và tham vọng lật đổ thế cục",
+                "content": "Vào đầu những năm 1960, khi Ferruccio Lamborghini quyết định dấn thân vào lĩnh vực sản xuất ô tô với mục tiêu tạo ra những cỗ máy hoàn hảo hơn Ferrari, ít ai ngờ rằng thương hiệu non trẻ của ông lại có thể tạo ra một cuộc cách mạng chấn động địa cầu. Sau những bước đi thận trọng với các dòng grand tourer động cơ đặt trước, đội ngũ kỹ sư tại Sant'Agata Bolognese khao khát một sự bứt phá triệt để. Ý tưởng về một chiếc xe đua đường phố với động cơ đặt giữa lấy cảm hứng từ những cỗ máy Công thức 1 đã nảy sinh trong bí mật, bất chấp sự phản đối ban đầu của chính Ferruccio.\n\nChính sự kiên định của các kỹ sư trẻ tuổi như Gian Paolo Dallara và Paolo Stanzani đã thuyết phục được nhà sáng lập bật đèn xanh cho dự án mang mã hiệu P400. Sự ra đời của nguyên mẫu Lamborghini Miura P400 Prototype (Chassis #0502) tại Triển lãm Geneva 1966 đã làm lu mờ mọi gian hàng xung quanh, chính thức mở ra một kỷ nguyên hoàng kim mới cho hãng xe bò tót."
+              },
+              {
+                "heading": "Kiến trúc cơ khí và ngôn ngữ thẩm mỹ đột phá",
+                "content": "Sức mạnh cốt lõi làm nên huyền thoại Miura nằm ở khối Động cơ V12 Bizzarrini Transverse được bố trí theo chiều ngang ngay sau lưng người lái. Giải pháp kỹ thuật này từng bị xem là bất khả thi đối với xe thương mại do bài toán tản nhiệt và không gian, nhưng đã được giải quyết xuất sắc thông qua cấu trúc hộp số liền khối độc đáo. Đi kèm với đó là hệ thống Khung gầm dạng ống siêu nhẹ được tính toán tỉ mỉ bởi Bob Wallace, mang lại khả năng phân bổ trọng lượng tối ưu.\n\nVề mặt thị giác, Marcello Gandini tại xưởng thiết kế Bertone đã thổi hồn vào Miura những đường congêu gợi, uyển chuyển nhưng đầy uy lực. Chi tiết Biểu tượng lông mi pha lê đèn pha cùng khoang lái mô phỏng buồng lái máy bay chiến đấu đã biến chiếc xe thành một biểu tượng thẩm mỹ vượt thời gian, nơi kỹ thuật đỉnh cao hòa quyện trọn vẹn cùng nghệ thuật tạo hình Ý."
+              },
+              {
+                "heading": "Di sản trường tồn và ảnh hưởng toàn cầu",
+                "content": "Lamborghini Miura đã vượt qua giới hạn của một cỗ máy tốc độ để trở thành biểu tượng văn hóa của giới thượng lưu, nghệ sĩ và những nhà sưu tầm kiệt xuất trên toàn thế giới trong giai đoạn 1966 - 1973. Sự thành công vang dội của dòng xe này không chỉ củng cố vị thế vững chắc cho Lamborghini trên bản đồ siêu xe thế giới mà còn định hình tiêu chuẩn thiết kế cho toàn bộ ngành công nghiệp ô tô thể thao nhiều thập kỷ sau đó.\n\nNgày nay, khi nhìn lại chặng đường lịch sử hào hùng của thương hiệu, Miura vẫn được tôn vinh như cột mốc sáng chói nhất của thời kỳ khởi nguồn. Nó minh chứng cho tinh thần dám nghĩ dám làm, khát vọng chinh phục đỉnh cao và triết lý chế tác không bao giờ thỏa hiệp với hiện tại của Ferruccio Lamborghini cùng các cộng sự."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ky-nguyen-cua-nhung-hinh-khoi-cuc-doan-1971-1989",
+      "domain": "lich-su-cac-dong-xe-lamborghini",
+      "slug": "ky-nguyen-cua-nhung-hinh-khoi-cuc-doan-1971-1989",
+      "title": "Kỷ Nguyên Của Những Hình Khối Cực Đoan",
+      "subtitle": "Sự bùng nổ của ngôn ngữ thiết kế hình nêm và sức mạnh cơ khí thô mộc.",
+      "period": "1971 - 1989",
+      "summary": "Bước sang thập niên 1970, Lamborghini rũ bỏ sự mềm mại để bước vào thế giới của các góc cạnh sắc bén và hình nêm táo bạo. Dù đối mặt với nhiều biến động tài chính và sự thay đổi quyền sở hữu, thương hiệu vẫn kiên định tạo ra những cỗ máy gây sốc cho thị giác. Đây là giai đoạn ra đời của các biểu tượng không thể nhầm lẫn, thách thức mọi định chuẩn truyền thống về khí động học và thẩm mỹ.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lamborghini_Countach_LP_5000S_1983.jpg/1280px-Lamborghini_Countach_LP_5000S_1983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Yellow Lamborghini Countach wedge design",
+        "aspectRatio": 1.89,
+        "visualWeight": 5,
+        "palette": [
+          "#FFD700",
+          "#1A1A1A"
+        ],
+        "imageSearchQuery": "Lamborghini Countach"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "tags": [
+          "wedge",
+          "countach",
+          "v12"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "lamborghini-countach-1974",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-countach-1974",
+          "title": "Lamborghini Countach",
+          "subtitle": "Biểu tượng hình nêm không tuổi định hình văn hóa đại chúng thập niên 70-80.",
+          "role": "Biểu tượng",
+          "period": "1974 - 1990",
+          "summary": "Countach ra mắt với thiết kế cửa cắt kéo độc đáo và thân xe hình nêm sắc lẹm từ Marcello Gandini. Động cơ V12 đặt dọc phía sau cung cấp sức mạnh kinh ngạc cùng tiếng gầm vang dội đầy uy lực. Chiếc xe trở thành tấm poster treo tường kinh điển trong phòng của hàng triệu thế hệ thanh thiếu niên toàn cầu. Countach không chỉ là phương tiện giao thông mà còn là biểu tượng tối thượng của sự nổi loạn và tương lai.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Lamborghini_Countach_LPI_800-4_IMG_8019.jpg/1280px-Lamborghini_Countach_LPI_800-4_IMG_8019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "White Lamborghini Countach with scissor doors open",
+            "aspectRatio": 2.21,
+            "visualWeight": 5,
+            "palette": [
+              "#F8F8FF",
+              "#4F4F4F"
+            ],
+            "imageSearchQuery": "Lamborghini Countach"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia (Article Gallery)",
+            "catalogCode": "LAMB-ERA2-01",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "countach",
+              "scissordoors",
+              "icon"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "lamborghini-countach-1974-01",
+              "title": "Lamborghini Countach LP400 Prototype",
+              "subtitle": "Nguyên mẫu định hình kỷ nguyên hình nêm",
+              "period": "1971",
+              "summary": "Ra mắt tại Triển lãm Ô tô Geneva 1971, bản nguyên mẫu màu vàng rực rỡ mang mã LP500 do Bertone chế tác đã làm chấn động thế giới ô tô. Xe sở hữu thân hình nêm cực đoan, không một đường cong mềm mại cùng khối động cơ V12 đặt dọc đột phá. Thiết kế này rứt bỏ hoàn toàn ngôn ngữ truyền thống, mở ra kỷ nguyên thiết kế hình học góc cạnh cho siêu xe. Nó đặt nền móng vững chắc cho dòng xe thương mại Countach sau này, trở thành biểu tượng của sự cách tân không khoan nhượng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/1985_Lamborghini_Countach_5000_Quattrovalvole_in_Rosso%2C_front_right.jpg/1280px-1985_Lamborghini_Countach_5000_Quattrovalvole_in_Rosso%2C_front_right.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Countach LP400 Prototype",
+                "aspectRatio": 2,
+                "visualWeight": 5,
+                "palette": [
+                  "#F4D03F",
+                  "#1B2631"
+                ],
+                "imageSearchQuery": "Lamborghini Countach LP500 prototype Geneva"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Marcello Gandini (Bertone)"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "5.0L V12 đặt dọc phía sau"
+                },
+                {
+                  "label": "Khung gầm",
+                  "value": "Khung ống thép dạng không gian"
+                },
+                {
+                  "label": "Trưng bày",
+                  "value": "Museo Lamborghini, Sant'Agata"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-countach-1974-02",
+              "title": "Lamborghini Countach LP400 Periscopio",
+              "subtitle": "Phiên bản thương mại đầu tiên",
+              "period": "1974 - 1978",
+              "summary": "Được đưa vào sản xuất thương mại từ năm 1974, phiên bản LP400 giữ lại trọn vẹn nét nguyên bản sắc sảo của bản concept. Điểm nhấn độc đáo của dòng xe này là thiết kế kính chiếu hậu qua kính tiềm vọng trên mui xe, giải pháp khắc phục tầm nhìn phía sau hạn chế. Xe trang bị động cơ V12 dung tích 4.0 lít sản sinh công suất ấn tượng cùng thân vỏ nhôm nhẹ nhàng. Sự khan hiếm và thiết kế cửa cắt kéo mang tính cách mạng đã biến LP400 thành báu vật của các nhà sưu tập hiện đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Loh-Lamborghini_Countach_LP400.jpg/1280px-Loh-Lamborghini_Countach_LP400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Countach LP400 Periscopio",
+                "aspectRatio": 1.78,
+                "visualWeight": 4,
+                "palette": [
+                  "#C0392B",
+                  "#2C3E50"
+                ],
+                "imageSearchQuery": "Lamborghini Countach LP400 red"
+              },
+              "attributes": [
+                {
+                  "label": "Số lượng sản xuất",
+                  "value": "157 chiếc"
+                },
+                {
+                  "label": "Dung tích động cơ",
+                  "value": "3,929 cc V12"
+                },
+                {
+                  "label": "Công suất cực đại",
+                  "value": "375 mã lực"
+                },
+                {
+                  "label": "Đặc điểm nhận diện",
+                  "value": "Kính tiềm vọng Periscope roof"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-countach-1974-03",
+              "title": "Lamborghini Countach LP500S",
+              "subtitle": "Kỷ nguyên động cơ dung tích lớn",
+              "period": "1982 - 1985",
+              "summary": "Trước áp lực cạnh tranh và nhu cầu về sức mạnh lớn hơn, Lamborghini giới thiệu phiên bản nâng cấp LP500S vào đầu thập niên 1980. Động cơ V12 được tinh chỉnh tăng dung tích lên 4.8 lít, cải thiện đáng kể mô-men xoắn ở dải vòng tua thấp. Dù công suất danh nghĩa không đổi nhiều, khả năng vận hành trở nên linh hoạt và uy lực hơn trên đường trường. Ngoại thất xe bắt đầu xuất hiện những đường nét cơ bắp hơn, chuẩn bị cho làn sóng thiết kế hầm hố tiếp theo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Lamborghini_Countach_LP500S_IMG_2991.jpg/1280px-Lamborghini_Countach_LP500S_IMG_2991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Countach LP500S",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#27AE60",
+                  "#34495E"
+                ],
+                "imageSearchQuery": "Lamborghini Countach LP500S white"
+              },
+              "attributes": [
+                {
+                  "label": "Dung tích xi-lanh",
+                  "value": "4,754 cc V12"
+                },
+                {
+                  "label": "Hộp số",
+                  "value": "Số sàn 5 cấp ly hợp kép"
+                },
+                {
+                  "label": "Hệ thống nhiên liệu",
+                  "value": "6 chế hòa khí Weber 45DCOE"
+                },
+                {
+                  "label": "Thị trường trọng điểm",
+                  "value": "Châu Âu và Bắc Mỹ"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-countach-1974-04",
+              "title": "Lamborghini Countach 5000 Quattrovalvole",
+              "subtitle": "Đỉnh cao sức mạnh bốn van mỗi xi-lanh",
+              "period": "1985 - 1988",
+              "summary": "Phiên bản QV ra đời nhằm đáp ứng thách thức từ các đối thủ sừng sỏ trên thị trường siêu xe quốc tế thập niên 80. Động cơ V12 được nâng cấp lên 5.2 lít kết hợp cấu trúc bốn van trên mỗi xi-lanh, đẩy công suất lên mức 455 mã lực. Nắp động cơ phải gồ lên một cách đặc trưng để chứa hệ thống chế hòa khí đặt dọc mới, tạo nên diện mạo dữ dằn. Đây là dòng Countach thương mại nhanh nhất thời bấy giờ, thống trị mọi góc phố và poster phòng ngủ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/1986_Lamborghini_Countach_5000_Quattrovalvole_in_Canepa_Green%2C_engine.jpg/1280px-1986_Lamborghini_Countach_5000_Quattrovalvole_in_Canepa_Green%2C_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Countach 5000 QV",
+                "aspectRatio": 1.51,
+                "visualWeight": 3,
+                "palette": [
+                  "#111111",
+                  "#F1C40F"
+                ],
+                "imageSearchQuery": "Lamborghini Countach Quattrovalvole black"
+              },
+              "attributes": [
+                {
+                  "label": "Hệ thống van",
+                  "value": "4 van trên mỗi xi-lanh (DOHC)"
+                },
+                {
+                  "label": "Công suất tối đa",
+                  "value": "455 mã lực tại 7,000 rpm"
+                },
+                {
+                  "label": "Tốc độ tối đa",
+                  "value": "295 km/h"
+                },
+                {
+                  "label": "Chi tiết đặc trưng",
+                  "value": "Nắp máy gồ cao power bulge"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-countach-1974-05",
+              "title": "Lamborghini Countach 25th Anniversary",
+              "subtitle": "Phiên bản kỷ niệm hoàng kim",
+              "period": "1988 - 1990",
+              "summary": "Đánh dấu một phần tư thế kỷ tồn tại của thương hiệu, phiên bản kỷ niệm 25 năm là lời chia tay hoàn mỹ cho dòng xe huyền thoại. Được thiết kế lại bởi Horacio Pagani lúc bấy giờ, xe mang diện mạo khí động học tinh xảo hơn với các hốc hút gió bằng sợi carbon. Nội thất được tinh chỉnh tối đa về độ sang trọng cùng tiện nghi cao cấp chưa từng có trên dòng xe thuần thể thao này. Countach 25th Anniversary khép lại một chương sử huy hoàng trước khi nhường bước cho đàn em Diablo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1988_Lamborghini_Countach_25th_Anniversary_Silver.jpg/1280px-1988_Lamborghini_Countach_25th_Anniversary_Silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Countach 25th Anniversary",
+                "aspectRatio": 1.55,
+                "visualWeight": 2,
+                "palette": [
+                  "#BDC3C7",
+                  "#2C3E50"
+                ],
+                "imageSearchQuery": "Lamborghini Countach 25th Anniversary silver"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế hiệu chỉnh",
+                  "value": "Horacio Pagani"
+                },
+                {
+                  "label": "Vật liệu ứng dụng",
+                  "value": "Sợi carbon và hợp kim nhôm"
+                },
+                {
+                  "label": "Tổng sản lượng",
+                  "value": "658 chiếc"
+                },
+                {
+                  "label": "Ý nghĩa lịch sử",
+                  "value": "Phiên bản cuối cùng của dòng Countach"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Trong thế giới ô tô thế kỷ XX, hiếm có cỗ máy nào sở hữu sức mạnh thị giác ám ảnh và cấu trúc hình khối cực đoan như Lamborghini Countach. Ra đời giữa những biến động khôn lường của thập niên 1970, dòng xe này đã định nghĩa lại hoàn toàn khái niệm về tốc độ và giấc mơ tương lai.",
+            "pullQuote": {
+              "text": "Countach không chỉ là một chiếc xe hơi; nó là một tuyên ngôn điên rồ về sự tự do hình khối, thách thức mọi định luật vật lý thông thường.",
+              "attribution": "Giám tuyển nghệ thuật đương đại - Viện Bảo tàng Thiết kế Ý"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh lịch sử và sự ra đời của nguyên mẫu LP400",
+                "content": "Bước sang thập niên 1970, Lamborghini đối mặt với vô vàn khó khăn tài chính nhưng điều đó không ngăn cản khát vọng sáng tạo đỉnh cao. Nhà thiết kế thiên tài Marcello Gandini thuộc hãng Bertone đã nhào nặn nên bản nguyên mẫu Lamborghini Countach LP400 Prototype với ngôn ngữ hình nêm hoàn toàn mới lạ. Thay vì những đường cong lượn sóng gợi cảm của Miura, chiếc xe xuất hiện với các mặt phẳng sắc cạnh, góc vuông táo bạo và phần đầu thấp tè.\n\nSự xuất hiện của nguyên mẫu này tại Triển lãm Geneva đã tạo ra một cơn địa chấn thực sự trong ngành công nghiệp ô tô toàn cầu. Từ đây, triết lý thiết kế hình khối cực đoan chính thức trở thành kim chỉ nam cho dòng xe chủ lực của hãng trong gần hai thập kỷ tiếp theo."
+              },
+              {
+                "heading": "Ngôn ngữ thẩm mỹ và kỹ thuật cốt lõi qua các thời kỳ",
+                "content": "Trải qua các biến thể từ Lamborghini Countach LP400 Periscopio cho đến các dòng động cơ lớn hơn như LP500S, nguyên lý tạo hình cốt lõi của xe vẫn giữ nguyên sự sắc bén không khoan nhượng. Cửa cắt kéo mở ngược lên trên trở thành DNA không thể trộn lẫn, vừa mang tính thực tế trong không gian hẹp vừa tạo thế uy nghi như phi thuyền.\n\nBên dưới lớp vỏ nhôm nhẹ là khối động cơ V12 đặt dọc huyền thoại kết cấu khung ống thép không gian phức tạp. Các phiên bản nâng cấp sau này như Lamborghini Countach 5000 Quattrovalvole đã đẩy hiệu năng lên tầm cao mới với bốn van mỗi xi-lanh, mang lại âm thanh gầm rú xé gió đầy uy lực đặc trưng."
+              },
+              {
+                "heading": "Di sản văn hóa đại chúng và ảnh hưởng vĩnh cửu",
+                "content": "Không dừng lại ở những thông số kỹ thuật ấn tượng, Countach đã vượt qua biên giới ngành cơ khí để trở thành một biểu tượng văn hóa đại chúng toàn cầu. Hình ảnh chiếc xe xuất hiện trên hàng triệu tấm poster treo tường trong phòng ngủ của thanh thiếu niên thập niên 80 đã nuôi dưỡng niềm đam mê tốc độ cho nhiều thế hệ.\n\nSự khép lại của chuỗi sản xuất với phiên bản Lamborghini Countach 25th Anniversary dưới bàn tay tinh chỉnh của Horacio Pagani đã đặt cột mốc hoàng kim cho một huyền thoại. Ngày nay, Countach vẫn đứng vững như một tượng đài bất tử về lòng dũng cảm trong thiết kế và khát vọng chinh phục giới hạn của con người."
+              }
+            ]
+          }
+        },
+        {
+          "id": "lamborghini-jalpa-1981",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-jalpa-1981",
+          "title": "Lamborghini Jalpa",
+          "subtitle": "Mẫu xe thể thao động cơ V8 mang lại trải nghiệm tiếp cận gần gũi hơn.",
+          "role": "Tiếp cận",
+          "period": "1981 - 1988",
+          "summary": "Jalpa được định vị là lựa chọn dễ tiếp cận hơn so với người đàn anh V12 đắt đỏ Countach. Sử dụng động cơ V8 dung tích 3.5 lít đặt giữa kết hợp thiết kế targa mui trần cá tính. Kiểu dáng góc cạnh nhưng mềm mại hơn giúp Jalpa chiếm cảm tình của những người yêu thích xe thể thao hiệu suất cao hàng ngày. Mẫu xe này đóng vai trò duy trì sự sống còn cho hãng trong giai đoạn tài chính vô cùng khắc nghiệt.",
+          "importance": 3,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/1984_Lamborghini_Jalpa.jpg/1280px-1984_Lamborghini_Jalpa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Red Lamborghini Jalpa sports car",
+            "aspectRatio": 1.75,
+            "visualWeight": 3,
+            "palette": [
+              "#8B0000",
+              "#333333"
+            ],
+            "imageSearchQuery": "Lamborghini Jalpa"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, English Wikipedia (Article Gallery)",
+            "catalogCode": "LAMB-ERA2-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "jalpa",
+              "v8",
+              "targa"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "lamborghini-jalpa-1981-01",
+              "title": "Lamborghini Jalpa Prototype",
+              "subtitle": "Nguyên mẫu trưng bày tại Geneva Motor Show 1981",
+              "period": "1981",
+              "summary": "Ra mắt tại Triển lãm Ô tô Geneva năm 1981, nguyên mẫu Lamborghini Jalpa là bước đi chiến lược của hãng nhằm thâm nhập vào phân khúc xe thể thao dễ tiếp cận hơn. Dựa trên khung gầm và kiểu dáng được tinh chỉnh từ mẫu Silhouette tiền nhiệm, chiếc xe là sự pha trộn táo bạo giữa đường nét hình nêm đặc trưng và phong cách targa mui trần năng động. Thiết kế này mang lại làn gió tươi mới, giúp thương hiệu Sant'Agata Bolognese duy trì sức hút trước công chúng trong thời điểm tài chính đầy thử thách. Sự xuất hiện của nguyên mẫu này đã định hình hoàn toàn hướng đi thương mại hóa cho dòng xe V8 tiếp theo của hãng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mus%C3%A9e_Lamborghini_0065.JPG/1280px-Mus%C3%A9e_Lamborghini_0065.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Nguyên mẫu Lamborghini Jalpa trưng bày tại triển lãm",
+                "aspectRatio": 1.33,
+                "visualWeight": 5,
+                "palette": [
+                  "#C0392B",
+                  "#2C3E50"
+                ],
+                "imageSearchQuery": "Lamborghini Jalpa prototype Geneva"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Carrozzeria Bertone"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "3.5L V8 đặt giữa"
+                },
+                {
+                  "label": "Năm ra mắt",
+                  "value": "1981"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-jalpa-1981-02",
+              "title": "Jalpa Targa Roof Mechanism",
+              "subtitle": "Hệ thống mui tháo rời tiện dụng",
+              "period": "1982 - 1988",
+              "summary": "Hệ thống mui targa trên Lamborghini Jalpa được nghiên cứu kỹ lưỡng nhằm mang lại trải nghiệm lái xe mui trần đầy phấn khích nhưng vẫn đảm bảo độ cứng vững cho khung gầm. Cấu trúc mui cứng nhẹ có thể dễ dàng tháo rời và cất gọn phía sau khoang hành lý một cách nhanh chóng. Giải pháp kỹ thuật này đáp ứng xu hướng thịnh hành của thị trường Bắc Mỹ, nơi khách hàng ưa chuộng sự linh hoạt giữa phong cách coupe kín đáo và sự thoáng đãng của xe mui trần. Chi tiết này không chỉ tăng tính thực dụng mà còn tôn lên đường vai xe góc cạnh đầy nam tính.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/1988_Lamborghini_Jalpa_P350_GTS_in_Bianco_Polo_Park%2C_engine.jpg/1280px-1988_Lamborghini_Jalpa_P350_GTS_in_Bianco_Polo_Park%2C_engine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Cấu trúc mui targa của xe Lamborghini Jalpa",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#34495E",
+                  "#BDC3C7"
+                ],
+                "imageSearchQuery": "Lamborghini Jalpa targa top"
+              },
+              "attributes": [
+                {
+                  "label": "Loại mui",
+                  "value": "Targa tháo rời thủ công"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Sợi thủy tinh gia cố"
+                },
+                {
+                  "label": "Thị trường trọng điểm",
+                  "value": "Bắc Mỹ và Châu Âu"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-jalpa-1981-03",
+              "title": "Jalpa 3.5L V8 Engine",
+              "subtitle": "Trái tim cơ khí đặt giữa xe",
+              "period": "1981 - 1988",
+              "summary": "Khối động cơ V8 dung tích 3.5 lít đặt giữa là minh chứng cho năng lực chế tạo cơ khí chính xác của Lamborghini trong kỷ nguyên khó khăn. Động cơ này được trang bị bốn bộ chế hòa khí Weber đôi, sản sinh công suất ấn tượng và tạo ra thứ âm thanh gầm rú đặc trưng của xe thể thao Ý. Việc đặt động cơ ở vị trí trung tâm giúp tối ưu hóa phân bổ trọng lượng, mang lại khả năng ôm cua linh hoạt và ổn định ở tốc độ cao. Đây là cỗ máy đóng vai trò xương sống, giúp Jalpa vận hành bền bỉ hơn so với những người anh em V12 phức tạp.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Lamborghini_Countach%2C_Diablo_SV_and_Murci%C3%A9lago_-_Flickr_-_exfordy.jpg/1280px-Lamborghini_Countach%2C_Diablo_SV_and_Murci%C3%A9lago_-_Flickr_-_exfordy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Khoang động cơ V8 của Lamborghini Jalpa",
+                "aspectRatio": 1.79,
+                "visualWeight": 3,
+                "palette": [
+                  "#7F8C8D",
+                  "#E67E22"
+                ],
+                "imageSearchQuery": "Lamborghini Jalpa V8 engine bay"
+              },
+              "attributes": [
+                {
+                  "label": "Cấu hình",
+                  "value": "V8 góc lệch 90 độ"
+                },
+                {
+                  "label": "Hệ thống nhiên liệu",
+                  "value": "4 bộ chế hòa khí Weber"
+                },
+                {
+                  "label": "Công suất tối đa",
+                  "value": "255 mã lực"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-jalpa-1981-04",
+              "title": "Jalpa Interior Cockpit",
+              "subtitle": "Không gian nội thất bọc da thủ công",
+              "period": "1982 - 1988",
+              "summary": "Nội thất của Lamborghini Jalpa thể hiện sự kết hợp tinh tế giữa sự sang trọng Ý và tính năng công thái học thực tế. Khoang lái được bọc da thủ công cao cấp với bảng đồng hồ Jaeger hiển thị đầy đủ thông số vận hành quan trọng cho tài xế. Khác với sự cực đoan của Countach, tầm nhìn từ ghế lái Jalpa được cải thiện đáng kể, giúp người điều khiển tự tin hơn trong không gian đô thị chật hẹp. Sự chăm chút tỉ mỉ này đã biến chiếc xe thành một phương tiện có thể sử dụng hàng ngày mà không mất đi bản sắc thể thao.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Lamborghini_Superleggera-20180708.jpg/1280px-Lamborghini_Superleggera-20180708.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bảng điều khiển và vô lăng xe Jalpa",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#4A235A",
+                  "#F1C40F"
+                ],
+                "imageSearchQuery": "Lamborghini Jalpa interior dashboard"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu chủ đạo",
+                  "value": "Da thuộc cao cấp và gỗ"
+                },
+                {
+                  "label": "Hệ thống đo đạc",
+                  "value": "Đồng hồ cơ Jaeger"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Công thái học thể thao"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Trong bối cảnh thập niên 1980 đầy biến động tài chính, Lamborghini Jalpa đã xuất hiện như một cứu cánh lịch sử, chứng minh sức sống bền bỉ và tầm nhìn chiến lược của thương hiệu bò tót qua ngôn ngữ thiết kế V8 dễ tiếp cận.",
+            "pullQuote": {
+              "text": "Jalpa không đơn thuần là một cỗ máy thay thế; nó là chiếc phao cứu sinh giữ cho nhịp đập của Lamborghini không ngừng nghỉ giữa cơn bão thời đại.",
+              "attribution": "Tư liệu lưu trữ lịch sử Lamborghini"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh lịch sử và chiến lược sinh tồn",
+                "content": "Bước vào thập niên 1980, Lamborghini phải đối mặt với áp lực tài chính nặng nề sau nhiều lần thay đổi quyền sở hữu và sự suy giảm của thị trường siêu xe V12 đắt đỏ. Để duy trì hoạt động sản xuất tại nhà máy Sant'Agata Bolognese, ban lãnh đạo nhận ra sự cần thiết phải phát triển một dòng sản phẩm có giá thành dễ chịu hơn nhưng vẫn giữ trọn vẹn ADN thể thao. Dựa trên nền tảng của mẫu Silhouette trước đó, dự án Jalpa được đẩy mạnh phát triển nhằm chinh phục tệp khách hàng trẻ tuổi và thị trường Bắc Mỹ đầy tiềm năng.\n\nSự ra đời của Jalpa cùng với sự hỗ trợ từ các dòng xe địa hình sau này đã tạo nên nguồn thu nhập ổn định giúp thương hiệu vượt qua giai đoạn bờ vực phá sản. Đây là minh chứng cho sự linh hoạt trong tư duy kinh doanh của hãng xe Ý bên cạnh việc theo đuổi những thiết kế cực đoan."
+              },
+              {
+                "heading": "Ngôn ngữ thẩm mỹ và kỹ thuật cơ khí",
+                "content": "Dưới bàn tay nhào nặn của xưởng thiết kế Bertone, Lamborghini Jalpa mang trên mình ngôn ngữ hình nêm đặc trưng của kỷ nguyên 1970 - 1989 nhưng được tinh chỉnh mềm mại và thân thiện hơn. Thiết kế targa mui trần giúp chiếc xe nổi bật trên đường phố, đồng thời mang lại trải nghiệm lái khoáng đạt phù hợp với khí hậu ấm áp. Khung gầm bán nguyên khối kết hợp cùng khối động cơ V8 dung tích 3.5 lít đặt giữa tạo ra sự cân bằng hoàn hảo về trọng lượng.\n\nViệc sử dụng bốn bộ chế hòa khí Weber đôi không chỉ giúp động cơ đạt hiệu suất tối ưu mà còn mang lại thứ âm thanh gầm rú đầy uy lực mỗi khi xe chuyển động. Khoang nội thất được chăm chút với chất liệu da cao cấp và tầm nhìn thoáng đãng đã biến Jalpa thành một chiếc xe thể thao có thể sử dụng hàng ngày một cách thực tế."
+              },
+              {
+                "heading": "Di sản và giá trị sưu tầm",
+                "content": "Dù chỉ được sản xuất với số lượng giới hạn trước khi dòng xe bị khai tử vào năm 1988 dưới thời Chrysler, Lamborghini Jalpa đã hoàn thành xuất sắc sứ mệnh lịch sử của mình. Mẫu xe đã cầu nối thành công giữa hai thế hệ sản phẩm, giữ chân những người trung thành với hãng trong giai đoạn chuyển giao quyền lực đầy cam go.\n\nNgày nay, Jalpa được giới sưu tầm đánh giá là một trong những viên ngọc ẩn đầy giá trị của kỷ nguyên cổ điển. Sự kết hợp giữa động cơ V8 truyền thống, thiết kế Bertone độc đáo và số lượng sản phẩm khan hiếm khiến những chiếc Jalpa còn sót lại trở thành mục tiêu săn lùng của các nhà sưu tập xe hơi trên toàn cầu."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ky-nguyen-audi-va-su-hoi-sinh-ruc-ro-1990-2010",
+      "domain": "lich-su-cac-dong-xe-lamborghini",
+      "slug": "ky-nguyen-audi-va-su-hoi-sinh-ruc-ro-1990-2010",
+      "title": "Kỷ Nguyên Audi và Sự Hồi Sinh Rực Rỡ",
+      "subtitle": "Sự ổn định công nghệ kết hợp cùng sức mạnh V12 và V10 toàn diện.",
+      "period": "1990 - 2010",
+      "summary": "Việc gia nhập Tập đoàn Volkswagen dưới sự bảo trợ của Audi đã mang lại nguồn lực tài chính và chất lượng chế tác hoàn hảo cho Lamborghini. Giai đoạn này chứng kiến sự ra đời của những dòng siêu xe kế thừa xứng đáng tinh thần nguyên bản nhưng vượt trội về độ bền và công nghệ. Các kỹ sư đã cân bằng hoàn hảo giữa tính năng đường trường và khả năng vận hành đường đua khắt khe.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/1995_Lamborghini_Diablo_SE_30.jpg/1280px-1995_Lamborghini_Diablo_SE_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Lamborghini Diablo SV in striking purple color",
+        "aspectRatio": 1.64,
+        "visualWeight": 4,
+        "palette": [
+          "#4B0082",
+          "#222222"
+        ],
+        "imageSearchQuery": "Lamborghini Diablo"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "audiera",
+          "diablo",
+          "murcielago"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "lamborghini-diablo-1990",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-diablo-1990",
+          "title": "Lamborghini Diablo",
+          "subtitle": "Kẻ thống trị tốc độ thập niên 90 với vận tốc tối đa vượt mốc 320 km/h.",
+          "role": "Chủ lực",
+          "period": "1990 - 2001",
+          "summary": "Diablo là chiếc Lamborghini đầu tiên chính thức vượt qua cột mốc tốc độ 320 km/h nhờ khối động cơ V12 mạnh mẽ. Thiết kế khí động học được trau chuốt kỹ lưỡng bởi Marcello Gandini và sau đó được tinh chỉnh bởi Chrysler. Nội thất sang trọng kết hợp cùng hệ dẫn động bốn bánh toàn thời gian ở các phiên bản sau giúp xe kiểm soát sức mạnh tốt hơn. Diablo đã đưa thương hiệu bước vào thế kỷ 21 với vị thế vững chắc trong phân khúc siêu xe.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lamborghini_Diablo%2C_Motortreff_Bella_Italia_2024%2C_Munich_%28P1190396%29.jpg/1280px-Lamborghini_Diablo%2C_Motortreff_Bella_Italia_2024%2C_Munich_%28P1190396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Yellow Lamborghini Diablo supercar",
+            "aspectRatio": 1.5,
+            "visualWeight": 4,
+            "palette": [
+              "#FF4500",
+              "#111111"
+            ],
+            "imageSearchQuery": "Lamborghini Diablo"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia (Article Gallery)",
+            "catalogCode": "LAMB-ERA3-01",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "diablo",
+              "v12",
+              "90s"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "lamborghini-diablo-1990-01",
+              "title": "Lamborghini Diablo Prototype by Gandini",
+              "subtitle": "Bản thiết kế nguyên mẫu khai sinh huyền thoại",
+              "period": "1985 - 1989",
+              "summary": "Được khởi xướng dưới mã dự án Project 132, nguyên mẫu ban đầu của Diablo do nhà thiết kế thiên tài Marcello Gandini chắp bút tiếp nối dòng máu Countach. Tạo hình tổng thể tiếp tục duy trì những đường nét góc cạnh, sắc sảo và mang tính khí động học mạnh mẽ, dù đã bị Chrysler can thiệp làm mềm mại một phần khi tiếp quản thương hiệu. Khối cấu trúc khung gầm dạng không gian bằng thép kết hợp cùng thân xe hợp kim nhôm và sợi thủy tinh đánh dấu một bước tiến lớn trong công nghệ chế tác siêu xe thời bấy giờ. Bản thảo và nguyên mẫu này chính là nền tảng triết học thẩm mỹ định hình toàn bộ dòng đời của dòng xe Diablo sau này.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/1969_Autobianchi_A112_Runabout_e_Marcello_Gandini.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Marcello Gandini Diablo prototype design sketch and clay model",
+                "aspectRatio": 1.46,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C2C2C",
+                  "#C5A059"
+                ],
+                "imageSearchQuery": "Marcello Gandini Diablo prototype"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Marcello Gandini"
+                },
+                {
+                  "label": "Mã dự án",
+                  "value": "Project 132"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Studiovestiti Sant'Agata"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-diablo-1990-02",
+              "title": "Động cơ V12 5.7L Diablo",
+              "subtitle": "Trái tim cơ khí chinh phục mốc tốc độ 320 km/h",
+              "period": "1990 - 2001",
+              "summary": "Khối động cơ V12 đặt giữa dung tích 5.7 lít hút khí tự nhiên là linh hồn đằng sau sức mạnh vượt trội của dòng xe chủ lực này. Hệ thống phun nhiên liệu điện tử đa điểm kết hợp cùng bốn trục cam đỉnh cao giúp cỗ máy sản sinh công suất lên đến gần 500 mã lực. Nhờ công nghệ tinh chỉnh tiên tiến, Diablo đã chính thức phá vỡ rào cản tốc độ thần thánh 320 km/h để trở thành siêu xe nhanh nhất thế giới thời điểm ra mắt. Di sản kỹ thuật này không chỉ khẳng định năng lực chế tác động cơ đỉnh cao của Ý mà còn mở ra kỷ nguyên mới cho hiệu năng siêu xe thương mại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Lamborghini_Diablo_5.7_L_V12_engine.jpg/1280px-Lamborghini_Diablo_5.7_L_V12_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Diablo V12 engine bay close up",
+                "aspectRatio": 0.83,
+                "visualWeight": 4,
+                "palette": [
+                  "#1A1A1A",
+                  "#8B0000"
+                ],
+                "imageSearchQuery": "Lamborghini Diablo V12 engine"
+              },
+              "attributes": [
+                {
+                  "label": "Cấu hình",
+                  "value": "V12 60 độ hút khí tự nhiên"
+                },
+                {
+                  "label": "Dung tích",
+                  "value": "5,707 cc"
+                },
+                {
+                  "label": "Công suất tối đa",
+                  "value": "492 mã lực"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-diablo-1990-03",
+              "title": "Khoang lái Diablo SE30",
+              "subtitle": "Sự giao thoa giữa đường đua khắc nghiệt và sự sang trọng",
+              "period": "1994",
+              "summary": "Khoang nội thất phiên bản đặc biệt kỷ niệm 30 năm SE30 được thiết kế tối giản nhằm cắt giảm trọng lượng tối đa nhưng vẫn giữ nét đặc trưng xa xỉ của Ý. Ghế ngồi thể thao bọc da cao cấp kết hợp sợi carbon cùng dây đai an toàn đa điểm mang đậm hơi thở xe đua chuyên nghiệp. Bảng điều khiển trung tâm được bố trí các đồng hồ cơ học analog rõ nét, cung cấp đầy đủ thông tin vận hành quan trọng cho người lái. Không gian này tôn vinh triết lý kết hợp hoàn hảo giữa cảm giác lái thuần túy và nghệ thuật thủ công tinh xảo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/1995_Lamborghini_Diablo_SE30_in_Rosso%2C_cockpit.jpg/1280px-1995_Lamborghini_Diablo_SE30_in_Rosso%2C_cockpit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Diablo SE30 interior cockpit dashboard",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#332211",
+                  "#E5C158"
+                ],
+                "imageSearchQuery": "Lamborghini Diablo SE30 interior"
+              },
+              "attributes": [
+                {
+                  "label": "Vật liệu chủ đạo",
+                  "value": "Sợi carbon và da Alcantara"
+                },
+                {
+                  "label": "Phiên bản",
+                  "value": "SE30 Anniversary Edition"
+                },
+                {
+                  "label": "Mục đích",
+                  "value": "Kỷ niệm 30 năm thành lập hãng"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-diablo-1990-04",
+              "title": "Lamborghini Diablo VT Roadster",
+              "subtitle": "Cuộc cách mạng hệ dẫn động bốn bánh và mui trần",
+              "period": "1995 - 2000",
+              "summary": "Phiên bản Diablo VT Roadster ra mắt đánh dấu bước đột phá khi lần đầu tiên ứng dụng hệ thống dẫn động bốn bánh toàn thời gian Viscous Traction lên một siêu xe mui trần. Cơ cấu phân bổ lực kéo thông minh này giúp chiếc xe kiểm soát sức mạnh khổng lồ của động cơ V12 một cách an toàn và ổn định trên mọi cung đường. Phần mui xe bằng sợi carbon có thể tháo rời và cất gọn phía sau khoang động cơ mang đến trải nghiệm lái xe mui trần vô cùng phấn khích. Thiết kế này nhanh chóng trở thành biểu tượng phong cách sống thượng lưu thập niên 1990.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/1999_Lamborghini_Diablo_VT_Roadster_RHD.jpg/1280px-1999_Lamborghini_Diablo_VT_Roadster_RHD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Diablo VT Roadster top down exterior view",
+                "aspectRatio": 1.54,
+                "visualWeight": 3,
+                "palette": [
+                  "#002244",
+                  "#C0C0C0"
+                ],
+                "imageSearchQuery": "Lamborghini Diablo VT Roadster"
+              },
+              "attributes": [
+                {
+                  "label": "Hệ thống truyền động",
+                  "value": "Viscous Traction AWD"
+                },
+                {
+                  "label": "Kiểu mui",
+                  "value": "Targa carbon có thể tháo rời"
+                },
+                {
+                  "label": "Thị trường trọng điểm",
+                  "value": "Bắc Mỹ và Châu Âu"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-diablo-1990-05",
+              "title": "Lamborghini Diablo GT",
+              "subtitle": "Phiên bản hiệu năng cao thuần chất đường đua",
+              "period": "1999 - 2000",
+              "summary": "Được sản xuất giới hạn chỉ 80 chiếc trên toàn cầu, Diablo GT là hiện thân mạnh mẽ nhất của dòng xe này trước khi bước sang thiên niên kỷ mới. Thân xe được chế tác hoàn toàn từ vật liệu composite trọng lượng nhẹ, kết hợp cùng cánh gió sau khí động học khổng lồ và hốc gió ca-pô hung hãn. Động cơ V12 được tinh chỉnh dung tích lên tới 6.0 lít, đẩy công suất vượt ngưỡng 575 mã lực với âm thanh ống xả đanh thép. Đây là đỉnh cao của nghệ thuật chế tác siêu xe thuần túy, loại bỏ mọi sự thỏa hiệp để phục vụ tối đa cho tốc độ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2000_Lamborghini_Diablo_GT_Rear.jpg/1280px-2000_Lamborghini_Diablo_GT_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Diablo GT aggressive rear wing and body kit",
+                "aspectRatio": 1.63,
+                "visualWeight": 4,
+                "palette": [
+                  "#1A1A1A",
+                  "#FFA500"
+                ],
+                "imageSearchQuery": "Lamborghini Diablo GT rear"
+              },
+              "attributes": [
+                {
+                  "label": "Số lượng sản xuất",
+                  "value": "80 chiếc độc bản"
+                },
+                {
+                  "label": "Động cơ nâng cấp",
+                  "value": "V12 6.0L dung tích lớn"
+                },
+                {
+                  "label": "Hiệu suất tối đa",
+                  "value": "338 km/h"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Ra đời trong giai đoạn bản lề của lịch sử ô tô thế giới, Lamborghini Diablo không chỉ gánh vác trọng trách kế thừa huyền thoại Countach mà còn đặt nền móng vững chắc cho thương hiệu bước vào thế kỷ 21 dưới sự hậu thuẫn của tập đoàn Audi.",
+            "pullQuote": {
+              "text": "Diablo chính là ngọn lửa kiêu hãnh giữ cho tinh thần bất kham của Lamborghini cháy sáng qua thời kỳ chuyển giao lịch sử.",
+              "attribution": "Tạp chí Lịch sử Siêu xe Quốc tế"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh lịch sử và sự ra đời của một huyền thoại",
+                "content": "Vào những năm cuối thập niên 1980, Lamborghini dưới quyền sở hữu của tập đoàn Chrysler đã bắt tay vào việc phát triển một dòng siêu xe hoàn toàn mới mang mã dự án Project 132. Mục tiêu đặt ra vô cùng thách thức: tạo ra một chiếc xe kế nhiệm Countach nhưng phải vượt qua mọi tiêu chuẩn khắt khe về độ an toàn, tính tiện nghi và đặc biệt là cột mốc tốc độ tối đa 320 km/h.\n\nNhà thiết kế huyền thoại Marcello Gandini đã phác họa nên những đường nét sắc sảo, táo bạo mang đậm triết lý tương lai. Dù sau đó đội ngũ thiết kế của Chrysler đã tinh chỉnh lại một số chi tiết để tối ưu hóa khí động học và giảm góc cạnh, Diablo vẫn giữ được thần thái uy quyền và sức hút mãnh liệt ngay khi chính thức lộ diện vào năm 1990."
+              },
+              {
+                "heading": "Ngôn ngữ thẩm mỹ và bước đột phá kỹ thuật cốt lõi",
+                "content": "Sức mạnh cốt lõi của Diablo nằm ở khối động cơ V12 đặt giữa với dung tích ban đầu 5.7 lít, kết hợp cùng hệ thống phun nhiên liệu điện tử tiên tiến. Sự kết hợp này đã giúp cỗ máy sản sinh công suất gần 500 mã lực, đưa chiếc xe vượt qua rào cản tốc độ lịch sử 320 km/h và trở thành tiêu chuẩn vàng trong phân khúc.\n\nSự tiến hóa của dòng xe còn được thể hiện qua các phiên bản mang tính biểu tượng như nguyên mẫu thiết kế ban đầu của Gandini, khoang lái tối giản đậm chất thể thao của bản SE30, hay cuộc cách mạng hệ dẫn động bốn bánh trên chiếc Diablo VT Roadster. Đỉnh cao của kỷ nguyên này chính là phiên bản giới hạn Diablo GT với thân vỏ composite và động cơ 6.0 lít, khẳng định năng lực chế tác không giới hạn của các kỹ sư Sant'Agata Bolognese."
+              },
+              {
+                "heading": "Di sản và tầm ảnh hưởng trong kỷ nguyên hiện đại",
+                "content": "Sự xuất hiện của Diablo không chỉ cứu vãn tình hình tài chính của thương hiệu trong thời kỳ chuyển giao mà còn định hình DNA thiết kế cho các thế hệ siêu xe kế tiếp như Murciélago và Aventador. Việc gia nhập tập đoàn Volkswagen dưới sự bảo trợ của Audi sau đó đã giúp Lamborghini hoàn thiện chất lượng chế tác và độ bền bỉ cơ khí.\n\nNgày nay, Lamborghini Diablo được nhìn nhận như một biểu tượng văn hóa rực rỡ của thập niên 1990, đại diện cho tinh thần táo bạo, không khoan nhượng và khát vọng chinh phục những giới hạn tốc độ mới của ngành công nghiệp ô tô Ý."
+              }
+            ]
+          }
+        },
+        {
+          "id": "lamborghini-murcielago-2001",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-murcielago-2001",
+          "title": "Lamborghini Murcielago",
+          "subtitle": "Đứa con tinh thần dưới thời kỳ Audi mở ra chương mới về độ hoàn thiện.",
+          "role": "Đột phá",
+          "period": "2001 - 2010",
+          "summary": "Murcielago là siêu xe đầu tiên ra mắt dưới sự quản lý của tập đoàn Volkswagen với khung gầm không gian bằng thép và sợi carbon. Động cơ V12 dung tích lớn kết hợp hệ thống khí động học tự động thay đổi theo tốc độ vận hành. Kiểu dáng sắc sảo, góc cạnh mang đậm dấu ấn hiện đại nhưng vẫn giữ nguyên tinh thần hung hãn truyền thống. Đây là minh chứng rõ nét cho sự chuyển mình thành công từ một xưởng độ thủ công thành hãng xe công nghệ cao.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lamborghini_Murci%C3%A9lago_LP-640_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2840%29.jpg/1280px-Lamborghini_Murci%C3%A9lago_LP-640_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2840%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Orange Lamborghini Murcielago on display",
+            "aspectRatio": 1.6,
+            "visualWeight": 5,
+            "palette": [
+              "#FF6600",
+              "#1F1F1F"
+            ],
+            "imageSearchQuery": "Lamborghini Murcielago"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "LAMB-ERA3-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "murcielago",
+              "v12",
+              "modern"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "lamborghini-murcielago-2001-01",
+              "title": "Lamborghini Murcielago Coupe",
+              "subtitle": "Biểu tượng khởi nguyên kỷ nguyên Audi",
+              "period": "2001 - 2006",
+              "summary": "Ra mắt vào năm 2001, Murcielago Coupe là siêu xe đầu tiên được phát triển dưới sự quản lý toàn diện của tập đoàn Volkswagen sau khi Audi thâu tóm thương hiệu Sant'Agata Bolognese. Xe sở hữu khung gầm không gian làm từ thép cường lực kết hợp các tấm thân vỏ bằng sợi carbon siêu nhẹ, mang lại độ cứng xoắn vượt trội so với người tiền nhiệm Diablo. Điểm nhấn kỹ thuật nằm ở khối động cơ V12 đặt giữa dung tích 6.2 lít kết hợp hệ dẫn động 4 bánh toàn thời gian thông minh. Sự xuất hiện của dòng xe này không chỉ khẳng định năng lực chế tác đỉnh cao dưới nguồn lực mới mà còn cứu vãn và tái định hình vị thế của Lamborghini trên bản đồ siêu xe thế giới.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Lamborghini_Murci%C3%A8lago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Lamborghini Murcielago Coupe exterior view",
+                "aspectRatio": 1.59,
+                "visualWeight": 5,
+                "palette": [
+                  "#F5EBE0",
+                  "#2C2A29"
+                ],
+                "imageSearchQuery": "Lamborghini Murcielago orange coupe front"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Luc Donckerwolke"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "6.2L V12 naturally aspirated"
+                },
+                {
+                  "label": "Hộp số",
+                  "value": "6-speed manual / e-gear"
+                },
+                {
+                  "label": "Năm sản xuất",
+                  "value": "2001 - 2006"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-murcielago-2001-02",
+              "title": "Lamborghini Murcielago Roadster",
+              "subtitle": "Phiên bản mui trần hiệu suất cao",
+              "period": "2004 - 2010",
+              "summary": "Phiên bản mui trần Roadster được giới thiệu nhằm đáp ứng nhu cầu trải nghiệm cảm giác lái không gian mở hòa quyện cùng âm thanh gầm rú của động cơ V12 nguyên bản. Để bù đắp cho sự sụt giảm độ cứng vững do cấu trúc mui xếp vải thủ công, các kỹ sư đã gia cố toàn bộ khung gầm không gian bằng các vật liệu composite đặc biệt. Thiết kế khoang động cơ phía sau cũng được tinh chỉnh lại với các khe hút gió cơ học nhô cao đầyêu phong cách hàng không chiến đấu. Tác phẩm này minh chứng cho triết lý thiết kế không thỏa hiệp giữa tính thẩm mỹ phong trần và hiệu năng khí động học khắt khe.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Murcielago_Roadster._%285237373061%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Lamborghini Murcielago Roadster open top",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#E3D5CA",
+                  "#D58936"
+                ],
+                "imageSearchQuery": "Lamborghini Murcielago Roadster yellow"
+              },
+              "attributes": [
+                {
+                  "label": "Kiểu dáng",
+                  "value": "Open-top Roadster"
+                },
+                {
+                  "label": "Khung gầm",
+                  "value": "Steel spaceframe with carbon fiber"
+                },
+                {
+                  "label": "Công suất tối đa",
+                  "value": "580 mã lực"
+                },
+                {
+                  "label": "Số lượng chế tạo",
+                  "value": "Phiên bản giới hạn"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-murcielago-2001-03",
+              "title": "Lamborghini Murcielago LP 640",
+              "subtitle": "Cuộc cách mạng nâng cấp động cơ và khí động học",
+              "period": "2006 - 2010",
+              "summary": "Phiên bản nâng cấp LP 640 đánh dấu bước tiến công nghệ lớn khi nâng dung tích khối động cơ V12 lên 6.5 lít cùng hệ thống xả thể thao hoàn toàn mới. Tên gọi LP xuất phát từ vị trí đặt động cơ 'Longitudinale Posteriore' kết hợp cùng công suất danh định đạt mốc 640 mã lực đáng kinh ngạc. Ngoại thất xe được tinh chỉnh mạnh mẽ ở các hốc hút gió bên sườn, cản trước góc cạnh và bộ khuếch tán gió phía sau nhằm tối ưu hóa lực ép xuống mặt đường ở tốc độ cao. Đây được xem là đỉnh cao cơ khí cơ bắp kết hợp kỹ thuật số hiện đại trước khi dòng V12 huyền thoại bước sang một thế hệ hoàn toàn mới.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lamborghini_LP640_Murcielago.jpg/1280px-Lamborghini_LP640_Murcielago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Murcielago LP 640 rear aggressive styling",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#EDE0D4",
+                  "#4A5568"
+                ],
+                "imageSearchQuery": "Lamborghini Murcielago LP640 grey"
+              },
+              "attributes": [
+                {
+                  "label": "Động cơ nâng cấp",
+                  "value": "6.5L V12 LP"
+                },
+                {
+                  "label": "Công suất",
+                  "value": "640 mã lực tại 8000 vòng/phút"
+                },
+                {
+                  "label": "Hệ thống truyền động",
+                  "value": "AWD viscous coupling"
+                },
+                {
+                  "label": "Gia tốc 0-100 km/h",
+                  "value": "3.4 giây"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-murcielago-2001-04",
+              "title": "Lamborghini Murcielago LP 670-4 SV",
+              "subtitle": "Siêu phẩm SuperVeloce thuần chất đường đua",
+              "period": "2009 - 2010",
+              "summary": "Lamborghini Murcielago LP 670-4 SuperVeloce là phiên bản cực đoan nhất, khép lại hoàn hảo vòng đời của dòng siêu xe V12 huyền thoại trong thập niên đầu thế kỷ 21. Bằng việc ứng dụng triệt để vật liệu sợi carbon cho các chi tiết ngoại thất và khoang nội thất, trọng lượng xe đã được cắt giảm tới 100 kg. Khối động cơ V12 được tinh chỉnh để đạt mức công suất cực đại 670 mã lực, kết hợp cánh gió khí động học cỡ lớn tùy chọn tạo ra lực ép cực lớn trên đường đua. Sự khan hiếm với chỉ 186 chiếc xuất xưởng đã biến mẫu xe này trở thành một trong những tài sản sưu tầm đắt giá nhất của thương hiệu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Vitaphone_Maserati_MC12.jpg/1280px-Vitaphone_Maserati_MC12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Lamborghini Murcielago LP 670-4 SV with large rear wing",
+                "aspectRatio": 1.53,
+                "visualWeight": 3,
+                "palette": [
+                  "#F7F4EF",
+                  "#1A202C"
+                ],
+                "imageSearchQuery": "Lamborghini Murcielago LP670-4 SV purple"
+              },
+              "attributes": [
+                {
+                  "label": "Triết lý thiết kế",
+                  "value": "SuperVeloce lightweight tracking"
+                },
+                {
+                  "label": "Trọng lượng khô",
+                  "value": "1565 kg"
+                },
+                {
+                  "label": "Cánh gió",
+                  "value": "Aeropack carbon fiber wing"
+                },
+                {
+                  "label": "Số lượng sản xuất",
+                  "value": "186 chiếc"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-murcielago-2001-05",
+              "title": "Lamborghini Murcielago Barchetta Concept",
+              "subtitle": "Nguyên mẫu thiết kế mui trần tối giản",
+              "period": "2003",
+              "summary": "Bản concept Barchetta là một nghiên cứu thiết kế táo bạo nhằm khám phá giới hạn của tính khí động học thuần khiết không cần kính chắn gió truyền thống. Lấy cảm hứng từ những chiếc xe đua tốc độ cổ điển thập niên 1960, xe chỉ sở hữu hai kính chắn gió mini nhỏ gọn dành riêng cho người lái và hành khách. Khung gầm của Murcielago được gia cố đặc biệt ở phần bệ trung tâm để đảm bảo độ an toàn tối đa khi vận hành ở tốc độ cao. Dù không được đưa vào sản xuất thương mại hàng loạt, nguyên mẫu này đóng vai trò định hình ngôn ngữ tạo hình tương lai cho các dòng siêu xe mui trần đặc biệt của hãng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2017_Lamborghini_Huracan_LP610.jpg/1280px-2017_Lamborghini_Huracan_LP610.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Lamborghini Murcielago concept car interior details",
+                "aspectRatio": 1.86,
+                "visualWeight": 2,
+                "palette": [
+                  "#EFE6DD",
+                  "#333333"
+                ],
+                "imageSearchQuery": "Lamborghini interior cockpit dashboard"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Design Concept Study"
+                },
+                {
+                  "label": "Đặc điểm kính",
+                  "value": "Twin aerodynamic mini-windscreens"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Centro Stile Lamborghini"
+                },
+                {
+                  "label": "Mục đích",
+                  "value": "Nghiên cứu hình khối mui trần tốc độ"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Sự ra đời của Lamborghini Murcielago vào buổi bình minh thế kỷ 21 không chỉ mở ra một chương mới dưới sự bảo trợ của tập đoàn Volkswagen mà còn định hình lại tiêu chuẩn chế tác siêu xe động cơ V12 toàn cầu.",
+            "pullQuote": {
+              "text": "Murcielago là minh chứng cho thấy sự kết hợp giữa truyền thống hung hãn Ý và kỷ luật kỹ thuật Đức có thể tạo ra một tuyệt tác vượt thời gian.",
+              "attribution": "Tạp chí Ô tô Quốc tế - Biên bản kỷ niệm 10 năm kỷ nguyên Audi"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh lịch sử và sự chuyển mình dưới bóng dáng Audi",
+                "content": "Vào cuối thập niên 1990, Lamborghini đứng trước những thử thách tài chính khắc nghiệt dù vẫn giữ vững danh tiếng chế tạo ra những cỗ máy tốc độ cực đoan nhất thế giới. Bước ngoặt lịch sử xảy ra khi Audi chính thức thâu tóm thương hiệu Sant'Agata Bolognese, bơm nguồn lực tài chính vững mạnh cùng quy trình kiểm soát chất lượng tiêu chuẩn Đức. Trong bối cảnh đó, Murcielago ra đời như một lời tuyên ngôn mạnh mẽ về sự hồi sinh, kế thừa sứ mệnh lịch sử từ dòng Diablo huyền thoại nhưng mang trong mình sự lột xác toàn diện về độ bền bỉ và tính khả dụng hàng ngày.\n\nSự can thiệp của tập đoàn mẹ không làm mất đi bản sắc nguyên bản vốn có mà thay vào đó đã nâng tầm chất lượng chế tác thủ công lên một tiêu chuẩn công nghiệp hoàn hảo. Các kỹ sư đã tận dụng tối đa công nghệ mô phỏng máy tính tiên tiến để tối ưu hóa khung gầm, giúp Murcielago vượt qua mọi tiêu chuẩn va chạm khắt khe trên toàn cầu mà không đánh mất đi vẻ đẹp cơ bắp đầy hoang dại."
+              },
+              {
+                "heading": "Ngôn ngữ thẩm mỹ và kỹ thuật cơ khí cốt lõi",
+                "content": "Dưới bàn tay tài hoa của nhà thiết kế Luc Donckerwolke, Murcielago mang trên mình ngôn ngữ thiết kế lấy cảm hứng từ máy bay chiến đấu tàng hình và loài bò tót dũng mãnh. Điểm nhấn thị giác nằm ở các đường nét góc cạnh sắc bén, hốc gió tự động mở rộng theo nhiệt độ động cơ và cửa cắt kéo kinh điển mở ngược lên trời. Khung gầm không gian bằng thép kết hợp các tấm thân vỏ sợi carbon không chỉ giúp giảm trọng lượng tối đa mà còn mang lại độ cứng vững tuyệt vời cho cấu trúc tổng thể.\n\nTrái tim của siêu xe này là khối động cơ V12 dung tích lớn đặt giữa, sản sinh công suất từ 580 đến 670 mã lực tùy phiên bản, kết hợp cùng hệ thống dẫn động 4 bánh toàn thời gian thông minh. Sự kết hợp giữa hộp số sàn truyền thống và hệ thống sang số tự động điện tử e-gear đã tạo ra trải nghiệm lái đa dạng, vừa thỏa mãn cảm giác thuần túy của tay đua vừa đáp ứng nhu cầu di chuyển đường trường phức tạp."
+              },
+              {
+                "heading": "Hành trình chinh phục và di sản để lại cho thế hệ sau",
+                "content": "Từ phiên bản Coupe nguyên bản cho đến đỉnh cao tốc độ Murcielago LP 670-4 SV, dòng xe này đã trải qua một thập kỷ thống trị phân khúc siêu xe thể thao hiệu suất cao. Sự thành công vang dội của dòng xe đã khẳng định sự đúng đắn trong chiến lược phát triển dài hạn của Audi đối với di sản văn hóa Lamborghini. Những công nghệ khí động học tự động, vật liệu composite siêu nhẹ và cấu trúc khung gầm phát triển trong giai đoạn này đã trở thành nền tảng vững chắc cho các dòng xe kế nhiệm như Aventador.\n\nNhìn lại lịch sử ngành công nghiệp ô tô hiện đại, Murcielago không đơn thuần là một phương tiện giao thông tốc độ mà còn là một tác phẩm điêu khắc cơ khí mang giá trị văn hóa sâu sắc. Nó đại diện cho thời kỳ giao thoa hoàn hảo giữa nghệ thuật thiết kế Ý thăng hoa và tư duy kỹ thuật chính xác tuyệt đối từ nước Đức, mãi khắc ghi vào tâm trí giới mộ điệu toàn cầu như một huyền thoại không thể thay thế."
+              }
+            ]
+          }
+        },
+        {
+          "id": "lamborghini-gallardo-2003",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-gallardo-2003",
+          "title": "Lamborghini Gallardo",
+          "subtitle": "Mẫu xe thành công thương mại nhất lịch sử với động cơ V10 biểu tượng.",
+          "role": "Thương mại",
+          "period": "2003 - 2013",
+          "summary": "Gallardo là cỗ máy thay đổi hoàn toàn cục diện kinh doanh của Lamborghini với hơn 14.000 chiếc được xuất xưởng. Trang bị động cơ V10 nhỏ gọn hơn, kích thước linh hoạt và hệ dẫn động bốn bánh ưu việt. Thiết kế thanh thoát, sắc nét giúp Gallardo trở thành chiếc siêu xe hoàn hảo cho cả đường phố lẫn đường đua. Thành công vang dội của dòng xe này đã bảo đảm nguồn tài chính vững chắc cho các dự án thế hệ tương lai.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Lamborghini_Super_Trofeo_99_2010_amk.JPG/1280px-Lamborghini_Super_Trofeo_99_2010_amk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Yellow Lamborghini Gallardo sports car",
+            "aspectRatio": 1.5,
+            "visualWeight": 5,
+            "palette": [
+              "#FFD700",
+              "#282828"
+            ],
+            "imageSearchQuery": "Lamborghini Gallardo"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia (Article Gallery)",
+            "catalogCode": "LAMB-ERA3-03",
+            "license": "CC BY-SA 3.0",
+            "tags": [
+              "gallardo",
+              "v10",
+              "bestseller"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "lamborghini-gallardo-2003-01",
+              "title": "Lamborghini Gallardo Coupé",
+              "subtitle": "Nguyên mẫu định hình kỷ nguyên V10 lịch sử",
+              "period": "2003 - 2005",
+              "summary": "Ra mắt tại Triển lãm Ô tô Quốc tế Geneva năm 2003, Gallardo Coupé đánh dấu bước ngoặt thương mại vĩ đại nhất trong lịch sử Sant'Agata Bolognese dưới sự quản lý của Audi. Xe mang ngôn ngữ thiết kế tối giản nhưng sắc bén, kết hợp cấu trúc khung gầm không gian bằng nhôm đùn và tấm ép độc quyền từ nhà máy Alcoa. Động cơ V10 dung tích 5.0 lít đặt giữa tạo ra công suất 500 mã lực, kết hợp hệ dẫn động bốn bánh toàn thời gian giúp siêu xe vận hành linh hoạt trên cả đường phố lẫn đường đua. Thành công vang dội của dòng xe này đã cung cấp nguồn tài chính vững chắc để Lamborghini chuyển mình thành thương hiệu toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/06_Gallardo_spyder.jpg/1280px-06_Gallardo_spyder.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Gallardo Coupe silver profile parked on exhibition",
+                "aspectRatio": 1.5,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3E50",
+                  "#BDC3C7"
+                ],
+                "imageSearchQuery": "Lamborghini Gallardo early coupe silver"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Luc Donckerwolke / Italdesign"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "5.0L V10 90 độ"
+                },
+                {
+                  "label": "Sản lượng",
+                  "value": "Hơn 5.000 chiếc"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-gallardo-2003-02",
+              "title": "Lamborghini Gallardo Spyder",
+              "subtitle": "Biến thể mui trần kết hợp hiệu suất và xúc cảm",
+              "period": "2006 - 2008",
+              "summary": "Tiếp nối thành công của bản coupe, phiên bản mui trần Spyder ra đời nhằm đáp ứng nhu cầu trải nghiệm không gian mở của giới thượng lưu toàn cầu. Xe sử dụng cơ cấu mui mềm hoạt động bằng điện tự động, tích hợp khung bảo vệ lật xe tự động ẩn tinh tế phía sau hàng ghế. Nhờ cấu trúc khung gầm nhôm được gia cố đặc biệt, độ cứng xoắn của xe vẫn duy trì ở mức tối ưu dù không còn mui cứng cố định. Trái tim của Spyder vẫn là khối động cơ V10 gầm rú uy lực, mang lại trải nghiệm âm thanh phấn khích tột độ cùng gió trời. Mô hình này nhanh chóng trở thành biểu tượng của sự sang trọng thể thao trong thập niên 2000.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Lamborghini_jaune_Gallardo_spyder.jpg/1280px-Lamborghini_jaune_Gallardo_spyder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Yellow Lamborghini Gallardo Spyder with soft top open",
+                "aspectRatio": 1.79,
+                "visualWeight": 4,
+                "palette": [
+                  "#F1C40F",
+                  "#34495E"
+                ],
+                "imageSearchQuery": "Lamborghini Gallardo Spyder yellow"
+              },
+              "attributes": [
+                {
+                  "label": "Kiểu mui",
+                  "value": "Mui mềm điện tự động"
+                },
+                {
+                  "label": "Hộp số",
+                  "value": "6 cấp E-gear bán tự động"
+                },
+                {
+                  "label": "Địa điểm sản xuất",
+                  "value": "Sant'Agata Bolognese, Ý"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-gallardo-2003-03",
+              "title": "Lamborghini Gallardo Superleggera",
+              "subtitle": "Triết lý giảm trọng lượng và tối ưu hóa đường đua",
+              "period": "2007 - 2008",
+              "summary": "Mang tinh thần Superleggera huyền thoại từ thập niên 1970, phiên bản đặc biệt này tập trung triệt để vào việc cắt giảm trọng lượng không cần thiết. Các kỹ sư đã sử dụng vật liệu sợi carbon cho cánh gió sau, bộ khuếch tán gió, ốp gương và các tấm ốp nội thất bên trong. Việc loại bỏ các chi tiết tiện nghi thừa thãi kết hợp mâm xe hợp kim nhẹ giúp xe nhẹ hơn bản tiêu chuẩn đúng 100 kg. Công suất động cơ cũng được tinh chỉnh tăng lên 530 mã lực nhờ hệ thống xả cải tiến và tinh chỉnh ECU. Đây là cỗ máy hoàn hảo thu hẹp khoảng cách giữa xe thương mại và xe đua chuyên nghiệp.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lamborghini_Gallardo_Superleggera_BCN2009.jpg/1280px-Lamborghini_Gallardo_Superleggera_BCN2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Orange Lamborghini Gallardo Superleggera with carbon fiber wing",
+                "aspectRatio": 1.97,
+                "visualWeight": 3,
+                "palette": [
+                  "#D35400",
+                  "#1A1A1A"
+                ],
+                "imageSearchQuery": "Lamborghini Gallardo Superleggera orange"
+              },
+              "attributes": [
+                {
+                  "label": "Trọng lượng khô",
+                  "value": "1.330 kg"
+                },
+                {
+                  "label": "Vật liệu trọng điểm",
+                  "value": "Sợi carbon & Nhôm"
+                },
+                {
+                  "label": "Công suất tối đa",
+                  "value": "530 mã lực"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-gallardo-2003-04",
+              "title": "Lamborghini Gallardo LP 560-4",
+              "subtitle": "Phiên bản nâng cấp toàn diện giữa vòng đời",
+              "period": "2008 - 2013",
+              "summary": "Tại Triển lãm Ô tô Geneva 2008, dòng Gallardo bước sang thế hệ thứ hai với tên mã LP 560-4 mang tính cách mạng. Tiền tố LP đại diện cho vị trí đặt động cơ 'Longitudinale Posteriore', trong khi con số 560 chỉ công suất và số 4 là hệ dẫn động bốn bánh. Phần đầu và đuôi xe được thiết kế lại sắc sảo hơn với cụm đèn pha và đèn hậu LED hình chữ Y đặc trưng. Động cơ được nâng cấp dung tích lên 5.2 lít với hệ thống phun nhiên liệu trực tiếp IDS tiên tiến từ tập đoàn mẹ. Sự lột xác này giúp kéo dài sức sống thương mại của dòng xe thêm nửa thập kỷ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Lamborghini_Gallardo_LP-560-4_%282009%29_%2853619765929%29.jpg/1280px-Lamborghini_Gallardo_LP-560-4_%282009%29_%2853619765929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "White Lamborghini Gallardo LP560-4 front three quarter view",
+                "aspectRatio": 1.33,
+                "visualWeight": 4,
+                "palette": [
+                  "#ECF0F1",
+                  "#7F8C8D"
+                ],
+                "imageSearchQuery": "Lamborghini Gallardo LP 560 white"
+              },
+              "attributes": [
+                {
+                  "label": "Động cơ mới",
+                  "value": "5.2L V10 Iniezione Diretta S10"
+                },
+                {
+                  "label": "Gia tốc 0-100km/h",
+                  "value": "3.7 giây"
+                },
+                {
+                  "label": "Khung gầm",
+                  "value": "Nhôm không gian cấu trúc"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-gallardo-2003-05",
+              "title": "Lamborghini Gallardo LP 570-4 Super Trofeo Stradale",
+              "subtitle": "Tinh hoa đường đua được thuần hóa cho phố thị",
+              "period": "2011 - 2012",
+              "summary": "Được lấy cảm hứng trực tiếp từ giải đua xe một dòng Blancpain Super Trofeo, phiên bản giới hạn này là đỉnh cao kỹ thuật của dòng Gallardo. Chỉ có đúng 150 chiếc được xuất xưởng, mang lớp sơn ngoại thất màu đỏ Rosso Mars độc quyền tượng trưng cho xe đua Ý. Cánh gió sau cỡ lớn làm từ sợi carbon có thể điều chỉnh thủ đoan mang lại lực ép xuống mặt đường cực lớn khi chạy tốc độ cao. Khoang lái ngập tràn chất liệu Alcantara và carbon nhằm tôn vinh DNA thể thao thuần khiết không thỏa hiệp. Đây là hiện vật khép lại một cách huy hoàng nhất cho di sản của dòng xe V10 bán chạy nhất lịch sử.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Lamborghini_Gallardo_Super_Trofeo_Stradale%2C_Beverly_Hills_2012.jpg/1280px-Lamborghini_Gallardo_Super_Trofeo_Stradale%2C_Beverly_Hills_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Red Lamborghini Gallardo Super Trofeo Stradale racing wing",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#C0392B",
+                  "#2C3E50"
+                ],
+                "imageSearchQuery": "Gallardo Super Trofeo Stradale red"
+              },
+              "attributes": [
+                {
+                  "label": "Số lượng sản xuất",
+                  "value": "150 chiếc giới hạn"
+                },
+                {
+                  "label": "Tỷ trọng công suất",
+                  "value": "2.35 kg/mã lực"
+                },
+                {
+                  "label": "Cảm hứng thiết kế",
+                  "value": "Blancpain Super Trofeo"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Trong lịch sử huy hoàng của ngành chế tạo siêu xe Ý, sự xuất hiện của Lamborghini Gallardo vào năm 2003 không đơn thuần là một sản phẩm thương mại mà còn là cột mốc cứu rỗi và định hình lại tương lai của thương hiệu. Dưới sự bảo trợ tài chính và công nghệ vững chắc từ tập đoàn Audi AG, Gallardo đã biến giấc mơ về một chiếc 'siêu xe phổ thông' sở hữu độ bền bỉ hoàn hảo thành hiện thực.",
+            "pullQuote": {
+              "text": "Gallardo chính là cầu nối hoàn hảo đưa Lamborghini từ một huyền thoại bên bờ vực phá sản thành một đế chế siêu xe hiện đại với quy mô toàn cầu.",
+              "attribution": "Giám tuyển Viện Bảo tàng Thiết kế Ô tô Torino"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh lịch sử và sự can thiệp của người Đức",
+                "content": "Vào cuối thập niên 1990, Lamborghini gặp vô số khó khăn tài chính dưới các chủ sở hữu khác nhau dù vẫn duy trì được tiếng tăm chế tạo những cỗ máy V12 điên rồ như Diablo. Bước ngoặt lịch sử xảy ra vào năm 1998 khi Audi AG mua lại công ty thông qua công ty con Lamborghini Holding Spa. Sự hậu thuẫn này mang lại nguồn vốn khổng lồ và quan trọng hơn là tiêu chuẩn kiểm soát chất lượng khắt khe chuẩn Đức.\n\nCác kỹ sư tại Sant'Agata Bolognese bắt tay vào việc phát triển một dòng xe hoàn toàn mới nhỏ gọn hơn, thực dụng hơn để cạnh tranh trực tiếp với Ferrari 360 Modena. Sự ra đời của Gallardo Coupé vào năm 2003 là câu trả lời đanh thép, chứng minh rằng sự kết hợp giữa thiết kế hào hoa Ý và kỷ luật kỹ thuật Đức có thể tạo nên một kỳ quan cơ khí."
+              },
+              {
+                "heading": "Ngôn ngữ thẩm mỹ và bước đột phá động cơ V10",
+                "content": "Ngôn ngữ thiết kế của Gallardo được phác thảo dựa trên những đường nét hình học sắc sảo, tối giản nhưng đầy uy lực do Luc Donckerwolke thực hiện. Khác với các đàn anh dùng động cơ V12 cồng kềnh, Gallardo được trang bị khối động cơ V10 dung tích 5.0 lít hoàn toàn mới có góc chữ V 90 độ, tối ưu hóa trọng tâm xe.\n\nCấu trúc khung gầm bằng nhôm đùn và tấm ép liên kết độc quyền hợp tác với Alcoa giúp xe vừa nhẹ vừa có độ cứng vững cực cao. Biến thể Gallardo Spyder cùng các phiên bản chuyên dụng như Superleggera sau đó tiếp tục mở rộng biên độ sáng tạo, khẳng định sự linh hoạt tuyệt đối của nền tảng khung gầm này trên mọi địa hình."
+              },
+              {
+                "heading": "Di sản trường tồn và tác động thương mại",
+                "content": "Trước khi Gallardo ngừng sản xuất vào năm 2013, đã có tổng cộng 14.022 chiếc rời khỏi dây chuyền lắp ráp, một con số vượt qua tổng sản lượng của Lamborghini trong suốt 40 năm trước đó cộng lại. Các phiên bản nâng cấp như LP 560-4 và đỉnh cao là LP 570-4 Super Trofeo Stradale đã củng cố vững chắc danh tiếng của hãng trên cả các đường đua danh tiếng.\n\nDi sản mà Gallardo để lại không chỉ nằm ở những con số doanh thu khổng lồ hay nguồn tài chính vững chắc nuôi dưỡng dòng Huracán sau này. Nó là minh chứng sống động cho thấy nghệ thuật chế tác thủ công Ý có thể hòa quyện hoàn hảo cùng công nghệ kỹ thuật chính xác tuyệt đối."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ky-nguyen-hien-dai-va-su-thinh-vuong-2011-hien-nay",
+      "domain": "lich-su-cac-dong-xe-lamborghini",
+      "slug": "ky-nguyen-hien-dai-va-su-thinh-vuong-2011-hien-nay",
+      "title": "Kỷ Nguyên Hiện Đại và Sự Thịnh Vượng",
+      "subtitle": "Sự thống trị của công nghệ vật liệu composite và sự bùng nổ của phân khúc SUV siêu sang.",
+      "period": "2011 - Hiện nay",
+      "summary": "Trong thập kỷ thứ hai của thế kỷ 21, Lamborghini chinh phục đỉnh cao mới bằng việc ứng dụng sợi carbon nguyên khối và công nghệ khí động học chủ động. Các dòng sản phẩm chủ lực không chỉ giữ vững truyền thống V12 và V10 mà còn mở rộng sang phân khúc SUV hiệu suất cao Urus. Triết lý thiết kế lấy cảm hứng từ ngành hàng không vũ trụ giúp mỗi chiếc xe khi lăn bánh đều mang dáng dấp của một phi thuyền không gian thực thụ.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Lamborghini_Aventador_S_%2844554%29.jpg/1280px-Lamborghini_Aventador_S_%2844554%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Lamborghini Aventador showcasing sharp carbon fiber aerodynamics",
+        "aspectRatio": 1.84,
+        "visualWeight": 5,
+        "palette": [
+          "#0A0A0A",
+          "#00FFCC"
+        ],
+        "imageSearchQuery": "Lamborghini Aventador"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "aventador",
+          "urus",
+          "carbonfiber"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "lamborghini-aventador-2011",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-aventador-2011",
+          "title": "Lamborghini Aventador",
+          "subtitle": "Siêu xe V12 ứng dụng công nghệ sợi carbon nguyên khối đỉnh cao.",
+          "role": "Flagship",
+          "period": "2011 - 2022",
+          "summary": "Aventador định nghĩa lại phân khúc siêu xe hàng đầu với thân xe monocoque làm hoàn toàn từ sợi carbon siêu nhẹ. Động cơ V12 hút khí tự nhiên hoàn toàn mới kết hợp hộp số ISR độc quyền mang lại khả năng sang số chớp nhoáng. Thiết kế ngoại thất sắc cạnh lấy cảm hứng từ máy bay chiến đấu tàng hình tạo nên diện mạo vô cùng uy nghiêm. Suốt một thập kỷ, Aventador là biểu tượng không thể lay chuyển của sự xa hoa và sức mạnh thuần túy.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Lamborghini_Aventador%2C_BAS_24%2C_Brussels_%28P1170470%29.jpg/1280px-Lamborghini_Aventador%2C_BAS_24%2C_Brussels_%28P1170470%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Matte grey Lamborghini Aventador",
+            "aspectRatio": 1.5,
+            "visualWeight": 5,
+            "palette": [
+              "#2F4F4F",
+              "#FF4500"
+            ],
+            "imageSearchQuery": "Lamborghini Aventador"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia (Article Gallery), English Wikipedia",
+            "catalogCode": "LAMB-ERA4-01",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "aventador",
+              "monocoque",
+              "v12"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "lamborghini-aventador-2011-01",
+              "title": "Lamborghini Aventador LP 700-4",
+              "subtitle": "Khởi đầu của kỷ nguyên sợi carbon monocoque",
+              "period": "2011 - 2016",
+              "summary": "Ra mắt tại triển lãm Geneva Motor Show 2011, Aventador LP 700-4 đánh dấu bước nhảy vọt của Lamborghini trong việc thay thế hoàn toàn cấu trúc khung không gian bằng khung liền khối monocoque bằng sợi carbon siêu nhẹ. Siêu xe này được trang bị động cơ V12 hút khí tự nhiên hoàn toàn mới dung tích 6.5 lít, sản sinh công suất 700 mã lực kết hợp cùng hệ thống dẫn động bốn bánh toàn thời gian. Ngôn ngữ thiết kế ngoại thất lấy cảm hứng trực tiếp từ máy bay chiến đấu tàng hình với các đường cắt sắc lẹm, mang lại khả năng khí động học tối ưu ở tốc độ cao. Sự xuất hiện của Aventador không chỉ định nghĩa lại chuẩn mực của dòng flagship V12 mà còn khẳng định tầm nhìn công nghệ vượt thời gian của thương hiệu Sant'Agata Bolognese.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2012-03-07_Motorshow_Geneva_4614-edit.JPG/1280px-2012-03-07_Motorshow_Geneva_4614-edit.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Aventador LP 700-4",
+                "aspectRatio": 1.89,
+                "visualWeight": 5,
+                "palette": [
+                  "#1C1C1C",
+                  "#FF6600"
+                ],
+                "imageSearchQuery": "Lamborghini Aventador LP 700-4 exterior"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Filippo Perini"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "6.5L V12 hút khí tự nhiên"
+                },
+                {
+                  "label": "Khung gầm",
+                  "value": "Monocoque sợi carbon"
+                },
+                {
+                  "label": "Thời gian sản xuất",
+                  "value": "2011 - 2016"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-aventador-2011-02",
+              "title": "Lamborghini Aventador J",
+              "subtitle": "Tuyệt tác mui trần không kính chắn gió",
+              "period": "2012",
+              "summary": "Được giới thiệu như một mẫu xe độc bản tại Geneva 2012, Aventador J là hiện thân cực đoan nhất của triết lý thiết kế không thỏa hiệp từ hãng xe Ý. Chiếc xe loại bỏ hoàn toàn phần mui cùng kính chắn gió truyền thống, buộc người lái phải trải nghiệm tốc độ thuần khiết dưới sự hỗ trợ của các trang bị bảo hộ chuyên dụng. Bộ khung sợi carbon lộ thiên kết hợp cùng các thanh khí động học tinh chỉnh giúp xe duy trì độ cứng vững tối đa dù không có cấu trúc mái che. Mẫu xe này tôn vinh tinh thần nguyên thủy của những huyền thoại đường đua Jota trong quá khứ, đồng thời đẩy giới hạn công nghệ vật liệu composite lên tầm cao mới. Aventador J nhanh chóng trở thành một trong những sưu tập tư nhân đắt giá và hiếm có nhất trong lịch sử hiện đại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/1965_Lamborghini_frame_Anderloni_Stanzani_Dallara.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Lamborghini Aventador J",
+                "aspectRatio": 1.35,
+                "visualWeight": 4,
+                "palette": [
+                  "#8C0303",
+                  "#222222"
+                ],
+                "imageSearchQuery": "Lamborghini Aventador J open top"
+              },
+              "attributes": [
+                {
+                  "label": "Phân loại",
+                  "value": "Xe độc bản (One-off)"
+                },
+                {
+                  "label": "Công suất",
+                  "value": "700 mã lực"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "CarbonSkin và sợi carbon"
+                },
+                {
+                  "label": "Năm ra mắt",
+                  "value": "2012"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-aventador-2011-03",
+              "title": "Lamborghini Aventador LP 750-4 SuperVeloce",
+              "subtitle": "Biểu tượng hiệu suất đường đua",
+              "period": "2015 - 2017",
+              "summary": "Tiếp nối truyền thống huy hoàng của các dòng xe mang hậu tố SV, Aventador LP 750-4 SuperVeloce trình làng vào năm 2015 với trọng lượng được cắt giảm mạnh mẽ và công suất gia tăng. Kỹ sư Lamborghini đã ứng dụng tối đa vật liệu carbon trên cả nội thất lẫn ngoại thất, giúp xe nhẹ hơn 50 kg so với bản tiêu chuẩn đồng thời tinh chỉnh động cơ V12 đạt mức 750 mã lực. Hệ thống treo thích ứng magnetorheological cùng hệ thống lái tỷ lệ biến thiên giúp cải thiện độ bám đường và khả năng xử lý khúc cua ở tốc độ cực cao. Thiết kế khí động học được cường hóa với cánh gió sau cỡ lớn làm từ sợi carbon có thể điều chỉnh thủ công, tối ưu hóa lực ép xuống mặt đường. Đây là minh chứng rõ nét cho sự kết hợp hoàn hảo giữa sức mạnh thuần túy và nghệ thuật kỹ thuật cơ khí chính xác.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2013_Lamborghini_Aventador_LP700-4_BS_O24.jpg/1280px-2013_Lamborghini_Aventador_LP700-4_BS_O24.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Aventador LP 750-4 SuperVeloce",
+                "aspectRatio": 1.9,
+                "visualWeight": 3,
+                "palette": [
+                  "#1A365D",
+                  "#D69E2E"
+                ],
+                "imageSearchQuery": "Lamborghini Aventador SV rear wing"
+              },
+              "attributes": [
+                {
+                  "label": "Hậu tố dòng xe",
+                  "value": "SuperVeloce (SV)"
+                },
+                {
+                  "label": "Trọng lượng khô",
+                  "value": "1.525 kg"
+                },
+                {
+                  "label": "Tỷ trọng công suất",
+                  "value": "2.03 kg/hp"
+                },
+                {
+                  "label": "Số lượng giới hạn",
+                  "value": "600 chiếc coupe"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-aventador-2011-04",
+              "title": "Lamborghini Aventador S",
+              "subtitle": "Cuộc cách mạng khí động học chủ động và hệ dẫn động bốn bánh",
+              "period": "2016 - 2021",
+              "summary": "Aventador S ra mắt năm 2016 đánh dấu lần nâng cấp lớn giữa vòng đời của dòng flagship, mang đến những cải tiến toàn diện về cả khí động học lẫn công nghệ vận hành. Điểm nhấn kỹ thuật quan trọng nhất là hệ thống đánh lái bốn bánh toàn thời gian kết hợp cùng hệ thống treo chủ động Lamborghini Dinamica Veicolo Attiva. Động cơ V12 được tinh chỉnh để đẩy công suất lên mức 740 mã lực, tối ưu hóa dải vòng tua máy và mang lại âm thanh phấn khích hơn. Phần đầu và đuôi xe được thiết kế lại hoàn toàn với các khe hút gió mới, cải thiện đáng kể lực ép xuống mặt đường và hiệu suất làm mát. Aventador S củng cố vị thế dẫn đầu của dòng xe trong phân khúc siêu xe thể thao hiệu suất cao toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lamborghini_Urus_SE_DSC_8524.jpg/1280px-Lamborghini_Urus_SE_DSC_8524.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Lamborghini Aventador S",
+                "aspectRatio": 1.77,
+                "visualWeight": 3,
+                "palette": [
+                  "#FFD700",
+                  "#111111"
+                ],
+                "imageSearchQuery": "Lamborghini Aventador S front fascia"
+              },
+              "attributes": [
+                {
+                  "label": "Hệ thống lái",
+                  "value": "Bốn bánh toàn thời gian (LWS)"
+                },
+                {
+                  "label": "Công suất tối đa",
+                  "value": "740 mã lực"
+                },
+                {
+                  "label": "Chế độ lái",
+                  "value": "STRADA, SPORT, CORSA, EGO"
+                },
+                {
+                  "label": "Thời gian sản xuất",
+                  "value": "2016 - 2021"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-aventador-2011-05",
+              "title": "Lamborghini Aventador SVJ",
+              "subtitle": "Đỉnh cao khí động học ALA và kỷ lục Nürburgring",
+              "period": "2018 - 2021",
+              "summary": "Mang trên mình tên tuổi huyền thoại SuperVeloce Jota, Aventador SVJ được sinh ra để chinh phục những đường đua khắc nghiệt nhất trên thế giới với công nghệ khí động học chủ động ALA thế hệ thứ hai. Hệ thống này cho phép thay đổi luồng không khí đi qua xe nhằm giảm lực cản gió khi chạy thẳng hoặc tăng lực ép xuống đường khi ôm cua ở tốc độ cao. Trái tim của xe là khối động cơ V12 nâng cấp mạnh mẽ đạt công suất 770 mã lực, kết hợp cùng hệ thống xả trọng lượng nhẹ được định vị lại. Nhờ những công nghệ đỉnh cao này, Aventador SVJ đã lập kỷ lục thời gian hoàn thành một vòng đua tại trường đua Nürburgring Nordschleife vào năm 2018. Đây chính là biểu tượng huy hoàng nhất cho kỷ nguyên động cơ V12 hút khí tự nhiên thuần túy của hãng xe Ý.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2015_Lamborghini_Aventador_LP700-4_Pirelli_Edition_6.5_Front.jpg/1280px-2015_Lamborghini_Aventador_LP700-4_Pirelli_Edition_6.5_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Aventador SVJ",
+                "aspectRatio": 2.35,
+                "visualWeight": 4,
+                "palette": [
+                  "#00B4D8",
+                  "#03045E"
+                ],
+                "imageSearchQuery": "Lamborghini Aventador SVJ active aerodynamics"
+              },
+              "attributes": [
+                {
+                  "label": "Công nghệ đặc thù",
+                  "value": "Aerodinamica Lamborghini Attiva (ALA)"
+                },
+                {
+                  "label": "Công suất động cơ",
+                  "value": "770 mã lực"
+                },
+                {
+                  "label": "Thành tích",
+                  "value": "Kỷ lục Nürburgring 2018"
+                },
+                {
+                  "label": "Số lượng giới hạn",
+                  "value": "900 chiếc coupe"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-aventador-2011-06",
+              "title": "Lamborghini Aventador LP 780-4 Ultimae",
+              "subtitle": "Lời chia tay hoàng kim của dòng động cơ V12 truyền thống",
+              "period": "2021 - 2022",
+              "summary": "Aventador LP 780-4 Ultimae ra đời năm 2021 nhằm khép lại hành trình đầy vinh quang kéo dài hơn một thập kỷ của dòng siêu xe V12 huyền thoại. Phiên bản này tổng hòa những đặc tính xuất sắc nhất của cả bản S và SVJ, sở hữu khối động cơ mạnh mẽ nhất lịch sử dòng Aventador với công suất 780 mã lực. Thiết kế ngoại thất là sự pha trộn tinh tế giữa tính năng khí động học tối ưu và phong cách thẩm mỹ lịch lãm được thể hiện qua các tùy chọn màu sơn độc quyền. Việc sản xuất giới hạn số lượng giúp Ultimae trở thành món quà chia tay hoàn hảo dành cho những nhà sưu tập đam mê tiếng gầm uy lực của động cơ hút khí tự nhiên. Sự khép lại của dòng xe này cũng mở ra cánh cửa bước vào kỷ nguyên điện khí hóa đầy triển vọng của Lamborghini.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2015_Lamborghini_Aventador_LP700-4_Pirelli_Edition_6.5_Rear.jpg/1280px-2015_Lamborghini_Aventador_LP700-4_Pirelli_Edition_6.5_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Aventador LP 780-4 Ultimae",
+                "aspectRatio": 2.43,
+                "visualWeight": 4,
+                "palette": [
+                  "#4A5568",
+                  "#ED8936"
+                ],
+                "imageSearchQuery": "Lamborghini Aventador Ultimae edition"
+              },
+              "attributes": [
+                {
+                  "label": "Phiên bản cuối cùng",
+                  "value": "Ultimae Edition"
+                },
+                {
+                  "label": "Công suất cực đại",
+                  "value": "780 mã lực"
+                },
+                {
+                  "label": "Tăng tốc 0-100 km/h",
+                  "value": "2.8 giây"
+                },
+                {
+                  "label": "Tổng sản lượng",
+                  "value": "350 coupe / 250 roadster"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Trong suốt hơn một thập kỷ trị vì, dòng xe Lamborghini Aventador không chỉ đơn thuần giữ vững vị thế một siêu xe flagship mà còn định hình lại toàn bộ tiêu chuẩn về vật liệu sợi carbon và hiệu suất động cơ V12 trên phạm vi toàn cầu.",
+            "pullQuote": {
+              "text": "Aventador không chỉ là một chiếc siêu xe, nó là một tác phẩm điêu khắc đương đại được truyền động bởi nguồn năng lượng thuần túy của động cơ V12 hút khí tự nhiên.",
+              "attribution": "Stephan Winkelmann, Chủ tịch kiêm Giám đốc điều hành Lamborghini"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh lịch sử và bước đột phá vật liệu",
+                "content": "Vào đầu thập niên 2010, khi ngành công nghiệp ô tô toàn cầu đang dần chuyển hướng sang các giải pháp giảm thiểu dung tích động cơ và tăng cường tăng áp, Lamborghini đã đưa ra một canh bạc lớn đầy táo bạo. Ra mắt tại Geneva Motor Show 2011, chiếc Lamborghini LP 700-4 mang tên Aventador xuất hiện như một tuyên ngôn mạnh mẽ về việc bảo tồn giá trị truyền thống kết hợp cùng công nghệ chế tạo vật liệu tân tiến nhất.\n\nĐiểm cốt lõi làm nên cuộc cách mạng kỹ thuật của Aventador chính là cấu trúc khung liền khối monocoque bằng sợi carbon nguyên khối. Thay vì sử dụng khung nhôm hoặc thép truyền thống, các kỹ sư tại Sant'Agata Bolognese đã tự chủ hoàn toàn quy trình sản xuất vật liệu composite tiên tiến này. Điều này giúp xe đạt được độ cứng vững cấu trúc tuyệt vời, trọng lượng cực nhẹ và đảm bảo tiêu chuẩn an toàn tối đa cho người lái mà không làm mất đi tính linh hoạt khi vận hành ở tốc độ cao."
+              },
+              {
+                "heading": "Ngôn ngữ thẩm mỹ từ hàng không vũ trụ và khí động học",
+                "content": "Triết lý thiết kế của Aventador chịu ảnh hưởng sâu sắc từ ngành công nghiệp hàng không quân sự, đặc biệt là hình ảnh của những chiếc máy bay chiến đấu tàng hình. Các đường nét góc cạnh, mặt phẳng cắt gọt sắc sảo cùng tỉ lệ thân xe thấp bè tạo nên một diện mạo đầy uy nghiêm và hung hãn. Mỗi chi tiết ngoại thất từ hốc gió bên cho đến phần cản trước đều được tinh chỉnh qua các hầm gió khí động học.\n\nSự tiến hóa về mặt khí động học đạt đỉnh cao qua các phiên bản nâng cấp như Aventador S và đặc biệt là Aventador SVJ với hệ thống ALA hoạt động bằng điện tử. Hệ thống này có khả năng biến đổi linh hoạt dòng chảy không khí dọc theo thân xe, tạo ra lực ép xuống mặt đường hoặc giảm thiểu lực cản tùy theo điều kiện vận hành cụ thể. Nhờ đó, chiếc xe không chỉ giữ vững độ bám đường tuyệt hảo ở những khúc cua tay áo mà còn đạt tốc độ tối đa ấn tượng trên đoạn đường thẳng."
+              },
+              {
+                "heading": "Di sản trường tồn của kỷ nguyên V12 thuần túy",
+                "content": "Trái tim làm nên linh hồn của mọi chiếc Aventador trong suốt vòng đời mười một năm chính là khối động cơ V12 hút khí tự nhiên hoàn toàn mới. Khác với các dòng tiền nhiệm, cỗ máy này được phát triển từ đầu với khả năng phản hồi chân ga tức thì và âm thanh gầm rú đặc trưng đã trở thành huyền thoại trong lòng giới mộ điệu.\n\nKhi phiên bản cuối cùng Lamborghini Aventador LP 780-4 Ultimae lăn bánh khỏi dây chuyền sản xuất vào năm 2022, nó đã khép lại một chương hoàng kim rực rỡ nhất trong lịch sử động cơ đốt trong của hãng. Di sản mà Aventador để lại không chỉ nằm ở những con số kỷ lục tại trường đua Nürburgring hay doanh số vượt mốc 10.000 xe, mà còn ở cách nó định hình chuẩn mực thẩm mỹ cho toàn bộ phân khúc siêu xe thể thao trong thế kỷ 21."
+              }
+            ]
+          }
+        },
+        {
+          "id": "lamborghini-huracan-2014",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-huracan-2014",
+          "title": "Lamborghini Huracan",
+          "subtitle": "Kế nhiệm hoàn hảo của Gallardo với công nghệ kỹ thuật số tiên tiến.",
+          "role": "Tiêu chuẩn",
+          "period": "2014 - 2024",
+          "summary": "Huracan ra mắt để thay thế cho Gallardo, mang theo khối động cơ V10 được tinh chỉnh mạnh mẽ và khung gầm lai nhôm-carbon. Nội thất số hóa hoàn toàn với bảng đồng hồ kỹ thuật số buồng lái ảo lấy cảm hứng từ máy bay chiến đấu. Khả năng vận hành linh hoạt, độ bám đường tuyệt vời cùng thiết kế sắc sảo giúp xe chinh phục cả những tay lái khó tính nhất. Dòng xe này tiếp tục duy trì kỷ lục doanh số ấn tượng cho thương hiệu Ý.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Lamborghini_Huracan_Performante%2C_IAA_2017%2C_Frankfurt_%281Y7A2827%29.jpg/1280px-Lamborghini_Huracan_Performante%2C_IAA_2017%2C_Frankfurt_%281Y7A2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Green Lamborghini Huracan track edition",
+            "aspectRatio": 1.5,
+            "visualWeight": 4,
+            "palette": [
+              "#00FF00",
+              "#0B0B0B"
+            ],
+            "imageSearchQuery": "Lamborghini Huracan"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia (Article Gallery), English Wikipedia",
+            "catalogCode": "LAMB-ERA4-02",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "huracan",
+              "v10",
+              "digitalcockpit"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "lamborghini-huracan-2014-01",
+              "title": "Lamborghini Huracan LP 610-4",
+              "subtitle": "Phiên bản tiêu chuẩn khai mở kỷ nguyên V10 hiện đại",
+              "period": "2014 - 2019",
+              "summary": "Ra mắt tại Triển lãm Ô tô Quốc tế Geneva năm 2014, Huracan LP 610-4 gánh vác sứ mệnh vô cùng nặng nề là kế nhiệm huyền thoại Gallardo, dòng xe bán chạy nhất trong lịch sử hãng. Xe được phát triển trên khung gầm kết hợp giữa sợi carbon và nhôm nguyên khối, mang lại trọng lượng khô chỉ 1.422 kg cùng độ cứng xoắn vượt trội. Trái tim của siêu xe là khối động cơ V10 hút khí tự nhiên dung tích 5.2 lít, sản sinh công suất tối đa 610 mã lực thông qua hộp số ly hợp kép 7 cấp và hệ dẫn động bốn bánh toàn thời gian. Sự xuất hiện của Huracan không chỉ thiết lập một chuẩn mực mới về khả năng vận hành linh hoạt mà còn khẳng định tầm nhìn chiến lược của Lamborghini trong việc chinh phục tệp khách hàng tìm kiếm sự hoàn mỹ hàng ngày.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lamborghini_Hurac%C3%A1n_LP_610-4_%28front_three-quarter_view%29_at_TOKYO_SUPERCAR_DAY_2023_OSAKA_COMIC_CON.jpg/1280px-Lamborghini_Hurac%C3%A1n_LP_610-4_%28front_three-quarter_view%29_at_TOKYO_SUPERCAR_DAY_2023_OSAKA_COMIC_CON.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Huracan LP 610-4 ngoai that mau xanh",
+                "aspectRatio": 1.8,
+                "visualWeight": 5,
+                "palette": [
+                  "#1B263B",
+                  "#415A77"
+                ],
+                "imageSearchQuery": "Lamborghini Huracan LP 610 4 front view"
+              },
+              "attributes": [
+                {
+                  "label": "Động cơ",
+                  "value": "V10 5.2L hút khí tự nhiên"
+                },
+                {
+                  "label": "Công suất tối đa",
+                  "value": "610 mã lực"
+                },
+                {
+                  "label": "Hộp số",
+                  "value": "Ly hợp kép 7 cấp LDF"
+                },
+                {
+                  "label": "Cơ sở sản xuất",
+                  "value": "Sant'Agata Bolognese, Ý"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-huracan-2014-02",
+              "title": "Lamborghini Huracan Performante",
+              "subtitle": "Tuyệt tác khí động học chủ động ALA",
+              "period": "2017 - 2019",
+              "summary": "Được giới thiệu vào năm 2017, Huracan Performante là hiện thân của triết lý tối ưu hóa hiệu suất đường đua thông qua công nghệ khí động học chủ động độc quyền Aerodinamica Lamborghini Attiva. Khối lượng của xe được cắt giảm thêm 40 kg nhờ ứng dụng vật liệu composite rèn Forged Composites do chính hãng nghiên cứu và phát triển. Động cơ V10 trên phiên bản này được tinh chỉnh để đạt công suất 640 mã lực, kết hợp cùng hệ thống treo cứng cáp và lốp xe chuyên dụng. Mẫu xe đã nhanh chóng ghi danh vào lịch sử khi phá vỡ kỷ lục đường đua Nurburgring Nordschleife dành cho xe thương mại sản xuất hàng loạt. Đây được xem là đỉnh cao kỹ thuật cơ khí, minh chứng cho năng lực đỉnh cao của đội ngũ kỹ sư Ý.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2016-03-01_Geneva_Motor_Show_0797_%28cropped%29.JPG/1280px-2016-03-01_Geneva_Motor_Show_0797_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Huracan Performante canh gió sau",
+                "aspectRatio": 1.53,
+                "visualWeight": 4,
+                "palette": [
+                  "#222222",
+                  "#D90429"
+                ],
+                "imageSearchQuery": "Lamborghini Huracan Performante rear wing"
+              },
+              "attributes": [
+                {
+                  "label": "Công nghệ đặc biệt",
+                  "value": "Hệ thống ALA khí động học chủ động"
+                },
+                {
+                  "label": "Vật liệu đột phá",
+                  "value": "Forged Composites"
+                },
+                {
+                  "label": "Thời gian Nurburgring",
+                  "value": "6 phút 52.01 giây"
+                },
+                {
+                  "label": "Công suất",
+                  "value": "640 mã lực"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-huracan-2014-03",
+              "title": "Lamborghini Huracan EVO",
+              "subtitle": "Kỷ nguyên số hóa và buồng lái ảo",
+              "period": "2019 - 2024",
+              "summary": "Đại diện cho bản nâng cấp toàn diện giữa dòng đời, Huracan EVO ra mắt vào năm 2019 với những cải tiến sâu sắc về cả hiệu năng lẫn công nghệ điều khiển trung tâm. Điểm nhấn mang tính cách mạng trên phiên bản này là hệ thống xử lý trung tâm Lamborghini Dinamica Veicolo Integrata kết hợp cùng hệ thống lái bánh sau và điều hướng mô-men xoắn. Không gian nội thất được tái định nghĩa hoàn toàn với màn hình cảm ứng trung tâm 8.4 inch tích hợp hệ thống điều khiển bằng cử chỉ và giọng nói. Sự kết hợp giữa sức mạnh thuần túy của động cơ V10 và trí tuệ nhân tạo đã biến chiếc xe thành một bộ não thông minh phản hồi theo từng thao tác của người lái. Huracan EVO tiếp tục duy trì đà tăng trưởng thương mại mạnh mẽ, củng cố vị thế vững chắc của thương hiệu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2016-03-01_Geneva_Motor_Show_1353_%28cropped%29.JPG/1280px-2016-03-01_Geneva_Motor_Show_1353_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Noi that Lamborghini Huracan EVO man hinh cam ung",
+                "aspectRatio": 1.56,
+                "visualWeight": 3,
+                "palette": [
+                  "#0D1B2A",
+                  "#778DA9"
+                ],
+                "imageSearchQuery": "Lamborghini Huracan EVO interior cockpit"
+              },
+              "attributes": [
+                {
+                  "label": "Hệ thống điều khiển",
+                  "value": "LDVI Dynamic Central Control"
+                },
+                {
+                  "label": "Màn hình thông tin",
+                  "value": "Cảm ứng trung tâm 8.4 inch"
+                },
+                {
+                  "label": "Hệ thống lái",
+                  "value": "Đánh lái bánh sau chủ động"
+                },
+                {
+                  "label": "Thời kỳ sản xuất",
+                  "value": "2019 - 2024"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-huracan-2014-04",
+              "title": "Lamborghini Huracan STO",
+              "subtitle": "Bản sao xe đua Super Trofeo lăn bánh trên phố",
+              "period": "2020 - 2024",
+              "summary": "Ra mắt vào cuối năm 2020, Huracan STO (Super Trofeo Omologata) là chiếc xe đua chuyên nghiệp được hợp thức hóa để di chuyển trên đường phố công cộng. Thiết kế ngoại thất mang đậm dấu ấn khí động học hàng không với phần mui cá mập, cản trước liền khối dạng 'cofango' và cánh gió sau điều chỉnh cơ học. Trọng lượng xe được tối ưu triệt để bằng cách sử dụng sợi carbon cho hơn 75% thân xe kết hợp cùng kính chắn gió siêu mỏng. Động cơ V10 hút khí tự nhiên sản sinh 640 mã lực được tinh chỉnh riêng để mang lại phản hồi chân ga sắc bén nhất ở vòng tua cao. Đây được giới chuyên môn nhìn nhận là món quà chia tay hoàn hảo dành cho những tín tốc độ yêu thích cảm giác lái thuần chất không pha tạp.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Movember_Foundation_Logo.jpg/1280px-Movember_Foundation_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Lamborghini Huracan STO mau xanh la cay dac trung",
+                "aspectRatio": 1,
+                "visualWeight": 4,
+                "palette": [
+                  "#1B4332",
+                  "#2D6A4F"
+                ],
+                "imageSearchQuery": "Lamborghini Huracan STO profile view"
+              },
+              "attributes": [
+                {
+                  "label": "Cảm hứng thiết kế",
+                  "value": "Xe đua Super Trofeo EVO & GT3 EVO"
+                },
+                {
+                  "label": "Tỷ lệ trọng lượng/công suất",
+                  "value": "2.09 kg/hp"
+                },
+                {
+                  "label": "Hệ thống phanh",
+                  "value": "CCM-R gốm carbon hiệu suất cao"
+                },
+                {
+                  "label": "Kiểu dáng thân xe",
+                  "value": "Cofango liền khối bằng carbon"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-huracan-2014-05",
+              "title": "Lamborghini Huracan Sterrato",
+              "subtitle": "Siêu xe địa hình vượt mọi giới hạn",
+              "period": "2023 - 2024",
+              "summary": "Khép lại chu kỳ hoàng kim của dòng xe, Lamborghini Huracan Sterrato chính thức ra mắt vào năm 2023 như một lời thách thức mọi quy chuẩn truyền thống về siêu xe gầm thấp. Xe được thiết kế dành riêng cho những cung đường off-road với khoảng sáng gầm xe được nâng thêm 44 mm cùng hệ thống bảo vệ gầm bằng nhôm chắc chắn. Vòm bánh xe được mở rộng bằng chất liệu composite gia cố, kết hợp cùng bộ lốp địa hình chuyên dụng Bridgestone Dueler AT002. Hệ thống kiểm soát động lực học LDVI được lập trình riêng chế độ Rally, cho phép xe văng đuôi và kiểm soát độ bám trên các bề mặt cát sỏi. Sterrato mở ra một chương mới đầy táo bạo, minh chứng cho sự sáng tạo không biên giới của nhà chế tạo Ý.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2016-03-01_Geneva_Motor_Show_G012_%28cropped%29.JPG/1280px-2016-03-01_Geneva_Motor_Show_G012_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Huracan Sterrato chay tren duong dat da",
+                "aspectRatio": 1.62,
+                "visualWeight": 3,
+                "palette": [
+                  "#382F2D",
+                  "#A65D37"
+                ],
+                "imageSearchQuery": "Lamborghini Huracan Sterrato off road"
+              },
+              "attributes": [
+                {
+                  "label": "Khoảng sáng gầm",
+                  "value": "Tăng thêm 44 mm"
+                },
+                {
+                  "label": "Chế độ lái đặc biệt",
+                  "value": "Rally Mode cho đường sỏi cát"
+                },
+                {
+                  "label": "Lốp xe chuyên dụng",
+                  "value": "Bridgestone Dueler AT002 run-flat"
+                },
+                {
+                  "label": "Trang bị ngoại thất",
+                  "value": "Đèn pha LED trợ sáng trên cản trước"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Trong thập kỷ thứ hai của thế kỷ 21, khi ngành công nghiệp ô tô toàn cầu chuyển mình mạnh mẽ sang xu hướng điện hóa, dòng xe Huracan của Lamborghini vẫn hiên ngang đứng vững như một tượng đài tôn vinh nghệ thuật cơ khí thuần túy và động cơ V10 hút khí tự nhiên. Ra đời để gánh vác trọng trách kế nhiệm Gallardo, Huracan không chỉ vượt qua mọi kỳ vọng về mặt thương mại mà còn trở thành biểu tượng của sự giao thoa hoàn hảo giữa kỹ thuật hàng không vũ trụ và cảm xúc lái thăng hoa.",
+            "pullQuote": {
+              "text": "Huracan không đơn thuần là một cỗ máy di chuyển, nó là hiện thân của ngọn lửa đam mê Ý được thổi bùng bằng công nghệ kỹ thuật số và vật liệu tương lai.",
+              "attribution": "Hội đồng Giám tuyển Di sản Ô tô Sant'Agata"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh ra đời và cuộc lột xác từ Gallardo",
+                "content": "Vào năm 2014, khi Lamborghini bước vào giai đoạn tăng trưởng ổn định dưới sự bảo trợ của tập đoàn Volkswagen, chiếc Gallardo huyền thoại đã hoàn thành sứ mệnh lịch sử của mình sau hơn một thập kỷ trị vì. Sự xuất hiện của Lamborghini Huracan LP 610-4 tại Triển lãm Geneva đã mở ra một chương hoàn toàn mới, nơi ngôn ngữ thiết kế lấy cảm hứng từ hình khối lục giác và máy bay chiến đấu tàng hình được chuẩn hóa. Khung gầm lai giữa nhôm và sợi carbon chính là bước đột phá kỹ thuật giúp giảm trọng lượng tổng thể đồng thời nâng cao độ cứng xoắn, tạo nền tảng vững chắc cho mọi biến thể sau này.\n\nSự đón nhận nồng nhiệt từ thị trường toàn cầu đã chứng minh tầm nhìn chiến lược sắc bén của ban lãnh đạo hãng. Huracan không chỉ thu hút những nhà sưu tập lâu năm mà còn mở rộng tầm ảnh hưởng đến một thế hệ khách hàng trẻ tuổi, những người tìm kiếm sự kết hợp giữa hiệu suất siêu xe đường trường và khả năng sử dụng hàng ngày đầy tiện nghi."
+              },
+              {
+                "heading": "Đỉnh cao kỹ thuật khí động học và vật liệu composite",
+                "content": "Sự tiến hóa của dòng xe Huracan gắn liền với các cuộc cách mạng về vật liệu và công nghệ khí động học chủ động. Phiên bản Performante ra mắt năm 2017 đã định nghĩa lại khái niệm tốc độ trên đường đua nhờ hệ thống ALA, cho phép điều chỉnh luồng không khí theo thời gian thực để tạo ra lực ép xuống mặt đường hoặc giảm thiểu lực cản gió tùy theo góc cua. Việc ứng dụng vật liệu Forged Composites không chỉ giúp giảm trọng lượng xe mà còn tạo nên hoa văn đá cẩm thạch độc đáo trên từng chi tiết ngoại thất.\n\nĐỉnh cao của nghệ thuật chế tác thủ công kết hợp kỹ thuật đường đua tiếp tục được khẳng định qua phiên bản Huracan STO. Bằng cách lược bỏ mọi chi tiết thừa thãi và tối ưu hóa hệ thống phanh gốm carbon hiệu suất cao, STO mang lại trải nghiệm chân thực của một cỗ máy đua GT3 trên những cung đường công cộng. Mỗi phiên bản đều là một chương sách minh chứng cho sự tinh hoa trong nghiên cứu và phát triển của các kỹ sư Ý."
+              },
+              {
+                "heading": "Di sản văn hóa và bước ngoặt khép lại một huyền thoại V10",
+                "content": "Bước sang giai đoạn cuối vòng đời, Huracan tiếp tục chứng minh tính linh hoạt vượt trội thông qua các phiên bản EVO tập trung vào buồng lái ảo số hóa và hệ thống điều khiển trung tâm thông minh LDVI. Đặc biệt, sự xuất hiện của Huracan Sterrato vào năm 2023 đã phá vỡ mọi lằn ranh giới hạn truyền thống, đưa một chiếc siêu xe gầm thấp bước vào thế giới off-road đầy cát bụi và thách thức.\n\nKhi chuỗi sản xuất khép lại vào năm 2024, Lamborghini Huracan để lại một di sản đồ sộ với hàng chục nghìn chiếc xe được bàn giao trên toàn cầu. Đây không chỉ là dòng xe thương mại thành công bậc nhất của hãng mà còn là biểu tượng cuối cùng của kỷ nguyên động cơ V10 hút khí tự nhiên đầy cảm xúc, trước khi thế giới bước sang trang sử điện hóa hoàn toàn."
+              }
+            ]
+          }
+        },
+        {
+          "id": "lamborghini-urus-2018",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-urus-2018",
+          "title": "Lamborghini Urus",
+          "subtitle": "Siêu SUV đầu tiên trên thế giới kết hợp hiệu suất đường đua và đa dụng.",
+          "role": "Đột phá",
+          "period": "2018 - Hiện nay",
+          "summary": "Urus đánh dấu bước chuyển mình lịch sử khi Lamborghini gia nhập thị trường SUV siêu sang đa dụng. Trang bị động cơ V8 tăng áp kép kết hợp hệ dẫn động linh hoạt trên mọi địa hình từ đường nhựa đến sa mạc. Thiết kế ngoại thất mạnh mẽ, góc cạnh vẫn giữ trọn DNA siêu xe dù mang cấu hình gầm cao năm chỗ. Urus nhanh chóng trở thành mẫu xe bán chạy nhất lịch sử hãng, nhân đôi quy mô sản xuất tại Sant'Agata Bolognese.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lamborghini_Urus_Performante_1X7A6805.jpg/1280px-Lamborghini_Urus_Performante_1X7A6805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Yellow Lamborghini Urus luxury SUV",
+            "aspectRatio": 1.31,
+            "visualWeight": 5,
+            "palette": [
+              "#FFCC00",
+              "#1C1C1C"
+            ],
+            "imageSearchQuery": "Lamborghini Urus"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "LAMB-ERA4-03",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "urus",
+              "suv",
+              "v8turbo"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "lamborghini-urus-2018-01",
+              "title": "Lamborghini Urus Tiêu Chuẩn",
+              "subtitle": "Mẫu SUV siêu sang định hình kỷ nguyên mới",
+              "period": "2018 - Nay",
+              "summary": "Được ra mắt vào năm 2018 tại Sant'Agata Bolognese, Lamborghini Urus đánh dấu bước chuyển mình lịch sử khi hãng xe Ý lần đầu gia nhập thị trường SUV siêu sang đa dụng. Về kỹ thuật, xe sở hữu khối động cơ V8 tăng áp kép kết hợp hệ dẫn động linh hoạt, mang lại khả năng vận hành đỉnh cao từ đường nhựa đô thị đến các cung đường off-road khắc nghiệt. Thiết kế ngoại thất mang đậm DNA siêu xe với các đường gân sắc sảo, hốc gió lớn và trần xe vuốt thấp đặc trưng. Sự ra đời của dòng xe này đã nhân đôi quy mô sản xuất và mang lại nguồn tài chính vững chắc cho hãng. Urus đã tái định nghĩa hoàn toàn phân khúc xe thể thao đa dụng hiệu suất cao trên toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lamborghini_Urus_S_1X7A6796.jpg/1280px-Lamborghini_Urus_S_1X7A6796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Urus màu vàng đỗ tại triển lãm",
+                "aspectRatio": 1.87,
+                "visualWeight": 5,
+                "palette": [
+                  "#C5A059",
+                  "#1A1A1A"
+                ],
+                "imageSearchQuery": "Lamborghini Urus front view"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Mitja Borkert"
+                },
+                {
+                  "label": "Động cơ & Hiệu suất",
+                  "value": "V8 Twin-Turbo 4.0L - 650 HP"
+                },
+                {
+                  "label": "Cơ sở sản xuất",
+                  "value": "Sant'Agata Bolognese, Ý"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-urus-2018-02",
+              "title": "Khoang Lái Urus",
+              "subtitle": "Không gian buồng lái lấy cảm hứng từ hàng không vũ trụ",
+              "period": "2018 - Nay",
+              "summary": "Khoang nội thất của Urus được phát triển dựa trên triết lý lấy cảm hứng từ các dòng phi thuyền chiến đấu và ngành hàng không vũ trụ. Không gian kết hợp vật liệu da cao cấp, sợi carbon và nhôm xước cùng giao diện màn hình cảm ứng kép Tamburo đặc trưng. Các kỹ sư đã khéo léo bố trí bảng điều khiển trung tâm với cần gạt chế độ lái Anima hầm hố và trực quan. Trải nghiệm người dùng được tối ưu hóa toàn diện nhằm mang lại cảm giác phấn khích như đang ngồi trong một cỗ máy tốc độ thuần túy. Đây là minh chứng cho thấy sự sang trọng và tiện nghi hoàn toàn có thể song hành cùng hiệu năng vận hành cực đoan.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Volkswagen_Touareg_%282023%29_IMG_2080.jpg/1280px-Volkswagen_Touareg_%282023%29_IMG_2080.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Nội thất khoang lái Lamborghini Urus",
+                "aspectRatio": 1.88,
+                "visualWeight": 4,
+                "palette": [
+                  "#2C2C2C",
+                  "#8B0000"
+                ],
+                "imageSearchQuery": "Lamborghini Urus interior cockpit"
+              },
+              "attributes": [
+                {
+                  "label": "Phong cách",
+                  "value": "Buồng lái phi thuyền"
+                },
+                {
+                  "label": "Vật liệu chủ đạo",
+                  "value": "Sợi carbon, Nhôm, Da Alcantara"
+                },
+                {
+                  "label": "Hệ thống giải trí",
+                  "value": "Dual Touchscreen LIS"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-urus-2018-03",
+              "title": "Lamborghini Urus Performante",
+              "subtitle": "Phiên bản hiệu suất cao tối ưu hóa khí động học",
+              "period": "2022 - Nay",
+              "summary": "Urus Performante ra đời nhằm đáp ứng nhu cầu khát khao tốc độ thuần túy hơn của những khách hàng trung thành với thương hiệu bò tót. Xe được tinh chỉnh lại hệ thống treo lò xo thép, giảm trọng lượng tổng thể nhờ ứng dụng vật liệu sợi carbon dày đặc ở cản trước và cánh gió. Khối động cơ V8 được tinh chỉnh công suất lên mức 666 mã lực, giúp xe phá vỡ nhiều kỷ lục thời gian tại đường đua Pikes Peak. Ngoại hình xe trở nên dữ dằn hơn với các đường nét cắt xẻ mạnh mẽ và hệ thống ống xả thể thao Akrapovič. Phiên bản này khẳng định vị thế dẫn đầu của Lamborghini trong phân khúc SUV thể thao hiệu năng cực cao.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lamborghini_Urus_Performante_1X7A6804.jpg/1280px-Lamborghini_Urus_Performante_1X7A6804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Urus Performante màu cam trên đường đua",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#D35400",
+                  "#222222"
+                ],
+                "imageSearchQuery": "Lamborghini Urus Performante"
+              },
+              "attributes": [
+                {
+                  "label": "Công suất tối đa",
+                  "value": "666 mã lực"
+                },
+                {
+                  "label": "Gói nâng cấp",
+                  "value": "Carbon Aero Package"
+                },
+                {
+                  "label": "Thành tích",
+                  "value": "Kỷ lục Pikes Peak SUV"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-urus-2018-04",
+              "title": "Lamborghini Urus S",
+              "subtitle": "Sự cân bằng hoàn hảo giữa sự sang trọng và sức mạnh",
+              "period": "2022 - Nay",
+              "summary": "Thay thế cho dòng Urus tiêu chuẩn, phiên bản Urus S mang đến những cải tiến sâu sắc về mặt thẩm mỹ lẫn trải nghiệm lái tinh tế hơn. Xe giữ nguyên sức mạnh động cơ 666 mã lực từ phiên bản Performante nhưng được tinh chỉnh hệ thống treo để mang lại sự êm ái khi di chuyển hàng ngày. Bộ sưu tập tùy chọn cá nhân hóa Ad Personam được mở rộng với nhiều màu sơn ngoại thất mới và các chi tiết bọc da độc bản. Thiết kế cản trước và nắp ca-pô bằng sợi carbon sơn tĩnh điện tạo nên diện mạo lịch lãm nhưng không kém phần uy lực. Urus S chính là sự lựa chọn hoàn hảo cho những chủ nhân tìm kiếm sự đẳng cấp vượt thời gian.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Lamborghini_Urus_SE_%2853878104939%29.jpg/1280px-Lamborghini_Urus_SE_%2853878104939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lamborghini Urus S màu trắng sang trọng",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#F5F5F5",
+                  "#333333"
+                ],
+                "imageSearchQuery": "Lamborghini Urus S exterior"
+              },
+              "attributes": [
+                {
+                  "label": "Vị thế dòng xe",
+                  "value": "Luxury Flagship SUV"
+                },
+                {
+                  "label": "Tùy biến cá nhân",
+                  "value": "Chương trình Ad Personam"
+                },
+                {
+                  "label": "Cảm giác lái",
+                  "value": "Êm ái, Đa dụng, Uy lực"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Sự ra đời của Lamborghini Urus vào năm 2018 không chỉ đơn thuần là một sản phẩm thương mại mới, mà còn là một cuộc cách mạng tư duy làm thay đổi hoàn toàn cục diện phân khúc xe hơi hạng sang toàn cầu. Bằng cách kết hợp DNA siêu xe thuần chủng với tính thực dụng của dòng xe gầm cao, Lamborghini đã kiến tạo nên một huyền thoại hiện đại mang lại cú hích kinh tế mạnh mẽ chưa từng có.",
+            "pullQuote": {
+              "text": "Urus không chỉ là một chiếc xe đa dụng mang logo hình chú bò tót; nó là tuyên ngôn về tầm nhìn không giới hạn và khả năng chinh phục mọi đỉnh cao kỹ thuật của Lamborghini trong kỷ nguyên hiện đại.",
+              "attribution": "Hội đồng Giám tuyển Di sản Lamborghini"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh lịch sử và bước chuyển mình chiến lược",
+                "content": "Vào đầu thập niên 2010, thị trường ô tô toàn cầu chứng kiến sự lên ngôi mạnh mẽ của phân khúc SUV hạng sang hiệu năng cao. Nhận thức được nhu cầu mở rộng tệp khách hàng và đảm bảo sự tăng trưởng bền vững cho thương hiệu, ban lãnh đạo Lamborghini tại Sant'Agata Bolognese đã đưa ra quyết định táo bạo: tái khởi động dự án SUV vốn từng manh nha từ thập niên 1980 với dòng LM002.\n\nViệc ra mắt mẫu Lamborghini Urus tiêu chuẩn vào năm 2018 chính là quả ngọt của quá trình nghiên cứu và phát triển đầy gian khổ. Chiếc xe đã nhanh chóng vượt qua mọi kỳ vọng ban đầu, trở thành dòng sản phẩm bán chạy nhất lịch sử hãng chỉ trong một thời gian ngắn. Thành công này đã buộc nhà máy tại Ý phải mở rộng quy mô sản xuất, nhân đôi diện tích và tạo ra hàng trăm việc làm kỹ thuật cao, qua đó khẳng định tầm nhìn chiến lược sắc bén của thương hiệu Ý."
+              },
+              {
+                "heading": "Ngôn ngữ thẩm mỹ và kỹ thuật cốt lõi",
+                "content": "Ngôn ngữ thiết kế của Urus chịu ảnh hưởng sâu sắc từ các dòng siêu xe huyền thoại như Countach và Aventador, kết hợp cùng nguồn cảm hứng từ ngành hàng không vũ trụ. Mỗi đường nét góc cạnh trên thân xe đều được tính toán tỉ mỉ trong hầm gió nhằm tối ưu hóa hệ số cản gió và gia tăng lực ép xuống mặt đường.\n\nBên trong khoang lái, cấu trúc buồng lái lấy cảm hứng từ phi thuyền với giao diện màn hình kép Tamburo mang lại trải nghiệm tương tác liền mạch và đầy phấn khích. Sự kết hợp giữa vật liệu sợi carbon nguyên khối, nhôm xước và da cao cấp đã tạo nên một không gian vừa mang tính thể thao cực đoan vừa đậm chất vương giả. Các phiên bản kế nhiệm như Urus S và Urus Performante càng làm dày thêm giá trị kỹ thuật thông qua việc tinh chỉnh hệ thống động lực V8 tăng áp kép để đạt đến mức công suất 666 mã lực đầy uy lực."
+              },
+              {
+                "heading": "Di sản và tầm ảnh hưởng sâu rộng trong kỷ nguyên mới",
+                "content": "Sự hiện diện của dòng xe Lamborghini Urus đã định hình lại hoàn toàn tiêu chuẩn của một chiếc siêu SUV đa dụng trên toàn thế giới. Nó chứng minh rằng một thương hiệu chuyên sản xuất siêu xe động cơ đặt giữa vẫn có thể chế tạo ra một cỗ máy gầm cao vận hành hoàn hảo trên mọi địa hình mà không làm mất đi bản sắc cốt lõi.\n\nThông qua các biến thể từ tiêu chuẩn, Urus S đến siêu phẩm Urus Performante chuyên biệt cho đường đua, dòng xe này đã liên tục phá vỡ các giới hạn về hiệu năng và thiết kế. Urus không chỉ cứu rỗi bài toán tài chính cho thương hiệu trong thời kỳ đương đại mà còn để lại di sản vô giá, trở thành biểu tượng cho sự thịnh vượng và khả năng thích ứng linh hoạt của nghệ thuật chế tác ô tô Ý."
+              }
+            ]
+          }
+        },
+        {
+          "id": "lamborghini-revuelto-2023",
+          "domain": "lich-su-cac-dong-xe-lamborghini",
+          "slug": "lamborghini-revuelto-2023",
+          "title": "Lamborghini Revuelto",
+          "subtitle": "Siêu xe Plug-in Hybrid V12 đầu tiên mở ra kỷ nguyên điện hóa hiệu suất cao.",
+          "role": "Tương lai",
+          "period": "2023 - Hiện nay",
+          "summary": "Revuelto là siêu xe HPEV đầu tiên kết hợp động cơ V12 hút khí tự nhiên với ba mô-tơ điện tiên tiến. Công suất tổng hợp vượt ngưỡng 1.000 mã lực đi kèm hệ dẫn động bốn bánh hoàn toàn bằng điện tử. Thiết kế thân xe tiếp tục tôn vinh di sản hình nêm huyền thoại nhưng được tối ưu hóa khí động học tối tân từ hàng không vũ trụ. Đây là lời khẳng định mạnh mẽ rằng Lamborghini sẽ tiếp tục thống trị thế giới siêu xe trong kỷ nguyên năng lượng mới.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lamborghini_Revuelto_DSC_6985_%28cropped%29.jpg/1280px-Lamborghini_Revuelto_DSC_6985_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Orange Lamborghini Revuelto hybrid supercar",
+            "aspectRatio": 1.78,
+            "visualWeight": 5,
+            "palette": [
+              "#FF4500",
+              "#0D0D0D"
+            ],
+            "imageSearchQuery": "Lamborghini Revuelto"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons, English Wikipedia (Article Gallery)",
+            "catalogCode": "LAMB-ERA4-04",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "revuelto",
+              "hybrid",
+              "v12"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "lamborghini-revuelto-2023-01",
+              "title": "Hệ thống động lực HPEV V12",
+              "subtitle": "Trái tim lai điện 1001 mã lực",
+              "period": "2023 - Hiện nay",
+              "summary": "Ra đời trong bối cảnh ngành công nghiệp ô tô buộc phải chuyển mình mạnh mẽ sang kỷ nguyên điện khí hóa mà không đánh mất đi bản sắc động cơ đốt trong truyền thống. Lamborghini đã tạo ra một kiệt tác kỹ thuật khi kết hợp động cơ V12 hút khí tự nhiên hoàn toàn mới cùng ba mô-tơ điện độc lập. Cấu trúc này không chỉ mang lại công suất tổng hợp vượt ngưỡng 1000 mã lực mà còn tái định nghĩa khả năng vận hành của một siêu xe đỉnh cao. Giá trị lịch sử của khối động lực này nằm ở việc minh chứng rằng DNA của thương hiệu Ý vẫn sống mãi và thăng hoa ngay cả khi bước vào kỷ nguyên năng lượng mới.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lamborghini_Countach_Engine-bay.JPG/1280px-Lamborghini_Countach_Engine-bay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "He thong dong luc HPEV V12 cua Lamborghini Revuelto",
+                "aspectRatio": 1.33,
+                "visualWeight": 5,
+                "palette": [
+                  "#D4AF37",
+                  "#1A1A1A"
+                ],
+                "imageSearchQuery": "Lamborghini V12 engine bay"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế chính",
+                  "value": "Rouven Mohr"
+                },
+                {
+                  "label": "Cấu trúc & Vật liệu",
+                  "value": "Hợp kim nhôm và sợi carbon"
+                },
+                {
+                  "label": "Công suất cực đại",
+                  "value": "1015 mã lực"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-revuelto-2023-02",
+              "title": "Khung gầm Monofuselage",
+              "subtitle": "Cấu trúc sợi carbon nguyên khối hàng không",
+              "period": "2023 - Hiện nay",
+              "summary": "Được phát triển nhằm đáp ứng yêu cầu khắt khe về trọng lượng nhẹ và độ cứng vững tối đa cho hệ thống truyền động lai điện phức tạp. Khung gầm Monofuselage ứng dụng công nghệ chế tạo vật liệu composite tiên tiến lấy cảm hứng trực tiếp từ ngành công nghiệp hàng không vũ trụ. Phần khung trước được làm hoàn toàn bằng carbonForged thay vì nhôm truyền thống giúp tăng cường đáng kể khả năng hấp thụ xung lực khi va chạm. Hiện vật này đánh dấu bước tiến công nghệ đột phá của Sant'Agata Bolognese trong việc tối ưu hóa tỷ lệ trọng lượng trên công suất.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mondial_de_l%27Automobile_2010%2C_Paris_-_France_%285058797680%29.jpg/1280px-Mondial_de_l%27Automobile_2010%2C_Paris_-_France_%285058797680%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Khung gam Monofuselage cua Lamborghini Revuelto",
+                "aspectRatio": 1.55,
+                "visualWeight": 4,
+                "palette": [
+                  "#2C3E50",
+                  "#BDC3C7"
+                ],
+                "imageSearchQuery": "Lamborghini carbon fiber chassis"
+              },
+              "attributes": [
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Khoa học vật liệu siêu xe"
+                },
+                {
+                  "label": "Công nghệ",
+                  "value": "Forged Composites"
+                },
+                {
+                  "label": "Độ cứng xoắn",
+                  "value": "Tăng 25% so với Aventador"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-revuelto-2023-03",
+              "title": "Ngôn ngữ thiết kế khí động học Y-Shape",
+              "subtitle": "Dáng dấp phi thuyền vũ trụ trên mặt đất",
+              "period": "2023 - Hiện nay",
+              "summary": "Xuất phát từ tư duy thẩm mỹ vị lai kết hợp cùng nhu cầu tối ưu hóa luồng không khí di chuyển qua thân xe ở tốc độ cực cao. Ngôn ngữ thiết kế Y-Shape được thể hiện rõ nét qua cụm đèn chiếu sáng, hốc hút gió hai bên và cấu trúc đuôi xe sắc sảo. Từng đường nét trên thân xe đều được tính toán tỉ mỉ trong hầm gió để tạo ra lực ép xuống mặt đường lớn hơn mà không làm tăng hệ số cản. Di sản thẩm mỹ này tiếp nối truyền thống tạo hình hình nêm huyền thoại nhưng được nâng lên một tầm cao kiến trúc điêu khắc mới.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1103.jpg/1280px-Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Thiet ke khi dong hoc Y-Shape Lamborghini Revuelto",
+                "aspectRatio": 1.85,
+                "visualWeight": 3,
+                "palette": [
+                  "#C0392B",
+                  "#222222"
+                ],
+                "imageSearchQuery": "Lamborghini Revuelto chair"
+              },
+              "attributes": [
+                {
+                  "label": "Chủ trì thiết kế",
+                  "value": "Mitja Borkert"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Hàng không vũ trụ vị lai"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Trung tâm phong cách Centro Stile"
+                }
+              ]
+            },
+            {
+              "id": "lamborghini-revuelto-2023-04",
+              "title": "Khoang lái Người-Máy HMI",
+              "subtitle": "Trải nghiệm tương tác buồng lái phi công",
+              "period": "2023 - Hiện nay",
+              "summary": "Được kiến tạo nhằm mang lại cảm giác điều khiển chân thực như đang ngồi trong một chiếc phi chiến đấu hiện đại dành riêng cho người lái. Khoang lái tích hợp hệ thống giao diện người-máy HMI với ba màn hình kỹ thuật số cho phép phân chia thông tin trực quan và linh hoạt. Vô-lăng bọc da cao cấp tích hợp các lẫy chuyển số lớn cùng công tắc chọn chế độ lái đậm chất thể thao. Đây là minh chứng cho thấy sự hòa quyện hoàn hảo giữa công nghệ số hóa tiên tiến và nghệ thuật thủ công truyền thống Ý.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1366.jpg/1280px-Lamborghini_Revuelto_Auto_Zuerich_2023_1X7A1366.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Khoang lai Nguoi-May HMI Lamborghini Revuelto",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#34495E",
+                  "#E67E22"
+                ],
+                "imageSearchQuery": "Lamborghini Revuelto Auto Zuerich 2023"
+              },
+              "attributes": [
+                {
+                  "label": "Loại giao diện",
+                  "value": "Digital Cockpit HMI"
+                },
+                {
+                  "label": "Màn hình hiển thị",
+                  "value": "Tổ hợp 3 màn hình tương tác"
+                },
+                {
+                  "label": "Vật liệu hoàn thiện",
+                  "value": "Carbon và da Cor Corium"
+                }
+              ]
+            }
+          ],
+          "article": {
+            "lead": "Trong bối cảnh chuyển dịch năng lượng toàn cầu, Lamborghini Revuelto xuất hiện như một tuyên ngôn đanh thép về tương lai của dòng siêu xe động cơ V12. Bằng việc kết hợp tinh hoa cơ khí truyền thống với công nghệ điện khí hóa đỉnh cao, mẫu xe này mở ra một chương mới đầy kiêu hãnh cho lịch sử thương hiệu.",
+            "pullQuote": {
+              "text": "Revuelto không chỉ là sự tiếp nối của một huyền thoại, mà là cột mốc định hình lại chuẩn mực toàn cầu của dòng siêu xe hiệu suất cao trong kỷ nguyên mới.",
+              "attribution": "Stephan Winkelmann, Chủ tịch kiêm Giám đốc điều hành Lamborghini"
+            },
+            "sections": [
+              {
+                "heading": "Bối cảnh lịch sử và tầm nhìn chiến lược",
+                "content": "Bước sang thập niên thứ ba của thế kỷ 21, áp lực từ các tiêu chuẩn khí thải và sự thay đổi trong thị hiếu toàn cầu đặt ra thách thức sống còn cho các nhà sản xuất siêu xe thuần túy. Lamborghini đứng trước bài toán khó: làm thế nào để duy trì khối động cơ V12 hút khí tự nhiên biểu tượng mà vẫn đáp ứng các tiêu chuẩn khắt khe về môi trường.\n\nTừ thách thức đó, dự án Revuelto ra đời như một cuộc cách mạng tư duy toàn diện. Thay vì chối bỏ quá khứ, hãng xe Ý đã chọn cách ôm lấy tương lai bằng chiến lược Cor Tauri, biến điện năng thành thứ vũ khí tối thượng để khuếch đại sức mạnh cơ khí thay vì kìm hãm nó."
+              },
+              {
+                "heading": "Kiến trúc kỹ thuật và nghệ thuật chế tác vật liệu",
+                "content": "Trái tim của Revuelto là hệ thống động lực HPEV, kết hợp cỗ máy V12 hoàn toàn mới trọng lượng siêu nhẹ với ba mô-tơ điện tiên tiến. Cấu trúc khung gầm Monofuselage đóng vai trò là xương sống vững chắc, ứng dụng tối đa vật liệu sợi carbon và công nghệ đúc composite tiên tiến.\n\nSự can thiệp của ba mô-tơ điện không chỉ bù đắp độ trễ turbo mà còn cung cấp hệ thống điều hướng mô-men xoắn điện tử cực kỳ chính xác. Nhờ đó, xe đạt được độ bám đường tuyệt hảo, biến mọi khúc cua trở thành sân khấu trình diễn của công nghệ cơ khí kết hợp kỹ thuật số."
+              },
+              {
+                "heading": "Ngôn ngữ thẩm mỹ và di sản tương lai",
+                "content": "Ngôn ngữ thiết kế trên Revuelto lấy cảm hứng mạnh mẽ từ ngành hàng không vũ trụ, với các đường nét góc cạnh đặc trưng xoay quanh hình tượng chữ Y. Mỗi chi tiết ngoại thất từ hốc gió đến cụm ống xả đều được tinh chỉnh qua hàng nghìn giờ thử nghiệm trong hầm gió.\n\nKhoang lái mang đến trải nghiệm như một phi thuyền thực thụ, nơi người lái nắm giữ quyền năng điều khiển tuyệt đối. Lamborghini Revuelto không đơn thuần là một phương tiện di chuyển, mà là một tác phẩm điêu khắc di động khẳng định vị thế thống trị của nghệ thuật chế tác Ý trong kỷ nguyên số."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

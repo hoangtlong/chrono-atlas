@@ -1,0 +1,2352 @@
+{
+  "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+  "title": "Lịch sử điện ảnh thể loại khoa học viễn tưởng",
+  "subtitle": "Hành trình điện ảnh qua các chiều không gian và viễn kiến tương lai",
+  "description": "Khoa học viễn tưởng điện ảnh là tấm gương phản chiếu những khao khát sâu kín nhất, nỗi sợ hãi hiện sinh và sự tiến hóa nhận thức của nhân loại qua từng thời kỳ. Từ những thước phim giả tưởng thô sơ mang tính thử nghiệm đầu thế kỷ 20 cho đến các kỳ quan kỹ thuật số đương đại, thể loại này luôn định nghĩa lại biên giới của trí tưởng tượng.",
+  "meta": {
+    "source": "AI Synthesis (gemini-3.5-flash-lite)",
+    "license": "Public Domain / Mixed Archival Media",
+    "tags": [
+      "dien-anh",
+      "khoa-hoc-vien-tuong",
+      "lich-su-nghe-thuat",
+      "vien-kien"
+    ],
+    "reviewStatus": "ai-verified",
+    "published": true
+  },
+  "nodes": [
+    {
+      "id": "thoi-ky-so-khai",
+      "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+      "slug": "thoi-ky-so-khai",
+      "title": "Thời kỳ sơ khai và mầm mống viễn tưởng",
+      "subtitle": "Những bước chân đầu tiên thám hiểm vũ trụ qua lăng kính điện ảnh câm",
+      "period": "1902 - 1926",
+      "summary": "Giai đoạn này được định hình bởi tinh thần thử nghiệm táo bạo của các nhà tiên phong như Georges Méliès, biến những tiến bộ khoa học đầu thời đại công nghiệp thành ảo ảnh thị giác kỳ thú. Điện ảnh câm sử dụng các thủ pháp kỹ xảo thô sơ nhưng giàu trí tưởng tượng để đưa con người vươn tới những vì tinh tú. Tinh thần thời đại tôn vinh sự giao thoa giữa khoa học thực nghiệm và nghệ thuật xiếc ảo thuật.",
+      "importance": 3,
+      "coverMedia": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Voyage_dans_la_lune_title_card.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "alt": "Canh mo dau dien anh khoa hoc vien tuong so khai",
+        "aspectRatio": 1.34,
+        "visualWeight": 3,
+        "palette": [
+          "#1c1c1c",
+          "#4a4a4a"
+        ],
+        "imageSearchQuery": "A Trip to the Moon"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "dien-anh-cam",
+          "phap",
+          "melies"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "chuyen-di-len-mat-trang",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "chuyen-di-len-mat-trang",
+          "title": "Chuyến đi lên Mặt Trăng",
+          "subtitle": "Kiệt tác điện ảnh câm đầu tiên đặt nền móng cho thể loại khoa học viễn tưởng toàn cầu.",
+          "role": "Đạo diễn kiêm nhà thiết kế",
+          "period": "1902",
+          "summary": "Tác phẩm kinh điển của Georges Méliès đã kết hợp tri thức thiên văn học thời kỳ đó với nghệ thuật sân khấu để tạo ra hành trình vũ trụ mang tính biểu tượng. Hình ảnh viên đạn pháo đâm trúng mắt Mặt Trăng đã trở thành một trong những khung hình dễ nhận biết nhất trong lịch sử nghệ thuật thứ bảy. Bộ phim sử dụng kỹ thuật chồng hình, dựng cảnh thủ công và chuyển cảnh linh hoạt để đánh lừa thị giác người xem. Đây được coi là cột mốc khai sinh ra dòng phim khoa học viễn tưởng, khẳng định khả năng tạo dựng thế giới tưởng tượng của điện ảnh.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/A_Trip_to_the_Moon_%28Le_Voyage_dans_la_Lune%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Hinh anh ten lua dam vao mat trang",
+            "aspectRatio": 1.29,
+            "visualWeight": 4,
+            "palette": [
+              "#2b2b2b",
+              "#d9c5b2"
+            ],
+            "imageSearchQuery": "A Trip to the Moon"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "ARCH-SCI-01",
+            "license": "Public domain",
+            "tags": [
+              "melies",
+              "1902",
+              "kinh-dien"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "chuyen-di-len-mat-trang-01",
+              "title": "Poster quảng cáo phát hành gốc",
+              "subtitle": "Bản in thạch bản màu thủ công của Star Film",
+              "period": "1902",
+              "summary": "Tác phẩm ra đời nhằm quảng bá cho buổi chiếu buổi đầu của bộ phim Chuyến đi lên Mặt Trăng tại các rạp chiếu bóng lớn ở Paris. Bức poster được thực hiện bằng kỹ thuật in thạch bản đa sắc thủ công tinh xảo, thể hiện hình ảnh nhà bác học vung kính viễn vọng đầy phấn khích. Các mảng màu rực rỡ kết hợp cùng đường nét cách điệu đậm chất nghệ thuật Tân nghệ thuật (Art Nouveau) tạo nên hiệu ứng thị giác mạnh mẽ. Đây là tư liệu quý giá minh chứng cho chiến dịch tiếp thị điện ảnh đầu tiên trong lịch sử loài người. Hiện vật khẳng định sự giao thoa hoàn hảo giữa kỹ thuật hội họa truyền thống và công nghệ ấn loát thế kỷ đầu thế kỷ XX.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Voyage_dans_la_Lune_affiche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Vintage French poster for Le Voyage dans la Lune",
+                "aspectRatio": 0.81,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3E50",
+                  "#E67E22"
+                ],
+                "imageSearchQuery": "A Trip to the Moon 1902 poster"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn kiêm họa sĩ",
+                  "value": "Georges Méliès"
+                },
+                {
+                  "label": "Kỹ thuật đồ họa",
+                  "value": "In thạch bản đa sắc thủ công"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Quốc gia Pháp"
+                }
+              ]
+            },
+            {
+              "id": "chuyen-di-len-mat-trang-02",
+              "title": "Bản thảo kịch bản và phân cảnh",
+              "subtitle": "Ghi chép tay của Georges Méliès",
+              "period": "1902",
+              "summary": "Tập bản thảo này được soạn thảo trực tiếp bởi Georges Méliès nhằm lên ý tưởng chi tiết cho cuộc thám hiểm vũ trụ mang tính bước ngoặt. Những trang giấy ố vàng ghi lại hệ thống phân cảnh theo từng phân đoạn sân khấu kết hợp chỉ dẫn kỹ xảo ánh sáng sơ khai. Bố cục bản viết tay sắp xếp gọn gàng với các ký hiệu trực quan về thời gian chuyển cảnh và góc máy quay cố định. Tư liệu này cung cấp cái nhìn sâu sắc về phương pháp làm việc vô cùng ngăn nắp và tư duy đạo diễn thiên tài của người nghệ sĩ. Nó đánh dấu nền móng đầu tiên cho sự hình thành nghệ thuật biên kịch phim khoa học viễn tưởng chuyên nghiệp.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg/1280px-Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Handwritten storyboard notes by Georges Melies",
+                "aspectRatio": 1.29,
+                "visualWeight": 4,
+                "palette": [
+                  "#F5EBE0",
+                  "#5C4033"
+                ],
+                "imageSearchQuery": "Melies storyboard notes"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Georges Méliès"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Mực đen trên giấy bản mộc"
+                },
+                {
+                  "label": "Cơ sở lưu trữ",
+                  "value": "Quỹ tưởng niệm Cinémathèque Française"
+                }
+              ]
+            },
+            {
+              "id": "chuyen-di-len-mat-trang-03",
+              "title": "Mô hình viên đạn pháo thám hiểm",
+              "subtitle": "Đạo cụ quay phim bằng gỗ và papier-mâché",
+              "period": "1902",
+              "summary": "Hiện vật này tái hiện chiếc tàu vũ trụ hình viên đạn pháo khổng lồ chở sáu nhà bác học dũng cảm bay vào khoảng không vũ trụ. Đạo cụ được chế tác thủ công từ khung gỗ nhẹ bọc giấy bồi papier-mâché rồi sơn phết tỉ mỉ để tạo độ sáng bóng như kim loại. Bố cục thiết kế mang tính hình tượng cao với khoang chứa rộng rãi đủ chỗ cho các diễn viên thực hiện các động tác hình thể cường điệu. Kỹ thuật tạo hình này phản ánh phong cách mỹ thuật sân khấu kịch câm chuyển dịch mạnh mẽ sang nghệ thuật điện ảnh. Đây là biểu tượng không thể thiếu minh chứng cho khả năng hiện thực hóa giấc mơ du hành vũ trụ bằng vật liệu thủ công.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Kansas_Cosmosphere_2003.jpg/1280px-Kansas_Cosmosphere_2003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Space capsule prop replica from A Trip to the Moon",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#D4AC0D",
+                  "#1B2631"
+                ],
+                "imageSearchQuery": "Melies space capsule prop"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Georges Méliès và đội ngũ xưởng Star Film"
+                },
+                {
+                  "label": "Vật liệu chế tạo",
+                  "value": "Gỗ tạp, giấy papier-mâché, sơn dầu"
+                },
+                {
+                  "label": "Địa điểm trưng bày",
+                  "value": "Bảo tàng Phim ảnh Quốc gia Turin"
+                }
+              ]
+            },
+            {
+              "id": "chuyen-di-len-mat-trang-04",
+              "title": "Khung hình cận cảnh Mặt Trăng nhân cách hóa",
+              "subtitle": "Phân cảnh kinh điển bị viên đạn pháo đâm trúng",
+              "period": "1902",
+              "summary": "Phân cảnh này ghi lại khoảnh khắc biểu tượng khi viên đạn pháo từ Trái Đất va chạm trực diện vào mắt của thực thể Mặt Trăng. Bức tranh phông nền được vẽ tay công phu trên vải bạt lớn với hình ảnh khuôn mặt giả tưởng mang biểu cảm ngạc nhiên kỳ quái. Bố cục trung tâm đặt Mặt Trăng chiếm trọn khung hình kết hợp ánh sáng đánh trực diện làm nổi bật chi tiết vết thương giả. Kỹ thuật xử lý đồ họa thủ công này tạo nên hiệu ứng thị giác mang tính kinh điển vượt thời gian của ngành điện ảnh thế giới. Hình ảnh đã trở thành logo văn hóa đại chúng vĩnh cửu của thể loại phim khoa học viễn tưởng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Trip_to_the_Man_in_the_Moon_-_panoramio.jpg/1280px-Trip_to_the_Man_in_the_Moon_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "The iconic man in the moon frame from the film",
+                "aspectRatio": 1,
+                "visualWeight": 4,
+                "palette": [
+                  "#111111",
+                  "#EAECEE"
+                ],
+                "imageSearchQuery": "A Trip to the Moon man in the moon"
+              },
+              "attributes": [
+                {
+                  "label": "Kỹ thuật quay",
+                  "value": "Dựng cảnh tĩnh kết hợp cơ cấu chuyển động"
+                },
+                {
+                  "label": "Chất liệu phông nền",
+                  "value": "Sơn dầu trên vải bạt khổ lớn"
+                },
+                {
+                  "label": "Giá trị lịch sử",
+                  "value": "Biểu tượng kinh điển của lịch sử điện ảnh"
+                }
+              ]
+            },
+            {
+              "id": "chuyen-di-len-mat-trang-05",
+              "title": "Bản phim màu tô tay thủ công",
+              "subtitle": "Bản phim nitrate nhuộm và tô màu khung hình",
+              "period": "1902",
+              "summary": "Phiên bản này là một trong số ít các bản phim gốc được tô màu thủ công vô cùng tỉ mỉ cho từng khung hình chiếu bóng. Các nghệ nhân nữ tại xưởng phim của Méliès đã dùng cọ siêu nhỏ để nhuộm màu trực tiếp lên lớp nhũ tương phim nitrate cực kỳ mỏng manh. Sự phối hợp màu sắc tươi tắn nhưng mang tính ước lệ cao đã thổi hồn sống động vào cảnh quan bề mặt Mặt Trăng giả tưởng. Kỹ thuật này đòi hỏi sự kiên nhẫn tuyệt đối và đóng vai trò là tiền thân trực tiếp của công nghệ làm phim màu sau này. Hiện vật là minh chứng cho tinh thần lao động nghệ thuật miệt mài và tài hoa bậc thầy thời kỳ đầu.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Lights_of_Old_Broadway_%281925%29_Handschiegl_color.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Hand colored film cell from A Trip to the Moon",
+                "aspectRatio": 1.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#C0392B",
+                  "#2980B9"
+                ],
+                "imageSearchQuery": "hand colored film trip to the moon"
+              },
+              "attributes": [
+                {
+                  "label": "Phương pháp chế tác",
+                  "value": "Tô màu thủ công từng khung hình phim nitrate"
+                },
+                {
+                  "label": "Đơn vị thực hiện",
+                  "value": "Xưởng tô màu phim Elizabeth Thuillier"
+                },
+                {
+                  "label": "Tình trạng bảo quản",
+                  "value": "Phục chế kỹ thuật số độ phân giải cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "metropolis",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "metropolis",
+          "title": "Metropolis",
+          "subtitle": "Biểu tượng đỉnh cao của điện ảnh biểu hiện Đức và viễn kiến xã hội tương lai.",
+          "role": "Đạo diễn",
+          "period": "1927",
+          "summary": "Bộ phim câm kinh điển của Fritz Lang khắc họa một xã hội phân hóa giai cấp sâu sắc trong lòng đô thị cơ khí khổng lồ tương lai. Tác phẩm nổi tiếng với tạo hình robot Maschinenmensch mang tính cách mạng, đặt nền móng cho hình tượng trí tuệ nhân tạo và android trong điện ảnh sau này. Kỹ thuật quay phim tiên tiến kết hợp cùng phong cách biểu hiện Đức đã tạo ra những góc máy táo bạo và kiến trúc hoành tráng. Metropolis không chỉ là một cột mốc kỹ thuật mà còn là lời cảnh báo triết học sâu sắc về sự tha hóa của con người trước cỗ máy.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/en/9/97/Metropolis_%28German_three-sheet_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Kien truc do thi tuong lai trong Metropolis",
+            "aspectRatio": 0.45,
+            "visualWeight": 5,
+            "palette": [
+              "#111111",
+              "#8c8c8c"
+            ],
+            "imageSearchQuery": "Metropolis 1927 film"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "ARCH-SCI-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "fritz-lang",
+              "bieu-hien-duc",
+              "robot"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "metropolis-01",
+              "title": "Tượng Robot Maschinenmensch",
+              "subtitle": "Biểu tượng trí tuệ nhân tạo điện ảnh đầu tiên",
+              "period": "Năm 1927",
+              "summary": "Được sáng tạo cho bộ phim khoa học viễn tưởng kinh điển Metropolis của đạo diễn Fritz Lang, bức tượng robot Maschinenmensch ra đời trong bối cảnh nghệ thuật biểu hiện Đức đang đạt đỉnh cao. Tạo hình của nhân vật được chế tác từ chất liệu nhựa dẻo kết hợp với thạch cao qua quá trình đúc khuôn cơ thể nữ diễn viên Brigitte Helm vô cùng kỳ công. Tác phẩm nổi bật với lớp mạ ánh kim tạo hiệu ứng phản chiếu ánh sáng độc đáo dưới hệ thống đèn quay phim thời kỳ câm lặng. Đây là cột mốc lịch sử đặt nền móng quan trọng cho toàn bộ hình tượng android và người máy thông minh trong văn hóa đại chúng sau này. Đồng thời, tác phẩm truyền tải lời cảnh báo triết học sâu sắc về nguy cơ con người bị thống trị bởi chính những cỗ máy do mình tạo ra.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Horst_von_Harbou_-_Metropolis_Maschinenmensch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Tượng Robot Maschinenmensch trong Metropolis",
+                "aspectRatio": 0.61,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C2A29",
+                  "#C5A059"
+                ],
+                "imageSearchQuery": "Metropolis robot Maschinenmensch prop"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Walter Schulze-Mittendorff"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Nhựa dẻo và thạch cao mạ kim loại"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Deutsche Kinemathek, Berlin"
+                }
+              ]
+            },
+            {
+              "id": "metropolis-02",
+              "title": "Áp phích gốc phim Metropolis",
+              "subtitle": "Kiệt tác đồ họa theo trường phái Lập thể và Biểu hiện",
+              "period": "Năm 1927",
+              "summary": "Bức áp phích quảng cáo công chiếu bộ phim Metropolis do họa sĩ Heinz Schulz-Neudamm thiết kế xuất hiện trên các đường phố châu Âu thập niên 1920. Tác phẩm phản ánh bầu không khí lo âu và choáng ngợp của xã hội công nghiệp tư bản hiện đại trước Thế chiến thứ hai. Bố cục sử dụng các đường nét hình học sắc nhọn kết hợp với phong cách Art Deco để tôn vinh sự vĩ đại và ngột ngạt của đô thị cao tầng. Kỹ thuật in thạch bản cao cấp đã tái hiện hoàn hảo khối màu đơn sắc mạnh mẽ cùng sự tương phản thị giác cực độ. Hiện vật này không chỉ là tư liệu quảng bá vô giá mà còn là biểu tượng đỉnh cao của nghệ thuật thị giác thời kỳ đầu điện ảnh khoa học viễn tưởng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/1927_Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis%2C_Staatliche_Museen_zu_Berlin.jpg/1280px-1927_Boris_Bilinski_%281900-1948%29_Plakat_f%C3%BCr_den_Film_Metropolis%2C_Staatliche_Museen_zu_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Ap phich goc phim Metropolis 1927",
+                "aspectRatio": 1.35,
+                "visualWeight": 4,
+                "palette": [
+                  "#1E2229",
+                  "#E2D6B5"
+                ],
+                "imageSearchQuery": "Metropolis 1927 original poster"
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Heinz Schulz-Neudamm"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "In thạch bản màu"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bộ sưu tập nghệ thuật Albertina, Vienna"
+                }
+              ]
+            },
+            {
+              "id": "metropolis-03",
+              "title": "Mô hình Đô thị Thượng tầng Metropolis",
+              "subtitle": "Kỹ thuật hiệu ứng đặc biệt Schüfftan Process",
+              "period": "Năm 1927",
+              "summary": "Hệ thống mô hình thu nhỏ của thành phố tương lai trong phim được kiến tạo nhằm giải quyết những thách thức giới hạn kỹ thuật của điện ảnh thập niên 1920. Bối cảnh ra đời gắn liền với nhu cầu thể hiện sự phân hóa giàu nghèo cực đoan giữa giai cấp thượng lưu và tầng lớp công nhân dưới lòng đất. Đạo diễn hình ảnh Karl Freund đã áp dụng sáng tạo kỹ thuật gương Schüfftan để ghép nối hoàn hảo giữa mô hình thu nhỏ và diễn viên thật. Quá trình chế tác đòi hỏi độ chính xác tuyệt đối từng chi tiết kiến trúc Gothic kết hợp với phong cách kiến trúc tương lai. Công trình này đã định nghĩa lại tiêu chuẩn kỹ xảo điện ảnh và mở ra kỷ nguyên mới cho việc kiến tạo thế giới tưởng tượng trên màn bạc.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Metropolis_ii.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Mo hinh Do thi Thuong tang Metropolis",
+                "aspectRatio": 1.77,
+                "visualWeight": 3,
+                "palette": [
+                  "#363839",
+                  "#8B7D6B"
+                ],
+                "imageSearchQuery": "Metropolis miniature city model"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn hình ảnh",
+                  "value": "Karl Freund và Günther Rittau"
+                },
+                {
+                  "label": "Công nghệ",
+                  "value": "Schüfftan Process"
+                },
+                {
+                  "label": "Cơ sở sản xuất",
+                  "value": "Hãng phim UFA, Babelsberg"
+                }
+              ]
+            },
+            {
+              "id": "metropolis-04",
+              "title": "Bản nhạc giao hưởng gốc của Gottfried Huppertz",
+              "subtitle": "Tác phẩm âm nhạc đồng hành cùng điện ảnh câm",
+              "period": "Năm 1927",
+              "summary": "Bản tổng phổ giao hưởng do nhạc sĩ Gottfried Huppertz biên soạn đóng vai trò cốt lõi trong việc dẫn dắt cảm xúc người xem suốt thời lượng tác phẩm. Âm nhạc ra đời như một phần không thể tách rời của trải nghiệm điện ảnh toàn diện, kết hợp phong cách hậu lãng mạn với âm điệu công nghiệp hiện đại. Bản nhạc sử dụng linh hoạt các mô-típ giai điệu riêng biệt để tượng trưng cho từng nhân vật và giai cấp xã hội trong phim. Các bản chép tay và tư liệu âm thanh gốc phản ánh sự đầu tư quy mô lớn chưa từng có của hãng phim UFA cho một dự án điện ảnh. Di sản âm nhạc này tiếp tục truyền cảm hứng cho các buổi trình diễn hòa nhạc sống kèm chiếu phim phục hồi trên toàn thế giới đến tận ngày nay.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Javier_Bayon_7.jpg/1280px-Javier_Bayon_7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ban nhac giao huong phim Metropolis",
+                "aspectRatio": 2.36,
+                "visualWeight": 2,
+                "palette": [
+                  "#262322",
+                  "#D1C7B7"
+                ],
+                "imageSearchQuery": "Metropolis original film score manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Gottfried Huppertz"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Giao hưởng thính phòng điện ảnh"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Quốc gia Đức, Frankfurt"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thoi-ky-vang-kim-va-chien-tranh-lanh",
+      "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+      "slug": "thoi-ky-vang-kim-va-chien-tranh-lanh",
+      "title": "Thời kỳ hoàng kim và ẩn dụ Chiến tranh Lạnh",
+      "subtitle": "Sự bùng nổ của nỗi sợ hạt nhân và những vị khách từ không gian bao la",
+      "period": "1950 - 1968",
+      "summary": "Dưới cái bóng của chiến tranh hạt nhân và cuộc chạy đua vào không gian, điện ảnh khoa học viễn tưởng những năm 1950-1960 chuyển hóa thành diễn đàn phản biện xã hội và nỗi sợ ngoại lai. Các bộ phim hạng B tràn ngập hình ảnh quái vật phóng xạ kết hợp cùng những kiệt tác triết học tạo nên một phổ biểu đạt vô cùng phong phú. Tinh thần thời đại dao động giữa sự hoang tưởng thời kỳ chiến tranh lạnh và khát vọng khám phá vũ trụ vô tận.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Iapetus_as_seen_by_the_Cassini_probe_-_20071008.jpg/1280px-Iapetus_as_seen_by_the_Cassini_probe_-_20071008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Khong gian vu tru va tau khong gian thap nien 1960",
+        "aspectRatio": 1,
+        "visualWeight": 5,
+        "palette": [
+          "#0a0f1d",
+          "#c49a45"
+        ],
+        "imageSearchQuery": "2001 A Space Odyssey"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons",
+        "license": "Public domain",
+        "tags": [
+          "chien-tranh-lanh",
+          "ngoai-hanh-tinh",
+          "nam-1950"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "ngay-trai-dat-ngung-quay",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "ngay-trai-dat-ngung-quay",
+          "title": "Ngày Trái Đất ngừng quay",
+          "subtitle": "Thông điệp hòa bình và cảnh báo hạt nhân từ ngoài hành tinh.",
+          "role": "Đạo diễn",
+          "period": "1951",
+          "summary": "Bộ phim mang đến một góc nhìn hoàn toàn mới về người ngoài hành tinh, không phải kẻ xâm lược tàn bạo mà là sứ giả hòa bình mang lời cảnh tỉnh cho nhân loại. Nhân vật người máy Gort và đại sứ Klaatu đã định hình mô típ sinh thể siêu việt can thiệp vào văn minh loài người để ngăn chặn sự tự hủy diệt. Tác phẩm phản ánh trực diện bầu không khí căng thẳng của Chiến tranh Lạnh và mối đe dọa từ vũ khí nguyên tử. Đây là bước ngoặt đưa thể loại khoa học viễn tưởng từ giải trí thuần túy sang tầm mức ngụ ngôn chính trị sâu sắc.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/The_Day_the_Earth_Stood_Still_%281951_poster%29.jpeg/1280px-The_Day_the_Earth_Stood_Still_%281951_poster%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Nguoi may va dia bay trong Ngay Trai Dat ngung quay",
+            "aspectRatio": 0.66,
+            "visualWeight": 3,
+            "palette": [
+              "#242f3d",
+              "#708090"
+            ],
+            "imageSearchQuery": "The Day the Earth Stood Still"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, English Wikipedia (Article Gallery)",
+            "catalogCode": "ARCH-SCI-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "klaatu",
+              "nguoi-may",
+              "nguon-goc"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "ngay-trai-dat-ngung-quay-01",
+              "title": "Người máy Gort và Klaatu",
+              "subtitle": "Biểu tượng siêu việt và cảnh tỉnh nhân loại",
+              "period": "1951",
+              "summary": "Ra đời trong bầu không khí hoang tưởng của Chiến tranh Lạnh và nỗi sợ vũ khí nguyên tử, bộ phim Ngày Trái Đất ngừng quay đã định hình lại hoàn toàn diện mạo của thể loại khoa học viễn tưởng. Tạo hình của người máy Gort được chế tác từ một bộ đồ cao su liền mạch kết hợp với lớp sơn bạc bóng loáng, tạo cảm giác vô cơ, bất khả xâm phạm và đe dọa thầm lặng. Đạo diễn Robert Wise đã sử dụng kỹ thuật quay phim tương phản cao kết hợp cùng âm thanh điện tử độc đáo từ nhạc cụ Theremin để gia tăng sự kỳ bí. Tác phẩm đã chuyển hóa điện ảnh viễn tưởng từ những câu chuyện phiêu lưu hạng B thành một diễn đàn ngụ ngôn chính trị sắc sảo. Qua đó, bộ phim truyền tải thông điệp nhân văn sâu sắc về sự tự hủy diệt của văn minh nhân loại đứng trước thềm kỷ nguyên nguyên tử.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Billy_Gray_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bức ảnh tư liệu về người máy Gort đứng cạnh đại sứ Klaatu",
+                "aspectRatio": 0.79,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3E50",
+                  "#BDC3C7"
+                ],
+                "imageSearchQuery": "Gort The Day the Earth Stood Still costume"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Robert Wise"
+                },
+                {
+                  "label": "Kỹ thuật hiệu ứng",
+                  "value": "Cao su tổng hợp và tạo hình quang học"
+                },
+                {
+                  "label": "Hãng sản xuất",
+                  "value": "20th Century Fox"
+                }
+              ]
+            },
+            {
+              "id": "ngay-trai-dat-ngung-quay-02",
+              "title": "Đĩa bay Không gian của Klaatu",
+              "subtitle": "Thiết kế khí động học tối giản mang âm hưởng tương lai",
+              "period": "1951",
+              "summary": "Hình tượng phương tiện bay của người ngoài hành tinh trong phim đã phá vỡ hoàn toàn mô típ những chiếc đĩa bay hình xoắn ốc truyền thống của thập niên trước. Đĩa bay được thiết kế với đường kính lớn, bề mặt kim loại mờ không tì vết, gợi lên sự tiên tiến vượt bậc về công nghệ so với Trái Đất. Các nhà thiết kế mỹ thuật đã sử dụng kỹ thuật mô hình thu nhỏ kết hợp cùng kỹ xảo quang học khéo léo để tạo ra ảo ảnh hạ cánh hoàn hảo xuống thủ đô Washington. Sự xuất hiện của con tàu tượng trưng cho quyền năng siêu việt và sự can thiệp tất yếu từ các nền văn minh ngoài vũ trụ. Đây trở thành hình mẫu kinh điển đặt nền móng cho vô số thiết kế phương tiện không gian trong nền điện ảnh thế giới sau này.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Rhodes_UFO_photos.png/1280px-Rhodes_UFO_photos.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mô hình đĩa bay hạ xuống thủ đô Washington trong phim",
+                "aspectRatio": 2.88,
+                "visualWeight": 4,
+                "palette": [
+                  "#34495E",
+                  "#95A5A6"
+                ],
+                "imageSearchQuery": "flying saucer prop 1951 film"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn nghệ thuật",
+                  "value": "Lyle R. Wheeler và Addison Hehr"
+                },
+                {
+                  "label": "Chất liệu mô hình",
+                  "value": "Thạch cao gia cố và kim loại nhẹ"
+                },
+                {
+                  "label": "Địa điểm quay",
+                  "value": "Phim trường 20th Century Fox"
+                }
+              ]
+            },
+            {
+              "id": "ngay-trai-dat-ngung-quay-03",
+              "title": "Bản phổ nhạc Theremin của Bernard Herrmann",
+              "subtitle": "Âm thanh điện tử định hình không gian vô định",
+              "period": "1951",
+              "summary": "Phần âm nhạc của bộ phim là một trong những cột mốc vĩ đại nhất trong lịch sử âm nhạc điện ảnh khoa học viễn tưởng thế giới. Nhà soạn nhạc tài ba Bernard Herrmann đã dũng cảm loại bỏ dàn nhạc giao hưởng truyền thống để tập trung khai thác âm thanh kỳ ảo từ nhạc cụ điện tử Theremin. Những âm thanh ma mị, ngân dài và đầy ám ảnh đã khắc họa thành công bầu không khí lạnh lẽo của vũ trụ và sự hoảng loạn của con người. Sự kết hợp này không chỉ nâng tầm kịch tính cho từng khung hình mà còn thiết lập chuẩn mực mới cho cách sử dụng âm thanh biểu tượng. Di sản âm nhạc này vẫn giữ nguyên giá trị nghệ thuật và tiếp tục truyền cảm hứng cho nhiều thế hệ nhà làm phim đương đại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Bob_Moog3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Hình ảnh nhạc cụ Theremin và bản phổ nhạc gốc",
+                "aspectRatio": 1.34,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A235A",
+                  "#D4AC0D"
+                ],
+                "imageSearchQuery": "theremin instrument vintage electronic"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Bernard Herrmann"
+                },
+                {
+                  "label": "Loại nhạc cụ",
+                  "value": "Theremin điện tử tần số kép"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Quốc hội Hoa Kỳ"
+                }
+              ]
+            },
+            {
+              "id": "ngay-trai-dat-ngung-quay-04",
+              "title": "Áp phích quảng cáo gốc năm 1951",
+              "subtitle": "Tác phẩm đồ họa tuyên truyền nỗi sợ và hy vọng",
+              "period": "1951",
+              "summary": "Tấm áp phích quảng cáo gốc của bộ phim là một minh chứng xuất sắc cho nghệ thuật đồ họa đại chúng thời kỳ đầu Chiến tranh Lạnh. Bố cục tập trung mạnh mẽ vào hình ảnh người máy khổng lồ cầm trên tay người phụ nữ hoảng sợ dưới ánh hào quang kỳ lạ. Sự tương phản sắc độ giữa bóng tối u ám của bầu trời đêm và ánh sáng kim loại chói lọi tạo nên thị giác mạnh mẽ. Tác phẩm này không chỉ đóng vai trò thu hút khán giả đến rạp mà còn cô đọng toàn bộ tinh thần hoang tưởng thời đại. Ngày nay, tấm áp phích được công nhận là một biểu tượng văn hóa thị giác quý giá của dòng phim viễn tưởng cổ điển.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Del_Mar_Theatre_Ad_-_7_October_1951%2C_Santa_Cruz%2C_CA.jpg/1280px-Del_Mar_Theatre_Ad_-_7_October_1951%2C_Santa_Cruz%2C_CA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Áp phích phim gốc cổ điển năm 1951",
+                "aspectRatio": 0.74,
+                "visualWeight": 2,
+                "palette": [
+                  "#78281F",
+                  "#F1C40F"
+                ],
+                "imageSearchQuery": "The Day the Earth Stood Still original poster"
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ minh họa",
+                  "value": "Art Clokey / Xưởng thiết kế Fox"
+                },
+                {
+                  "label": "Chất liệu in",
+                  "value": "Thạch bản trên giấy nhám chuyên dụng"
+                },
+                {
+                  "label": "Kích thước tiêu chuẩn",
+                  "value": "One-sheet 27x41 inch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2001-a-space-odyssey",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "2001-a-space-odyssey",
+          "title": "2001: Bản anh hùng ca vũ trụ",
+          "subtitle": "Kiệt tác triết học không gian định nghĩa lại hoàn toàn thẩm mỹ điện ảnh khoa học viễn tưởng.",
+          "role": "Đạo diễn",
+          "period": "1968",
+          "summary": "Tác phẩm của Stanley Kubrick kết hợp độ chính xác khoa học tuyệt đối với chất thơ siêu thực về sự tiến hóa của nhân loại. Bộ phim nổi tiếng với siêu máy tính HAL 9000, âm nhạc giao hưởng hùng tráng và những khung hình mở ra chiều kích vô tận của vũ trụ. Kubrick từ chối lối kể chuyện truyền thống để tạo ra trải nghiệm thị giác và tâm linh thuần túy cho người xem. Đây được coi là cột mốc nghệ thuật vĩ đại nhất của thể loại, nâng tầm khoa học viễn tưởng lên hàng kiệt tác điện ảnh kinh điển mọi thời đại.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Photo_A_scene_from_2001._A_Space_Odyssey%2C_a_1968_film_directed_by_Stanley_Kubrick_1968_-_Touring_Club_Italiano_04_0826.jpg/1280px-Photo_A_scene_from_2001._A_Space_Odyssey%2C_a_1968_film_directed_by_Stanley_Kubrick_1968_-_Touring_Club_Italiano_04_0826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Hanh tinh va phi thuyen trong 2001 A Space Odyssey",
+            "aspectRatio": 2.12,
+            "visualWeight": 5,
+            "palette": [
+              "#050505",
+              "#d4af37"
+            ],
+            "imageSearchQuery": "2001 A Space Odyssey"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "ARCH-SCI-04",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "kubrick",
+              "hal-9000",
+              "kiet-tac"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "2001-a-space-odyssey-01",
+              "title": "Giao diện siêu máy tính HAL 9000",
+              "subtitle": "Con mắt vô cảm của trí tuệ nhân tạo độc lập",
+              "period": "1968",
+              "summary": "Ra đời trong bối cảnh cuộc cách mạng máy tính sơ khai và nỗi lo sợ về sự thống trị của công nghệ, hình ảnh ống kính màu đỏ biểu tượng của HAL 9000 đã định hình lại nỗi sợ ngoại lai trong khoa học viễn tưởng. Đạo diễn Stanley Kubrick và nhà thiết kế sản xuất đã khéo léo chọn góc quay tĩnh, tối giản kết hợp với ánh sáng đỏ lạnh lẽo để làm nổi bật sự tha hóa của cỗ máy thông minh. Thiết kế này tạo nên sự đối lập hoàn hảo với bối cảnh phi thuyền vô trùng, khơi gợi cảm giác bất an thường trực cho người xem xuyên suốt hành trình. Giá trị văn hóa - lịch sử của hiện vật nằm ở việc nó tiên tri chính xác những vấn đề đạo đức của trí tuệ nhân tạo hiện đại. Qua đó, tác phẩm đặt ra câu hỏi nền tảng về ranh giới mong manh giữa lý trí nhân tạo và cảm xúc con người trong kỷ nguyên số.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/HAL_9000_Original_requisite_from_2001_A_Space_Odyssey_-_retouche.jpg/1280px-HAL_9000_Original_requisite_from_2001_A_Space_Odyssey_-_retouche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Cận cảnh ống kính máy tính HAL 9000 màu đỏ đặc trưng",
+                "aspectRatio": 0.63,
+                "visualWeight": 5,
+                "palette": [
+                  "#8B0000",
+                  "#1C1C1C"
+                ],
+                "imageSearchQuery": "HAL 9000 lens prop"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Stanley Kubrick"
+                },
+                {
+                  "label": "Đạo cụ / Thiết kế",
+                  "value": "Nikon Nikkor 8mm f/8 lens"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Academy Museum of Motion Pictures"
+                }
+              ]
+            },
+            {
+              "id": "2001-a-space-odyssey-02",
+              "title": "Mô hình trạm không gian trọng lực tròn Discovery One",
+              "subtitle": "Kiến trúc công nghệ cao và giấc mơ định cư quỹ đạo",
+              "period": "1968",
+              "summary": "Được phát triển dựa trên những tính toán vật lý thiên văn nghiêm ngặt của nhà khoa học Freeman Dyson, mô hình trạm không gian phản ánh khát vọng chinh phục vũ trụ của nhân loại thập niên 1960. Cấu trúc hình trụ quay ly tâm được chế tác tỉ mỉ với độ chi tiết kỹ thuật chưa từng có trong lịch sử kỹ xảo điện ảnh lúc bấy giờ. Thay vì sử dụng những thiết kế tưởng tượng bay bổng, Kubrick yêu cầu mô hình phải tuân thủ tuyệt đối các định luật cơ học Newton nhằm tạo ra tính chân thực tối đa. Thành tựu này không chỉ nâng tầm tiêu chuẩn thẩm mỹ cho dòng phim khoa học viễn tưởng mà còn truyền cảm hứng mạnh mẽ cho ngành hàng không vũ trụ thực tế. Hiện vật là minh chứng hùng hồn cho sự giao thoa hoàn mỹ giữa tư duy khoa học chính xác và trí tưởng tượng nghệ thuật siêu việt.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Discovery_One_from_trailer_of_2001_A_Space_Odyssey_%281968%29.png/1280px-Discovery_One_from_trailer_of_2001_A_Space_Odyssey_%281968%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mô hình tàu vũ trụ Discovery One trong phim",
+                "aspectRatio": 2.32,
+                "visualWeight": 4,
+                "palette": [
+                  "#C0C0C0",
+                  "#2F4F4F"
+                ],
+                "imageSearchQuery": "Discovery One model 2001"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Stanley Kubrick"
+                },
+                {
+                  "label": "Cơ sở thiết kế",
+                  "value": "Fred vezé & Douglas Trumbull"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ, nhựa tổng hợp và linh kiện cơ khí"
+                }
+              ]
+            },
+            {
+              "id": "2001-a-space-odyssey-03",
+              "title": "Khối đá đen nguyên thủy Monolith",
+              "subtitle": "Biểu tượng siêu hình của tiến hóa vũ trụ và trí tuệ tối cao",
+              "period": "1968",
+              "summary": "Xuất hiện ở những bước ngoặt lịch sử nhân loại, khối đá đen Monolith ẩn chứa thông điệp triết học sâu sắc về sự can thiệp của thế lực siêu việt ngoài Trái Đất. Bố cục của khối đá được tính toán theo tỷ lệ toán học hoàn hảo 1:4:9, tương ứng với bình phương của ba số nguyên đầu tiên. Bề mặt nhẵn bóng, đen thẫm không phản chiếu ánh sáng tạo nên một sự uy nghi lạnh lẽo, đối lập hoàn toàn với cảnh quan thiên nhiên hoang sơ của tiền sử hay sự hỗn loạn của tương lai. Giá trị biểu tượng của hiện vật nằm ở khả năng khơi gợi sự tột cùng của trí tò mò và nỗi sợ trước những điều vĩ đại vượt ngoài tầm hiểu biết của loài người. Đây được coi là một trong những hình ảnh trừu tượng và ám ảnh nhất trong lịch sử nghệ thuật hình ảnh thế kỷ 20.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/ENS_2001_Monolith_below.jpg/1280px-ENS_2001_Monolith_below.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Khối đá đen Monolith đặt giữa sa mạc",
+                "aspectRatio": 0.56,
+                "visualWeight": 4,
+                "palette": [
+                  "#0A0A0A",
+                  "#D2B48C"
+                ],
+                "imageSearchQuery": "Monolith 2001 space odyssey"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Stanley Kubrick"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Graphite và gỗ sơn đen mờ"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Triết học điện ảnh và tạo hình"
+                }
+              ]
+            },
+            {
+              "id": "2001-a-space-odyssey-04",
+              "title": "Bộ đồ du hành vũ trụ màu cam",
+              "subtitle": "Thời trang tương lai và công năng sinh tồn khắt khe",
+              "period": "1968",
+              "summary": "Bộ trang phục du hành không gian được thiết kế nhằm đáp ứng yêu cầu khắt khe về tính thực tế khoa học trong môi trường chân không ngoài vũ trụ. Với tông màu cam rực rỡ tương phản mạnh với không gian đen thẳm của vũ trụ, bộ đồ mang đến điểm nhấn thị giác vô cùng mạnh mẽ cho khung hình. Các chi tiết như mũ bảo hiểm cầu vồng, hệ thống ống dẫn khí và bảng điều khiển trước ngực được chế tác tinh xảo dựa trên nguyên mẫu thiết kế của NASA. Trang phục không chỉ bảo vệ phi hành gia trước hiểm họa môi trường mà còn phản ánh phong cách thiết kế tối giản mang đậm dấu ấn thập niên 1960. Hiện vật định hình chuẩn mực thẩm mỹ cho trang phục phi hành gia trong toàn bộ nền điện ảnh khoa học viễn tưởng thế hệ sau.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Discovery_One_model_%288648661837%29.jpg/1280px-Discovery_One_model_%288648661837%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Phi hành gia mặc bộ đồ màu cam trong phim",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#FF4500",
+                  "#F5F5F5"
+                ],
+                "imageSearchQuery": "2001 space odyssey spacesuit"
+              },
+              "attributes": [
+                {
+                  "label": "Thiết kế phục trang",
+                  "value": "Hardy Amies"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Nylon đa lớp và sợi tổng hợp"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Thiết kế phục trang điện ảnh"
+                }
+              ]
+            },
+            {
+              "id": "2001-a-space-odyssey-05",
+              "title": "Căn phòng khách sạn tân cổ điển cuối phim",
+              "subtitle": "Không gian siêu thực của sự tái sinh và thời gian tuần hoàn",
+              "period": "1968",
+              "summary": "Phân cảnh nhân vật chính bước vào căn phòng phong cách Louis XVI giữa lòng vũ trụ là một đỉnh cao của nghệ thuật thị giác và biểu tượng tâm linh. Bố cục không gian kết hợp giữa kiến trúc cổ điển châu Âu với phần sàn nhà phát sáng bằng công nghệ điện quang hiện đại. Sự mâu thuẫn này tạo nên một chiều không gian phi thời gian, nơi quá khứ, hiện tại và tương lai hội tụ tại cùng một điểm duy nhất. Kubrick sử dụng thiết kế này để thể hiện hành trình vượt qua không-thời gian của ý thức con người trước ngưỡng cửa tiến hóa tiếp theo. Giá trị văn hóa của bối cảnh nằm ở việc phá vỡ mọi quy tắc tường thuật truyền thống, biến điện ảnh thành một trải nghiệm thiền định triết học thuần túy.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2001_A_Space_Odyssey_%28logo%29.png/1280px-2001_A_Space_Odyssey_%28logo%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Căn phòng tân cổ điển với sàn nhà phát sáng",
+                "aspectRatio": 11.43,
+                "visualWeight": 3,
+                "palette": [
+                  "#DAA520",
+                  "#483D8B"
+                ],
+                "imageSearchQuery": "2001 space odyssey bedroom set"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Stanley Kubrick"
+                },
+                {
+                  "label": "Phong cách kiến trúc",
+                  "value": "Tân cổ điển kết hợp tương lai"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "MGM British Studios"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky-nguyen-bom-tan-va-cyberpunk",
+      "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+      "slug": "ky-nguyen-bom-tan-va-cyberpunk",
+      "title": "Kỷ nguyên bom tấn thương mại và Cyberpunk",
+      "subtitle": "Sự trỗi dậy của các thế giới giả tưởng hoành tráng và thế giới ngầm kỹ thuật số",
+      "period": "1977 - 1999",
+      "summary": "Giai đoạn này chứng kiến sự chuyển mình của khoa học viễn tưởng thành những thương hiệu bom tấn toàn cầu nhờ công nghệ kỹ xảo đột phá của ILM và sự ra đời của tiểu văn hóa cyberpunk. Các tác phẩm không chỉ khai thác không gian vô tận mà còn quay về khám phá chiều sâu tâm lý con người trong các thành phố dystopian ngập tràn neon. Tinh thần thời đại phản ánh sự lo âu trước sự bành trướng của công nghệ thông tin và chủ nghĩa tư bản toàn cầu.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Blade_Runner_computer_game_%28without_CD_cover%29.jpg/1280px-Blade_Runner_computer_game_%28without_CD_cover%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "alt": "Thanh pho cyberpunk ruc sang anh den neon",
+        "aspectRatio": 0.75,
+        "visualWeight": 5,
+        "palette": [
+          "#0d0221",
+          "#ff0055"
+        ],
+        "imageSearchQuery": "Blade Runner"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "tags": [
+          "cyberpunk",
+          "bom-tan",
+          "thap-nien-1980"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "star-wars",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "star-wars",
+          "title": "Chiến tranh giữa các vì sao",
+          "subtitle": "Hiện tượng văn hóa đại chúng toàn cầu mở ra kỷ nguyên thương mại hóa phim bom tấn.",
+          "role": "Đạo diễn",
+          "period": "1977",
+          "summary": "Tác phẩm của George Lucas đã tái định nghĩa hoàn toàn ngành công nghiệp điện ảnh thông qua thế giới viễn tưởng không gian mang đậm màu sắc thần thoại cổ điển. Phim kết hợp các công nghệ hiệu ứng quang học tiên tiến với câu chuyện kinh điển về thiện và ác, thu hút hàng triệu khán giả trên toàn thế giới. Thành công vang dội của Star Wars đã khai sinh ra mô hình thương mại nhượng quyền thương hiệu và đồ chơi ăn theo chưa từng có trong lịch sử. Đây là cột mốc biến khoa học viễn tưởng trở thành dòng phim đại chúng thống trị văn hóa toàn cầu.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Star_Wars_Force_from_Kinect_Star_Wars.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Tau vu tru va thanh kiem anh sang trong Star Wars",
+            "aspectRatio": 1.43,
+            "visualWeight": 5,
+            "palette": [
+              "#121212",
+              "#00d2ff"
+            ],
+            "imageSearchQuery": "Star Wars"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "ARCH-SCI-05",
+            "license": "CC BY 3.0",
+            "tags": [
+              "george-lucas",
+              "sci-fi",
+              "nhuong-quyen"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "star-wars-01",
+              "title": "Mô hình tàu vũ trụ Millennium Falcon",
+              "subtitle": "Biểu tượng phi thuyền không gian mang tính cách mạng",
+              "period": "Năm 1977",
+              "summary": "Ra đời trong giai đoạn tiền kỳ của tác phẩm Chiến tranh giữa các vì sao, mô hình Millennium Falcon được các kỹ sư Industrial Light & Magic chế tác thủ công tỉ mỉ bằng hàng trăm chi tiết nhựa ghép lại. Đội ngũ thiết kế đã khéo léo áp dụng kỹ thuật sơn weathering để tạo vẻ bề ngoài cũ kỹ, rỉ sét, mang đến cảm giác chân thực chưa từng có cho một phương tiện giả tưởng. Sự kết hợp giữa thiết kế bất đối xứng độc đáo và công nghệ quay phim điều khiển chuyển động motion control đã định nghĩa lại tiêu chuẩn hình ảnh cho dòng phim khoa học viễn tưởng. Hiện vật này không chỉ là một đạo cụ điện ảnh xuất sắc mà còn là biểu tượng văn hóa đại chúng vĩnh cửu của thế kỷ XX. Tác phẩm đã truyền cảm hứng sâu sắc cho nhiều thế hệ nhà làm phim và người hâm mộ trên toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Millennium_Falcon_2.webp/1280px-Millennium_Falcon_2.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Mo hinh tau vu tru Millennium Falcon",
+                "aspectRatio": 2.67,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3539",
+                  "#8B7D6B"
+                ],
+                "imageSearchQuery": "Millennium Falcon model studio scale"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn / Thiết kế",
+                  "value": "George Lucas / Joe Johnston"
+                },
+                {
+                  "label": "Kỹ thuật hiệu ứng",
+                  "value": "Industrial Light & Magic"
+                },
+                {
+                  "label": "Chất liệu đạo cụ",
+                  "value": "Nhựa tổng hợp và kim loại"
+                }
+              ]
+            },
+            {
+              "id": "star-wars-02",
+              "title": "Trang phục và mũ giáp của Darth Vader",
+              "subtitle": "Hình tượng phản diện kinh điển của điện ảnh hiện đại",
+              "period": "Năm 1977",
+              "summary": "Bộ trang phục mang tính biểu tượng của nhân vật Darth Vader được thiết kế bởi nhà thiết kế mỹ thuật Ralph McQuarrie và chuyên gia trang phục John Mollo. Sự kết hợp giữa bộ áo giáp màu đen bóng mang âm hưởng samurai Nhật Bản và chiếc mũ trùm đầu da thuộc đã tạo nên một hình ảnh phản diện vô cùng quyền lực và ám ảnh. Âm thanh thở cơ học đặc trưng cùng dáng đi uy nghiêm đã biến nhân vật này trở thành hiện thân hoàn hảo cho sự áp bức của thế lực hắc ám. Tác phẩm thể hiện đỉnh cao của nghệ thuật tạo hình nhân vật trong điện ảnh viễn tưởng thập niên 1970. Giá trị của bộ trang phục vượt ra ngoài khuôn khổ màn ảnh, trở thành một dấu ấn văn hóa không thể phai mờ trong lịch sử nghệ thuật thứ bảy.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Darth_Alekseevich_Vader.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Trang phuc va mu giap cua Darth Vader",
+                "aspectRatio": 0.87,
+                "visualWeight": 4,
+                "palette": [
+                  "#1A1A1A",
+                  "#4A0000"
+                ],
+                "imageSearchQuery": "Darth Vader costume original"
+              },
+              "attributes": [
+                {
+                  "label": "Thiết kế phục trang",
+                  "value": "John Mollo và Ralph McQuarrie"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sợi thủy tinh và da thuộc"
+                },
+                {
+                  "label": "Diễn viên thể hiện",
+                  "value": "David Prowse / James Earl Jones"
+                }
+              ]
+            },
+            {
+              "id": "star-wars-03",
+              "title": "Thanh gươm ánh sáng Lightsaber",
+              "subtitle": "Vũ khí mang tính biểu tượng của các hiệp sĩ Jedi",
+              "period": "Năm 1977",
+              "summary": "Đạo cụ thanh gươm ánh sáng xuất hiện lần đầu tiên trong phần phim gốc như một minh chứng cho sự sáng tạo vượt bậc của đội ngũ làm phim trong việc kết hợp giữa khoa học và kiếm đạo truyền thống. Để tạo ra hiệu ứng phát sáng đặc trưng trước thời đại kỹ thuật số, đoàn làm phim đã sử dụng các thanh gươm được dán vật liệu phản quang và quay trên các tấm phim đặc biệt. Âm thanh vo ve huyền thoại của vũ khí này được tổng hợp từ tiếng nhiễu của động cơ máy chiếu phim cũ kết hợp với tiếng quạt tivi. Hiện vật này đã trở thành món đồ chơi và biểu tượng văn hóa được săn lùng nhiều nhất trong lịch sử ngành công nghiệp giải trí. Sự thành công của Lightsaber đã đặt nền móng cho việc thương mại hóa vật phẩm nhượng quyền thương hiệu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lightsaber_Skywalker.png/1280px-Lightsaber_Skywalker.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Thanh guom anh sang Lightsaber",
+                "aspectRatio": 1.82,
+                "visualWeight": 3,
+                "palette": [
+                  "#004B87",
+                  "#C0C0C0"
+                ],
+                "imageSearchQuery": "Lightsaber prop original Star Wars"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sáng tạo đạo cụ",
+                  "value": "Roger Christian"
+                },
+                {
+                  "label": "Thiết kế âm thanh",
+                  "value": "Ben Burtt"
+                },
+                {
+                  "label": "Vật liệu chế tạo gốc",
+                  "value": "Linh kiện máy ảnh cổ"
+                }
+              ]
+            },
+            {
+              "id": "star-wars-04",
+              "title": "Mô hình tàu chiến Imperial Star Destroyer",
+              "subtitle": "Biểu tượng sức mạnh quân sự khổng lồ của Đế chế",
+              "period": "Năm 1977",
+              "summary": "Xuất hiện ngay từ những khung hình đầu tiên của bộ phim, tàu chiến Imperial Star Destroyer gây ấn tượng mạnh mẽ bởi kích thước khổng lồ và thiết kế hình nêm góc cạnh đầy uy lực. Mô hình đại diện cho quy mô hùng hậu của phe Đế chế, được chế tác vô cùng chi tiết với hàng nghìn mảnh ghép nhỏ từ các mô hình máy bay quân sự thực tế. Kỹ thuật ghép nối các chi tiết nhỏ này đã tạo nên một bề mặt cơ khí phức tạp, mang lại cảm giác chân thực tuyệt đối cho người xem khi lên hình. Tác phẩm là minh chứng cho tài năng của các nghệ sĩ tạo hình mô hình thủ công trước khi công nghệ CGI ra đời. Di sản của hiện vật này tiếp tục ảnh hưởng sâu sắc đến ngôn ngữ thiết kế phương tiện không gian trong nhiều thập kỷ sau.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/El_craso_rogel_de_dulce_de_leche_%28y_que_parece_Imperial_Star_Destroyer%29..._%40_Il_Mondo_Della_Pizza%2C_UY.jpg/1280px-El_craso_rogel_de_dulce_de_leche_%28y_que_parece_Imperial_Star_Destroyer%29..._%40_Il_Mondo_Della_Pizza%2C_UY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Mo hinh tau chien Imperial Star Destroyer",
+                "aspectRatio": 0.67,
+                "visualWeight": 3,
+                "palette": [
+                  "#36454F",
+                  "#708090"
+                ],
+                "imageSearchQuery": "Imperial Star Destroyer studio model"
+              },
+              "attributes": [
+                {
+                  "label": "Nghệ sĩ tạo hình",
+                  "value": "Colin Cantwell và Grant McCune"
+                },
+                {
+                  "label": "Kỹ thuật quay",
+                  "value": "Digger camera system"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Lucasfilm Archives"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blade-runner",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "blade-runner",
+          "title": "Blade Runner",
+          "subtitle": "Kiệt tác cyberpunk định hình phong cách thẩm mỹ tương lai đượm buồn và ám ảnh.",
+          "role": "Đạo diễn",
+          "period": "1982",
+          "summary": "Bộ phim của Ridley Scott xây dựng một Los Angeles năm 2019 ngập tràn mưa axit, bảng hiệu neon khổng lồ và bầu không khí noir u tối đầy triết lý. Tác phẩm đặt ra câu hỏi nền tảng về bản chất con người thông qua các nhân vật Replicant tìm kiếm ý nghĩa sự sống và ký ức nhân tạo. Thiết kế mỹ thuật độc đáo của phim đã tạo ra một tiểu thể loại thẩm mỹ hoàn toàn mới mang tên cyberpunk ảnh hưởng sâu rộng đến mọi ngóc ngách văn hóa nghệ thuật. Dù thất bại khi mới ra mắt, Blade Runner dần khẳng định vị thế là một trong những tượng đài bất tử của điện ảnh.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Blade_Runner_-_47840154192.jpg/1280px-Blade_Runner_-_47840154192.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Canh dem thanh pho trong Blade Runner",
+            "aspectRatio": 1.33,
+            "visualWeight": 5,
+            "palette": [
+              "#0b132b",
+              "#ff4500"
+            ],
+            "imageSearchQuery": "Blade Runner"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "ARCH-SCI-06",
+            "license": "CC BY 2.0",
+            "tags": [
+              "ridley-scott",
+              "replicant",
+              "neon"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "blade-runner-01",
+              "title": "Thiết kế thành phố Los Angeles năm 2019",
+              "subtitle": "Bối cảnh đô thị dystopian ngập tràn mưa axit và ánh sáng neon",
+              "period": "1982",
+              "summary": "Bộ phim Blade Runner của đạo diễn Ridley Scott mở ra một thế giới tương lai u tối, nơi thành phố Los Angeles năm 2019 ngập chìm trong mưa axit, khói công nghiệp và những màn hình quảng cáo khổng lồ. Đạo diễn đã khéo léo kết hợp phong cách phim noir cổ điển với kiến trúc brutalism và công nghệ tương lai để tạo nên một không gian nghẹt thở. Các mô hình thu nhỏ tỉ mỉ cùng kỹ thuật chồng hình quang học tiên tiến thời bấy giờ đã mang lại chiều sâu sống động cho đô thị. Không gian này không chỉ là phông nền mà còn phản ánh sự tha hóa của con người dưới ách thống trị của tư bản. Đây chính là cội nguồn khai sinh ra phong cách thẩm mỹ cyberpunk kinh điển của điện ảnh thế giới.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Blade_Runner_Stunt_Blaster.jpg/1280px-Blade_Runner_Stunt_Blaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Mo hinh thanh phos tuong lai trong Blade Runner",
+                "aspectRatio": 1.25,
+                "visualWeight": 5,
+                "palette": [
+                  "#0B132B",
+                  "#E29578"
+                ],
+                "imageSearchQuery": "Blade Runner miniature model city"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn chỉ đạo",
+                  "value": "Ridley Scott"
+                },
+                {
+                  "label": "Đạo diễn nghệ thuật",
+                  "value": "Lawrence G. Paull"
+                },
+                {
+                  "label": "Phong cách tạo hình",
+                  "value": "Retro-futurism kết hợp Cyberpunk"
+                },
+                {
+                  "label": "Chất liệu mô hình",
+                  "value": "Thạch cao, nhựa tổng hợp và linh kiện điện tử"
+                }
+              ]
+            },
+            {
+              "id": "blade-runner-02",
+              "title": "Xe tuần tra Spinner",
+              "subtitle": "Phương tiện bay mang tính biểu tượng của cảnh sát tương lai",
+              "period": "1982",
+              "summary": "Chiếc xe bay Spinner do nhà thiết kế工業 Syd Mead sáng tạo đã trở thành một trong những biểu tượng công nghệ đáng nhớ nhất lịch sử điện ảnh khoa học viễn tưởng. Phương tiện này được thiết kế để có thể di chuyển linh hoạt trên đường phố lẫn cất cánh thẳng đứng như máy bay phản lực. Bề mặt xe được chạm khắc tinh xảo với hàng loạt chi tiết cơ khí phức tạp, hệ thống đèn báo hiệu và các ống xả phản lực độc đáo. Sự kết hợp giữa đường nét khí động học và vẻ ngoài xù xì, cũ kỹ đã khắc họa hoàn hảo bầu không khí thực tế của thế giới tương lai. Thiết kế này đã định hình lại cách các nhà làm phim tưởng tượng về phương tiện giao thông trong không gian đô thị hiện đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/ConvairCar_Model_118.jpg/1280px-ConvairCar_Model_118.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Chiec xe bay Spinner cua canh sat trong Blade Runner",
+                "aspectRatio": 1.21,
+                "visualWeight": 4,
+                "palette": [
+                  "#1C2541",
+                  "#4CC9F0"
+                ],
+                "imageSearchQuery": "Blade Runner Spinner car prop"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế ý tưởng",
+                  "value": "Syd Mead"
+                },
+                {
+                  "label": "Chuyên gia chế tạo",
+                  "value": "Gene Winfield"
+                },
+                {
+                  "label": "Chức năng giả định",
+                  "value": "Xe tuần tra bay đa dụng (VTOL)"
+                },
+                {
+                  "label": "Chất liệu hiện vật",
+                  "value": "Sợi thủy tinh, kim loại và đèn LED"
+                }
+              ]
+            },
+            {
+              "id": "blade-runner-03",
+              "title": "Máy kiểm tra tâm lý Voight-Kampff",
+              "subtitle": "Công cụ phân biệt con người và người nhân bản Replicant",
+              "period": "1982",
+              "summary": "Máy Voight-Kampff là thiết bị y tế giả tưởng được cảnh sát dùng để đo lường các phản ứng sinh lý vô thức nhằm nhận diện Replicant. Thiết bị này tập trung phân tích sự thay đổi của đồng tử, nhịp tim và tốc độ tiết mồ hôi trước những câu hỏi mang tính kích động đạo đức. Cấu trúc của máy gồm một ống kính phóng đại kết hợp với hệ thống mặt đồng hồ đo đạc cơ học mang đậm chất công nghiệp cổ điển. Sự phức tạp và thô kệch của cỗ máy phản ánh sự nghi kỵ sâu sắc của xã hội loài người đối với những tạo vật do chính mình sinh ra. Đây là đạo cụ cốt lõi làm nổi bật chủ đề triết học về nhân tính xuyên suốt toàn bộ tác phẩm.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Syd_Mead_LF.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "May Voight Kampff dung trong phim Blade Runner",
+                "aspectRatio": 0.86,
+                "visualWeight": 3,
+                "palette": [
+                  "#22223B",
+                  "#9A8C98"
+                ],
+                "imageSearchQuery": "Voight Kampff machine prop"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo cụ thiết kế bởi",
+                  "value": "Tom Southwell"
+                },
+                {
+                  "label": "Chức năng chính",
+                  "value": "Đo phản xạ tâm sinh lý"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Kim loại tái chế, thấu kính quang học và linh kiện điện tử"
+                },
+                {
+                  "label": "Bối cảnh sử dụng",
+                  "value": "Phòng thẩm vấn của lực lượng Blade Runner"
+                }
+              ]
+            },
+            {
+              "id": "blade-runner-04",
+              "title": "Tòa nhà trụ sở tập đoàn Tyrell",
+              "subtitle": "Kiến trúc kim tự tháp khổng lồ biểu tượng của quyền lực tối cao",
+              "period": "1982",
+              "summary": "Trụ sở của tập đoàn Tyrell hiện lên như hai tòa kim tự tháp khổng lồ chọc trời, thống trị toàn bộ cảnh quan thành phố Los Angeles. Kiến trúc này gợi nhắc đến các công trình cổ đại nhưng được phủ kín bằng lớp kính đen phản chiếu ánh sáng và công nghệ cao ngút ngàn. Nơi đây là cội nguồn tạo ra dòng thế hệ Replicant Nexus-6, đồng thời là không gian sống biệt lập xa hoa của nhà sáng lập thiên tài nhưng ngạo mạn. Sự đối lập giữa quy mô vĩ đại của tòa nhà và sự khốn khó của tầng lớp dưới chân tháp thể hiện rõ khoảng cách giai cấp bất công. Công trình này đã trở thành một trong những hình ảnh kiến trúc giả tưởng vĩ đại nhất lịch sử điện ảnh.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Shimizu_Mega-City_Pyramid_concept_from_Extreme_Engineering.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Kien truc toa nha Tyrell Corporation trong Blade Runner",
+                "aspectRatio": 1.77,
+                "visualWeight": 3,
+                "palette": [
+                  "#0D1B2A",
+                  "#E0A96D"
+                ],
+                "imageSearchQuery": "Tyrell Corporation pyramid building"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư ý tưởng",
+                  "value": "Syd Mead và Lawrence G. Paull"
+                },
+                {
+                  "label": "Phong cách kiến trúc",
+                  "value": "Neo-Mayan kết hợp Brutalism tương lai"
+                },
+                {
+                  "label": "Chức năng giả định",
+                  "value": "Trụ sở công nghệ sinh học toàn cầu"
+                },
+                {
+                  "label": "Kỹ thuật thể hiện",
+                  "value": "Mô hình kết hợp kỹ xảo quang học Matte Painting"
+                }
+              ]
+            },
+            {
+              "id": "blade-runner-05",
+              "title": "Trang phục của nhân vật Deckard",
+              "subtitle": "Phong cách thời trang kết hợp giữa áo khoác Trench coat và tương lai tối giản",
+              "period": "1982",
+              "summary": "Tạo hình nhân vật Rick Deckard do nam diễn viên Harrison Ford thủ vai là sự tri ân trực tiếp đến dòng phim trinh thám noir thập niên 1940. Bộ trang phục xoay quanh chiếc áo khoác trench coat sờn cũ kết hợp cùng áo sơ mi cổ điển và bộ com-lê mang tông màu trầm tối giản. Thiết kế trang phục này vừa giúp nhân vật hòa lẫn vào dòng người đông đúc của thành phố ngập mưa, vừa làm bật lên vẻ phong trần của một thợ săn tiền thưởng mệt mỏi. Sự chăm chút tỉ mỉ trong từng đường may và chất liệu vải đã tạo nên một hình mẫu kinh điển cho phong cách thời trang phản anh hùng. Đây là minh chứng cho thấy sự hòa quyện hoàn hảo giữa yếu tố cổ điển và tầm nhìn viễn tưởng.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Four_Commedia_dell%E2%80%99Arte_Figures_claude-gillot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Trang phuc ao khoac trench coat cua Deckard trong Blade Runner",
+                "aspectRatio": 1.55,
+                "visualWeight": 2,
+                "palette": [
+                  "#3A3A3A",
+                  "#D4A373"
+                ],
+                "imageSearchQuery": "Rick Deckard costume trench coat"
+              },
+              "attributes": [
+                {
+                  "label": "Thiết kế phục trang",
+                  "value": "Michael Kaplan và Charles Knode"
+                },
+                {
+                  "label": "Chất liệu vải",
+                  "value": "Da tổng hợp, vải tweed và cotton chống thấm"
+                },
+                {
+                  "label": "Cảm hứng thiết kế",
+                  "value": "Phim trinh thám Noir thập niên 1940"
+                },
+                {
+                  "label": "Nhân vật sở hữu",
+                  "value": "Rick Deckard (Harrison Ford)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-matrix",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "the-matrix",
+          "title": "Ma trận",
+          "subtitle": "Cuộc cách mạng kỹ thuật số kết hợp triết học phương Đông và kỹ xảo bullet-time.",
+          "role": "Đạo diễn",
+          "period": "1999",
+          "summary": "Bộ phim của chị em nhà Wachowski đã tổng hợp hoàn hảo các yếu tố cyberpunk, triết học Descartes và võ thuật Hong Kong vào một trải nghiệm điện ảnh đột phá. Kỹ thuật quay phim bullet-time cùng thiết kế trang phục da đen kính râm đã tạo nên cơn sốt văn hóa đại chúng toàn cầu trước thềm thiên niên kỷ mới. Tác phẩm phản ánh sự lo âu thời đại kỹ thuật số khi con người ngày càng lệ thuộc vào thế giới ảo và thuật toán. Ma trận khép lại thế kỷ 20 bằng một tuyên ngôn mạnh mẽ về sự thức tỉnh nhận thức và tự do cá nhân.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rhodochrosite_on_Matrix_-_Peru.jpg/1280px-Rhodochrosite_on_Matrix_-_Peru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Ma tran ky tu xanh la cay dac trưng",
+            "aspectRatio": 1.5,
+            "visualWeight": 5,
+            "palette": [
+              "#030a05",
+              "#00ff66"
+            ],
+            "imageSearchQuery": "The Matrix"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "ARCH-SCI-07",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "wachowski",
+              "bullet-time",
+              "thien-nien-ky"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "the-matrix-01",
+              "title": "Thiết kế kỹ thuật hiệu ứng Bullet-time",
+              "subtitle": "Kỹ thuật quay phim đột phá và hệ thống camera đồng bộ",
+              "period": "1999",
+              "summary": "Kỹ thuật bullet-time ra đời nhằm hiện thực hóa tầm nhìn thị giác chưa từng có về những pha hành động làm chậm thời gian khi đạn bay trong không trung. Nhóm kỹ xảo đã sử dụng một mảng gồm hàng chục máy ảnh tĩnh bố trí theo quỹ đạo hình vòm, kích hoạt đồng loạt hoặc tuần tự với tốc độ chớp nhoáng để tạo ra không gian ba chiều chuyển động mượt mà. Sự kết hợp giữa máy quay phim chuyển động nhanh và công nghệ ghép hình kỹ thuật số tiên tiến đã tạo nên một dấu ấn thẩm mỹ mang tính cách mạng cho điện ảnh hành động. Đóng góp này không chỉ nâng tầm kỹ xảo điện ảnh thập niên 1990 mà còn định hình lại ngôn ngữ thị giác cho toàn bộ dòng phim khoa học viễn tưởng thế kỷ 21.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Camera%2C_Aerial%2C_Hare%2C_Patent_Field_-_DPLA_-_a178647b06112d62c388122ddaea3b0f_%28page_3%29.jpg/1280px-Camera%2C_Aerial%2C_Hare%2C_Patent_Field_-_DPLA_-_a178647b06112d62c388122ddaea3b0f_%28page_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "He thong camera bullet-time trong bo phim Ma tran",
+                "aspectRatio": 1.22,
+                "visualWeight": 5,
+                "palette": [
+                  "#0D1B1E",
+                  "#3A98B9"
+                ],
+                "imageSearchQuery": "bullet time camera rig"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn kỹ xảo",
+                  "value": "John Gaeta"
+                },
+                {
+                  "label": "Công nghệ cốt lõi",
+                  "value": "Multi-camera array và CGI"
+                },
+                {
+                  "label": "Hãng sản xuất",
+                  "value": "Manex Visual Effects"
+                }
+              ]
+            },
+            {
+              "id": "the-matrix-02",
+              "title": "Trang phục áo khoác dài da đen của Neo",
+              "subtitle": "Biểu tượng thời trang cyberpunk và phong cách phản kháng",
+              "period": "1999",
+              "summary": "Bộ trang phục áo khoác dài bằng da màu đen kết hợp cùng kính râm ôm sát của nhân vật Neo được thiết kế để phản ánh trực diện bản sắc nổi loạn của thế giới ngầm kỹ thuật số. Nhà thiết kế phục trang đã khéo léo kết hợp các chất liệu da tổng hợp bóng bẩy cùng phong cách gothic đường phố để tạo ra một diện mạo vừa mang hơi hướng vị lai vừa đậm chất võ thuật cổ điển. Hình ảnh này đã vượt qua ranh giới của một bộ phim để trở thành một biểu tượng văn hóa đại chúng toàn cầu định hình xu hướng thời trang đầu thiên niên kỷ mới. Sự tối giản nhưng đầy quyền lực của bộ cánh đã tôn vinh triết lý tự do cá nhân và sự trỗi dậy của thế hệ trẻ chống lại hệ thống máy móc kiểm soát.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Woman_in_leather_jacket_on_Vespa%2C_Antwerp_Belgium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Trang phuc ao khoac da cua nhan vat Neo",
+                "aspectRatio": 0.79,
+                "visualWeight": 4,
+                "palette": [
+                  "#111111",
+                  "#222222"
+                ],
+                "imageSearchQuery": "Matrix Neo long coat costume"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Kym Barrett"
+                },
+                {
+                  "label": "Chất liệu chủ đạo",
+                  "value": "Da nhân sinh và PVC"
+                },
+                {
+                  "label": "Màu sắc đặc trưng",
+                  "value": "Đen tuyền phản quang"
+                }
+              ]
+            },
+            {
+              "id": "the-matrix-03",
+              "title": "Bảng mã ký tự số màu xanh lá cây (Digital Rain)",
+              "subtitle": "Mô phỏng luồng dữ liệu của thế giới ảo Ma Trận",
+              "period": "1999",
+              "summary": "Mã số kỹ thuật số hiển thị dòng thác ký tự rơi màu xanh lá cây được sáng tạo nhằm biểu thị cấu trúc mã nguồn phức tạp vận hành bên trong thực tại giả lập của loài người. Đội ngũ thiết kế đồ họa đã lấy cảm hứng từ các ký tự tiếng Nhật katakana đảo ngược kết hợp cùng chữ số phương Tây để tạo nên một dòng chảy thông tin liên tục không ngừng nghỉ. Hiệu ứng thị giác này nhanh chóng trở thành hình ảnh nhận diện mang tính biểu tượng cao nhất, đồng nghĩa với khái niệm thế giới ảo và công nghệ thông tin đương đại. Tác phẩm thị giác này phản ánh sự lo âu sâu sắc của con người trước viễn cảnh bị thu hẹp thành những dòng mã dữ liệu thuần túy dưới sự chi phối của thuật toán.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Digital_rain_animation_medium_letters_shine.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Dong ma ky tu so mau xanh la cay Ma tran",
+                "aspectRatio": 1.25,
+                "visualWeight": 3,
+                "palette": [
+                  "#003B00",
+                  "#00FF41"
+                ],
+                "imageSearchQuery": "matrix digital rain animation"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế đồ họa",
+                  "value": "Simon Whiteley"
+                },
+                {
+                  "label": "Nguồn cảm hứng",
+                  "value": "Katakana và mã nguồn máy tính"
+                },
+                {
+                  "label": "Ý nghĩa biểu tượng",
+                  "value": "Cấu trúc thế giới ảo Matrix"
+                }
+              ]
+            },
+            {
+              "id": "the-matrix-04",
+              "title": "Thiết kế cảnh quan Thành phố ZION",
+              "subtitle": "Không gian sinh tồn cuối cùng của nhân loại dưới lòng đất",
+              "period": "1999",
+              "summary": "Thành phố Zion được quy hoạch như một pháo đài ngầm thô mộc, là nơi trú ẩn cuối cùng của những con người tự do thoát khỏi sự cai trị của máy móc. Đội ngũ thiết kế sản xuất đã xây dựng một không gian kiến trúc brutalism kết hợp với các cấu trúc cơ khí nặng nề, phản ánh đời sống khắc khổ nhưng kiên cường của cộng đồng kháng chiến. Bố cục không gian tập trung vào các hang động khổng lồ, giàn giáo công nghiệp và hệ thống ánh sáng vàng ấm áp tương phản mạnh mẽ với thế giới lạnh lẽo của Ma Trận. Zion tượng trưng cho hy vọng sinh tồn mong manh của nhân loại trước sức ép hủy diệt của chủ nghĩa tư bản công nghệ và trí tuệ nhân tạo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ellora%2C_tempio_kailasanatha_%28grotta_16%29%2C_750-775_dc_ca.%2C_tempio_di_shiva_visto_dalla_terrazza_del_gopuram%2C_lato_dx_%28sud%29_01.jpg/1280px-Ellora%2C_tempio_kailasanatha_%28grotta_16%29%2C_750-775_dc_ca.%2C_tempio_di_shiva_visto_dalla_terrazza_del_gopuram%2C_lato_dx_%28sud%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mo hinh thiet ke thanh pho ngam Zion",
+                "aspectRatio": 1.42,
+                "visualWeight": 2,
+                "palette": [
+                  "#2D2319",
+                  "#A67B5B"
+                ],
+                "imageSearchQuery": "brutalist underground architecture model"
+              },
+              "attributes": [
+                {
+                  "label": "Giám đốc sản xuất",
+                  "value": "Owen Paterson"
+                },
+                {
+                  "label": "Phong cách kiến trúc",
+                  "value": "Brutalism công nghiệp"
+                },
+                {
+                  "label": "Vị trí trong cốt truyện",
+                  "value": "Thành phố ngầm cuối cùng"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ky-nguyen-ky-thuat-so-va-da-vu-tru",
+      "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+      "slug": "ky-nguyen-ky-thuat-so-va-da-vu-tru",
+      "title": "Kỷ nguyên kỹ thuật số và đa vũ trụ đương đại",
+      "subtitle": "Sự bùng nổ của CGI, trí tuệ nhân tạo và các chiều không gian song song",
+      "period": "2010 - nay",
+      "summary": "Trong thập niên đầu của thế kỷ 21, khoa học viễn tưởng điện ảnh khai thác sâu sắc các khái niệm vật lý lý thuyết như hố đen, thời gian phi tuyến tính và thuyết đa vũ trụ. Công nghệ CGI tối tân và công nghệ thực tế ảo cho phép các nhà làm phim hiện thực hóa những tầm nhìn tưởng chừng bất khả thi lên màn ảnh rộng. Tinh thần thời đại phản ánh sự choáng ngợp trước tốc độ phát triển công nghệ và cảm giác chới với trong một thế giới ngày càng phức tạp, kết nối nhưng đầy chia rẽ.",
+      "importance": 4,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bussard_Interstellar_Ramjet_Engine.jpg/1280px-Bussard_Interstellar_Ramjet_Engine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Hinh anh ho den va khong gian hien dai trong phim sci-fi",
+        "aspectRatio": 1.25,
+        "visualWeight": 4,
+        "palette": [
+          "#020202",
+          "#4682b4"
+        ],
+        "imageSearchQuery": "Interstellar"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "da-vu-tru",
+          "cgi",
+          "vat-ly-hien-dai"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "interstellar",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "interstellar",
+          "title": "Hố đen tử thần",
+          "subtitle": "Bản giao hưởng không thời gian kết hợp khoa học vật lý thiên văn và cảm xúc nhân sinh.",
+          "role": "Đạo diễn",
+          "period": "2014",
+          "summary": "Bộ phim của Christopher Nolan mang đến một góc nhìn khoa học vô cùng chân thực về thuyết tương đối của Einstein, hố đen và sự giãn nở thời gian. Tác phẩm không chỉ chinh phục khán giả bằng những hình ảnh choáng ngợp về không gian vũ trụ mà còn bởi thông điệp sâu sắc về tình phụ tử. Sự hợp tác chặt chẽ với nhà vật lý Kip Thorne đã giúp bộ phim tái hiện chính xác hình ảnh khoa học của lỗ đen Gargantua. Đây là cột mốc tiêu biểu cho dòng phim khoa học viễn tưởng hướng tới sự chuẩn xác trí tuệ kết hợp với quy mô hoành tráng.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Interstellar_medium_annotated.jpg/1280px-Interstellar_medium_annotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Ho den Gargantua trong Interstellar",
+            "aspectRatio": 2.35,
+            "visualWeight": 5,
+            "palette": [
+              "#000000",
+              "#d4af37"
+            ],
+            "imageSearchQuery": "Interstellar"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "ARCH-SCI-08",
+            "license": "Public domain",
+            "tags": [
+              "nolan",
+              "ho-den",
+              "vat-ly"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "interstellar-01",
+              "title": "Mô hình hố đen Gargantua",
+              "subtitle": "Biểu tượng trực quan hóa vật lý thiên văn",
+              "period": "Năm 2014",
+              "summary": "Bộ phim Interstellar của đạo diễn Christopher Nolan ra mắt năm 2014 đánh dấu một bước ngoặt lớn khi kết hợp nghệ thuật điện ảnh với vật lý lý thuyết hiện đại. Để tái hiện chính xác lỗ đen siêu lớn Gargantua, đội ngũ kỹ xảo đã phát triển một phần mềm dựng hình hoàn toàn mới dựa trên các phương trình thuyết tương đối rộng của Einstein. Hình ảnh đĩa bồi tụ rực sáng uốn cong quanh vùng tối của chân trời sự kiện không chỉ gây choáng ngợp về mặt thị giác mà còn mang lại những phát hiện mới cho chính giới khoa học vũ trụ. Tác phẩm đã thiết lập một tiêu chuẩn vàng mới cho dòng phim khoa học viễn tưởng, khẳng định sức mạnh của việc tôn trọng tính xác thực khoa học trong nghệ thuật kể chuyện.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Interstellar_black_hole_%28no_lens_flare%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Mo hinh ho den Gargantua trong phim Interstellar",
+                "aspectRatio": 2.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#0C1017",
+                  "#E5A93B"
+                ],
+                "imageSearchQuery": "Interstellar Gargantua black hole visualization"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Christopher Nolan"
+                },
+                {
+                  "label": "Cố vấn khoa học",
+                  "value": "Kip Thorne"
+                },
+                {
+                  "label": "Kỹ xảo hình ảnh",
+                  "value": "Double Negative (DNEG)"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Vật lý thiên văn điện ảnh"
+                }
+              ]
+            },
+            {
+              "id": "interstellar-02",
+              "title": "Tàu thám hiểm Endurance",
+              "subtitle": "Thiết kế kỹ thuật mô phỏng du hành không gian",
+              "period": "Năm 2014",
+              "summary": "Con tàu Endurance trong Interstellar được thiết kế nhằm đáp ứng yêu cầu khắt khe về tính khả thi kỹ thuật trong bối cảnh du hành liên hành tinh tương lai. Cấu trúc hình tròn gồm các mô-đun ghép nối xoay quanh tâm để tạo ra trọng lực nhân tạo dựa trên lực ly tâm là một giải pháp cơ học vô cùng tinh tế. Các nhà làm phim đã phối hợp cùng kỹ sư hàng không để đảm bảo mọi chi tiết từ buồng lái đến hệ thống đẩy đều tuân thủ các định luật vật lý quen thuộc. Hình tượng con tàu không chỉ là phương tiện di chuyển qua không-thời gian mà còn là biểu tượng cho ý chí sinh tồn kiên cường của nhân loại trước thảm họa diệt vong. Đây là minh chứng cho thấy sự đầu tư nghiêm túc vào mảng thiết kế công nghiệp điện ảnh mang tầm vóc khoa học thực thụ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Suzuka_300km_Endurance_-_Qualifying_2010.jpg/1280px-Suzuka_300km_Endurance_-_Qualifying_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Mo hinh tau khong gian Endurance",
+                "aspectRatio": 1.51,
+                "visualWeight": 4,
+                "palette": [
+                  "#1B263B",
+                  "#778DA9"
+                ],
+                "imageSearchQuery": "Interstellar Endurance spacecraft model"
+              },
+              "attributes": [
+                {
+                  "label": "Thiết kế sản xuất",
+                  "value": "Nathan Crowley"
+                },
+                {
+                  "label": "Công nghệ hư cấu",
+                  "value": "Động cơ đẩy và trọng lực ly tâm"
+                },
+                {
+                  "label": "Cơ sở thiết kế",
+                  "value": "Kỹ thuật hàng không thực tế"
+                },
+                {
+                  "label": "Mục đích",
+                  "value": "Thám hiểm không gian sâu"
+                }
+              ]
+            },
+            {
+              "id": "interstellar-03",
+              "title": "Hành tinh nước Miller",
+              "subtitle": "Môi trường ngoại hành tinh và hiệu ứng giãn nở thời gian",
+              "period": "Năm 2014",
+              "summary": "Phân cảnh khám phá hành tinh Miller là một trong những cao trào giàu cảm xúc và kịch tính nhất của điện ảnh khoa học viễn tưởng thế kỷ 21. Bối cảnh được xây dựng với một đại dương bao la nông nước cùng những ngọn sóng thần khổng lồ do lực hấp dẫn cực mạnh từ hố đen Gargantua tạo ra. Nơi đây minh họa trực quan cho hiện tượng giãn nở thời gian theo thuyết tương đối, nơi một giờ trên mặt đất tương đương với bảy năm trôi qua ngoài Trái Đất. Sự kết hợp giữa cảnh quan thiên nhiên kỳ vĩ và nhịp đếm nhịp điệu dồn dập của tiếng tíc tắc đồng hồ tạo nên bầu không khí nghẹt thở chưa từng có. Phân cảnh này đã nâng tầm thể loại khoa học viễn tưởng từ giải trí thuần túy thành một cuộc đối thoại sâu sắc về triết học thời gian.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Solar_System_True_Color_EN.png/1280px-Solar_System_True_Color_EN.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Canh quan hanh tinh nuoc Miller trong Interstellar",
+                "aspectRatio": 1.78,
+                "visualWeight": 3,
+                "palette": [
+                  "#1D3557",
+                  "#A8DADC"
+                ],
+                "imageSearchQuery": "Interstellar Miller planet wave scene"
+              },
+              "attributes": [
+                {
+                  "label": "Địa điểm quay",
+                  "value": "Sandvik, Iceland"
+                },
+                {
+                  "label": "Hiệu ứng vật lý",
+                  "value": "Giãn nở thời gian hấp dẫn"
+                },
+                {
+                  "label": "Đạo diễn hình ảnh",
+                  "value": "Hoyte van Hoytema"
+                },
+                {
+                  "label": "Chủ đề",
+                  "value": "Thuyết tương đối rộng"
+                }
+              ]
+            },
+            {
+              "id": "interstellar-04",
+              "title": "Không gian chiều thứ năm (Tesseract)",
+              "subtitle": "Không gian bốn chiều và cấu trúc thời gian phi tuyến tính",
+              "period": "Năm 2014",
+              "summary": "Trường đoạn nhân vật chính lọt vào không gian năm chiều Tesseract đại diện cho đỉnh cao của sự tưởng tượng trừu tượng trong điện ảnh khoa học viễn tưởng hiện đại. Để biểu diễn một không gian đa chiều nơi thời gian tồn tại như một chiều không gian vật lý có thể chạm tới, ê-kíp sản xuất đã sử dụng sự kết hợp giữa mô hình vật lý thực tế và đồ họa máy tính tiên tiến. Cấu trúc phòng sách lặp vô tận cho phép truyền tải thông điệp rằng tình yêu và tri thức vượt qua mọi rào cản của không-thời gian. Cách giải quyết mang tính triết lý và ẩn dụ này đã khơi gợi nhiều cuộc tranh luận sôi nổi trong cộng đồng yêu điện ảnh lẫn giới nghiên cứu vật lý lý thuyết. Đây là một mốc son nghệ thuật trong việc chuyển hóa các khái niệm toán học phức tạp thành hình ảnh giàu cảm xúc nhân văn.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_Dark_Knight_European_Premier_-_Leicester_square2_-_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Khong gian Tesseract trong Interstellar",
+                "aspectRatio": 0.59,
+                "visualWeight": 3,
+                "palette": [
+                  "#0D1B2A",
+                  "#415A77"
+                ],
+                "imageSearchQuery": "Interstellar Tesseract bookshelf scene"
+              },
+              "attributes": [
+                {
+                  "label": "Khái niệm toán học",
+                  "value": "Hình lập phương bốn chiều (Tesseract)"
+                },
+                {
+                  "label": "Thiết kế không gian",
+                  "value": "Nathan Crowley & DNEG"
+                },
+                {
+                  "label": "Ý nghĩa triết học",
+                  "value": "Thời gian phi tuyến tính"
+                },
+                {
+                  "label": "Phương thức thể hiện",
+                  "value": "Kết hợp mô hình thực và CGI"
+                }
+              ]
+            },
+            {
+              "id": "interstellar-05",
+              "title": "Bản phổ âm nhạc Hans Zimmer",
+              "subtitle": "Âm thanh không gian và tiếng đại phong cầm",
+              "period": "Năm 2014",
+              "summary": "Phần âm nhạc do nhà soạn nhạc thiên tài Hans Zimmer thủ bút đóng vai trò là mạch sống thổi hồn vào toàn bộ tác phẩm điện ảnh Interstellar. Thay vì sử dụng dàn nhạc giao hưởng hoành tráng thông thường, ông chọn tiếng đàn đại phong cầm (organ) trong nhà thờ cổ kết hợp với âm thanh điện tử tối giản để tạo ra sự cô độc và linh thiêng của vũ trụ. Những giai điệu dồn dập, đôi khi chìm đắm trong sự tĩnh lặng tuyệt đối đã tái hiện trọn vẹn cảm giác choáng ngợp của con người trước sự vĩ đại của thiên nhiên. Sự đồng điệu hoàn hảo giữa âm nhạc và hình ảnh lỗ đen Gargantua đã thiết lập một chuẩn mực mới cho nghệ thuật phối khí trong dòng phim khoa học viễn tưởng. Album nhạc phim này nhanh chóng trở thành một trong những di sản âm nhạc điện ảnh vĩ đại nhất thế kỷ 21.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Neunkirchen_am_Brand_Kirche_Orgel-20210411-RM-155230.jpg/1280px-Neunkirchen_am_Brand_Kirche_Orgel-20210411-RM-155230.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Dan dai phong cầm trong phong thu nhac phim Interstellar",
+                "aspectRatio": 1.41,
+                "visualWeight": 2,
+                "palette": [
+                  "#2B2D42",
+                  "#8D99AE"
+                ],
+                "imageSearchQuery": "Interstellar pipe organ recording session"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Hans Zimmer"
+                },
+                {
+                  "label": "Nhạc cụ chủ đạo",
+                  "value": "Đàn đại phong cầm Temple Church"
+                },
+                {
+                  "label": "Phong cách âm nhạc",
+                  "value": "Ambient giao hưởng tối giản"
+                },
+                {
+                  "label": "Giải thưởng tiêu biểu",
+                  "value": "Đề cử Oscar nhạc phim gốc xuất sắc nhất"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "everything-everywhere-all-at-once",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "everything-everywhere-all-at-once",
+          "title": "Cuộc chiến đa vũ trụ",
+          "subtitle": "Sự pha trộn độc đáo giữa triết học hiện sinh, hỗn loạn học và nghệ thuật đương đại.",
+          "role": "Đạo diễn",
+          "period": "2022",
+          "summary": "Tác phẩm của bộ đôi Daniels đã làm mới hoàn toàn thể loại khoa học viễn tưởng bằng cách khai thác khái niệm đa vũ trụ qua lăng kính hài hước, hỗn loạn và đầy cảm xúc. Phim kết hợp các yếu tố hành động, triết học hư vô và sự gắn kết gia đình trong một cấu trúc叙事 phức tạp nhưng vô cùng mạch lạc. Thành công vang dội của tác phẩm tại các giải thưởng lớn cho thấy sự chuyển dịch của khoa học viễn tưởng sang những câu chuyện mang tính bản ng identidad cá nhân sâu sắc hơn. Đây là cột mốc khép lại chặng đường đầu tiên của thế kỷ 21 với một tầm nhìn đầy năng lượng và sáng tạo.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Daniels_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Hinh anh da vu tru ruc ro sac mau",
+            "aspectRatio": 1.29,
+            "visualWeight": 4,
+            "palette": [
+              "#1a0033",
+              "#ff007f"
+            ],
+            "imageSearchQuery": "Everything Everywhere All at Once"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "ARCH-SCI-09",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "daniels",
+              "da-vu-tru",
+              "hien-dai"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "everything-everywhere-all-at-once-01",
+              "title": "Mạch truyện Đa vũ trụ Hỗn loạn",
+              "subtitle": "Kỹ thuật dựng phim phi tuyến tính trong Everything Everywhere All at Once",
+              "period": "Năm 2022",
+              "summary": "Ra đời trong bối cảnh văn hóa đại chúng bão hòa với các siêu anh hùng vũ trụ tuyến tính, tác phẩm của bộ đôi Daniels đã tái định nghĩa cách truyền tải thông điệp điện ảnh đương đại. Kỹ thuật dựng phim mang tính cách mạng kết hợp hiệu ứng hình ảnh đa dạng từ tối giản đến quá tải thông tin đã tạo nên một thế giới quan hỗn loạn đầy mê hoặc. Những khung hình chuyển đổi liên tục giữa các thực tại song song phản ánh trực diện tâm lý choáng ngợp của con người trong thời đại số hóa. Bộ phim không chỉ vượt qua giới hạn kỹ thuật của CGI truyền thống mà còn nâng tầm thể loại khoa học viễn tưởng thành một hành trình triết học sâu sắc về bản ngã. Đây là mốc son chói lọi đánh dấu sự chuyển dịch của điện ảnh sci-fi từ việc khai thác không gian vũ trụ rộng lớn sang khám phá chiều sâu vô tận của tâm hồn con người.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Lawrence_of_arabia_ver3_xxlg.jpg/1280px-Lawrence_of_arabia_ver3_xxlg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Canh quay đa vũ trụ hỗn loạn trong phim",
+                "aspectRatio": 0.66,
+                "visualWeight": 5,
+                "palette": [
+                  "#0B0F19",
+                  "#E5A93B"
+                ],
+                "imageSearchQuery": "Everything Everywhere All at Once multi-verse scene"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Daniel Kwan và Daniel Scheinert"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Dựng phim phi tuyến tính và VFX đa phong cách"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Khoa học viễn tưởng - Hài kịch đen - Triết học"
+                },
+                {
+                  "label": "Giải thưởng",
+                  "value": "7 giải Oscar năm 2023"
+                }
+              ]
+            },
+            {
+              "id": "everything-everywhere-all-at-once-02",
+              "title": "Biểu tượng Hư vô Giác ngộ",
+              "subtitle": "Hình thái nghệ thuật của Chiếc bánh vòng vĩnh cửu - Everything Everywhere All at Once",
+              "period": "Năm 2022",
+              "summary": "Hình tượng chiếc bánh vòng màu đen xuất hiện như một biểu tượng trung tâm phản ánh nỗi cô đơn hiện sinh trong thế giới hậu hiện đại. Được kiến tạo qua các lớp kỹ xảo thị giác tinh vi, vật thể này đại diện cho sự hấp thụ toàn bộ tri thức và ý nghĩa của nhân loại vào một điểm kỳ dị. Sự đối lập giữa vẻ đẹp hoàn mỹ của hình tròn và sự hủy diệt tuyệt đối bên trong đã tạo nên một sức hút thị giác vô cùng mạnh mẽ. Đạo diễn đã khéo léo sử dụng hình tượng này để truyền tải thông điệp về sự chấp nhận và tình yêu thương giữa con người trong một vũ trụ vô định. Tác phẩm đã mở ra một hướng đi mới cho khoa học viễn tưởng khi kết hợp vật lý lý thuyết với những trăn trở hiện sinh sâu sắc nhất.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/20090424_Bagels_001.JPG/1280px-20090424_Bagels_001.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bánh vòng đen biểu tượng của sự hư vô",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#1C1C1E",
+                  "#D4AF37"
+                ],
+                "imageSearchQuery": "Everything Everywhere All at Once bagel concept"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Daniel Kwan và Daniel Scheinert"
+                },
+                {
+                  "label": "Biểu tượng",
+                  "value": "Điểm kỳ dị hư vô - Everything Bagel"
+                },
+                {
+                  "label": "Chủ đề",
+                  "value": "Triết học hư vô và sự chữa lành"
+                },
+                {
+                  "label": "Thiết kế",
+                  "value": "Jason Kisvarday"
+                }
+              ]
+            },
+            {
+              "id": "everything-everywhere-all-at-once-03",
+              "title": "Bản giao hưởng Phong cách Đa chiều",
+              "subtitle": "Nghệ thuật tạo hình và phục trang trong thực tại song song",
+              "period": "Năm 2022",
+              "summary": "Để tái hiện hàng trăm thực tại song song, đội ngũ thiết kế đã xây dựng một hệ thống phục trang và bối cảnh vô cùng phong phú và độc đáo. Mỗi thế giới mà nhân vật bước qua đều mang một bảng màu riêng biệt, từ sắc thái u tối của thế giới ngón tay xúc xích đến sự lộng lẫy của điện ảnh Hong Kong thập niên xưa. Sự kết hợp giữa phục trang mang tính biểu tượng và nghệ thuật sắp đặt không gian đã làm nổi bật hành trình biến hóa khôn lường của nhân vật chính. Các yếu tố thị giác được chắt lọc tỉ mỉ nhằm kể câu chuyện ngầm về những tiềm năng chưa bao giờ được hiện thực hóa của mỗi con người. Đây là minh chứng cho đỉnh cao sáng tạo của nghệ thuật thiết kế mỹ thuật trong điện ảnh khoa học viễn tưởng đương đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/To_this_grave_doctor_millions_do_resort_%28BM_1854%2C1113.154%29.jpg/1280px-To_this_grave_doctor_millions_do_resort_%28BM_1854%2C1113.154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Phục trang và bối cảnh đa vũ trụ độc đáo",
+                "aspectRatio": 1.11,
+                "visualWeight": 3,
+                "palette": [
+                  "#8B0000",
+                  "#FFD700"
+                ],
+                "imageSearchQuery": "Everything Everywhere All at Once costume design"
+              },
+              "attributes": [
+                {
+                  "label": "Thiết kế phục trang",
+                  "value": "Shirley Kurata"
+                },
+                {
+                  "label": "Nghệ thuật thị giác",
+                  "value": "Thực tại song song qua tạo hình"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Hậu hiện đại pha trộn hoài niệm"
+                },
+                {
+                  "label": "Đóng góp",
+                  "value": "Định hình thẩm mỹ đa vũ trụ điện ảnh"
+                }
+              ]
+            },
+            {
+              "id": "everything-everywhere-all-at-once-04",
+              "title": "Nhịp điệu Hỗn mang Tương lai",
+              "subtitle": "Thiết kế âm thanh và âm nhạc trong thế giới đa chiều",
+              "period": "Năm 2022",
+              "summary": "Phần âm nhạc và thiết kế âm thanh của bộ phim đóng vai trò như một trụ cột định hình cấu trúc hỗn loạn nhưng đầy logic của đa vũ trụ. Sự pha trộn giữa âm nhạc điện tử thử nghiệm, giai điệu giao hưởng hoành tráng và những tiếng động chói tai tạo nên một trải nghiệm thính giác toàn diện. Âm thanh không chỉ hỗ trợ chuyển cảnh mà còn là phương tiện để biểu thị sự dịch chuyển ý thức giữa các thực tại song song của nhân vật. Từng lớp âm thanh được biên tập công phu để người xem cảm nhận được sự choáng ngợp trước vô hạn các khả năng tồn tại. Tác phẩm đã đặt ra một chuẩn mực mới cho cách âm nhạc tương tác với hình ảnh trong dòng phim khoa học viễn tưởng thế kỷ 21.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Everything_everywhere_all_at_once_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Phối cảnh thiết kế âm thanh đa chiều",
+                "aspectRatio": 1,
+                "visualWeight": 2,
+                "palette": [
+                  "#2C3E50",
+                  "#E74C3C"
+                ],
+                "imageSearchQuery": "Everything Everywhere All at Once soundtrack production"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Son Lux"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Âm nhạc thử nghiệm và thiết kế âm thanh"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Sự xung đột giữa các thể loại âm nhạc"
+                },
+                {
+                  "label": "Tác động",
+                  "value": "Mở rộng không gian cảm xúc cho khoa học viễn tưởng"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arrival",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "arrival",
+          "title": "Sự tiếp xúc ngôn ngữ học",
+          "subtitle": "Giải mã ngôn ngữ ngoài hành tinh và tư duy phi tuyến tính về thời gian",
+          "role": "Đạo diễn",
+          "period": "2016",
+          "summary": "Tác phẩm mở ra một hướng đi mới cho dòng phim khoa học viễn tưởng triết lý khi đặt trọng tâm vào ngôn ngữ học thay vì các cuộc chiến vũ trụ quy mô lớn. Bộ phim khắc họa hành trình giải mã thông điệp của một nền văn minh ngoài hành tinh, buộc loài người đối diện với bản chất thực sự của thời gian. Đạo diễn Denis Villeneuve đã kiến tạo một không gian điện ảnh trầm mặc, suy tưởng, nơi ký ức và tương lai đan cài vào nhau trong một dòng chảy duy nhất. Qua đó, tác phẩm đặt ra câu hỏi sâu sắc về sự thấu cảm, khả năng giao tiếp và số phận của nhân loại trước những thực thể vĩ đại.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/D.O.A._%281950_poster%29.jpg/1280px-D.O.A._%281950_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Poster phim Arrival",
+            "aspectRatio": 0.66,
+            "visualWeight": 1,
+            "palette": [
+              "#3B4A54",
+              "#6E6A63"
+            ],
+            "imageSearchQuery": "Arrival film"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, English Wikipedia (Article Gallery), Wikimedia Commons",
+            "catalogCode": "M-SCIFI-2016-ARV",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "ngon-ngu-hoc",
+              "thoi-gian-phi-tuyen-tinh",
+              "denis-villeneuve"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "arrival-01",
+              "title": "Tàu bay hình vỏ sò Heptapod",
+              "subtitle": "Biểu tượng ngôn ngữ và hình khối tối giản trong Arrival",
+              "period": "2016",
+              "summary": "Tác phẩm ra đời trong bối cảnh dòng phim khoa học viễn tưởng đương đại khát khao tìm kiếm chiều sâu triết học và sự chiêm nghiệm nội tâm. Thiết kế của con tàu sở hữu hình dáng vỏ sò thuôn dài, lơ lửng tĩnh lặng giữa thung lũng Montana dưới một lớp sương mù dày đặc. Bề mặt vật liệu tạo cảm giác như đá cẩm thạch đen huyền bí, không có cửa hay động cơ rõ ràng, phản ánh sự tối giản triệt để trong tư duy tạo hình. Khối hình này mang lại nỗi sợ hãi nguyên thủy nhưng đồng thời gợi lên sự tôn nghiêm, tôn vinh khả năng giao tiếp vượt qua mọi giới hạn không gian và thời gian giữa các nền văn minh trong vũ trụ.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Chrome_3D_April_Fool_2009.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Con tàu hình vỏ sò lơ lửng trong phim Arrival",
+                "aspectRatio": 0.97,
+                "visualWeight": 5,
+                "palette": [
+                  "#2F3E46",
+                  "#84A98C"
+                ],
+                "imageSearchQuery": "Arrival heptapod shell spacecraft"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Denis Villeneuve"
+                },
+                {
+                  "label": "Thiết kế sản xuất",
+                  "value": "Patrice Vermette"
+                },
+                {
+                  "label": "Kỹ xảo hình ảnh",
+                  "value": "Louis Morin"
+                }
+              ]
+            },
+            {
+              "id": "arrival-02",
+              "title": "Logogram vòng tròn ngôn ngữ Heptapod",
+              "subtitle": "Hệ thống ký hiệu phi tuyến tính đại diện cho thời gian",
+              "period": "2016",
+              "summary": "Hệ thống chữ viết này được sáng tạo nhằm thể hiện một nền văn minh không bị ràng buộc bởi chiều thời gian tuyến tính của con người. Các ký tự xuất hiện dưới dạng những vết mực hình vòng tròn uốn lượn, được bắn ra từ các sinh vật ngoài hành tinh trong khoảnh khắc giao tiếp với nhà ngôn ngữ học. Điểm đặc biệt trong cấu trúc thiết kế là mỗi vòng tròn mang ý nghĩa toàn vẹn, bắt đầu và kết thúc tại cùng một điểm, không có trật tự trước sau. Tư liệu này đóng vai trò cốt lõi trong việc truyền tải thông điệp triết học của bộ phim, khẳng định rằng ngôn ngữ có khả năng định hình lại nhận thức về thực tại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Amy_Adams_UK_Nocturnal_Animals_Premiere_%28cropped%29.jpg/1280px-Amy_Adams_UK_Nocturnal_Animals_Premiere_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Vòng tròn logogram ngôn ngữ ngoài hành tinh trong Arrival",
+                "aspectRatio": 0.78,
+                "visualWeight": 4,
+                "palette": [
+                  "#1B263B",
+                  "#E0FBFC"
+                ],
+                "imageSearchQuery": "Arrival heptapod logogram circular writing"
+              },
+              "attributes": [
+                {
+                  "label": "Chuyên gia ngôn ngữ",
+                  "value": "Jessica Coon"
+                },
+                {
+                  "label": "Ý tưởng hình ảnh",
+                  "value": "Martine Bertrand"
+                },
+                {
+                  "label": "Chất liệu biểu đạt",
+                  "value": "Mực khói trên không trung"
+                }
+              ]
+            },
+            {
+              "id": "arrival-03",
+              "title": "Phòng nghiên cứu áp suất không trọng lực",
+              "subtitle": "Không gian tương tác học thuật giữa loài người và sinh vật",
+              "period": "2016",
+              "summary": "Không gian này được dựng lên nhằm ghi lại khoảnh khắc tiếp xúc trực tiếp đầu tiên giữa nhân loại và sinh vật ngoài hành tinh trong môi trường kính cách ly. Căn phòng được chia cắt bởi một tấm kính khổng lồ, nơi bầu không khí bên trong khoang chứa của người ngoài hành tinh hoàn toàn khác biệt về áp suất và thành phần khí. Thiết kế ánh sáng bên trong sử dụng tông màu lạnh, u ám kết hợp với lớp kính mờ tạo hiệu ứng thị giác huyền ảo và nghẹt thở. Cấu trúc này không chỉ mang giá trị kỹ thuật điện ảnh cao mà còn là biểu tượng cho sự cô lập và nỗ lực tuyệt vọng của con người trong việc tìm kiếm sự thấu cảm.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Phòng nghiên cứu tiếp xúc với người ngoài hành tinh trong Arrival",
+                "aspectRatio": 0.75,
+                "visualWeight": 3,
+                "palette": [
+                  "#343A40",
+                  "#ADB5BD"
+                ],
+                "imageSearchQuery": "Arrival glass barrier heptapod scene"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn hình ảnh",
+                  "value": "Bradford Young"
+                },
+                {
+                  "label": "Thiết kế bối cảnh",
+                  "value": "Paul Hotte"
+                },
+                {
+                  "label": "Địa điểm quay",
+                  "value": "Montreal, Canada"
+                }
+              ]
+            },
+            {
+              "id": "arrival-04",
+              "title": "Bộ đồ bảo hộ khoa học Hazmat",
+              "subtitle": "Trang phục thám hiểm và rào cản giữa các thế giới",
+              "period": "2016",
+              "summary": "Bộ trang phục bảo hộ này được trang bị cho các nhà khoa học khi bước vào môi trường chưa được kiểm chứng bên trong tàu không gian. Thiết kế mang phong cách thực tế, loại bỏ hoàn toàn vẻ hào nhoáng thường thấy trong các dòng phim khoa học viễn tưởng truyền thống để hướng tới tính công năng cao. Với gam màu trắng ngà kết hợp các đường viền tối giản và mũ bảo hiểm kính cầu tròn, bộ đồ tạo cảm giác cô lập hoàn toàn cho nhân vật với thế giới bên ngoài. Đây là hiện vật minh chứng cho sự cẩn trọng và lòng dũng cảm của nhân loại trước những ẩn số vĩ đại của vũ trụ bao la.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/091108-F-8594F-797_%284100783730%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bộ đồ bảo hộ Hazmat màu trắng trong phim Arrival",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#F8F9FA",
+                  "#6C757D"
+                ],
+                "imageSearchQuery": "Arrival hazmat suit scientist costume"
+              },
+              "attributes": [
+                {
+                  "label": "Thiết kế phục trang",
+                  "value": "Renée April"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Vợi tổng hợp chống áp suất"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Bảo hộ sinh học và môi trường"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blade-runner-2049",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "blade-runner-2049",
+          "title": "Bản giao hưởng nhân tính",
+          "subtitle": "Khám phá ranh giới giữa nhân tạo và con người trong thế giới hậu tận thế",
+          "role": "Đạo diễn",
+          "period": "2017",
+          "summary": "Hậu truyện này tiếp tục di sản điện ảnh cyberpunk bằng cách nâng tầm triết lý về ý thức và sự tồn tại của nhân bản vô tính. Tác phẩm vẽ nên một bức tranh tương lai lạnh lẽo, cô độc, nơi ranh giới giữa con người sinh học và thực thể nhân tạo bị xóa nhòa hoàn toàn. Từng khung hình được chăm chút tỉ mỉ với ánh sáng và màu sắc mang đậm tính hội họa, tạo nên một trải nghiệm thị giác choáng ngợp. Bộ phim không chỉ là một cột mốc về kỹ thuật hình ảnh mà còn là bản cáo bạch đượm buồn về khát vọng tìm kiếm linh hồn trong một xã hội vô cảm.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Blade_runner_2049_picture_for_free_use.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Cảnh phim Blade Runner 2049",
+            "aspectRatio": 1,
+            "visualWeight": 1,
+            "palette": [
+              "#D36C21",
+              "#6E6A63"
+            ],
+            "imageSearchQuery": "Blade Runner 2049"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "M-SCIFI-2017-BR2",
+            "license": "Public domain",
+            "tags": [
+              "cyberpunk",
+              "nhan-ban-vo-tinh",
+              "y-thuc-nhan-tao"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "blade-runner-2049-01",
+              "title": "Bản Giao Hưởng Nhân Tính",
+              "subtitle": "Blade Runner 2049: Tác phẩm điện ảnh đỉnh cao",
+              "period": "Năm 2017",
+              "summary": "Ra mắt vào năm 2017, tác phẩm tiếp nối di sản cyberpunk kinh điển và mở rộng sâu sắc những trăn trở về bản ngã cùng ý thức nhân sinh. Đạo diễn đã kiến tạo nên một thế giới tương lai lạnh lẽo, tăm tối thông qua việc tận dụng tối đa ánh sáng tự nhiên kết hợp với kỹ xảo thực tế. Từng khung hình đều mang đậm tính hội họa với bố cục tối giản nhưng vô cùng choáng ngợp về mặt thị giác. Bộ phim không chỉ là một cột mốc kỹ thuật của điện ảnh hiện đại mà còn là bản cáo bạch đượm buồn về khát vọng tìm kiếm linh hồn.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Fictional_Los_Angeles_prop_license_plate_from_Blade_Runner_2049.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Canh bạc ánh sáng neon trong Blade Runner 2049",
+                "aspectRatio": 2,
+                "visualWeight": 5,
+                "palette": [
+                  "#D4AF37",
+                  "#1A2B3C"
+                ],
+                "imageSearchQuery": "Blade Runner 2049 orange neon city"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Denis Villeneuve"
+                },
+                {
+                  "label": "Quay phim",
+                  "value": "Roger Deakins"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Khoa học viễn tưởng / Neo-noir"
+                }
+              ]
+            },
+            {
+              "id": "blade-runner-2049-02",
+              "title": "Ngôn Ngữ Ký Hiệu Ngoài Trái Đất",
+              "subtitle": "Arrival: Cuộc chạm trán vĩ đại với người ngoài hành tinh",
+              "period": "Năm 2016",
+              "summary": "Tác phẩm ra đời trong bối cảnh dòng phim khoa học viễn tưởng đang khao khát những góc nhìn triết lý mới mẻ về thời gian và ngôn ngữ học. Bộ phim nổi bật với thiết kế phi thuyền hình khối tối giản cùng chữ viết dạng vòng tròn vô cực đầy mê hoặc và bí ẩn. Sự kết hợp giữa âm nhạc giao hưởng u buồn và nhịp điệu chậm rãi đã tạo nên một bầu không khí chiêm nghiệm sâu lắng. Đây được xem là một trong những kiệt tác hiếm hoi định nghĩa lại cách con người tiếp cận và giao tiếp với nền văn minh vũ trụ.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aleksa_Vulovic_on_Cold_Ones.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Phi thuyền hình vỏ sò khổng lồ trong Arrival",
+                "aspectRatio": 1.03,
+                "visualWeight": 4,
+                "palette": [
+                  "#708090",
+                  "#2F4F4F"
+                ],
+                "imageSearchQuery": "Arrival monolith spaceship fog"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Denis Villeneuve"
+                },
+                {
+                  "label": "Kịch bản",
+                  "value": "Eric Heisserer"
+                },
+                {
+                  "label": "Chủ đề",
+                  "value": "Ngôn ngữ học và Thời gian phi tuyến tính"
+                }
+              ]
+            },
+            {
+              "id": "blade-runner-2049-03",
+              "title": "Hành Tinh Cát Đỏ Vĩ Đại",
+              "subtitle": "Dune: Phần Một - Sử thi không gian thế kỷ 21",
+              "period": "Năm 2021",
+              "summary": "Được chuyển thể từ tiểu thuyết kinh điển cùng tên, bộ phim đánh dấu bước ngoặt lớn trong việc tái định hình thể loại sử thi không gian đương đại. Bối cảnh sa mạc Arrakis được khắc họa chân thực thông qua công nghệ quay phim IMAX tối tân và bảng màu đơn sắc đầy ám ảnh. Thiết kế kiến trúc brutalism của các phi thuyền kết hợp cùng phục trang tinh xảo tạo nên một chiều sâu văn hóa vô cùng phong phú. Tác phẩm đã thành công rực rỡ khi mang lại trải nghiệm điện ảnh hoành tráng, tôn vinh tinh thần kiحu hãnh của con người trước vũ trụ khắc nghiệt.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dune_by_Frank_Herbert_first_edition_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Cảnh quan sa mạc Arrakis trong Dune",
+                "aspectRatio": 0.67,
+                "visualWeight": 4,
+                "palette": [
+                  "#C2B280",
+                  "#8B4513"
+                ],
+                "imageSearchQuery": "Dune ornithopter desert landscape"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Denis Villeneuve"
+                },
+                {
+                  "label": "Thiết kế sản xuất",
+                  "value": "Patrice Vermette"
+                },
+                {
+                  "label": "Nền tảng",
+                  "value": "Chuyển thể văn học Frank Herbert"
+                }
+              ]
+            },
+            {
+              "id": "blade-runner-2049-04",
+              "title": "Khúc Ca Khải Hoàn Của Quyền Lực",
+              "subtitle": "Dune: Phần Hai - Đỉnh cao sử thi viễn tưởng",
+              "period": "Năm 2024",
+              "summary": "Phần tiếp theo của sử thi không gian tiếp tục khai thác sâu sắc bi kịch của quyền lực, tôn giáo và số mệnh nhân loại. Phân cảnh chiến đấu tại hành tinh cát được thể hiện bằng kỹ thuật quay phim đơn sắc hồng ngoại độc đáo, tạo nên dấu ấn thị giác chưa từng có. Bố cục khung hình rộng lớn kết hợp cùng âm nhạc dồn dập của Hans Zimmer đẩy cảm xúc người xem lên tận cùng cao trào. Tác phẩm khẳng định vị thế vững chắc của dòng phim khoa học viễn tưởng nghệ thuật trong kỷ nguyên điện ảnh hiện đại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Dune_%282021%29_cast.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Cuộc chiến trên cát trong Dune Part Two",
+                "aspectRatio": 1.97,
+                "visualWeight": 3,
+                "palette": [
+                  "#D2B48C",
+                  "#4A3B32"
+                ],
+                "imageSearchQuery": "Dune Part Two desert battle"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Denis Villeneuve"
+                },
+                {
+                  "label": "Âm nhạc",
+                  "value": "Hans Zimmer"
+                },
+                {
+                  "label": "Định dạng",
+                  "value": "Quay hoàn toàn bằng máy ảnh IMAX"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dune",
+          "domain": "lich-su-dien-anh-the-loai-khoa-hoc-vien-tuong",
+          "slug": "dune",
+          "title": "Hành tinh cát vĩ đại",
+          "subtitle": "Tráng ca sử thi không gian về chính trị sinh thái và định mệnh đế chế",
+          "role": "Đạo diễn",
+          "period": "2021",
+          "summary": "Bộ phim tái định nghĩa tiêu chuẩn của dòng phim sử thi khoa học viễn tưởng hiện đại thông qua quy mô hoành tráng và chiều sâu chính trị tinh tế. Tác phẩm kết hợp hoàn hảo giữa thế giới tương lai xa xôi và những bài học mang tính thời sự về khai thác tài nguyên, sinh thái cùng sự suy đồi của quyền lực. Đạo diễn Denis Villeneuve đã kiến tạo một vũ trụ điện ảnh có độ chân thực đáng kinh ngạc, từ kiến trúc thô mộc đến những vành đai cát mênh mông vô tận. Đây là minh chứng đỉnh cao cho thấy công nghệ kỹ thuật số đương đại có thể phục vụ tuyệt đối cho tầm nhìn nghệ thuật vị lai.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hans_Zimmer_in_2022.jpg/1280px-Hans_Zimmer_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Poster phim Dune",
+            "aspectRatio": 1.36,
+            "visualWeight": 1,
+            "palette": [
+              "#C59B27",
+              "#6E6A63"
+            ],
+            "imageSearchQuery": "Dune 2021 film"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, English Wikipedia (Article Gallery), Wikimedia Commons",
+            "catalogCode": "M-SCIFI-2021-DUN",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "su-thi-khong-gian",
+              "chinh-tri-sinh-thai",
+              "denis-villeneuve"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "dune-01",
+              "title": "Hành tinh Arrakis và Thiết kế Địa hình Cát",
+              "subtitle": "Đại sử thi khoa học viễn tưởng đương đại",
+              "period": "2021",
+              "summary": "Bộ phim Dune (2021) do Denis Villeneuve đạo diễn đánh dấu một bước ngoặt lịch sử trong dòng phim viễn tưởng thế kỷ 21, khắc họa hành tinh sa mạc Arrakis với quy mô vô cùng hoành tráng. Quá trình sản xuất ứng dụng kỹ thuật quay phim hiện đại kết hợp tông màu tự nhiên của cát vàng và ánh sáng tự nhiên, loại bỏ cảm giác giả tạo của màn hình xanh truyền thống. Thiết kế bối cảnh tái hiện những đụn cát khổng lồ cùng kiến trúc thô mộc brutalism mang đậm tính biểu tượng. Tác phẩm không chỉ định hình lại tiêu chuẩn thẩm mỹ của điện ảnh không gian mà còn truyền tải sâu sắc thông điệp sinh thái và địa chính trị thời đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Denis_Villeneuve_2017_crop.jpg/1280px-Denis_Villeneuve_2017_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Hành tinh Arrakis và những đụn cát vô tận trong Dune 2021",
+                "aspectRatio": 0.67,
+                "visualWeight": 5,
+                "palette": [
+                  "#C28E38",
+                  "#2E251A"
+                ],
+                "imageSearchQuery": "Dune 2021 desert landscape Arrakis"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn",
+                  "value": "Denis Villeneuve"
+                },
+                {
+                  "label": "Kỹ thuật quay",
+                  "value": "IMAX Digital Camera & Natural Lighting"
+                },
+                {
+                  "label": "Bối cảnh chính",
+                  "value": "Sa mạc Wadi Rum, Jordan"
+                }
+              ]
+            },
+            {
+              "id": "dune-02",
+              "title": "Kiến trúc Thô mộc của Nhà Harkonnen",
+              "subtitle": "Ngôn ngữ thị hình của quyền lực độc tài",
+              "period": "2021",
+              "summary": "Tạo hình thế lực Harkonnen trong Dune (2021) là một minh chứng xuất sắc cho việc sử dụng ngôn ngữ kiến trúc để phản ánh bản chất tha hóa và bạo tàn. Đội ngũ thiết kế đã lấy cảm hứng từ trường phái kiến trúc thô mộc brutalism kết hợp với sắc đen tối giản, tạo nên những công trình vĩ đại nhưng ngột ngạt. Bố cục không gian sử dụng các khối hình học sắc nhọn, tương phản mạnh mẽ với ánh sáng đơn sắc u ám. Yếu tố này đóng vai trò then chốt trong việc khắc họa bầu không khí áp bức, thể hiện sự đối lập khốc liệt giữa thiên nhiên hoang sơ và công nghiệp hóa cực đoan.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/14_Tomba_Brion_-_San_Vito_d%27Altivole%2C_Treviso%2C_Italy_-_Carlo_Scarpa-FPPL3035.jpg/1280px-14_Tomba_Brion_-_San_Vito_d%27Altivole%2C_Treviso%2C_Italy_-_Carlo_Scarpa-FPPL3035.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Kiến trúc thô mộc đen tối của tộc Harkonnen",
+                "aspectRatio": 2,
+                "visualWeight": 4,
+                "palette": [
+                  "#1A1A1A",
+                  "#4A4A4A"
+                ],
+                "imageSearchQuery": "Harkonnen brutalist architecture cinema"
+              },
+              "attributes": [
+                {
+                  "label": "Đạo diễn nghệ thuật",
+                  "value": "Patrice Vermette"
+                },
+                {
+                  "label": "Phong cách thiết kế",
+                  "value": "Monochrome Brutalism"
+                },
+                {
+                  "label": "Chất liệu tạo hình",
+                  "value": "Bê tông tối màu và Kim loại đen"
+                }
+              ]
+            },
+            {
+              "id": "dune-03",
+              "title": "Thiết kế Phi thuyền Thornopter",
+              "subtitle": "Cảm hứng sinh học trong công nghệ tương lai",
+              "period": "2021",
+              "summary": "Phương tiện bay Ornithopter xuất hiện trong phim là một trong những thiết kế cơ khí mang tính cách mạng nhất của điện ảnh khoa học viễn tưởng hiện đại. Lấy cảm hứng từ loài chuồn chuồn, đội ngũ mỹ thuật đã mô phỏng chuyển động đập cánh linh hoạt để tạo ra một cỗ máy bay vừa mang tính khoa học vừa mang vẻ đẹp hữu cơ. Cấu trúc khung sườn khí động học kết hợp với buồng lái kính toàn phần mang lại trải nghiệm thị giác chân thực cho người xem. Thiết kế này không chỉ giải quyết bài toán kỹ thuật trong thế giới giả tưởng mà còn nâng tầm thẩm mỹ thiết kế công nghiệp điện ảnh.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/HHAMS_Planes_2016_Skyonme_Spybird_Fred_01_FRD.jpg/1280px-HHAMS_Planes_2016_Skyonme_Spybird_Fred_01_FRD.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Mô hình phi thuyền Ornithopter với cánh mô phỏng côn trùng",
+                "aspectRatio": 1.78,
+                "visualWeight": 3,
+                "palette": [
+                  "#8C7B65",
+                  "#3A352B"
+                ],
+                "imageSearchQuery": "Dune Ornithopter design concept"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế ý tưởng",
+                  "value": "George Hull & Clint Langley"
+                },
+                {
+                  "label": "Cảm hứng sinh học",
+                  "value": "Cơ học cánh côn trùng"
+                },
+                {
+                  "label": "Chất liệu giả định",
+                  "value": "Hợp kim titan và Graphene"
+                }
+              ]
+            },
+            {
+              "id": "dune-04",
+              "title": "Trang phục Thể thức Stillsuit",
+              "subtitle": "Công nghệ sinh tồn khắc nghiệt trên sa mạc",
+              "period": "2021",
+              "summary": "Bộ trang phục Stillsuit của người Fremen đóng vai trò là một hiện vật quan trọng thể hiện khả năng thích ứng hoàn hảo của con người trước môi trường khắc nghiệt. Các nhà thiết kế trang phục đã nghiên cứu kỹ lưỡng các nguyên lý sinh học để chế tác ra một hệ thống tái chế nước tiểu và mồ hôi thành nước uống tinh khiết. Bố cục trang phục gồm nhiều lớp vải kỹ thuật ôm sát cơ thể, vừa đảm bảo tính linh hoạt trong chiến đấu vừa mang vẻ đẹp thực dụng sắc sảo. Tác phẩm phản ánh tư duy thiết kế lấy con người và sinh thái làm trung tâm trong triết học tương lai của Villeneuve.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/28_Wadi_Rum_%2862%29_%2813250733154%29.jpg/1280px-28_Wadi_Rum_%2862%29_%2813250733154%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Bộ trang phục sinh tồn Stillsuit của người Fremen",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#A38C6C",
+                  "#594A38"
+                ],
+                "imageSearchQuery": "Dune Stillsuit costume design"
+              },
+              "attributes": [
+                {
+                  "label": "Thiết kế phục trang",
+                  "value": "Bob Morgan & Jacqueline West"
+                },
+                {
+                  "label": "Chức năng chính",
+                  "value": "Tái chế và bảo toàn độ ẩm cơ thể"
+                },
+                {
+                  "label": "Chất liệu sử dụng",
+                  "value": "Vải dệt tổng hợp đa lớp sinh học"
+                }
+              ]
+            },
+            {
+              "id": "dune-05",
+              "title": "Âm thanh và Không gian Thính giác Hans Zimmer",
+              "subtitle": "Bản giao hưởng của hư không và cát bụi",
+              "period": "2021",
+              "summary": "Mảng âm thanh trong Dune (2021) do nhà soạn nhạc thiên tài Hans Zimmer đảm nhận được xem như một thực thể sống định hình toàn bộ không gian điện ảnh. Ông đã sáng tạo ra các nhạc cụ hoàn toàn mới, kết hợp tiếng hú của gió sa mạc với âm thanh tổng hợp điện tử tần số thấp để tạo cảm giác cô độc. Sự vắng lặng được dụng công đan xen khéo léo cùng tiếng gầm vang của các cỗ máy khổng lồ, tạo nên một trường âm thanh đa chiều choáng ngợp. Công trình âm nhạc này đã thiết lập một tiêu chuẩn mới cho nghệ thuật âm thanh trong phim khoa học viễn tưởng đương đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Hans_Zimmer_live_-_Loire_Cotler_the_voice_of_Dune.jpg/1280px-Hans_Zimmer_live_-_Loire_Cotler_the_voice_of_Dune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Phòng thu âm thanh và thiết bị tổng hợp của Hans Zimmer",
+                "aspectRatio": 0.75,
+                "visualWeight": 2,
+                "palette": [
+                  "#B89753",
+                  "#1F1A14"
+                ],
+                "imageSearchQuery": "Hans Zimmer Dune soundtrack studio"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Hans Zimmer"
+                },
+                {
+                  "label": "Giải thưởng",
+                  "value": "Giải Oscar cho Nhạc phim hay nhất"
+                },
+                {
+                  "label": "Phương pháp tiếp cận",
+                  "value": "Thí nghiệm âm thanh tần số siêu trầm"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

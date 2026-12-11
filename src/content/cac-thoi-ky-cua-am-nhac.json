@@ -1,0 +1,2951 @@
+{
+  "domain": "cac-thoi-ky-cua-am-nhac",
+  "title": "Các thời kỳ của âm nhạc",
+  "subtitle": "Hành trình thám hiểm tiếng vọng nhân loại qua năm tháng",
+  "description": "Chào mừng bạn bước vào không gian trưng bày âm nhạc học của Chrono Atlas, nơi mỗi nốt vang lên là một biên niên sử của tâm hồn. Triển lãm này dẫn dắt người xem từ những nhịp điệu nguyên thủy đến cấu trúc thăng hoa của thời đại số.",
+  "meta": {
+    "source": "AI Synthesis (gemini-3.5-flash-lite)",
+    "license": "Public Domain / Mixed Archival Media",
+    "tags": [
+      "am-nhac-hoc",
+      "lich-su-am-nhac",
+      "di-san-nghe-thuat"
+    ],
+    "reviewStatus": "ai-verified",
+    "published": true
+  },
+  "nodes": [
+    {
+      "id": "nhac-co-dai-va-trung-co",
+      "domain": "cac-thoi-ky-cua-am-nhac",
+      "slug": "nhac-co-dai-va-trung-co",
+      "title": "Nhạc Cổ đại và Trung cổ",
+      "subtitle": "Khởi nguồn thanh âm từ nghi lễ thần linh đến đa âm sắc thánh đường.",
+      "period": "Từ cổ đại đến thế kỷ 14",
+      "summary": "Giai đoạn này chứng kiến sự hình thành của những ký âm pháp đầu tiên gắn liền với nghi lễ tôn giáo và sinh hoạt cộng đồng. Bước ngoặt thẩm mỹ nằm ở việc chuyển dịch từ độc điệu đơn sơ sang nghệ thuật hát đối và đa âm sắc phức điệu thời kỳ Trung cổ. Tinh thần thời đại tôn vinh sự thành kính thiêng liêng, biến âm thanh thành nhịp cầu kết nối con người với cõi vĩnh hằng.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/20160224_K%C3%B6ln_ESC_Unser_Lied_fuer_Stockholm_Gregorian_0135.jpg/1280px-20160224_K%C3%B6ln_ESC_Unser_Lied_fuer_Stockholm_Gregorian_0135.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Bản thảo ký âm thánh ca trung cổ",
+        "aspectRatio": 1.5,
+        "visualWeight": 4,
+        "palette": [
+          "#8C7A5B",
+          "#2D251E"
+        ],
+        "imageSearchQuery": "Gregorian chant"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "thanh-ca",
+          "da-am-sac",
+          "ky-am-co"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "nhac-hy-la-co-dai",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "nhac-hy-la-co-dai",
+          "title": "Âm nhạc Hy Lạp Cổ đại",
+          "subtitle": "Nền tảng triết lý âm thanh và hệ thống điệu thức phương Tây.",
+          "role": "Móng giò lý thuyết",
+          "period": "Thế kỷ 8 TCN - Thế kỷ 4",
+          "summary": "Âm nhạc Hy Lạp cổ đại gắn kết chặt chẽ với thi ca, kịch nghệ và các công trình nghiên cứu toán học của trường phái Pythagoras. Người Hy Lạp đã thiết lập nên các hệ thống điệu thức và nền tảng lý thuyết âm thanh ảnh hưởng sâu sắc đến sự phát triển của văn hóa phương Tây. Các nghệ sĩ thời kỳ này coi âm nhạc là công cụ giáo dục đạo đức và thanh lọc tâm hồn con người. Di sản của họ vẫn còn hiện diện trong thuật ngữ và cấu trúc âm nhạc hiện đại ngày nay.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Salpinx_player_MAR_Palermo_NI1853.jpg/1280px-Salpinx_player_MAR_Palermo_NI1853.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Đàn lyre cổ đại Hy Lạp",
+            "aspectRatio": 0.67,
+            "visualWeight": 3,
+            "palette": [
+              "#C2B280",
+              "#4A3B32"
+            ],
+            "imageSearchQuery": "Ancient Greek music"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "MUS-ANC-01",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "pythagoras",
+              "dieu-thuc",
+              "hy-lap"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "nhac-hy-la-co-dai-01",
+              "title": "Đàn Lyre của người Hy Lạp Cổ đại",
+              "subtitle": "Khí nhạc biểu tượng cho thần Apollo",
+              "period": "Thế kỷ 7 TCN",
+              "summary": "Đàn lyre ra đời trong nền văn minh Hy Lạp cổ đại, gắn liền với các nghi lễ tế thần và nghệ thuật ngâm thơ ca trữ tình. Nhạc cụ này thường được chế tác bằng khung gỗ kết hợp với mai rùa ở phần cộng hưởng và các dây làm từ ruột cừu căng đều. Kỹ thuật gảy dây bằng búng tay hoặc miếng gảy plektrum tạo ra âm thanh trong trẻo, trang nghiêm nhưng không kém phần du dương. Nó đóng vai trò cốt lõi trong việc giáo dục tinh thần và bồi dưỡng thẩm mỹ cho tầng lớp trí thức Athens. Di sản của cây đàn lyre vẫn trường tồn, trở thành biểu tượng kinh điển của nghệ thuật âm nhạc phương Tây.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mousai_Helikon_Staatliche_Antikensammlungen_Schoen80_n1.jpg/1280px-Mousai_Helikon_Staatliche_Antikensammlungen_Schoen80_n1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ancient Greek lyre instrument",
+                "aspectRatio": 0.69,
+                "visualWeight": 5,
+                "palette": [
+                  "#f4f1ea",
+                  "#4a3b32"
+                ],
+                "imageSearchQuery": "Ancient Greek lyre"
+              },
+              "attributes": [
+                {
+                  "label": "Nhạc cụ",
+                  "value": "Đàn dây gảy"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ, mai rùa và ruột cừu"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Khảo cổ học Quốc gia Athens"
+                }
+              ]
+            },
+            {
+              "id": "nhac-hy-la-co-dai-02",
+              "title": "Đàn Kithara Hoàng gia",
+              "subtitle": "Nhạc cụ chuyên nghiệp trong các kỳ đại hội âm nhạc",
+              "period": "Thế kỷ 5 TCN",
+              "summary": "Kithara là phiên bản lớn hơn và có kết cấu phức tạp hơn của đàn lyre, được sử dụng chủ yếu trong các cuộc thi âm nhạc lớn tại các đại hội Panhellenic. Nhạc cụ này có hộp âm thanh bằng gỗ rất lớn kết hợp với các thanh tay cầm kiên cố nhằm chịu lực căng lớn từ nhiều dây đàn. Âm thanh của kithara vang dội, uy quyền và có âm vực rộng hơn, phù hợp để biểu diễn trước công chúng đông đảo trong các nhà hát lộ thiên. Sự phát triển của kithara đánh dấu bước tiến quan trọng trong kỹ thuật chế tác khí nhạc chuyên nghiệp thời kỳ cổ đại. Đây là niềm kiêu hãnh của các nghệ sĩ biểu diễn âm nhạc đỉnh cao thời bấy giờ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Goluchow_Painter_ARV_10_4_young_cithara_player_%2803%29.jpg/1280px-Goluchow_Painter_ARV_10_4_young_cithara_player_%2803%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ancient Greek kithara",
+                "aspectRatio": 0.67,
+                "visualWeight": 4,
+                "palette": [
+                  "#f0eae1",
+                  "#3d3229"
+                ],
+                "imageSearchQuery": "Ancient Greek kithara"
+              },
+              "attributes": [
+                {
+                  "label": "Nhạc cụ",
+                  "value": "Kithara"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ cao cấp và ngà voi"
+                },
+                {
+                  "label": "Bối cảnh",
+                  "value": "Đại hội âm nhạc Delphic"
+                }
+              ]
+            },
+            {
+              "id": "nhac-hy-la-co-dai-03",
+              "title": "Sáo Aulos đôi",
+              "subtitle": "Âm thanh cuồng nhiệt trong nghi lễ Dionysus",
+              "period": "Thế kỷ 6 TCN",
+              "summary": "Aulos là loại nhạc cụ hơi gồm hai ống sáo chơi đồng thời, gắn liền với các nghi lễ tôn vinh vị thần rượu vang và sự hoan lạc Dionysus. Nhạc cụ này sử dụng dăm kèn đơn hoặc kép, tạo ra âm sắc xuyên thấu, đầy cảm xúc và đôi khi mang sắc thái kích động mạnh mẽ. Các nghệ sĩ aulos thường phải đeo một dải băng da quanh miệng gọi là phorbeia để ép chặt má và kiểm soát luồng hơi thổi. Sự đối lập giữa tính lý trí của lyre và tính xúc cảm của aulos phản ánh thế giới quan lưỡng nguyên độc đáo của người Hy Lạp. Aulos giữ vai trò chủ đạo trong việc đệm nhạc cho kịch nghệ bi kịch cổ điển.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Banquet_Euaion_Louvre_G467_n2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Ancient Greek aulos double flute",
+                "aspectRatio": 1.42,
+                "visualWeight": 3,
+                "palette": [
+                  "#f7f5ef",
+                  "#524438"
+                ],
+                "imageSearchQuery": "Aulos ancient instrument"
+              },
+              "attributes": [
+                {
+                  "label": "Nhạc cụ",
+                  "value": "Sáo đôi Aulos"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Xương, sậy và gỗ phong"
+                },
+                {
+                  "label": "Đặc trưng",
+                  "value": "Dăm kép và đai phorbeia"
+                }
+              ]
+            },
+            {
+              "id": "nhac-hy-la-co-dai-04",
+              "title": "Bản ký âm Seikilos",
+              "subtitle": "Bản nhạc hoàn chỉnh cổ nhất thế giới",
+              "period": "Thế kỷ 1 TCN",
+              "summary": "Bia mộ Seikilos là tư liệu quý giá bậc nhất lưu giữ trọn vẹn một tác phẩm âm nhạc hoàn chỉnh từ thế giới Hy Lạp cổ đại. Trên bề mặt đá cẩm thạch, các ký hiệu chữ cái Hy Lạp được khắc phía trên lời ca để chỉ định cao độ và trường độ âm thanh. Ca từ của bài hát mang triết lý nhân sinh sâu sắc, khuyên con người hãy sống hoan ca và trân trọng từng khoảnh khắc ngắn ngủi của cuộc đời. Phát hiện này cung cấp bằng chứng xác thực về hệ thống ký âm pháp tinh vi mà người Hy Lạp đã sáng tạo ra. Đây là cầu nối vô giá giúp các nhà nghiên cứu hiện đại tái hiện lại âm hưởng của âm nhạc cổ đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Seikilos_epitaph_04.jpg/1280px-Seikilos_epitaph_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Seikilos epitaph musical notation",
+                "aspectRatio": 0.56,
+                "visualWeight": 4,
+                "palette": [
+                  "#ede6dc",
+                  "#2e251e"
+                ],
+                "imageSearchQuery": "Seikilos epitaph"
+              },
+              "attributes": [
+                {
+                  "label": "Loại hình",
+                  "value": "Bia ký âm nhạc"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đá cẩm thạch nguyên khối"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc gia Đan Mạch"
+                }
+              ]
+            },
+            {
+              "id": "nhac-hy-la-co-dai-05",
+              "title": "Hệ thống điệu thức Hy Lạp",
+              "subtitle": "Nền tảng lý thuyết âm nhạc phương Tây",
+              "period": "Thế kỷ 6 TCN",
+              "summary": "Hệ thống điệu thức (modes) được trường phái Pythagoras và các nhà lý luận âm nhạc Hy Lạp xây dựng dựa trên các tỉ lệ toán học của dây đàn. Các điệu thức như Dorian, Phrygian hay Lydian đại diện cho những sắc thái cảm xúc và đặc trưng đạo đức khác nhau trong xã hội. Người Hy Lạp tin rằng mỗi điệu thức có năng lực tác động trực tiếp đến tâm hồn và hành vi của con người. Khung lý thuyết này đã đặt nền móng vững chắc cho hệ thống thang âm và cấu trúc hòa âm của âm nhạc châu Âu sau này. Những thuật ngữ điệu thức cổ đại vẫn còn được sử dụng rộng rãi trong âm nhạc hàn lâm đương đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Gaffurio_Pythagoras.png/1280px-Gaffurio_Pythagoras.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ancient Greek musical modes theory manuscript",
+                "aspectRatio": 0.77,
+                "visualWeight": 3,
+                "palette": [
+                  "#f2efe9",
+                  "#453830"
+                ],
+                "imageSearchQuery": "Pythagoras musical intervals"
+              },
+              "attributes": [
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Lý thuyết âm nhạc"
+                },
+                {
+                  "label": "Cơ sở",
+                  "value": "Định luật tỷ lệ toán học"
+                },
+                {
+                  "label": "Nhân vật",
+                  "value": "Trường phái Pythagoras"
+                }
+              ]
+            },
+            {
+              "id": "nhac-hy-la-co-dai-06",
+              "title": "Nhà hát Epidauros",
+              "subtitle": "Kiệt tác kiến trúc âm học cổ đại",
+              "period": "Thế kỷ 4 TCN",
+              "summary": "Được thiết kế bởi kiến trúc sư Polykleitos Trẻ, nhà hát Epidauros là đỉnh cao của nghệ thuật kiến trúc kết hợp với khoa học âm học cổ đại. Cấu trúc các dãy ghế ngồi bằng đá được bố trí theo hình phễu dốc đứng, tạo ra hiệu ứng lọc âm tự nhiên vô cùng hoàn hảo. Khán giả ngồi ở hàng ghế xa nhất vẫn có thể nghe rõ từng tiếng thì thầm hay âm thanh rơi nhẹ trên sân khấu trung tâm. Công trình này chứng minh sự thấu hiểu sâu sắc của người Hy Lạp về sự lan truyền sóng âm trong không gian mở. Epidauros mãi là kỳ quan kiến trúc và biểu tượng bất tử cho sự hòa quyện giữa nghệ thuật và khoa học.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg/1280px-The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ancient Theater of Epidaurus",
+                "aspectRatio": 1.51,
+                "visualWeight": 4,
+                "palette": [
+                  "#f5f2eb",
+                  "#362c25"
+                ],
+                "imageSearchQuery": "Ancient Theatre of Epidaurus"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Polykleitos Trẻ"
+                },
+                {
+                  "label": "Kết cấu",
+                  "value": "Khán đài hình bán nguyệt bậc thang"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Peloponnese, Hy Lạp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "thanh-ca-gregory",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "thanh-ca-gregory",
+          "title": "Thánh ca Gregory",
+          "subtitle": "Dòng chảy độc điệu tôn giáo định hình nền tảng ký âm châu Âu.",
+          "role": "Tiêu chuẩn phụng vụ",
+          "period": "Thế kỷ 9 - Thế kỷ 11",
+          "summary": "Thánh ca Gregory là hình thức âm nhạc phụng vụ chính thức của Giáo hội Công giáo La Mã trong suốt thời kỳ Trung cổ. Những giai điệu không đệm này mang tính thiền định sâu sắc, được truyền tụng qua các thế hệ tu sĩ trước khi hệ thống ký âm bốn dòng kẻ ra đời. Bước ngoặt kỹ thuật này đã giúp lưu giữ chính xác các tác phẩm âm nhạc và mở đường cho việc sáng tác phức điệu sau này. Tinh thần hướng thượng của thánh ca đã tạo nên bầu không khí tĩnh lặng và trang nghiêm cho các thánh đường.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tib%C3%A3es_March_2016-21.jpg/1280px-Tib%C3%A3es_March_2016-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Sách thánh ca Gregorian",
+            "aspectRatio": 1.44,
+            "visualWeight": 4,
+            "palette": [
+              "#705335",
+              "#1C1B18"
+            ],
+            "imageSearchQuery": "Gregorian chant"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "MUS-MED-02",
+            "license": "CC BY-SA 4.0",
+            "tags": [
+              "phung-vu",
+              "doc-dieu",
+              "tu-vien"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "thanh-ca-gregory-01",
+              "title": "Bản chép tay Thánh ca Winchester",
+              "subtitle": "Tư liệu ký âm phụng vụ thế kỷ 11",
+              "period": "Thế kỷ 11",
+              "summary": "Bản chép tay Thánh ca Winchester ra đời trong bối cảnh phong trào cải cách tu viện tại nước Anh đạt đỉnh cao dưới thời Anglo-Saxon. Tư liệu này sử dụng hệ thống ký âm neume sớm không dòng kẻ kết hợp các ký hiệu chi tiết để hướng dẫn cao độ và trường độ. Tác phẩm thể hiện kỹ thuật ghi chép âm nhạc tinh vi trên chất liệu da bê thuộc mịn màng với mực thủ công sắc nét. Giá trị lịch sử của bản chép tay nằm ở việc cung cấp nguồn tư liệu quý giá về thực hành biểu diễn thánh ca trong phụng vụ nhà thờ trung cổ.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Winchester_Tropar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản chép tay Thánh ca Winchester trên da bê",
+                "aspectRatio": 1.06,
+                "visualWeight": 5,
+                "palette": [
+                  "#f4eedb",
+                  "#2c221e"
+                ],
+                "imageSearchQuery": "Winchester Troper"
+              },
+              "attributes": [
+                {
+                  "label": "Nhạc sĩ / Biên soạn",
+                  "value": "Các tu sĩ dòng Benedictine"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Da vellum và mực thực vật"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Đại học Corpus Christi, Cambridge"
+                }
+              ]
+            },
+            {
+              "id": "thanh-ca-gregory-02",
+              "title": "Chân dung Giáo hoàng Gregory Cả",
+              "subtitle": "Bích họa minh họa truyền thuyết chim bồ câu",
+              "period": "Thế kỷ 10",
+              "summary": "Bức bích họa này xuất hiện trong bối cảnh củng cố quyền lực và hệ thống hóa nghi lễ của Giáo hội Công giáo La Mã thời kỳ Trung cổ. Tác phẩm mô tả khoảnh khắc Giáo hoàng Gregory Cả đang đọc kinh với một chú chim bồ câu tượng trưng cho Thánh Linh đậu trên vai ngài. Bố cục tập trung vào nhân vật trung tâm với các đường nét cách điệu trang trọng và bảng màu tự nhiên trầm ấm. Tác phẩm khẳng định tầm quan trọng của nguồn gốc thần thánh đối với các giai điệu phụng vụ được lưu truyền.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Gregory_the_Great_with_the_Holy_Spirit.jpg/1280px-Gregory_the_Great_with_the_Holy_Spirit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bích họa Giáo hoàng Gregory và chim bồ câu",
+                "aspectRatio": 0.92,
+                "visualWeight": 4,
+                "palette": [
+                  "#e8dfce",
+                  "#4a3525"
+                ],
+                "imageSearchQuery": "Pope Gregory I dove"
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Họa sĩ vô danh trường phái Trung cổ"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Fresco trên tường tu viện"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Vatican"
+                }
+              ]
+            },
+            {
+              "id": "thanh-ca-gregory-03",
+              "title": "Hệ thống ký âm bốn dòng kẻ Guido d'Arezzo",
+              "subtitle": "Bước ngoặt lý thuyết âm nhạc trung cổ",
+              "period": "Thế kỷ 11",
+              "summary": "Phát minh ký âm bốn dòng kẻ của Guido d'Arezzo ra đời nhằm giải quyết tình trạng các giai điệu thánh ca bị biến đổi do truyền miệng qua nhiều thế hệ. Lý thuyết này sử dụng các đường kẻ ngang màu đỏ và vàng kết hợp các khóa nhạc để xác định chính xác cao độ của từng nốt. Kỹ thuật này đã đặt nền móng vững chắc cho hệ thống ký âm phương Tây hiện đại và giúp ca đoàn học bài hát mới nhanh chóng hơn. Giá trị cốt lõi của công trình là chuẩn hóa hoàn toàn âm nhạc phụng vụ Kitô giáo trên toàn châu Âu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Guidonian_hand.jpg/1280px-Guidonian_hand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Văn bản lý thuyết âm nhạc của Guido d'Arezzo",
+                "aspectRatio": 0.85,
+                "visualWeight": 3,
+                "palette": [
+                  "#fdfaf3",
+                  "#382b22"
+                ],
+                "imageSearchQuery": "Guido d Arezzo manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Guido d'Arezzo"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Lý thuyết ký âm phụng vụ"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Tu viện Arezzo, Ý"
+                }
+              ]
+            },
+            {
+              "id": "thanh-ca-gregory-04",
+              "title": "Bản Gradual Thánh ca St. Gall",
+              "subtitle": "Tư liệu neume St. Gall cổ kính",
+              "period": "Thế kỷ 10",
+              "summary": "Bản Gradual St. Gall được biên soạn tại tu viện cùng tên ở Thụy Sĩ trong thời kỳ hoàng kim của nghệ thuật chép sách tu viện. Các ký hiệu neume được ghi chép tự do phía trên lời ca mà chưa có dòng kẻ, đòi hỏi người hát phải ghi nhớ giai điệu truyền thống. Neume kiểu St. Gall nổi tiếng với các nét bút uyển chuyển thể hiện sắc thái biểu cảm và độ lướt của giọng hát. Tư liệu này là minh chứng sống động cho nghệ thuật hát thánh ca độc điệu trang nghiêm thời kỳ đầu.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/BibliothekSG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản ký âm neume St. Gall cổ",
+                "aspectRatio": 2.14,
+                "visualWeight": 3,
+                "palette": [
+                  "#f5f0e1",
+                  "#2b261f"
+                ],
+                "imageSearchQuery": "St Gall Codex"
+              },
+              "attributes": [
+                {
+                  "label": "Nhạc sĩ / Biên soạn",
+                  "value": "Các thầy tu dòng St. Gall"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Da cừu và mực đen nâu"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Tu viện St. Gall, Thụy Sĩ"
+                }
+              ]
+            },
+            {
+              "id": "thanh-ca-gregory-05",
+              "title": "Đá khắc giai điệu Graduale Romanum",
+              "subtitle": "Bản khắc gỗ in sách thánh ca đầu tiên",
+              "period": "Thế kỷ 14",
+              "summary": "Bản in khắc gỗ Graduale Romanum đánh dấu bước chuyển giao từ chép tay thủ công sang công nghệ in ấn nhằm phục vụ chuẩn hóa nghi lễ toàn cầu. Các bản khắc thể hiện hệ thống ký âm bốn dòng kẻ hoàn chỉnh cùng các văn bản Latinh phụng vụ được sắp xếp ngay ngắn. Kỹ thuật khắc trên gỗ đòi hỏi sự tỉ mỉ tuyệt đối để giữ lại độ sắc nét của các nốt nhạc hình vuông truyền thống. Hiện vật này đóng vai trò cầu nối lịch sử đưa thánh ca từ các tu viện khép kín đến với đông đảo cộng đồng giáo hội.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Mus%C3%A9e_de_l%27Assistance_Publique-Hopitaux_de_Paris_009.jpg/1280px-Mus%C3%A9e_de_l%27Assistance_Publique-Hopitaux_de_Paris_009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Trang sách in khắc gỗ Graduale Romanum",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#f3ede0",
+                  "#403328"
+                ],
+                "imageSearchQuery": "Graduale Romanum print"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà xuất bản",
+                  "value": "Xưởng in tu viện Trung cổ"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy vải gai và bản khắc gỗ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Quốc gia Áo"
+                }
+              ]
+            },
+            {
+              "id": "thanh-ca-gregory-06",
+              "title": "Không gian vọng âm Nhà thờ lớn Santiago",
+              "subtitle": "Kiến trúc âm học cho thánh ca Gregorian",
+              "period": "Thế kỷ 11",
+              "summary": "Nhà thờ lớn Santiago de Compostela được xây dựng nhằm đón tiếp hàng vạn dòng người hành hương trung cổ tìm về thánh tích thánh James. Kiến trúc Romanesque với mái vòm đá cao vút tạo ra thời gian âm vang kéo dài lý tưởng cho việc ngân vang các giai điệu thánh ca. Thiết kế không gian tập trung vào việc khuếch đại giọng ca đơn phạn không nhạc cụ để tạo cảm giác siêu thoát. Công trình thể hiện sự gắn kết chặt chẽ giữa hình thái kiến trúc thánh đường và nghệ thuật âm thanh phụng vụ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/1280px-Santiago_cathedral_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Gian giữa Nhà thờ Santiago de Compostela",
+                "aspectRatio": 0.8,
+                "visualWeight": 2,
+                "palette": [
+                  "#e6dfd1",
+                  "#332922"
+                ],
+                "imageSearchQuery": "Cathedral of Santiago de Compostela interior"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Master Bernard the Elder"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Đá granite và mái vòm cuốn bán nguyệt"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Galicia, Tây Ban Nha"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "truong-phai-notre-dame",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "truong-phai-notre-dame",
+          "title": "Trường phái Notre-Dame",
+          "subtitle": "Kỷ nguyên khai mở nghệ thuật phức điệu đa bè.",
+          "role": "Cuộc cách mạng phức điệu",
+          "period": "Thế kỷ 12 - Thế kỷ 13",
+          "summary": "Trường phái Notre-Dame ở Paris đã đánh dấu một bước ngoặt lịch sử khi chuyển từ âm nhạc một bè sang nghệ thuật phức điệu nhiều bè song song. Các nhà soạn nhạc tài ba như Léonin và Pérotin đã bổ sung các bè phụ họa phong phú bên trên giai điệu truyền thống, tạo nên chiều sâu không gian cho âm nhạc. Sự đổi mới này không chỉ đòi hỏi kỹ thuật sáng tác phức tạp hơn mà còn phản ánh tinh thần đổi mới của thời kỳ Phục hưng thế kỷ 12. Đây chính là cột mốc khai sinh ra cấu trúc hòa âm phức tạp đặc trưng của âm nhạc cổ điển phương Tây.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/1280px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Nhà thờ lớn Notre-Dame Paris",
+            "aspectRatio": 1.52,
+            "visualWeight": 5,
+            "palette": [
+              "#5E5042",
+              "#231F1C"
+            ],
+            "imageSearchQuery": "Notre-Dame de Paris"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "MUS-MED-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "polyphony",
+              "perotin",
+              "paris"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "truong-phai-notre-dame-01",
+              "title": "Bản thảo Organum Đại chủng viện Paris",
+              "subtitle": "Minh chứng đặt nền móng cho nghệ thuật phức điệu",
+              "period": "Thế kỷ 12",
+              "summary": "Bản thảo quý hiếm này ra đời trong bối cảnh phong trào tri thức và nghệ thuật đang bùng nổ xung quanh Nhà thờ Đức Bà Paris. Về mặt kỹ thuật, tác phẩm thể hiện sự kết hợp độc đáo giữa một bè xướng âm truyền thống đơn điệu và các bè phụ họa chuyển động chậm rãi hoặc chạy hoa mỹ xung quanh. Bố cục này đã phá vỡ thế độc tôn của âm nhạc một bè, mở ra không gian đa chiều cho âm thanh. Giá trị lịch sử của bản thảo nằm ở việc ghi lại bước ngoặt vĩ đại khi phương Tây bắt đầu định hình hệ thống ký âm và tư duy hòa âm nhiều bè.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/NotreDameLargeMap.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo âm nhạc thời Trung cổ",
+                "aspectRatio": 1.07,
+                "visualWeight": 5,
+                "palette": [
+                  "#f4ebd0",
+                  "#3b2f2f"
+                ],
+                "imageSearchQuery": "Notre Dame school manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Thể loại",
+                  "value": "Bản thảo Organum"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Ký âm nốt vuông Trung cổ"
+                },
+                {
+                  "label": "Lưu giữ",
+                  "value": "Thư viện Quốc gia Pháp"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-notre-dame-02",
+              "title": "Tác phẩm Viderunt Omnes của Pérotin",
+              "subtitle": "Đỉnh cao phức điệu bốn bè",
+              "period": "Khoảng năm 1198",
+              "summary": "Tác phẩm được nhà soạn nhạc thiên tài Pérotin biên soạn nhằm dâng cúng cho thánh lễ Giáng sinh trọng thể tại nhà thờ. Về cấu trúc, bản nhạc được đẩy lên một tầm cao mới với bốn bè âm thanh vang vọng độc lập nhưng hòa quyện chặt chẽ với nhau. Kỹ thuật kỹ thuật discantus được sử dụng tinh tế, đan xen nhịp nhàng giữa các đoạn xướng âm chậm và các khúc hoa mỹ nhanh. Kiệt tác này không chỉ khẳng định tài năng vượt bậc của trường phái Notre-Dame mà còn đặt nền móng vững chắc cho nghệ thuật thanh nhạc thính phòng phương Tây.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/P%C3%A9rotin_-_Viderunt_omnes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bản nhạc phức điệu bốn bè",
+                "aspectRatio": 1.11,
+                "visualWeight": 4,
+                "palette": [
+                  "#eae2b7",
+                  "#2b2d42"
+                ],
+                "imageSearchQuery": "Perotin Viderunt Omnes"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Pérotin"
+                },
+                {
+                  "label": "Số bè",
+                  "value": "Bốn bè hòa âm"
+                },
+                {
+                  "label": "Mục đích",
+                  "value": "Thánh lễ Giáng sinh"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-notre-dame-03",
+              "title": "Tác phẩm Sederunt Principes",
+              "subtitle": "Kiệt tác đối âm quy mô lớn",
+              "period": "Khoảng năm 1199",
+              "summary": "Tác phẩm vĩ đại này được sáng tác trong thời kỳ hoàng kim của các công trình kiến trúc Gothic tại thủ đô nước Pháp. Cấu trúc của bản nhạc phản ánh sự đồ sộ và uy nghiêm của không gian thánh đường với những nhịp điệu kéo dài và bè trầm vững chắc. Bằng việc mở rộng quy mô lên tới bốn bè, Pérotin đã tạo ra một bức tranh âm thanh hoành tráng chưa từng có trong lịch sử âm nhạc đương thời. Giá trị văn hóa của tác phẩm là minh chứng cho tinh thần thời đại khi nghệ thuật tôn giáo đạt tới đỉnh cao của sự trang nghiêm và lộng lẫy.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/P%C3%A9rotin_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bản nhạc Sederunt Principes",
+                "aspectRatio": 1.12,
+                "visualWeight": 3,
+                "palette": [
+                  "#fcf6bd",
+                  "#1d3557"
+                ],
+                "imageSearchQuery": "Magister Perotinus"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Pérotin"
+                },
+                {
+                  "label": "Thời lượng",
+                  "value": "Quy mô lớn cho thánh lễ"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Organum duplum triplum quadruplum"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-notre-dame-04",
+              "title": "Đại tập Magnus Liber Organi",
+              "subtitle": "Bộ sưu tập âm nhạc phụng vụ vĩ đại",
+              "period": "Thế kỷ 12 - Thế kỷ 13",
+              "summary": "Cuốn đại toàn thư này được biên soạn nhằm tổng hợp toàn bộ các tác phẩm âm nhạc phụng vụ quan trọng nhất cho các ngày lễ trong năm. Sách ghi lại các sáng tác từ thời Léonin cho đến những cải tiến mang tính cách mạng của Pérotin. Về hình thức, hệ thống ký âm trong sách đánh dấu bước chuyển từ truyền khẩu sang văn bản học thuật có hệ thống chặt chẽ. Đây được xem là kho báu vô giá giúp các nhà nghiên cứu hiện đại giải mã cấu trúc và tâm thức thẩm mỹ của âm nhạc Trung cổ.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Magnus_Liber_OrganiFC.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Sách biên soạn Magnus Liber",
+                "aspectRatio": 0.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#faedcd",
+                  "#4a4e69"
+                ],
+                "imageSearchQuery": "Magnus Liber Organi"
+              },
+              "attributes": [
+                {
+                  "label": "Biên soạn",
+                  "value": "Léonin và Pérotin"
+                },
+                {
+                  "label": "Nội dung",
+                  "value": "Tuyển tập thánh ca phức điệu"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Bách khoa thư âm nhạc"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-notre-dame-05",
+              "title": "Bản thảo Anonymous IV về âm nhạc",
+              "subtitle": "Tư liệu lý thuyết âm nhạc học cổ điển",
+              "period": "Khoảng năm 1275",
+              "summary": "Tài liệu quý giá này ra đời từ ghi chép của một học giả vô danh chuyên nghiên cứu về các bậc thầy âm nhạc tại nhà thờ Paris. Văn bản cung cấp những thông tin chi tiết vô giá về tiểu sử, phong cách sáng tác cũng như tên tuổi của các nhạc sĩ như Léonin và Pérotin. Về nội dung, nó giải thích rõ ràng các quy tắc thực hành biểu diễn và hệ thống nhịp điệu modal thời bấy giờ. Giá trị lớn nhất của bản thảo là chiếc cầu nối tri thức giúp hậu thế hiểu thấu đáo về cuộc cách mạng đa âm tại thủ đô Paris.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Montesquieu%2C_De_l%27Esprit_des_loix_%281st_ed%2C_1748%2C_vol_1%2C_title_page%29.jpg/1280px-Montesquieu%2C_De_l%27Esprit_des_loix_%281st_ed%2C_1748%2C_vol_1%2C_title_page%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bản thảo lý thuyết Anonymous IV",
+                "aspectRatio": 0.75,
+                "visualWeight": 2,
+                "palette": [
+                  "#e9edc9",
+                  "#283618"
+                ],
+                "imageSearchQuery": "Anonymous IV treatise"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Anonymous IV (Vô danh)"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Lý thuyết âm nhạc học"
+                },
+                {
+                  "label": "Giá trị",
+                  "value": "Tư liệu lịch sử gốc"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-notre-dame-06",
+              "title": "Hệ thống nhịp điệu Modal Notation",
+              "subtitle": "Ký âm nhịp điệu tiên phong của châu Âu",
+              "period": "Thế kỷ 13",
+              "summary": "Hệ thống ký âm này xuất hiện do nhu cầu cấp thiết về việc đồng bộ hóa nhịp độ giữa các bè phức điệu khác nhau. Thay vì chỉ ghi cao độ, các nhà lý thuyết trường phái Notre-Dame đã sáng tạo ra các mẫu hình nhịp điệu cố định dựa trên thi ca cổ điển. Phương pháp này cho phép các ca sĩ hát nhiều bè cùng một lúc mà không bị lệch nhịp hay chồng chéo âm thanh. Sự ra đời của ký âm nhịp điệu là bước ngoặt quyết định đưa âm nhạc phương Tây bước sang kỷ nguyên đo lường chính xác và chuyên nghiệp hóa.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Perotin_-_Alleluia_nativitas.jpg/1280px-Perotin_-_Alleluia_nativitas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Sơ đồ ký âm nhịp điệu cổ",
+                "aspectRatio": 0.58,
+                "visualWeight": 2,
+                "palette": [
+                  "#d8f3dc",
+                  "#1b4332"
+                ],
+                "imageSearchQuery": "Modal notation"
+              },
+              "attributes": [
+                {
+                  "label": "Phát minh",
+                  "value": "Hệ thống nhịp điệu sáu thức"
+                },
+                {
+                  "label": "Ứng dụng",
+                  "value": "Đồng bộ đa âm sắc"
+                },
+                {
+                  "label": "Tầm ảnh hưởng",
+                  "value": "Nền tảng ký âm hiện đại"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phuc-hung-va-baroque",
+      "domain": "cac-thoi-ky-cua-am-nhac",
+      "slug": "phuc-hung-va-baroque",
+      "title": "Phục hưng và Baroque",
+      "subtitle": "Sự nở rộ của thanh nhạc đối vận và tráng lệ Baroque.",
+      "period": "Thế kỷ 15 - Thế kỷ 18",
+      "summary": "Thời kỳ Phục hưng và Baroque chứng kiến sự bùng nổ của tính nhân văn và kỹ thuật đối vị đỉnh cao. Bước ngoặt thẩm mỹ chuyển từ sự mộc mạc sang cấu trúc âm thanh hoành tráng, giàu cảm xúc với sự ra đời của opera và dàn nhạc giao hưởng. Tinh thần thời đại tôn vinh sự kịch tính, lộng lẫy và khả năng biểu đạt vô hạn của con người qua các hình thái âm nhạc đa dạng.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Baschenis_-_Musical_Instruments.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "alt": "Nhạc cụ cổ điển thời Baroque",
+        "aspectRatio": 1.47,
+        "visualWeight": 5,
+        "palette": [
+          "#A67C52",
+          "#1F1A16"
+        ],
+        "imageSearchQuery": "Baroque music"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "phuc-hung",
+          "baroque",
+          "doi-vi"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "nhac-phuc-hung",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "nhac-phuc-hung",
+          "title": "Nghệ thuật Thanh nhạc Phục hưng",
+          "subtitle": "Sự cân bằng hoàn hảo giữa tính thiêng liêng và cảm xúc con người.",
+          "role": "Đỉnh cao thanh nhạc a cappella",
+          "period": "Thế kỷ 15 - Thế kỷ 16",
+          "summary": "Âm nhạc Phục hưng đề cao sự hài hòa, cân đối và tính trong sáng của các bè thanh nhạc không đệm a cappella. Các nhà soạn nhạc lớn như Josquin des Prez và Palestrina đã hoàn thiện kỹ thuật phức điệu, giúp lời ca được phát âm rõ ràng mà vẫn giữ được độ phức tạp nghệ thuật cao. Phong trào nhân văn chủ nghĩa đã thổi một luồng sinh khí mới vào âm nhạc thế tục bên cạnh âm nhạc tôn giáo. Di sản của giai đoạn này là chuẩn mực về sự tinh tế và trật tự trong nghệ thuật hòa âm.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/The_Concert_A22894.jpg/1280px-The_Concert_A22894.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Bản nhạc thời Phục hưng",
+            "aspectRatio": 1.68,
+            "visualWeight": 3,
+            "palette": [
+              "#B8976C",
+              "#332B23"
+            ],
+            "imageSearchQuery": "Renaissance music"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "MUS-REN-01",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "palestrina",
+              "a-cappella",
+              "nhan-van"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "nhac-phuc-hung-01",
+              "title": "Missa Pange Lingua",
+              "subtitle": "Kiệt tác phức điệu đỉnh cao của Josquin des Prez",
+              "period": "Khoảng năm 1515",
+              "summary": "Tác phẩm ra đời trong giai đoạn hoàng kim của nghệ thuật phức điệu thời Phục hưng, khi các nhà soạn nhạc tìm kiếm sự thống nhất hoàn hảo giữa giai điệu và lời ca thánh thiêng. Josquin des Prez đã sử dụng giai điệu bài thánh ca Gregorian cùng tên làm chất liệu nền tảng, biến hóa tinh tế qua cả bốn bè thanh nhạc đan cài khéo léo. Cấu trúc âm nhạc mang lại cảm giác cân đối, thanh thoát nhờ kỹ thuật đối vị mô phỏng vô cùng uyển chuyển mà không làm lơ là phần ngữ nghĩa của văn bản Latinh. Bản giao hưởng giọng hát này đã thiết lập một tiêu chuẩn vàng cho âm nhạc phụng vụ Công giáo, khẳng định tài năng thiên bẩm trong việc thổi hồn nhân văn vào nghệ thuật thánh ca. Di sản của tác phẩm tiếp tục soi đường cho các thế hệ nhạc sĩ đời sau noi theo tinh thần sáng tạo kết hợp giữa truyền thống và đổi mới.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Josquin_woodcut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo âm nhạc Missa Pange Lingua",
+                "aspectRatio": 0.98,
+                "visualWeight": 5,
+                "palette": [
+                  "#f4ebd0",
+                  "#3b2f2f"
+                ],
+                "imageSearchQuery": "Josquin des Prez"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Josquin des Prez"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Thánh lễ (Mass)"
+                },
+                {
+                  "label": "Hình thức",
+                  "value": "Thanh nhạc phức điệu A cappella"
+                },
+                {
+                  "label": "Thời điểm sáng tác",
+                  "value": "Thế kỷ 16"
+                }
+              ]
+            },
+            {
+              "id": "nhac-phuc-hung-02",
+              "title": "Missa Papae Marcelli",
+              "subtitle": "Kiệt tác thanh nhạc của Giovanni Pierluigi da Palestrina",
+              "period": "Năm 1562",
+              "summary": "Tác phẩm được sáng tác nhằm đáp ứng những cải cách nghiêm ngặt của Công đồng Trento về việc bảo đảm sự rõ ràng của lời ca trong phụng vụ thánh nhạc. Palestrina đã khéo léo điều tiết sáu bè thanh nhạc hòa quyện vào nhau, loại bỏ sự phức tạp rườm rà để tôn lên chiều sâu tôn giáo và sự trong sáng tối đa. Các khối hợp âm vang lên luân phiên với lối đối vị nhịp nhàng, tạo nên một không gian thính phòng trang nghiêm và hướng thượng đúng tinh thần đức tin Công giáo. Kiệt tác này không chỉ cứu vãn âm nhạc phức điệu khỏi nguy cơ bị cấm đoán bởi Giáo hội mà còn trở thành hình mẫu kinh điển cho phong cách Counter-Reformation. Giá trị nghệ thuật của bản thánh lễ vẫn còn trường tồn như một biểu tượng của sự cân bằng và chuẩn mực thẩm mỹ thanh nhạc Phục hưng.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Giovanni_Pierluigi_da_Palestrina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản chép tay Missa Papae Marcelli",
+                "aspectRatio": 0.78,
+                "visualWeight": 4,
+                "palette": [
+                  "#f9f6ee",
+                  "#4a412a"
+                ],
+                "imageSearchQuery": "Giovanni Pierluigi da Palestrina"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Giovanni Pierluigi da Palestrina"
+                },
+                {
+                  "label": "Mục đích",
+                  "value": "Phụng vụ Công giáo La Mã"
+                },
+                {
+                  "label": "Số bè hát",
+                  "value": "Sáu bè (SSTATB)"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Stile antico"
+                }
+              ]
+            },
+            {
+              "id": "nhac-phuc-hung-03",
+              "title": "Miserere mei, Deus",
+              "subtitle": "Tác phẩm thánh vịnh đa bè của Gregorio Allegri",
+              "period": "Đầu thế kỷ 17",
+              "summary": "Bản thánh ca này được sáng tác đặc biệt để sử dụng trong các buổi lễ Tuần Thánh tại Nhà nguyện Sistine, giữ vị trí độc tôn trong nghi thức tôn giáo của Tòa thánh Vatican. Cấu trúc bài hát gồm hai nhóm hợp âm luân phiên, bao gồm một nhóm bốn bè và một nhóm năm bè, tạo nên sự đối thoại không gian đầy huyền bí và linh thiêng. Điểm nhấn nghệ thuật nằm ở những đoạn ứng tác cao vút của giọng soprano, vươn tới nốt C5 đầy ngoạn mục nhưng vẫn giữ nguyên vẻ đẹp thanh tịnh. Tác phẩm từng được Vatican giữ bí mật tuyệt đối trong nhiều thập kỷ, cấm sao chép dưới mọi hình thức để duy trì sự độc quyền thiêng liêng. Di sản của bản Miserere là minh chứng cho đỉnh cao kỹ thuật thanh nhạc nhiều bè mang màu sắc nhiệm màu thời kỳ chuyển giao.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Gregorio_Allegri_Romano01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Nhà nguyện Sistine nơi vang vọng Miserere",
+                "aspectRatio": 0.82,
+                "visualWeight": 3,
+                "palette": [
+                  "#eae2cb",
+                  "#2e2b25"
+                ],
+                "imageSearchQuery": "Gregorio Allegri"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Gregorio Allegri"
+                },
+                {
+                  "label": "Địa điểm biểu diễn",
+                  "value": "Nhà nguyện Sistine"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Thánh vịnh (Psalm)"
+                },
+                {
+                  "label": "Đặc trưng kỹ thuật",
+                  "value": "Ứng tác cao độ (Abbellimenti)"
+                }
+              ]
+            },
+            {
+              "id": "nhac-phuc-hung-04",
+              "title": "Lamentations of Jeremiah",
+              "subtitle": "Khúc ai ca thẫm đẫm tính biểu cảm của Thomas Tallis",
+              "period": "Giữa thế kỷ 16",
+              "summary": "Tác phẩm ra đời trong bối cảnh tôn giáo đầy biến động tại Anh quốc dưới thời trị vì của Tudor, khi các nhạc sĩ phải linh hoạt thích ứng giữa hai nền đạo Tin Lành và Công giáo. Thomas Tallis đã sử dụng các chữ cái tiếng Hebrew mở đầu mỗi phân đoạn làm điểm tựa để triển khai những bè phức điệu vô cùng não nề và giàu cảm xúc. Kỹ thuật hòa âm kết hợp giữa âm hưởng phương thức cổ đại và các chuyển động cromatic tinh tế đã diễn tả trọn vẹn nỗi đau tột cùng của thành Jerusalem bị tàn phá. Sự đan cài giữa các giọng nam trầm ấm và giọng nam cao tạo nên một kết cấu âm thanh dày dặn, đậm chất tự sự và chiêm nghiệm. Tác phẩm đứng hàng đầu trong kho tàng âm nhạc phụng vụ tiếng Anh, phản ánh tài năng thấu cảm sâu sắc của người nghệ sĩ trước thời cuộc.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Tallis_crop.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản chép tay Lamentations của Anh quốc",
+                "aspectRatio": 1,
+                "visualWeight": 3,
+                "palette": [
+                  "#f3ebd8",
+                  "#3a3528"
+                ],
+                "imageSearchQuery": "Thomas Tallis"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Thomas Tallis"
+                },
+                {
+                  "label": "Quốc gia",
+                  "value": "Anh Quốc"
+                },
+                {
+                  "label": "Chất liệu văn bản",
+                  "value": "Sách Ai Ca"
+                },
+                {
+                  "label": "Hình thức",
+                  "value": "Motet / Lamentation"
+                }
+              ]
+            },
+            {
+              "id": "nhac-phuc-hung-05",
+              "title": "Spem in alium",
+              "subtitle": "Đại hợp xướng 40 bè vĩ đại của Thomas Tallis",
+              "period": "Khoảng năm 1570",
+              "summary": "Kiệt tác này được đặt hàng uỷ thác nhân dịp sinh nhật lần thứ 40 của Nữ hoàng Elizabeth I, đánh dấu một cột mốc chói lọi về quy mô trình diễn âm nhạc thời bấy giờ. Tallis đã phân chia toàn bộ dàn dựng thành tám nhóm hợp âm riêng biệt, mỗi nhóm gồm năm bè thanh nhạc độc lập hoàn toàn tạo thành một không gian âm thanh vòm bao trùm. Kỹ thuật bố trí bè khéo léo giúp âm thanh chuyển động uyển chuyển từ nhóm này sang nhóm khác, tạo hiệu ứng tiếng vang lộng lẫy trong không gian kiến trúc rộng lớn. Sự kết hợp của tổng cộng bốn mươi giọng ca độc lập đòi hỏi sự chuẩn xác tuyệt đối từ người chỉ huy và kỹ thuật kiểm soát hơi thở điêu luyện từ nghệ sĩ. Tác phẩm là minh chứng hùng hồn cho khát vọng chinh phục những đỉnh cao nghệ thuật chưa từng có của nền âm nhạc Phục hưng.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Thomas_Tallis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Sơ đồ bố trí 40 bè trong Spem in alium",
+                "aspectRatio": 1.01,
+                "visualWeight": 4,
+                "palette": [
+                  "#f7f2e4",
+                  "#423722"
+                ],
+                "imageSearchQuery": "Spem in alium"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Thomas Tallis"
+                },
+                {
+                  "label": "Quy mô",
+                  "value": "40 bè thanh nhạc độc lập"
+                },
+                {
+                  "label": "Sự kiện",
+                  "value": "Kỷ niệm sinh nhật Nữ hoàng Elizabeth I"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Motet đa hợp xướng"
+                }
+              ]
+            },
+            {
+              "id": "nhac-phuc-hung-06",
+              "title": "Cantiones Sacrae",
+              "subtitle": "Tuyển tập thánh ca phức điệu của William Byrd",
+              "period": "Năm 1589",
+              "summary": "Bộ sưu tập này được xuất bản trong giai đoạn người Công giáo tại Anh phải chịu nhiều áp lực chính trị gay gắt, mang theo tâm tư hoài niệm và niềm tin kiên định của nhà soạn nhạc. William Byrd đã khéo léo lồng ghép các văn bản Kinh thánh đầy ẩn ý về sự lưu đày và cứu chuộc vào trong từng dòng giai điệu vô cùng da diết. Bố cục tác phẩm nổi bật với cấu trúc phức điệu đa chiều, ứng dụng các quãng nghịch một cách táo bạo để tăng cường chiều sâu biểu cảm cho phần lời ca. Sự cân bằng giữa phong cách truyền thống châu Âu và nét sáng tạo độc đáo của người Anh đã tạo nên một dấu ấn phong cách hoàn toàn khác biệt. Di sản của tập thánh ca không chỉ là đỉnh cao của nghệ thuật thanh nhạc thế kỷ 16 mà còn là biểu tượng bất khuất của tâm hồn nghệ sĩ.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/William_Byrd_%281543-1623%29.jpg/1280px-William_Byrd_%281543-1623%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bìa in ấn phẩm Cantiones Sacrae thế kỷ 16",
+                "aspectRatio": 1.31,
+                "visualWeight": 2,
+                "palette": [
+                  "#f0e6ce",
+                  "#332b20"
+                ],
+                "imageSearchQuery": "William Byrd"
+              },
+              "attributes": [
+                {
+                  "label": "Nh nhà soạn nhạc",
+                  "value": "William Byrd"
+                },
+                {
+                  "label": "Năm xuất bản",
+                  "value": "1589"
+                },
+                {
+                  "label": "Đối tác đồng tác giả",
+                  "value": "Thomas Tallis"
+                },
+                {
+                  "label": "Hình thức",
+                  "value": "Tuyển tập Motet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "johann-sebastian-bach",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "johann-sebastian-bach",
+          "title": "Johann Sebastian Bach",
+          "subtitle": "Bậc thầy đối vị kết tinh toàn bộ tri thức âm nhạc Baroque.",
+          "role": "Đỉnh cao đối vị",
+          "period": "1685 - 1750",
+          "summary": "Johann Sebastian Bach là đại biểu vĩ đại nhất của thời kỳ Baroque, người đã nâng nghệ thuật đối vị và phức điệu lên tầm vóc kinh điển. Các tác phẩm của ông như 'Well-Tempered Clavier' không chỉ hoàn thiện hệ thống điệu thức bình hòa mà còn chứa đựng chiều sâu triết lý tôn giáo và nhân sinh vô tận. Phong cách của Bach kết hợp tinh hoa âm nhạc Đức, Ý và Pháp thông qua cấu trúc toán học chặt chẽ nhưng dạt dào cảm xúc. Di sản của ông trở thành cẩm nang tối thượng cho mọi thế hệ nhạc sĩ đi sau.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Johann_Sebastian_Bach.jpg/1280px-Johann_Sebastian_Bach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Chân dung Johann Sebastian Bach",
+            "aspectRatio": 0.77,
+            "visualWeight": 5,
+            "palette": [
+              "#6E5844",
+              "#1A1714"
+            ],
+            "imageSearchQuery": "Johann Sebastian Bach"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "MUS-BAR-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "bach",
+              "counterpoint",
+              "baroque"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "johann-sebastian-bach-01",
+              "title": "Well-Tempered Clavier",
+              "subtitle": "Bản thảo và hệ thống điệu thức bình hòa",
+              "period": "Thế kỷ 18 (1722 - 1742)",
+              "summary": "Được Johann Sebastian Bach biên soạn nhằm phục vụ công tác giảng dạy và hệ thống hóa lý thuyết âm nhạc, tập biên soạn này thiết lập một bước ngoặt vĩ đại trong lịch sử âm nhạc phương Tây. Tác phẩm bao gồm hai phần, mỗi phần chứa 24 khúc dạo đầu và tẩu mã đi qua toàn bộ các cung trưởng và cung thứ trên bàn phím. Về mặt kỹ thuật, Bach đã khéo léo chứng minh tính khả thi của hệ thống bình hòa nhiệt độ, cho phép nhạc cụ chơi trọn vẹn ở mọi giọng điệu mà không bị chói tai. Giá trị lịch sử của bộ sưu tập nằm ở chỗ nó trở thành kinh thánh âm nhạc cho mọi thế hệ nhà soạn nhạc và nghệ sĩ keyboard tiếp theo.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bach-wtc1-title-ms.jpg/1280px-Bach-wtc1-title-ms.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bản thảo viết tay Well-Tempered Clavier của Johann Sebastian Bach",
+                "aspectRatio": 0.62,
+                "visualWeight": 5,
+                "palette": [
+                  "#F4EEDC",
+                  "#3C2A21"
+                ],
+                "imageSearchQuery": "The Well-Tempered Clavier"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Johann Sebastian Bach"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Tập khúc dạo đầu và tẩu mã"
+                },
+                {
+                  "label": "Nhạc cụ",
+                  "value": "Harpsichord / Clavichord"
+                }
+              ]
+            },
+            {
+              "id": "johann-sebastian-bach-02",
+              "title": "Brandenburg Concertos",
+              "subtitle": "Sáu bản hòa tấu cung đình tinh tế",
+              "period": "Năm 1721",
+              "summary": "Bộ sáu bản hòa tấu này được Bach kính hiến tặng cho Bá tước Christian Ludwig xứ Brandenburg với hy vọng tìm kiếm một vị trí mới tại Berlin nhưng không thành công. Tác phẩm đại diện cho đỉnh cao của nghệ thuật hòa tấu Concerto Grosso thời kỳ Baroque, kết hợp linh hoạt giữa dàn nhạc dây và nhóm nhạc cụ độc tấu đa dạng. Điểm đặc sắc về kỹ thuật là sự đối thoại phức tạp và sáng tạo giữa các bè nhạc cụ như kèn trumpet, sáo dọc, violin và cello. Giá trị văn hóa của tập bản thảo thể hiện tinh thần khai phóng, sự hào nhoáng và khả năng biểu đạt đỉnh cao của âm nhạc thính phòng cung đình Đức.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Title_page_of_Brandenburg_Concertos.png/1280px-Title_page_of_Brandenburg_Concertos.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bản thảo trang bìa Brandenburg Concerto số 5 của Bach",
+                "aspectRatio": 1.66,
+                "visualWeight": 4,
+                "palette": [
+                  "#EFE9D8",
+                  "#2C3E50"
+                ],
+                "imageSearchQuery": "Brandenburg Concertos manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Johann Sebastian Bach"
+                },
+                {
+                  "label": "Hình thức",
+                  "value": "Concerto Grosso"
+                },
+                {
+                  "label": "Nơi lưu giữ",
+                  "value": "Thư viện Quốc gia Berlin"
+                }
+              ]
+            },
+            {
+              "id": "johann-sebastian-bach-03",
+              "title": "Mass in B minor",
+              "subtitle": "Kiệt tác thanh nhạc thánh ca vĩ đại",
+              "period": "Thế kỷ 18 (1748 - 1749)",
+              "summary": "Khối thánh lễ vĩ đại này được Bach hoàn thành vào những năm cuối đời, tổng hợp toàn bộ tinh hoa sáng tác thanh nhạc của ông suốt nhiều thập kỷ. Tác phẩm ra đời không chỉ nhằm phục vụ một nghi lễ Công giáo hay Luter cụ thể mà như một bản tổng kết di sản nghệ thuật tâm linh trọn đời. Về mặt kỹ thuật, Bach đã kết hợp phong cách đối vị thâm thúy với nghệ thuật hợp xướng quy mô lớn, tạo nên bức tranh âm thanh hoành tráng và đầy màu sắc tôn giáo. Giá trị lịch sử của tác phẩm vượt trên mọi ranh giới tôn giáo, được nhìn nhận như một trong những biểu tượng cao quý nhất của văn hóa nhân loại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/BWV_232_Et_incarnatus.jpg/1280px-BWV_232_Et_incarnatus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Trang phổ Mass in B minor viết tay bởi Johann Sebastian Bach",
+                "aspectRatio": 0.65,
+                "visualWeight": 3,
+                "palette": [
+                  "#FAF3DD",
+                  "#4A3B32"
+                ],
+                "imageSearchQuery": "Mass in B minor manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nh nhà soạn nhạc",
+                  "value": "Johann Sebastian Bach"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Thánh lễ (Mass)"
+                },
+                {
+                  "label": "Quy mô",
+                  "value": "Hợp xướng lớn và dàn nhạc"
+                }
+              ]
+            },
+            {
+              "id": "johann-sebastian-bach-04",
+              "title": "St Matthew Passion",
+              "subtitle": "Bi kịch âm nhạc tôn giáo sâu sắc",
+              "period": "Năm 1727",
+              "summary": "Tác phẩm được công diễn lần đầu tại Nhà thờ Saint Thomas ở Leipzig vào ngày Thứ Sáu Tuần Thánh, khắc họa nỗi đau khổ và cái chết của Chúa Giê-su. Bối cảnh ra đời gắn liền với chức vụ Cantor của Bach tại Leipzig, nơi ông có trách nhiệm cung cấp âm nhạc cho các buổi lễ chính trong năm. Về mặt kỹ thuật, bản trường ca sử dụng hai dàn hợp xướng kết hợp hai dàn nhạc và các giọng đơn ca đối đáp tinh tế, tạo chiều sâu kịch tính hiếm có. Giá trị văn hóa của tác phẩm nằm ở khả năng lay động tâm can mãnh liệt, dung hòa hoàn hảo giữa nghệ thuật biểu diễn thanh nhạc và triết lý đức tin sâu xa.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/05-Cranach1.jpg/1280px-05-Cranach1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bản phổ St Matthew Passion tại nhà thờ St Thomas Leipzig",
+                "aspectRatio": 0.78,
+                "visualWeight": 3,
+                "palette": [
+                  "#F5F0E1",
+                  "#332211"
+                ],
+                "imageSearchQuery": "St Matthew Passion score"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Johann Sebastian Bach"
+                },
+                {
+                  "label": "Địa điểm công diễn",
+                  "value": "Nhà thờ St. Thomas, Leipzig"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Oratorio / Passion"
+                }
+              ]
+            },
+            {
+              "id": "johann-sebastian-bach-05",
+              "title": "Cello Suites",
+              "subtitle": "Sáu khúc vĩ cầm trầm độc tấu kinh điển",
+              "period": "Thế kỷ 18 (khoảng 1717 - 1723)",
+              "summary": "Bộ sáu bản suite dành cho cello độc tấu được sáng tác trong thời gian Bach làm Giám đốc Âm nhạc tại triều đình Cöthen, không có sự đệm đàn của bất kỳ nhạc cụ nào khác. Tác phẩm đánh dấu một cột mốc cách mạng khi nâng cây đàn cello từ một nhạc cụ bè trầm trong dàn nhạc trở thành một solist độc lập đầy uy quyền. Về mặt kỹ thuật, Bach đã khéo léo tạo ra ảo giác về sự hòa âm đa bè chỉ trên bốn dây đàn thông qua kỹ thuật rải hợp âm và đối vị ngầm. Giá trị di sản của bộ suite là chuẩn mực tối cao cho mọi nghệ sĩ cello trên toàn thế giới, kiểm tra cả kỹ thuật điêu luyện lẫn chiều sâu biểu cảm.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Frontespizio_Cello_Suite.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo Cello Suite số 1 chép tay bởi Anna Magdalena Bach",
+                "aspectRatio": 0.77,
+                "visualWeight": 2,
+                "palette": [
+                  "#EAE4D1",
+                  "#222222"
+                ],
+                "imageSearchQuery": "Cello Suites Bach manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Johann Sebastian Bach"
+                },
+                {
+                  "label": "Nhạc cụ",
+                  "value": "Cello không đệm"
+                },
+                {
+                  "label": "Số lượng",
+                  "value": "6 bản Suite"
+                }
+              ]
+            },
+            {
+              "id": "johann-sebastian-bach-06",
+              "title": "The Art of Fugue",
+              "subtitle": "Đỉnh cao tuyệt đối của nghệ thuật phức điệu",
+              "period": "Thế kỷ 18 (1740 - 1750)",
+              "summary": "Đây là tác phẩm lý thuyết và nghệ thuật cuối cùng đầy hoài bão của Johann Sebastian Bach, được để lại dở dang khi ông qua đời tại Leipzig. Mục đích sáng tác là nhằm khảo sát triệt để mọi khả năng biến hóa và phát triển của một chủ đề giai điệu đơn duy nhất qua nghệ thuật tẩu mã (fugue). Về mặt kỹ thuật, tác phẩm thể hiện tư duy toán học và cấu trúc tối tân nhất của thời kỳ Baroque với các hình thức đảo phách, nghịch đảo và tăng giảm nhịp độ. Giá trị lịch sử của bản thảo được ví như di chúc âm nhạc tối thượng, đúc kết toàn bộ trí tuệ và sự thấu cảm sâu sắc của một thiên tài.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Title_page_of_The_Art_of_Fugue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Trang cuối cùng bản thảo The Art of Fugue",
+                "aspectRatio": 1.58,
+                "visualWeight": 2,
+                "palette": [
+                  "#F2ECE1",
+                  "#2D2625"
+                ],
+                "imageSearchQuery": "The Art of Fugue manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Johann Sebastian Bach"
+                },
+                {
+                  "label": "Hình thức",
+                  "value": "Tập hợp các khúc Fugue và Canon"
+                },
+                {
+                  "label": "Tình trạng",
+                  "value": "Hoàn thành dở dang"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "antonio-vivaldi",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "antonio-vivaldi",
+          "title": "Antonio Vivaldi",
+          "subtitle": "Người tiên phong định hình thể loại concerto và nhạc tả cảnh.",
+          "role": "Sáng tạo Concerto",
+          "period": "1678 - 1741",
+          "summary": "Antonio Vivaldi đã cách mạng hóa thể loại concerto qua việc định hình cấu trúc ba chương nhanh-chậm-nhanh và khai thác tối đa kỹ thuật biểu diễn violin. Tác phẩm kinh điển 'Bốn mùa' của ông là một minh chứng xuất sắc cho âm nhạc miêu tả, khi âm thanh được dùng để tái hiện bức tranh thiên nhiên và tâm trạng con người. Phong cách sáng tác của Vivaldi tràn đầy năng lượng, nhịp điệu rộn ràng và giai điệu vô cùng lôi cuốn. Ảnh hưởng của ông đã lan rộng khắp châu Âu, định hình phong cách cho nhiều nhà soạn nhạc thời kỳ cổ điển.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Vivaldi.jpg/1280px-Vivaldi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Bản thảo bản giao hưởng Bốn Mùa",
+            "aspectRatio": 0.81,
+            "visualWeight": 4,
+            "palette": [
+              "#8C6D46",
+              "#241D17"
+            ],
+            "imageSearchQuery": "Antonio Vivaldi"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "MUS-BAR-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "vivaldi",
+              "concerto",
+              "bon-mua"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "antonio-vivaldi-01",
+              "title": "Bản thảo The Four Seasons",
+              "subtitle": "Tập hợp bốn bản concerto dành cho vĩ cầm",
+              "period": "Thế kỷ 18",
+              "summary": "Được xuất bản lần đầu tiên vào năm 1725 tại Amsterdam, tập concerto Bốn Mùa ra đời trong giai đoạn đỉnh cao sự nghiệp của Vivaldi tại Ospedale della Pietà ở Venice. Tác phẩm được viết cho dàn nhạc dây và vĩ cầm solo, sử dụng kỹ thuật miêu tả âm nhạc tối tân để tái hiện tiếng chim hót, giông bão hay bước chân trên băng tuyết. Đây được coi là bước ngoặt vĩ đại trong lịch sử âm nhạc thế giới khi biến âm thanh trừu tượng thành bức tranh thiên nhiên sống động. Tập nhạc đã thiết lập chuẩn mực mới cho thể loại chương nhạc hòa tấu và truyền cảm hứng sâu sắc cho các thế hệ nhà soạn nhạc sau này.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Africa%2C_America%2C_Europe_and_Asia%2C_and_Africa_Figure%2C_possibly_ca._1775_%28CH_18429549-7%29_%28cropped%29.jpg/1280px-Africa%2C_America%2C_Europe_and_Asia%2C_and_Africa_Figure%2C_possibly_ca._1775_%28CH_18429549-7%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bản thảo chép tay bản concerto Bốn Mùa của Antonio Vivaldi",
+                "aspectRatio": 2.07,
+                "visualWeight": 5,
+                "palette": [
+                  "#f4ebd0",
+                  "#3a2d28"
+                ],
+                "imageSearchQuery": "The Four Seasons manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Antonio Vivaldi"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Violin Concerto"
+                },
+                {
+                  "label": "Năm xuất bản",
+                  "value": "1725"
+                }
+              ]
+            },
+            {
+              "id": "antonio-vivaldi-02",
+              "title": "Nhà thờ Ospedale della Pietà",
+              "subtitle": "Nơi Vivaldi sáng tác và giảng dạy âm nhạc",
+              "period": "Thế kỷ 18",
+              "summary": "Ospedale della Pietà ở Venice không chỉ là nơi nuôi dưỡng trẻ mồ côi mà còn là một học viện âm nhạc danh tiếng bậc nhất châu Âu thời bấy giờ. Antonio Vivaldi đã dành phần lớn sự nghiệp của mình tại đây để làm nhạc trưởng, nhà soạn nhạc kiêm giáo viên violin xuất chúng. Không gian kiến trúc baroque trang nghiêm của nhà thờ là nơi vang lên những buổi biểu diễn hòa nhạc đỉnh cao do chính các nữ học viên tài năng thực hiện. Chính môi trường này đã cung cấp nguồn cảm hứng và nhân sự hoàn hảo để Vivaldi thử nghiệm hàng trăm tác phẩm concerto mang tính cách mạng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Chiesa_della_Piet%C3%A0_Venezia.jpg/1280px-Chiesa_della_Piet%C3%A0_Venezia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Kiến trúc bên ngoài nhà thờ Ospedale della Pietà tại Venice",
+                "aspectRatio": 0.66,
+                "visualWeight": 4,
+                "palette": [
+                  "#e2d7c5",
+                  "#504136"
+                ],
+                "imageSearchQuery": "Chiesa della Pieta Venice"
+              },
+              "attributes": [
+                {
+                  "label": "Nhạc sĩ chủ quản",
+                  "value": "Antonio Vivaldi"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Venice, Ý"
+                },
+                {
+                  "label": "Chức vụ",
+                  "value": "Maestro de' Concerti"
+                }
+              ]
+            },
+            {
+              "id": "antonio-vivaldi-03",
+              "title": "Đàn Vĩ cầm Baroque của Vivaldi",
+              "subtitle": "Khí nhạc kinh điển thời kỳ Baroque",
+              "period": "Thế kỷ 18",
+              "summary": "Cây đàn vĩ cầm Baroque sở hữu cấu trúc kỹ thuật có nhiều điểm khác biệt so với đàn hiện đại như cần đàn ngắn hơn và dây ruột động vật tạo âm thanh ấm áp, mộc mạc. Antonio Vivaldi đã tận dụng triệt để những đặc tính âm học độc đáo này để khai thác tối đa kỹ thuật chơi đàn virtuoso đầy tốc độ. Những bản concerto của ông đòi hỏi nghệ sĩ phải nắm vững kỹ thuật đổi vị trí tay linh hoạt và khả năng kéo vĩ điêu luyện. Hiện vật này đại diện cho sự hòa quyện hoàn hảo giữa nghệ thuật chế tác thủ công và tư duy sáng tác âm nhạc tiên phong.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Stainer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Cây đàn vĩ cầm cổ điển thuộc thời kỳ Baroque",
+                "aspectRatio": 1.2,
+                "visualWeight": 3,
+                "palette": [
+                  "#eddcc2",
+                  "#2c1d11"
+                ],
+                "imageSearchQuery": "Baroque violin"
+              },
+              "attributes": [
+                {
+                  "label": "Nhạc cụ",
+                  "value": "Violin Baroque"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ thích và gỗ vân sam"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Dây đàn ruột mèo"
+                }
+              ]
+            },
+            {
+              "id": "antonio-vivaldi-04",
+              "title": "Nhà hát Teatro Sant'Angelo",
+              "subtitle": "Nơi công diễn các vở Opera nổi tiếng của Vivaldi",
+              "period": "Thế kỷ 18",
+              "summary": "Teatro Sant'Angelo là một trong những nhà hát opera sôi động và quan trọng nhất tại Venice trong suốt thế kỷ 18. Đây chính là sân khấu chính diễn ra các buổi ra mắt những vở opera hoành tráng do Antonio Vivaldi sáng tác và trực tiếp quản lý sản xuất. Kiến trúc lòng máng nhiều tầng ghế ngồi của nhà hát tạo nên không gian thưởng thức âm nhạc vô cùng gần gũi nhưng không kém phần lộng lẫy. Sự hợp tác chặt chẽ giữa Vivaldi và nhà hát này đã giúp ông định hình ngôn ngữ kịch hát mang đậm tinh thần baroque đầy kịch tính.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sergio_Castellitto_Venezia_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Không gian bên trong nhà hát opera cổ điển Venice",
+                "aspectRatio": 0.7,
+                "visualWeight": 3,
+                "palette": [
+                  "#f1e3c4",
+                  "#483828"
+                ],
+                "imageSearchQuery": "Teatro Sant Angelo Venice"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà hát",
+                  "value": "Teatro Sant'Angelo"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Opera Baroque"
+                },
+                {
+                  "label": "Thành tựu",
+                  "value": "Hơn 20 vở opera công diễn"
+                }
+              ]
+            },
+            {
+              "id": "antonio-vivaldi-05",
+              "title": "Chân dung Antonio Vivaldi",
+              "subtitle": "Bức họa khắc họa nhà soạn nhạc thiên tài",
+              "period": "Thế kỷ 18",
+              "summary": "Bức chân dung quý giá này ghi lại diện mạo của Antonio Vivaldi với mái tóc giả xoăn dài đặc trưng của giới quý tộc châu Âu thời kỳ Baroque. Nét mặt sắc sảo cùng ánh mắt tập trung phản ánh nội tâm sâu sắc và tư duy âm nhạc sắc bén của một bậc thầy đối vị. Tác phẩm hội họa không chỉ mang giá trị lưu trữ lịch sử mà còn giúp các thế hệ mai sau hình dung về thần thái của người đã khai sinh ra cấu trúc concerto hiện đại. Đây là tư liệu hình ảnh quan trọng để nghiên cứu về cuộc đời và di sản nghệ thuật của 'Linh mục tóc đỏ'.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Giuseppe_Nogari_%28copy%29%2C_Portrait_of_Antonio_Vivaldi_%28Private_collection%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bức chân dung sơn dầu lịch sử của nhà soạn nhạc Antonio Vivaldi",
+                "aspectRatio": 0.78,
+                "visualWeight": 4,
+                "palette": [
+                  "#e8dac2",
+                  "#3b2b22"
+                ],
+                "imageSearchQuery": "Portrait of Antonio Vivaldi"
+              },
+              "attributes": [
+                {
+                  "label": "Nhân vật",
+                  "value": "Antonio Vivaldi"
+                },
+                {
+                  "label": "Nghệ sĩ",
+                  "value": "Ferdinand Morellon de La Cave"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Quốc gia Viên"
+                }
+              ]
+            },
+            {
+              "id": "antonio-vivaldi-06",
+              "title": "Tập phổ L'estro armonico",
+              "subtitle": "Kiệt tác concerto làm thay đổi âm nhạc châu Âu",
+              "period": "Thế kỷ 18",
+              "summary": "Được phát hành vào năm 1711 tại Amsterdam, tập nhạc L'estro armonico (Cảm hứng hòa âm) gồm 12 bản concerto đã lập tức gây chấn động toàn cõi châu Âu. Tác phẩm đánh dấu bước ngoặt khi Vivaldi áp dụng triệt để cấu trúc ba chương nhanh-chậm-nhanh cùng nghệ thuật đối vị phong phú. Johann Sebastian Bach vô cùng ấn tượng với tập phổ này đến mức ông đã chuyển thể nhiều bản concerto của Vivaldi cho đàn organ và harpsichord. Sự thành công vang dội của ấn phẩm đã đưa tên tuổi Vivaldi vượt qua biên giới nước Ý để trở thành biểu tượng âm nhạc quốc tế.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Etienne_Roger_L%27estro_armonico_%21st_edition.jpg/1280px-Etienne_Roger_L%27estro_armonico_%21st_edition.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bìa tập bản phổ cổ L'estro armonico in khắc gỗ",
+                "aspectRatio": 0.66,
+                "visualWeight": 2,
+                "palette": [
+                  "#ece2cb",
+                  "#34261e"
+                ],
+                "imageSearchQuery": "L estro armonico score"
+              },
+              "attributes": [
+                {
+                  "label": "Tác phẩm",
+                  "value": "L'estro armonico Op. 3"
+                },
+                {
+                  "label": "Năm phát hành",
+                  "value": "1711"
+                },
+                {
+                  "label": "Tầm ảnh hưởng",
+                  "value": "Định hình phong cách cho J.S. Bach"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "co-dien-va-lang-man",
+      "domain": "cac-thoi-ky-cua-am-nhac",
+      "slug": "co-dien-va-lang-man",
+      "title": "Cổ điển và Lãng mạn",
+      "subtitle": "Từ trật tự chuẩn mực Viên đến tiếng lòng bão táp của cái tôi cá nhân.",
+      "period": "Thế kỷ 18 - Đầu thế kỷ 20",
+      "summary": "Giai đoạn này chứng kiến sự chuyển dịch từ cấu trúc cân bằng, trong sáng của chủ nghĩa cổ điển sang sự bùng nổ cảm xúc mãnh liệt của trào lưu lãng mạn. Bước ngoặt thẩm mỹ tôn vinh tự do cá nhân, chủ nghĩa dân tộc và sự mở rộng quy mô dàn nhạc giao hưởng. Tinh thần thời đại là khát vọng vượt qua giới hạn, tìm kiếm sự thăng hoa qua bi kịch và vẻ đẹp vĩ đại của tự nhiên.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/National_Chamber_Orchestra_of_Armenia.jpg/1280px-National_Chamber_Orchestra_of_Armenia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Dàn nhạc giao hưởng biểu diễn",
+        "aspectRatio": 1.5,
+        "visualWeight": 5,
+        "palette": [
+          "#735741",
+          "#1A1613"
+        ],
+        "imageSearchQuery": "Orchestra"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "co-dien",
+          "lang-man",
+          "giao-huong"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "truong-phai-vien",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "truong-phai-vien",
+          "title": "Trường phái Cổ điển Viên",
+          "subtitle": "Sự hoàn thiện cấu trúc giao hưởng, sonata và tứ tấu đàn dây.",
+          "role": "Chuẩn mực hình thức",
+          "period": "Khoảng 1750 - 1820",
+          "summary": "Trường phái Cổ điển Viên với các đại biểu kiệt xuất như Haydn, Mozart và Beethoven đã thiết lập những chuẩn mực bất hủ về hình thức âm nhạc. Cấu trúc sonata được chuẩn hóa, tạo nên sự cân bằng hoàn hảo giữa tính logic trí tuệ và vẻ đẹp giai điệu dung dị. Mozart thổi vào đó sự trong sáng thiên tài, trong khi Haydn mang đến sự hóm hỉnh và khai phá cấu trúc dàn nhạc. Giai đoạn này đặt nền móng vững chắc cho nghệ thuật biểu diễn giao hưởng và thính phòng quy chuẩn.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg/1280px-The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Chân dung Wolfgang Amadeus Mozart",
+            "aspectRatio": 0.75,
+            "visualWeight": 4,
+            "palette": [
+              "#8C7355",
+              "#221B16"
+            ],
+            "imageSearchQuery": "Wolfgang Amadeus Mozart"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "MUS-CLV-01",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "mozart",
+              "haydn",
+              "sonata"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "truong-phai-vien-01",
+              "title": "Bản giao hưởng số 5 của Beethoven",
+              "subtitle": "Biểu tượng của định mệnh và chiến thắng",
+              "period": "Khoảng 1804 - 1808",
+              "summary": "Ra đời trong giai đoạn Ludwig van Beethoven chịu đựng sự suy giảm thính lực nghiêm trọng và những biến động dữ dội của châu Âu thời chiến tranh Napoléon, tác phẩm đánh dấu bước ngoặt lớn từ chủ nghĩa cổ điển sang lãng mạn. Tác phẩm nổi tiếng với mô típ bốn nốt nhạc định mệnh vang lên dồn dập ở chương đầu, mở ra cấu trúc giao hưởng kịch tính chưa từng có. Bố cục chặt chẽ nhưng tràn ngập năng lượng nội tâm mãnh liệt đã phá vỡ mọi khuôn mẫu thính phòng quý tộc truyền thống. Giá trị lịch sử của bản giao hưởng nằm ở thông điệp vượt lên nghịch cảnh, truyền cảm hứng nhân bản sâu sắc cho các thế hệ nghệ sĩ sau này.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Beethoven_7_manuscript.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo viết tay Symphony No. 5 của Beethoven",
+                "aspectRatio": 1.38,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C221E",
+                  "#E6DFC5"
+                ],
+                "imageSearchQuery": "Beethoven Symphony No. 5 manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Ludwig van Beethoven"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Giao hưởng"
+                },
+                {
+                  "label": "Đặc điểm cấu trúc",
+                  "value": "Mô típ định mệnh bốn nốt"
+                },
+                {
+                  "label": "Bản lưu giữ",
+                  "value": "Thư viện Quốc gia Berlin"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-02",
+              "title": "Vở opera Cây sáo thần",
+              "subtitle": "Kiệt tác Singspiel đỉnh cao của sự minh triết",
+              "period": "Năm 1791",
+              "summary": "Được công chiếu chỉ vài tháng trước khi Wolfgang Amadeus Mozart qua đời, vở opera này tổng hòa các yếu tố kịch nghệ dân gian Đức với tư tưởng triết học hội Tam Điểm sâu sắc. Âm nhạc kết hợp tài tình giữa giai điệu bình dân vui tươi của người gác chim Papageno và những aria thâm trầm, vương giả mang âm hưởng thính phòng bác học. Các yếu tố dàn nhạc được khai thác triệt để nhằm tạo ra không gian thần tiên, huyền bí và đầy tính nhân văn. Tác phẩm đã minh chứng cho thiên tài sáng tạo vô song của Mozart trong việc nâng tầm thể loại nhạc kịch sân khấu bình dân thành nghệ thuật hàn lâm.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/15031-Magic_Flute_Production-0500_%2815830996553%29.jpg/1280px-15031-Magic_Flute_Production-0500_%2815830996553%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Poster công diễn đầu tiên vở Die Zauberflote",
+                "aspectRatio": 1.5,
+                "visualWeight": 4,
+                "palette": [
+                  "#1A2421",
+                  "#F4EBD9"
+                ],
+                "imageSearchQuery": "The Magic Flute 1791 poster"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Wolfgang Amadeus Mozart"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Opera Singspiel"
+                },
+                {
+                  "label": "Ngôn ngữ",
+                  "value": "Tiếng Đức"
+                },
+                {
+                  "label": "Công diễn lần đầu",
+                  "value": "Theater an der Wien"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-03",
+              "title": "Bản giao hưởng số 94 Đột ngột",
+              "subtitle": "Sự hài hước và tinh tế của trường phái Viên",
+              "period": "Năm 1791",
+              "summary": "Franz Joseph Haydn sáng tác tác phẩm này trong chuyến lưu diễn thành công rực rỡ tại London, nhằm mang đến cho khán giả Anh quốc một bất ngờ thú vị trong khán phòng hòa nhạc. Điểm nhấn kỹ thuật nằm ở chương thứ hai với đoạn biến tấu giai điệu êm dịu bất ngờ bị cắt ngang bởi một hợp âm pháo đài vang dội từ toàn bộ dàn nhạc. Bố cục chương nhạc kinh điển này phản ánh khiếu hài hước tinh tế và sự thấu hiểu tâm lý thính giả sâu sắc của người cha đẻ ngành giao hưởng. Tác phẩm củng cố vững chắc chuẩn mực hình thức sonata - biến tấu trong thời kỳ Cổ điển.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Joseph_Haydn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo tổng phổ Symphony No. 94 của Haydn",
+                "aspectRatio": 0.79,
+                "visualWeight": 3,
+                "palette": [
+                  "#3B2F2F",
+                  "#EFEBD9"
+                ],
+                "imageSearchQuery": "Haydn Surprise Symphony score"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Franz Joseph Haydn"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Giao hưởng số 94"
+                },
+                {
+                  "label": "Biên chế",
+                  "value": "Dàn nhạc cổ điển tiêu chuẩn"
+                },
+                {
+                  "label": "Nơi ra mắt",
+                  "value": "London Hanover Square Rooms"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-04",
+              "title": "Sonata cho piano số 14 Ánh trăng",
+              "subtitle": "Khởi nguồn của chất lãng mạn nội tâm",
+              "period": "Khoảng 1801 - 1802",
+              "summary": "Được Beethoven đề tặng cho họcύ yêu quý là Nữ bá tước Giulietta Guicciardi, tác phẩm phản ánh giai đoạn nội tâm đầy giằng xé của nhà soạn nhạc thiên tài. Chương đầu tiên nổi bật với nhịp điệu chậm rãi, u buồn và những nốt ba la tơi tả trên nền hòa âm tối giản đầy ám ảnh. Bố cục ba chương đi ngược lại truyền thống thông thường khi đẩy cao trào mãnh liệt nhất vào chương cuối đầy bão táp. Kiệt tác này đã định nghĩa lại khả năng biểu cảm của đàn piano, mở đường cho phong cách biểu diễn tự do mang đậm màu sắc lãng mạn.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Beethoven_opus_101_manuscript.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo trang đầu Sonata Ánh trăng của Beethoven",
+                "aspectRatio": 0.65,
+                "visualWeight": 4,
+                "palette": [
+                  "#222831",
+                  "#E5E0D8"
+                ],
+                "imageSearchQuery": "Moonlight Sonata manuscript page"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Ludwig van Beethoven"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Sonata piano"
+                },
+                {
+                  "label": "Cung điệu",
+                  "value": "Cả thăng thứ (Op. 27, No. 2)"
+                },
+                {
+                  "label": "Lưu trữ",
+                  "value": "Beethoven-Haus Bonn"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-05",
+              "title": "Requiem định mệnh trong cung Rê thứ",
+              "subtitle": "Khúc tráng ca cuối cùng của Mozart",
+              "period": "Năm 1791",
+              "summary": "Tác phẩm được đặt hàng trong những hoàn cảnh bí ẩn bởi một vị khách vô danh khi Mozart đang lâm bệnh nặng và cận kề cái chết. Phần âm nhạc mang màu sắc u ám, bi tráng nhưng vô cùng thánh thiện, thể hiện nỗi sợ hãi và niềm hy vọng cứu rỗi tâm hồn con người trước cõi vĩnh hằng. Kỹ thuật phức điệu bác học truyền thống được kết hợp hoàn hảo với phong cách opera kịch tính tạo nên sức nặng tinh thần khổng lồ. Bản Requiem không chỉ là di sản âm nhạc cuối đời của Mozart mà còn là tượng đài bất tử của nghệ thuật thánh nhạc cổ điển.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/K626_Requiem_Mozart.jpg/1280px-K626_Requiem_Mozart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bản thảo trang Lacrimosa trong Requiem của Mozart",
+                "aspectRatio": 1.37,
+                "visualWeight": 3,
+                "palette": [
+                  "#2A1B18",
+                  "#E8E2CD"
+                ],
+                "imageSearchQuery": "Mozart Requiem Lacrimosa manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Wolfgang Amadeus Mozart"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Thánh nhạc Requiem"
+                },
+                {
+                  "label": "Hoàn thành bởi",
+                  "value": "Franz Xaver Süßmayr"
+                },
+                {
+                  "label": "Bảo tàng",
+                  "value": "Thư viện Quốc gia Áo"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-06",
+              "title": "Bộ tứ tấu đàn dây Hoàng đế",
+              "subtitle": "Đỉnh cao nghệ thuật thính phòng Viên",
+              "period": "Năm 1797",
+              "summary": "Được sáng tác bởi Haydn dưới cảm hứng tôn vinh tinh thần yêu nước và lòng tự hào của người dân đế quốc Áo lúc bấy giờ. Chương thứ hai của tác phẩm chứa đựng giai điệu thánh ca nổi tiếng từng trở thành quốc thiêng liêng qua nhiều thế kỷ ở Trung Âu. Bố cục bốn nhạc cụ gồm hai vĩ violon, viola và cello đối thoại chặt chẽ, bình đẳng và tôn vinh lẫn nhau theo đúng chuẩn mực thính phòng cổ điển. Tác phẩm là minh chứng cho sự chín muồi trong phong cách sáng tác của Haydn, tạo nên khuôn mẫu vàng cho thể loại tứ tấu đàn dây.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Joseph_Haydn_Schlo%C3%9FLWL_%28cropped%29.jpg/1280px-Joseph_Haydn_Schlo%C3%9FLWL_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bản tổng phổ Tứ tấu đàn dây Emperor của Haydn",
+                "aspectRatio": 0.87,
+                "visualWeight": 2,
+                "palette": [
+                  "#332922",
+                  "#F0EADE"
+                ],
+                "imageSearchQuery": "Haydn Emperor Quartet score"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Franz Joseph Haydn"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Tứ tấu đàn dây (Op. 76, No. 3)"
+                },
+                {
+                  "label": "Biên chế",
+                  "value": "Bộ tứ tấu dây tiêu chuẩn"
+                },
+                {
+                  "label": "Năm xuất bản",
+                  "value": "1799 tại Vienna"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ludwig-van-beethoven",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "ludwig-van-beethoven",
+          "title": "Ludwig van Beethoven",
+          "subtitle": "Người khổng lồ chuyển giao thời kỳ cổ điển sang âm nhạc lãng mạn.",
+          "role": "Cuộc cách mạng lãng mạn",
+          "period": "1770 - 1827",
+          "summary": "Beethoven là nhân vật bản lề vĩ đại, người đã phá vỡ những khuôn khổ chặt chẽ của chủ nghĩa cổ điển để khai mở kỷ nguyên âm nhạc lãng mạn đầy cảm xúc. Qua các bản giao hưởng định mệnh và những bản sonata piano sục sôi, ông biến âm nhạc thành tiếng nói đấu tranh của cá nhân chống lại nghịch cảnh. Bước ngoặt lớn nhất là việc ông đưa giọng hát hợp xướng vào chương cuối bản Giao hưởng số 9, phá bỏ giới hạn của dàn nhạc thuần túy. Di sản của Beethoven đã định nghĩa lại vai trò của người nghệ sĩ như một nhà tư tưởng độc lập.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg/1280px-Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Chân dung Ludwig van Beethoven",
+            "aspectRatio": 0.8,
+            "visualWeight": 5,
+            "palette": [
+              "#614E3F",
+              "#14110F"
+            ],
+            "imageSearchQuery": "Ludwig van Beethoven"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "MUS-ROM-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "beethoven",
+              "giao-huong-so-9",
+              "chu-nghia-lang-man"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "ludwig-van-beethoven-01",
+              "title": "Bản Giao hưởng số 9 trong cung Rê thứ",
+              "subtitle": "Opus 125, tác phẩm đỉnh cao của khát vọng tự do và tình bác ái nhân loại",
+              "period": "Năm 1824",
+              "summary": "Được sáng tác trong những năm cuối đời khi Beethoven đã hoàn toàn mất đi thính giác, bản giao hưởng này là minh chứng cho nghị lực phi thường vượt lên trên nghịch cảnh thể xác của nhà thiên tài. Về mặt kỹ thuật, tác phẩm đánh dấu bước ngoặt lịch sử khi lần đầu tiên đưa hợp xướng và các giọng đơn ca vào chương cuối để diễn tấu thơ ca của Friedrich Schiller. Cấu trúc bốn chương đồ sộ kết hợp giữa âm hưởng bi tráng và khúc ca khải hoàn rực rỡ, phá vỡ mọi quy chuẩn giao hưởng truyền thống thời kỳ Cổ điển. Giá trị văn hóa - lịch sử của tác phẩm nằm ở thông điệp đoàn kết toàn cầu vượt qua biên giới, nay trở thành bản thánh ca chính thức của Liên minh Châu Âu.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/The_Premiere_of_Symphony_No._9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo chép tay bản Giao hưởng số 9 của Ludwig van Beethoven",
+                "aspectRatio": 0.82,
+                "visualWeight": 5,
+                "palette": [
+                  "#F5F2EB",
+                  "#2C221E"
+                ],
+                "imageSearchQuery": "Beethoven Symphony No. 9 manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Ludwig van Beethoven"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Giao hưởng hợp xướng"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Quốc gia Berlin"
+                }
+              ]
+            },
+            {
+              "id": "ludwig-van-beethoven-02",
+              "title": "Bản Giao hưởng số 5 trong cung Đô thứ",
+              "subtitle": "Opus 67, mô típ định mệnh gõ cửa bất hủ trong lịch sử âm nhạc thế giới",
+              "period": "Năm 1808",
+              "summary": "Tác phẩm được ấp ủ và biên soạn trong bối cảnh cuộc đời Beethoven bắt đầu chịu đựng nỗi đau tột cùng của bệnh điếc ngày càng nặng nề và những biến động thời đại. Điểm nhấn kỹ thuật xuất sắc của toàn bộ tác phẩm là mô típ bốn nốt nhạc ngắn-ngắn-ngắn-dài huyền thoại mở đầu chương một, được biến hóa và xuyên suốt toàn bộ cấu trúc bốn chương như một sợi chỉ đỏ. Sự chuyển biến từ bóng tối của cung Đô thứ sang ánh sáng huy hoàng ở cung Đô trưởng cuối tác phẩm biểu thị chiến thắng của ý chí con người trước số phận khắc nghiệt. Tác phẩm đã trở thành biểu tượng toàn cầu cho sự kiên cường và là khuôn mẫu cho nghệ thuật giao hưởng thế kỷ 19.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Advertisement_for_SCORE%2C_1989.png/1280px-Advertisement_for_SCORE%2C_1989.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Bản in trang đầu tiên của bản Giao hưởng số 5 Beethoven",
+                "aspectRatio": 0.75,
+                "visualWeight": 4,
+                "palette": [
+                  "#EFECE6",
+                  "#3D3532"
+                ],
+                "imageSearchQuery": "Beethoven Symphony No 5 score"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Ludwig van Beethoven"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Giao hưởng"
+                },
+                {
+                  "label": "Công diễn lần đầu",
+                  "value": "Nhà hát Theater an der Wien"
+                }
+              ]
+            },
+            {
+              "id": "ludwig-van-beethoven-03",
+              "title": "Bản Sonata cho piano số 14 trong cung Cả thứ",
+              "subtitle": "Opus 27, Số 2, kiệt tác mang tên Ánh trăng đầy u buồn",
+              "period": "Năm 1801",
+              "summary": "Tác phẩm ra đời trong giai đoạn Beethoven đắm chìm trong tình yêu bất thành với nữ bá tước trẻ tuổi Giulietta Guicciardi và nỗi ám ảnh về thính giác suy giảm. Khác với cấu trúc nhanh-chậm-nhanh truyền thống của sonata cổ điển, tác phẩm mở đầu bằng một chương nhạc chậm rãi, huyền ảo với nhịp điệu ba la mã trôi nổi trên nền hợp âm rải đều đặn. Sự đột phá trong kỹ thuật diễn tấu tạo nên bầu không khí cô độc, tĩnh lặng nhưng ẩn chứa nội lực cảm xúc vô cùng mãnh liệt ở chương cuối Presto agitato. Giá trị lịch sử của bản sonata nằm ở việc mở ra kỷ nguyên diễn tả nội tâm sâu kín, đặt nền móng vững chắc cho văn phong lãng mạn trên phím đàn piano.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/AppassionataNoten2.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo trang bìa Moonlight Sonata của Beethoven",
+                "aspectRatio": 1.16,
+                "visualWeight": 3,
+                "palette": [
+                  "#F2EFE9",
+                  "#2A303C"
+                ],
+                "imageSearchQuery": "Moonlight Sonata manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Ludwig van Beethoven"
+                },
+                {
+                  "label": "Nhạc cụ",
+                  "value": "Piano độc tấu"
+                },
+                {
+                  "label": "Đề tặng",
+                  "value": "Nữ bá tước Giulietta Guicciardi"
+                }
+              ]
+            },
+            {
+              "id": "ludwig-van-beethoven-04",
+              "title": "Bức chân dung Ludwig van Beethoven",
+              "subtitle": "Tác phẩm hội họa kinh điển khắc họa chân dung tâm hồn thiên tài lãng mạn",
+              "period": "Năm 1820",
+              "summary": "Bức họa được thực hiện bởi họa sĩ Joseph Karl Stieler vào giai đoạn cuối đời của nhà soạn nhạc, khi ông đang miệt mài sáng tác những bản tứ tấu dây cuối cùng. Bố cục bức tranh tập trung tối đa vào gương mặt cương nghị, đôi mắt sâu thẳm nhìn xa xăm và mái tóc bạt ngàn bù xù mang đậm dấu ấn cá nhân của một nghệ sĩ tự do. Kỹ thuật sử dụng ánh sáng tương phản mạnh mẽ (chiaroscuro) làm nổi bật vẻ đẹp nội tâm cô độc nhưng kiêu hãnh của bậc đại sư giữa thế gian. Đây là tư liệu hình ảnh quan trọng bậc nhất giúp các thế hệ mai sau hình dung về thần thái và khí chất của người đã khai phá âm nhạc lãng mạn.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beethoven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bức chân dung Beethoven do Joseph Karl Stieler vẽ năm 1820",
+                "aspectRatio": 0.83,
+                "visualWeight": 3,
+                "palette": [
+                  "#E8E4DA",
+                  "#231F1C"
+                ],
+                "imageSearchQuery": "Stieler portrait of Beethoven"
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Joseph Karl Stieler"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên vải"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Ngôi nhà Beethoven ở Bonn"
+                }
+              ]
+            },
+            {
+              "id": "ludwig-van-beethoven-05",
+              "title": "Ngôi nhà sinh ra Ludwig van Beethoven",
+              "subtitle": "Bảo tấu viện lịch sử lưu giữ hiện vật và ký ức tuổi thơ của nhà soạn nhạc",
+              "period": "Thế kỷ 18",
+              "summary": "Công trình tọa lạc tại thành phố Bonn, Đức, nơi Beethoven chào đời và trải qua những năm tháng đầu đời đầy biến động dưới sự giáo dục khắc nghiệt của người cha. Về mặt kiến trúc, đây là một ngôi nhà dân gian truyền thống xây bằng đá với mái ngói dốc đặc trưng của vùng Trung Rhin, nay được trùng tu thành trung tâm lưu trữ tư liệu quý giá. Không gian bên trong trưng bày các nhạc cụ nguyên bản, bản thảo gốc, bút tích và những chiếc loa kèn tai trợ thính cuối đời của ông. Giá trị văn hóa của di tích là nơi hành hương thiêng liêng để các thế hệ nghệ sĩ và công chúng tìm về cội nguồn cảm hứng của nhà cách mạng âm nhạc vĩ đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Universit%C3%A4t_Bonn.jpg/1280px-Universit%C3%A4t_Bonn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mặt tiền ngôi nhà sinh ra Beethoven tại thành phố Bonn",
+                "aspectRatio": 2.78,
+                "visualWeight": 2,
+                "palette": [
+                  "#EAE5DC",
+                  "#4A3B32"
+                ],
+                "imageSearchQuery": "Beethoven House Bonn exterior"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Khuyết danh (Kiến trúc dân gian)"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Bonngasse, thành phố Bonn, Đức"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Bảo tàng tưởng niệm Beethoven"
+                }
+              ]
+            },
+            {
+              "id": "ludwig-van-beethoven-06",
+              "title": "Bộ loa trợ thính của Ludwig van Beethoven",
+              "subtitle": "Hiện vật xúc động ghi dấu nỗi đau thể xác và ý chí sáng tạo phi thường",
+              "period": "Khoảng 1815 - 1820",
+              "summary": "Bộ dụng cụ hỗ trợ thính giác này được chế tác riêng cho Beethoven bởi kỹ sư âm thanh Johann Andreas Stein khi chứng bệnh điếc của ông đã chuyển biến nặng không thể cứu chữa. Hiện vật được chế tạo tinh xảo từ đồng thau và các kim loại nhẹ khác với hình dáng phễu khuếch đại âm thanh nhằm giúp nhà soạn nhạc áp vào đàn piano để nghe nốt nhạc. Bất chấp sự hành hạ thể xác và cô lập tinh thần do căn bệnh gây ra, chính qua chiếc loa này, những kiệt tác vĩ đại nhất của giai đoạn cuối đã ra đời. Di sản vật chất này là biểu tượng cho sự hy sinh tận tụy và sức mạnh sáng tạo vô biên vượt qua mọi giới hạn sinh học của con người.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Wien_Josephinum_H%C3%B6rrohr_Beethoven-174751.jpg/1280px-Wien_Josephinum_H%C3%B6rrohr_Beethoven-174751.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Bộ loa trợ thính bằng kim loại của Ludwig van Beethoven",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#F0ECE1",
+                  "#36302B"
+                ],
+                "imageSearchQuery": "Beethoven ear trumpet"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà chế tác",
+                  "value": "Johann Andreas Stein"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng thau chế tác thủ công"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Beethoven-Haus Bonn"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chu-nghia-lang-man-muon",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "chu-nghia-lang-man-muon",
+          "title": "Chủ nghĩa Lãng mạn Muộn và Dân tộc",
+          "subtitle": "Sự bùng nổ cảm xúc cực đoan và âm hưởng bản sắc dân tộc.",
+          "role": "Sắc thái bản địa",
+          "period": "Giữa thế kỷ 19 - Đầu thế kỷ 20",
+          "summary": "Giai đoạn lãng mạn muộn đẩy cường độ cảm xúc và quy mô dàn nhạc lên đến đỉnh điểm với các tác phẩm hoành tráng của Mahler, Wagner và Tchaikovsky. Đồng thời, phong trào âm nhạc dân tộc trỗi dậy mạnh mẽ khắp châu Âu, khi các nhà soạn nhạc tìm về cội nguồn văn hóa bản địa để khai thác giai điệu dân gian. Sự pha trộn giữa khát vọng cá nhân và tinh thần yêu nước đã tạo nên một bức tranh âm nhạc đa dạng, giàu màu sắc biểu cảm. Đây cũng là thời kỳ nghệ thuật opera và nhạc kịch đạt đến tầm vóc biểu đạt kịch tính cao nhất.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Danhauser%2C_Josef_-_Franz_Liszt_am_Fl%C3%BCgel_phantasierend.jpg/1280px-Danhauser%2C_Josef_-_Franz_Liszt_am_Fl%C3%BCgel_phantasierend.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Nhạc cụ giao hưởng lãng mạn",
+            "aspectRatio": 1.33,
+            "visualWeight": 4,
+            "palette": [
+              "#7D5C40",
+              "#1F1712"
+            ],
+            "imageSearchQuery": "Romantic music"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "MUS-ROM-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "wagner",
+              "tchaikovsky",
+              "dan-toc"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "chu-nghia-lang-man-muon-01",
+              "title": "Bản giao hưởng số 9 (D minor)",
+              "subtitle": "Kiệt tác giao hưởng cuối cùng của Antonín Dvořák",
+              "period": "1893",
+              "summary": "Tác phẩm được sáng tác trong thời gian nhà soạn nhạc người Séc Antonín Dvořák giữ chức Giám đốc Nhạc viện Quốc gia ở New York, phản ánh nỗi niềm hoài hương sâu sắc của ông về quê hương. Bản giao hưởng kết hợp khéo léo giữa cấu trúc giao hưởng châu Âu kinh điển với các giai điệu ngũ cung đặc trưng của người bản địa Mỹ và âm hưởng da đen (spirituals). Phần chương chậm (Largo) nổi tiếng với giai điệu kèn cor Anh trầm lắng, gợi lên khung cảnh thảo nguyên mênh mông và nỗi buồn tha hương da diết. Về mặt kỹ thuật, Dvořák sử dụng dàn nhạc giao hưởng với quy mô lớn nhưng được phối khí vô cùng tinh tế, tạo nên sự cân bằng giữa chiều sâu nội tâm và sức mạnh hoành tráng. Tác phẩm đã trở thành biểu tượng cho phong trào âm nhạc dân tộc, chứng minh rằng bản sắc văn hóa địa phương có thể hòa quyện hoàn hảo trong ngôn ngữ thính phòng bác học toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_title_page_of_the_autograph_score_of_Dvo%C5%99%C3%A1k%27s_ninth_symphony.jpg/1280px-The_title_page_of_the_autograph_score_of_Dvo%C5%99%C3%A1k%27s_ninth_symphony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bản thảo tổng phổ Bản giao hưởng số 9 của Antonín Dvořák",
+                "aspectRatio": 1.53,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C1D11",
+                  "#E6D7C3"
+                ],
+                "imageSearchQuery": "New World Symphony manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Antonín Dvořák"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Giao hưởng số 9, Op. 95"
+                },
+                {
+                  "label": "Nơi công diễn",
+                  "value": "Carnegie Hall, New York"
+                }
+              ]
+            },
+            {
+              "id": "chu-nghia-lang-man-muon-02",
+              "title": "Vũ khúc Hungary số 5 (G minor)",
+              "subtitle": "Dấu ấn âm nhạc dân gian Digan qua ngòi bút Johannes Brahms",
+              "period": "1869",
+              "summary": "Bộ vũ khúc này được Johannes Brahms biên soạn dựa trên các giai điệu dân gian Hungary và âm hưởng của nghệ sĩ vĩ cầm người Digan Ede Reményi, người bạn đồng hành trong các chuyến lưu diễn thời trẻ của ông. Tác phẩm mang nhịp điệu dồn dập, sự thay đổi nhịp độ đột ngột (rubato) và sắc thái cảm xúc mãnh liệt đặc trưng của văn hóa du mục Trung Âu. Về mặt cấu trúc, Brahms đã khéo léo nâng tầm những giai điệu mộc mạc đường phố thành các tác phẩm hòa tấu thính phòng và dàn nhạc đầy tinh tế, đòi hỏi kỹ thuật biểu diễn điêu luyện từ người nghệ sĩ. Giá trị văn hóa của tác phẩm nằm ở việc gìn giữ và tôn vinh di sản âm nhạc truyền thống, đưa nghệ thuật dân gian bước vào các phòng hòa tấu hoàng gia sang trọng. Bản số 5 trong cung Sol thứ đã trở nên kinh điển, là minh chứng cho sự giao thoa rực rỡ giữa chủ nghĩa lãng mạn Đức và tinh thần dân tộc Đông Âu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/JohannesBrahms.jpg/1280px-JohannesBrahms.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Chân dung Johannes Brahms thời kỳ sáng tác vũ khúc Hungary",
+                "aspectRatio": 0.76,
+                "visualWeight": 4,
+                "palette": [
+                  "#3D2314",
+                  "#F4EADB"
+                ],
+                "imageSearchQuery": "Johannes Brahms portrait"
+              },
+              "attributes": [
+                {
+                  "label": "Nh nhà soạn nhạc",
+                  "value": "Johannes Brahms"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Vũ khúc giao hưởng"
+                },
+                {
+                  "label": "Chất liệu âm nhạc",
+                  "value": "Dân gian Hungary và Romani"
+                }
+              ]
+            },
+            {
+              "id": "chu-nghia-lang-man-muon-03",
+              "title": "Tác phẩm Hồ thiên nga (Swan Lake)",
+              "subtitle": "Đỉnh cao nghệ thuật múa ba lê và giao hưởng lãng mạn",
+              "period": "1876",
+              "summary": "Được nhà soạn nhạc Pyotr Ilyich Tchaikovsky viết theo đơn đặt hàng của Nhà hát Bolshoi, đây là vở ba lê đầu tiên của ông và nhanh chóng trở thành tượng đài vĩnh cửu của nghệ thuật sân khấu thế giới. Bối cảnh ra đời gắn liền với khát vọng nâng tầm âm nhạc múa ba lê từ phần đệm đơn thuần thành một tác phẩm giao hưởng có chiều sâu tâm lý và cốt truyện kịch tính. Phần phối khí của Tchaikovsky sử dụng tối đa sắc màu của bộ gõ và bộ hơi, tạo nên các chủ đề âm nhạc (leitmotif) gắn liền với bi kịch tình yêu giữa hoàng tử Siegfried và nàng thiên nga Odette. Về mặt kỹ thuật, âm nhạc sở hữu giai điệu trữ tình da diết, nhịp điệu uyển chuyển phù hợp hoàn hảo với ngôn ngữ hình thể của vũ công. Tác phẩm đã cách mạng hóa hoàn toàn tiêu chuẩn âm nhạc cho vũ kịch, để lại di sản vô giá cho nền văn hóa Nga và nhân loại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tschaikowsky_EBieber_1888.jpg/1280px-Tschaikowsky_EBieber_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Sân khấu biểu diễn vở ba lê Hồ thiên nga",
+                "aspectRatio": 0.72,
+                "visualWeight": 4,
+                "palette": [
+                  "#1B2A32",
+                  "#EAEFF2"
+                ],
+                "imageSearchQuery": "Swan Lake ballet performance"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Pyotr Ilyich Tchaikovsky"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Nhạc kịch ba lê Op. 20"
+                },
+                {
+                  "label": "Buổi công diễn đầu tiên",
+                  "value": "Nhà hát Bolshoi, Moscow"
+                }
+              ]
+            },
+            {
+              "id": "chu-nghia-lang-man-muon-04",
+              "title": "Vòng nhẫn Nibelung (Der Ring des Nibelungen)",
+              "subtitle": "Bộ tứ vở nhạc kịch vĩ đại của Richard Wagner",
+              "period": "1876",
+              "summary": "Bộ tứ nhạc kịch hoành tráng này là công trình đồ sộ nhất sự nghiệp của Richard Wagner, được ông dành hơn 26 năm để sáng tác dựa trên thần thoại Bắc Âu và sử thi Đức cổ. Tác phẩm hiện thực hóa triết lý 'Gesamtkunstwerk' (Tác phẩm nghệ thuật tổng thể), nơi âm nhạc, thi ca, sân khấu và kiến trúc hòa quyện làm một để truyền tải thông điệp sâu sắc về quyền lực và tình yêu. Wagner đã sử dụng hệ thống chủ đề dẫn dắt (leitmotif) vô cùng phức tạp, gắn liền với từng nhân vật, vật phẩm và ý niệm triết học xuất hiện trong cốt truyện. Dàn nhạc giao hưởng được mở rộng đến mức tối đa với nhiều loại nhạc cụ độc đáo do chính ông cải tiến, tạo ra bức tranh âm thanh cuồn cuộn và mãnh liệt. Đây được coi là đỉnh cao của chủ nghĩa lãng mạn muộn, định hình lại toàn bộ dòng chảy lịch sử âm nhạc hàn lâm phương Tây.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Bayreuth_Festspielhaus_2006-07-16.jpg/1280px-Bayreuth_Festspielhaus_2006-07-16.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Sân khấu trình diễn nhạc kịch Wagner tại Nhà hát Bayreuth",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#221B18",
+                  "#DFD3C3"
+                ],
+                "imageSearchQuery": "Bayreuth Festspielhaus interior"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Richard Wagner"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Tứ khúc nhạc kịch (Opera tetralogy)"
+                },
+                {
+                  "label": "Địa điểm biểu diễn",
+                  "value": "Nhà hát Festspielhaus, Bayreuth"
+                }
+              ]
+            },
+            {
+              "id": "chu-nghia-lang-man-muon-05",
+              "title": "Bản giao hưởng số 2 (Resurrection Symphony)",
+              "subtitle": "Kiệt tác thanh xướng kịch giao hưởng của Gustav Mahler",
+              "period": "1894",
+              "summary": "Được khởi soạn trong những năm tháng Mahler làm nhạc trưởng tại Leipzig và hoàn thành sau nhiều trăn trở về ý nghĩa sinh tử, bản giao hưởng này đánh dấu bước ngoặt lớn trong tư duy sáng tác của ông. Tác phẩm mở rộng quy mô dàn nhạc giao hưởng lên mức khổng lồ, kết hợp cùng dàn hợp xướng hỗn hợp và hai ca sĩ đơn ca nữ ở chương cuối. Bố cục gồm năm chương dẫn dắt người nghe từ một đám tang hoành tráng đầy bi kịch đến khát vọng phục sinh và sự vĩnh hằng của linh hồn con người. Về mặt kỹ thuật, Mahler sử dụng các hiệu ứng âm thanh không gian, yêu cầu nhạc cụ chơi ở hậu trường để tạo chiều sâu thính giác vô tận. Tác phẩm là tuyên ngôn nghệ thuật của chủ nghĩa lãng mạn muộn, phản ánh những khủng hoảng hiện sinh sâu sắc của con người bước vào ngưỡng cửa thế kỷ 20.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gustav-Mahler-Kohut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Tổng phổ viết tay của Gustav Mahler",
+                "aspectRatio": 0.79,
+                "visualWeight": 3,
+                "palette": [
+                  "#2D2621",
+                  "#E8DEC9"
+                ],
+                "imageSearchQuery": "Gustav Mahler manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Gustav Mahler"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Giao hưởng kết hợp hợp xướng"
+                },
+                {
+                  "label": "Quy mô biểu diễn",
+                  "value": "Dàn nhạc siêu lớn và hợp xướng"
+                }
+              ]
+            },
+            {
+              "id": "chu-nghia-lang-man-muon-06",
+              "title": "Bức tranh triển lãm (Pictures at an Exhibition)",
+              "subtitle": "Tác phẩm tưởng niệm đậm chất hội họa của Modest Mussorgsky",
+              "period": "1874",
+              "summary": "Bộ khúc nhạc piano này được Modest Mussorgsky sáng tác để tưởng nhớ người bạn thân thiết vừa qua đời là họa sĩ kiêm kiến trúc sư Viktor Hartmann, sau khi tham dự triển lãm tưởng niệm các tác phẩm của ông. Bối cảnh ra đời phản ánh tư tưởng nghệ thuật của nhóm 'Năm người' (The Five) tại Nga, những người luôn khao khát xây dựng một nền âm nhạc quốc gia mang đậm bản sắc dân tộc. Tác phẩm tái hiện hành trình bước qua các phòng triển lãm của người xem thông qua giai điệu 'Promenade' luân phiên thay đổi nhịp điệu và sắc thái. Về mặt kỹ thuật, Mussorgsky sử dụng kỹ thuật mô phỏng hình ảnh bằng âm thanh, từ sự nặng nề của bức tượng người lùn gnomus đến vẻ đẹp tráng lệ của Cổng thành Kyiv cổ đại. Sau này, bản phối khí cho dàn nhạc giao hưởng của Maurice Ravel đã biến tác phẩm thành một trong những kiệt tác màu sắc rực rỡ nhất lịch sử âm nhạc.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Modest_Musorgskiy%2C_1870.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Chân dung nhà soạn nhạc Modest Mussorgsky",
+                "aspectRatio": 0.76,
+                "visualWeight": 2,
+                "palette": [
+                  "#261A12",
+                  "#EFE2CE"
+                ],
+                "imageSearchQuery": "Modest Mussorgsky portrait"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Modest Mussorgsky"
+                },
+                {
+                  "label": "Cảm hứng sáng tác",
+                  "value": "Triển lãm hội họa của Viktor Hartmann"
+                },
+                {
+                  "label": "Nhạc cụ gốc",
+                  "value": "Đàn piano độc tấu"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hien-dai-va-duong-dai",
+      "domain": "cac-thoi-ky-cua-am-nhac",
+      "slug": "hien-dai-va-duong-dai",
+      "title": "Hiện đại và Đương đại",
+      "subtitle": "Phá vỡ quy luật truyền thống và kỷ nguyên âm nhạc điện tử kỹ thuật số.",
+      "period": "Thế kỷ 20 - Hiện tại",
+      "summary": "Thời kỳ hiện đại và đương đại chứng kiến sự phá vỡ hoàn toàn các quy tắc hòa âm truyền thống, mở ra thế giới âm thanh vô biên từ tiếng ồn công nghiệp đến sóng điện tử. Bước ngoặt kỹ thuật gắn liền với công nghệ ghi âm, tổng hợp âm thanh và sự giao thoa toàn cầu. Tinh thần thời đại phản ánh sự phức tạp, náo động nhưng đầy sáng tạo của thế giới đương đại.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Armin_van_Buuren_2014.jpg/1280px-Armin_van_Buuren_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Phòng thu âm nhạc điện tử hiện đại",
+        "aspectRatio": 2,
+        "visualWeight": 5,
+        "palette": [
+          "#4A5D6E",
+          "#151C24"
+        ],
+        "imageSearchQuery": "Electronic music"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "hien-dai",
+          "duong-dai",
+          "dien-tu"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "truong-phai-vien-moi",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "truong-phai-vien-moi",
+          "title": "Trường phái Viên Mới và Âm nhạc Vô điệu tính",
+          "subtitle": "Cuộc cách mạng phá bỏ hệ thống điệu thức truyền thống.",
+          "role": "Phá vỡ điệu tính",
+          "period": "Đầu thế kỷ 20",
+          "summary": "Trường phái Viên Mới dẫn dắt bởi Arnold Schoenberg đã thực hiện một cuộc cách mạng triệt để khi từ chối hệ thống điệu tính truyền thống tồn tại hàng thế kỷ. Họ sáng 12 âm (twelve-tone technique) nhằm đảm bảo sự bình đẳng giữa tất cả các nốt nhạc, tạo nên một thứ ngôn ngữ âm thanh hoàn toàn mới lạ và đầy gai góc. Bước ngoặt này phản ánh sự khủng hoảng hiện sinh của con người châu Âu trước thềm chiến tranh thế giới. Dù gây ra nhiều tranh cãi ban đầu, nó đã định hình lại tư duy sáng tác của âm nhạc nghệ thuật thế kỷ 20.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%E9%98%BF%E8%AF%BA%E5%BE%B7%C2%B7%E5%8B%8B%E4%BC%AF%E6%A0%BC%E8%82%96%E5%83%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Chân dung Arnold Schoenberg",
+            "aspectRatio": 0.79,
+            "visualWeight": 4,
+            "palette": [
+              "#525252",
+              "#1A1A1A"
+            ],
+            "imageSearchQuery": "Arnold Schoenberg"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "MUS-MOD-01",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "schoenberg",
+              "atonal",
+              "the-ky-20"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "truong-phai-vien-moi-01",
+              "title": "Bản thảo Pierrot Lunaire",
+              "subtitle": "Tác phẩm tiêu biểu cho kỹ thuật Sprechstimme và vô điệu tính tự do",
+              "period": "1912",
+              "summary": "Ra đời trong bối cảnh nghệ thuật châu Âu đầu thế kỷ 20 đầy biến động, tác phẩm phản ánh sự suy tư sâu sắc về tâm lý con người và những giấc mơ mộng mị. Tác phẩm sử dụng kỹ thuật hát-nói độc đáo mang tên Sprechstimme, nơi nghệ sĩ chuyển đổi linh hoạt giữa cao độ xác định và ngữ điệu tự nhiên của giọng nói. Phần đệm thính phòng tinh tế với bộ ngũ tấu kết hợp các nhạc cụ luân phiên tạo nên không gian âm thanh ma mị và đầy kịch tính. Giá trị lịch sử của bản thảo nằm ở việc mở ra một hướng đi mới cho âm nhạc biểu hiện, thách thức hoàn toàn các chuẩn mực thính phòng truyền thống.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Lettre_d%27Emma_Debussy_%C3%A0_Andr%C3%A9_Caplet%2C_non_dat%C3%A9e_%2813_janvier_1922%29_%28manuscrit_autographe%29_-_btv1b53034061f_%282_of_2%29.jpg/1280px-Lettre_d%27Emma_Debussy_%C3%A0_Andr%C3%A9_Caplet%2C_non_dat%C3%A9e_%2813_janvier_1922%29_%28manuscrit_autographe%29_-_btv1b53034061f_%282_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Bản thảo chép tay Pierrot Lunaire của Arnold Schoenberg",
+                "aspectRatio": 1.39,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C2A29",
+                  "#E6DFD5"
+                ],
+                "imageSearchQuery": "Arnold Schoenberg manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Arnold Schoenberg"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Melodrama thính phòng"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Trung tâm Arnold Schoenberg, Viên"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-moi-02",
+              "title": "Bản phổ Suite cho Piano, Op. 25",
+              "subtitle": "Tác phẩm đầu tiên hoàn toàn viết bằng kỹ thuật mười hai âm",
+              "period": "1921–1923",
+              "summary": "Được sáng tác trong giai đoạn Schoenberg hệ thống hóa phương pháp sáng tác mới nhằm tìm lại trật tự sau thời kỳ vô điệu tính tự do. Tác phẩm áp dụng triệt để chuỗi mười hai âm được sắp xếp theo một hàng cơ bản, cùng với các biến thể đảo ngược, nghịch đảo và hồi đảo ngược. Cấu trúc của bản suite phỏng theo các vũ khúc Baroque truyền thống như Preludium, Gavotte và Gigue nhưng được tái định nghĩa qua lăng kính hiện đại. Di sản của tác phẩm là minh chứng cho thấy tư duy toán học và cấu trúc chặt chẽ vẫn có thể tồn tại trong một không gian âm thanh hoàn toàn phi điệu tính.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Schiele_-_Bildnis_des_Komponisten_Arnold_Sch%C3%B6nberg._1917.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản phổ Suite cho Piano Op 25 của Schoenberg",
+                "aspectRatio": 0.64,
+                "visualWeight": 4,
+                "palette": [
+                  "#363330",
+                  "#DED7CD"
+                ],
+                "imageSearchQuery": "Schoenberg Suite for Piano"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Arnold Schoenberg"
+                },
+                {
+                  "label": "Nhạc cụ",
+                  "value": "Piano solo"
+                },
+                {
+                  "label": "Hình thức",
+                  "value": "Suite vũ khúc"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-moi-03",
+              "title": "Bản phổ Tứ tấu Đàn dây số 2, Op. 10",
+              "subtitle": "Bước ngoặt lịch sử bước qua ranh giới điệu tính",
+              "period": "1907–1908",
+              "summary": "Tác phẩm ra đời đánh dấu cuộc khủng hoảng cá nhân và nghệ thuật sâu sắc của nhà soạn nhạc khi đối mặt với sự thay đổi của thời đại. Điểm đột phá nằm ở hai chương cuối khi nhạc sĩ bổ sung giọng nữ cao và chính thức loại bỏ điệu tính chủ đạo, được minh họa qua câu thơ nổi tiếng 'Tôi cảm nhận được làn không khí của hành tinh khác'. Sự kết hợp giữa bộ tứ tấu đàn dây truyền thống và giọng hát tạo nên một thứ ngôn ngữ biểu cảm chưa từng có tiền lệ. Tác phẩm được xem là cột mốc chính thức khai sinh ra kỷ nguyên âm nhạc vô điệu tính trong lịch sử nghệ thuật phương Tây.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Arnold_Sch%C3%B6nberg_%281874%E2%80%931951%29_~1930_%C2%A9_Max_Fenichel_%281885%E2%80%931942%29_OeNB_1208877.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản phổ String Quartet No 2 của Arnold Schoenberg",
+                "aspectRatio": 0.64,
+                "visualWeight": 3,
+                "palette": [
+                  "#22201F",
+                  "#EFECE6"
+                ],
+                "imageSearchQuery": "String Quartet No 2 Schoenberg"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Arnold Schoenberg"
+                },
+                {
+                  "label": "Biên chế",
+                  "value": "Tứ tấu đàn dây và giọng Soprano"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Xóa bỏ ranh giới điệu tính"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-moi-04",
+              "title": "Bản phổ Five Pieces for Orchestra, Op. 10",
+              "subtitle": "Kiệt tác âm thanh cô đọng và đổi mới màu sắc của trường phái Viên Mới",
+              "period": "1913",
+              "summary": "Được sáng tác dưới ảnh hưởng của học phái Viên Mới, tác phẩm phản ánh triết lý chắt lọc cảm xúc thành những khoảnh khắc âm nhạc cực ngắn. Anton Webern đã sử dụng kỹ thuật Klangfarbenmelodie, trong đó giai điệu được phân rã và chuyền qua nhiều nhạc cụ khác nhau để tạo ra sự biến đổi liên tục về màu sắc âm thanh. Bố cục các chương cực kỳ ngắn gọn nhưng chứa đựng mật độ biểu cảm và độ căng lớn chưa từng thấy. Tác phẩm đã đặt nền móng quan trọng cho trào lưu Serialism toàn diện phát triển rực rỡ trong nửa sau thế kỷ 20.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Anton_Webern_in_Stettin%2C_October_1912.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản phổ tác phẩm của Anton Webern",
+                "aspectRatio": 0.73,
+                "visualWeight": 3,
+                "palette": [
+                  "#2A2826",
+                  "#E4DDD5"
+                ],
+                "imageSearchQuery": "Anton Webern score"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Anton Webern"
+                },
+                {
+                  "label": "Kỹ thuật",
+                  "value": "Klangfarbenmelodie"
+                },
+                {
+                  "label": "Phong cách",
+                  "value": "Chủ nghĩa biểu hiện tối giản"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-moi-05",
+              "title": "Bản phổ Wozzeck, Act III",
+              "subtitle": "Đỉnh cao opera vô điệu tính phản ánh hiện thực khốc liệt",
+              "period": "1914–1922",
+              "summary": "Tác phẩm được thai nghén từ những năm trước Thế chiến thứ nhất, phản ánh sự tha hóa của con người trong cỗ máy xã hội tàn nhẫn. Alban Berg đã khéo léo kết hợp ngôn ngữ vô điệu tính tiên tiến với các cấu trúc hình thức cổ điển như Invention, Fugue và Suite để giữ tính thống nhất cho vở kịch. Phần âm nhạc sử dụng linh hoạt các thủ pháp từ hát nói, ca khúc dân gian đến những hợp âm gai góc miêu tả sự điên loạn của nhân vật chính. Đây được coi là kiệt tác opera vĩ đại nhất thế kỷ 20, chứng minh sức mạnh truyền tải cảm xúc mạnh mẽ của âm nhạc không điệu tính.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Hans_Heinrich_Palitzsch_1974_poster_Wozzek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản phổ opera Wozzeck của Alban Berg",
+                "aspectRatio": 0.7,
+                "visualWeight": 2,
+                "palette": [
+                  "#332F2D",
+                  "#D8D0C5"
+                ],
+                "imageSearchQuery": "Alban Berg Wozzeck manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "Alban Berg"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Opera hiện đại"
+                },
+                {
+                  "label": "Đặc điểm cấu trúc",
+                  "value": "Kết hợp hình thức cổ điển"
+                }
+              ]
+            },
+            {
+              "id": "truong-phai-vien-moi-06",
+              "title": "Bức chân dung Arnold Schoenberg",
+              "subtitle": "Tác phẩm hội họa của nhà soạn nhạc thể hiện góc nhìn đa chiều về nghệ thuật",
+              "period": "1910",
+              "summary": "Bức tranh ra đời trong thời kỳ phong trào Biểu hiện đang nở rộ tại Viên, nơi ranh giới giữa các loại hình nghệ thuật trở nên mờ nhạt. Schoenberg không chỉ là nhà cách mạng âm nhạc mà còn là một họa sĩ tài năng, thể hiện nội tâm dằn vặt qua những nét cọ mạnh mẽ và gam màu ám ảnh. Bố cục bức chân dung tập trung vào chiều sâu tâm lý thay vì tả thực hình dáng bên ngoài, đồng điệu hoàn toàn với ngôn ngữ âm nhạc vô điệu tính của ông. Tư liệu này minh chứng cho tinh thần tổng hợp nghệ thuật đặc trưng của các bậc thầy trường phái Viên Mới đầu thế kỷ 20.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Arnold_Sch%C3%B6nberg_Richard_Gerstl.jpg/1280px-Arnold_Sch%C3%B6nberg_Richard_Gerstl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bức tranh tự họa của Arnold Schoenberg",
+                "aspectRatio": 0.72,
+                "visualWeight": 2,
+                "palette": [
+                  "#38322E",
+                  "#D5CCC2"
+                ],
+                "imageSearchQuery": "Arnold Schoenberg painting"
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Arnold Schoenberg"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên gỗ"
+                },
+                {
+                  "label": "Trường phái",
+                  "value": "Chủ nghĩa Biểu hiện"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jazz-va-nhac-dai-chung",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "jazz-va-nhac-dai-chung",
+          "title": "Sự trỗi dậy của Jazz và Âm nhạc Đại chúng",
+          "subtitle": "Nhịp điệu da màu định hình văn hóa âm nhạc thế kỷ 20.",
+          "role": "Cách mạng văn hóa",
+          "period": "Đầu thế kỷ 20 - Nay",
+          "summary": "Xuất phát từ cộng đồng người Mỹ gốc Phi, âm nhạc Jazz đã kết hợp tinh hoa giai điệu phương Tây với nhịp điệu phức hợp và nghệ thuật ứng tác độc đáo. Sự ra đời của Jazz cùng các thể loại nhạc đại chúng sau đó đã thay đổi hoàn toàn thói quen thưởng thức âm nhạc của nhân loại toàn cầu. Nhờ sự hỗ trợ của công nghệ phát thanh và đĩa hát, âm nhạc đã vượt qua mọi ranh giới địa lý để trở thành ngôn ngữ chung của đại chúng. Phong cách này mang đến tinh thần tự do, phóng khoáng và nguồn năng lượng đương đại mạnh mẽ.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Jazz_Chisholm_%2853947682813%29_%28cropped%29.jpg/1280px-Jazz_Chisholm_%2853947682813%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Kèn saxophone trong biểu diễn jazz",
+            "aspectRatio": 0.88,
+            "visualWeight": 4,
+            "palette": [
+              "#8C673B",
+              "#1C1610"
+            ],
+            "imageSearchQuery": "Jazz"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "MUS-MOD-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "jazz",
+              "improvisation",
+              "van-hoa-dai-chung"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "jazz-va-nhac-dai-chung-01",
+              "title": "Kèn Cornet của Louis Armstrong",
+              "subtitle": "Biểu tượng nghệ thuật ứng tác Jazz",
+              "period": "Thập niên 1920",
+              "summary": "Ra đời trong bối cảnh văn hóa New Orleans bùng nổ giao thoa sắc tộc, cây kèn cornet này là công cụ truyền tải linh hồn của phong cách Jazz nguyên thủy. Về mặt kỹ thuật, thiết kế ống đồng tinh xảo cùng hệ thống van bấm linh hoạt cho phép người nghệ sĩ thổi bùng những giai điệu ứng tác đầy ngẫu hứng và chuẩn xác. Louis Armstrong đã sử dụng nhạc cụ này để định hình lại nghệ thuật độc tấu, biến nó từ một phần của ban nhạc thành tiếng nói cá nhân kiêu hãnh. Hiện vật này đánh dấu bước ngoặt lịch sử khi âm nhạc của người Mỹ gốc Phi bước ra ánh sáng, chinh phục khán giả toàn cầu và thiết lập nền móng cho toàn bộ nhạc đại chúng thế kỷ 20.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Louis_Armstrong_in_Color_%28restored%29.jpg/1280px-Louis_Armstrong_in_Color_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Kèn cornet vàng đồng của nghệ sĩ Louis Armstrong",
+                "aspectRatio": 1.35,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C221E",
+                  "#D4AF37"
+                ],
+                "imageSearchQuery": "Louis Armstrong trumpet"
+              },
+              "attributes": [
+                {
+                  "label": "Nhạc sĩ / Nghệ sĩ",
+                  "value": "Louis Armstrong"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng thau mạ vàng"
+                },
+                {
+                  "label": "Năm chế tạo",
+                  "value": "Khoảng năm 1923"
+                }
+              ]
+            },
+            {
+              "id": "jazz-va-nhac-dai-chung-02",
+              "title": "Bản thu âm 'Rhapsody in Blue'",
+              "subtitle": "Giao thoa giữa nhạc giao hưởng và Jazz",
+              "period": "Năm 1924",
+              "summary": "Tác phẩm ra đời nhằm thử nghiệm khả năng dung hòa giữa cấu trúc nhạc cổ điển trang trọng và nhịp điệu phóng khoáng của dòng nhạc Jazz đô thị. George Gershwin đã khéo léo kết hợp giai điệu piano dồn dập với tiếng kèn saxophone réo rắt trong một tổng phổ dàn nhạc đầy màu sắc và bất ngờ. Những kỹ thuật hòa âm tân kỳ này đã xóa nhòa ranh giới cứng nhắc giữa âm nhạc hàn lâm và âm nhạc giải trí bình dân. Tác phẩm mang giá trị văn hóa sâu sắc, chứng minh rằng Jazz hoàn toàn xứng đáng bước lên những sân khấu thính phòng danh giá nhất thế giới.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rhapsody_in_Blue_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản tổng phổ gốc và nhãn đĩa than Rhapsody in Blue",
+                "aspectRatio": 0.76,
+                "visualWeight": 4,
+                "palette": [
+                  "#1A2530",
+                  "#E0C068"
+                ],
+                "imageSearchQuery": "Rhapsody in Blue manuscript"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc",
+                  "value": "George Gershwin"
+                },
+                {
+                  "label": "Thể loại",
+                  "value": "Symphonic Jazz"
+                },
+                {
+                  "label": "Hãng phát hành",
+                  "value": "Victor Talking Machine Company"
+                }
+              ]
+            },
+            {
+              "id": "jazz-va-nhac-dai-chung-03",
+              "title": "Đàn Piano biểu diễn của Duke Ellington",
+              "subtitle": "Cỗ máy kiến tạo âm hưởng Big Band",
+              "period": "Thập niên 1930",
+              "summary": "Chiếc piano này gắn liền với thời kỳ hoàng kim của các dàn nhạc lớn (Big Band) và phong cách Swing đầy lôi cuốn tại các phòng trà da màu ở Harlem. Cấu trúc âm thanh giàu âm vực của đàn đã giúp Duke Ellington thử nghiệm những bản hòa âm phức hợp, kết hợp nhiều bè nhạc cụ một cách vô cùng uyển chuyển. Kỹ thuật chơi đàn tinh tế vừa giữ nhịp điệu vừa tạo không gian thăng hoa cho toàn bộ dàn nhạc biểu diễn. Hiện vật lưu giữ dấu ấn của một thời kỳ mà âm nhạc đại chúng trở thành phương tiện giải trí chủ đạo, mang lại niềm vui và sự khuây khỏa cho công chúng trong giai đoạn Đại suy thoái.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Mercer_Ellington_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Đàn piano grand gỗ gụ cổ điển",
+                "aspectRatio": 0.78,
+                "visualWeight": 3,
+                "palette": [
+                  "#3D2817",
+                  "#C5A059"
+                ],
+                "imageSearchQuery": "Duke Ellington piano"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà soạn nhạc / Pianist",
+                  "value": "Duke Ellington"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Gỗ gụ và khung gang"
+                },
+                {
+                  "label": "Không gian gắn liền",
+                  "value": "Cotton Club Harlem"
+                }
+              ]
+            },
+            {
+              "id": "jazz-va-nhac-dai-chung-04",
+              "title": "Microphone RCA kiểu dáng Ribbon",
+              "subtitle": "Công nghệ phát thanh định hình âm nhạc đại chúng",
+              "period": "Thập niên 1930",
+              "summary": "Sự ra đời của chiếc micro phòng thu này là bước ngoặt kỹ thuật cho phép ghi lại trọn vẹn sự ấm áp và chi tiết trong giọng hát của các danh ca Jazz thời kỳ đầu. Nhờ công nghệ dải băng nhôm mỏng dao động trong từ trường, thiết bị đã loại bỏ tạp âm và tạo ra chất giọng mượt mà mang phong cách Crooner. Công nghệ này đồng thời gắn liền với hệ thống phát thanh toàn quốc, giúp âm nhạc lan tỏa đến từng hộ gia đình một cách nhanh chóng. Tư liệu này minh chứng cho vai trò quyết định của công nghệ kỹ thuật trong việc kiến tạo nên nền văn hóa thần tượng và âm nhạc đại chúng hiện đại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dick_clark_radio_show_1963.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Microphone cổ điển RCA kiểu dáng hình trụ đứng",
+                "aspectRatio": 0.79,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A4A4A",
+                  "#CCCCCC"
+                ],
+                "imageSearchQuery": "RCA microphone ribbon"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Radio Corporation of America"
+                },
+                {
+                  "label": "Công nghệ",
+                  "value": "Ribbon velocity microphone"
+                },
+                {
+                  "label": "Ứng dụng",
+                  "value": "Phòng thu thanh và Phát thanh"
+                }
+              ]
+            },
+            {
+              "id": "jazz-va-nhac-dai-chung-05",
+              "title": "Bìa đĩa than LP 'Kind of Blue'",
+              "subtitle": "Kiệt tác Modal Jazz của Miles Davis",
+              "period": "Năm 1959",
+              "summary": "Bìa album này đại diện cho cột mốc cách tân toàn diện khi Miles Davis giới thiệu trường phái Modal Jazz, loại bỏ các chuỗi hợp âm phức tạp để mở ra không gian giai điệu tự do. Bố cục hình ảnh trên đĩa than phản ánh tinh thần tối giản, cô đọng nhưng chứa đựng chiều sâu nội tâm sâu sắc của các nghệ sĩ trong phòng thu. Về mặt kỹ thuật ghi âm, băng từ ba micrô đã bắt trọn từng khoảnh khắc ứng tác xuất thần của ban nhạc chỉ trong một lần thu duy nhất. Đây được coi là một trong những di sản văn hóa vĩ đại nhất của âm nhạc thế kỷ 20, thay đổi hoàn toàn cách thưởng thức của người yêu nhạc toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Are_You_Experienced_-_US_cover-edit.jpg/1280px-Are_You_Experienced_-_US_cover-edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bìa album đĩa than xanh thẫm Kind of Blue",
+                "aspectRatio": 1,
+                "visualWeight": 4,
+                "palette": [
+                  "#0B2545",
+                  "#8DA9C4"
+                ],
+                "imageSearchQuery": "Kind of Blue album cover"
+              },
+              "attributes": [
+                {
+                  "label": "Nghệ sĩ chủ trì",
+                  "value": "Miles Davis"
+                },
+                {
+                  "label": "Hãng đĩa",
+                  "value": "Columbia Records"
+                },
+                {
+                  "label": "Định dạng",
+                  "value": "Đĩa than LP 12-inch"
+                }
+              ]
+            },
+            {
+              "id": "jazz-va-nhac-dai-chung-06",
+              "title": "Đàn Guitar điện Fender Stratocaster",
+              "subtitle": "Catalyst của kỷ nguyên Rock and Roll và Pop",
+              "period": "Thập niên 1950",
+              "summary": "Sự xuất hiện của cây guitar điện này đã cung cấp nguồn năng lượng mãnh liệt cho sự bùng nổ của dòng nhạc Rock and Roll và âm nhạc đại chúng trung thế kỷ. Thiết kế thân đàn uốn lượn công thái học cùng ba bộ cảm ứng từ (pickups) đã tạo ra thứ âm thanh sắc sảo, vang dội và dễ dàng khuếch đại qua các cỗ máy amp. Kỹ thuật chế tác này cho phép các nghệ sĩ tạo ra những âm sắc hoàn toàn mới lạ chưa từng có trong lịch sử âm nhạc acoustic. Hiện vật tượng trưng cho sự nổi loạn tuổi trẻ, tinh thần tự do và là biểu tượng tối thượng của nền công nghiệp âm nhạc thương mại toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Fender_Stratocaster_004-2.jpg/1280px-Fender_Stratocaster_004-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Cây đàn guitar điện Fender Stratocaster màu trắng",
+                "aspectRatio": 0.55,
+                "visualWeight": 2,
+                "palette": [
+                  "#EAEAEA",
+                  "#A62B2B"
+                ],
+                "imageSearchQuery": "Fender Stratocaster guitar"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Leo Fender"
+                },
+                {
+                  "label": "Chất liệu thân",
+                  "value": "Gỗ alder hoặc ash"
+                },
+                {
+                  "label": "Năm ra mắt",
+                  "value": "Năm 1954"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nhac-dien-tu-va-ky-thuat-so",
+          "domain": "cac-thoi-ky-cua-am-nhac",
+          "slug": "nhac-dien-tu-va-ky-thuat-so",
+          "title": "Âm nhạc Điện tử và Kỷ nguyên Kỹ thuật số",
+          "subtitle": "Kỷ nguyên tổng hợp âm thanh và không gian âm nhạc vô cực.",
+          "role": "Đổi mới công nghệ",
+          "period": "Giữa thế kỷ 20 - Hiện tại",
+          "summary": "Sự phát triển của công nghệ máy tính, thiết bị tổng hợp âm thanh synthesizer và phần mềm sản xuất kỹ thuật số đã mở ra một chân trời hoàn toàn mới cho âm nhạc đương đại. Các nhà soạn nhạc và nhà sản xuất có thể tạo ra bất kỳ âm thanh nào chưa từng tồn tại trong tự nhiên, vượt qua mọi giới hạn vật lý của nhạc cụ truyền thống. Cuộc cách mạng này dân chủ hóa quá trình sáng tác, cho phép bất kỳ ai cũng có thể tiếp cận và sáng tạo âm nhạc trong không gian số. Đây chính là điểm đến hiện tại của hành trình âm nhạc học, nơi công nghệ và nghệ thuật hòa quyện không biên giới.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/R.A.Moog_minimoog_2.jpg/1280px-R.A.Moog_minimoog_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Thiết bị synthesizer điện tử",
+            "aspectRatio": 1.33,
+            "visualWeight": 5,
+            "palette": [
+              "#3D5A73",
+              "#0F171F"
+            ],
+            "imageSearchQuery": "Synthesizer"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "MUS-CON-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "electronic",
+              "digital-music",
+              "synthesizer"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "nhac-dien-tu-va-ky-thuat-so-01",
+              "title": "Moog Synthesizer",
+              "subtitle": "Thiết bị tổng hợp âm thanh điện áp điều khiển đầu tiên",
+              "period": "Thập niên 1960",
+              "summary": "Được phát minh bởi Robert Moog vào giữa thập niên 1960, Moog Synthesizer ra đời trong bối cảnh các nhà soạn nhạc tìm kiếm ngôn ngữ âm thanh hoàn toàn mới vượt qua giới hạn của dàn nhạc giao hưởng truyền thống. Nhạc cụ này sử dụng các mô-đun điện áp điều khiển để tạo ra và định hình dao động điện tử, kết hợp cùng bàn phím truyền thống và các bộ lọc âm thanh phức tạp. Sự xuất hiện của nó đã định hình lại hoàn toàn nền âm nhạc đại chúng và hàn lâm thế kỷ 20, biến âm thanh tổng hợp từ phòng thí nghiệm khoa học thành một công cụ nghệ thuật biểu cảm đột phá.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Moog_Modular_55_img2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Moog Synthesizer control panel and modular patching cables",
+                "aspectRatio": 1.39,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C221E",
+                  "#D9C3A9"
+                ],
+                "imageSearchQuery": "Moog synthesizer"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Robert Moog"
+                },
+                {
+                  "label": "Công nghệ",
+                  "value": "Điện áp điều khiển (Voltage Control)"
+                },
+                {
+                  "label": "Tác động lịch sử",
+                  "value": "Khai sinh nhạc điện tử thương mại"
+                }
+              ]
+            },
+            {
+              "id": "nhac-dien-tu-va-ky-thuat-so-02",
+              "title": "Theremin",
+              "subtitle": "Nhạc cụ biểu diễn không cần chạm tay đầu tiên",
+              "period": "Năm 1920",
+              "summary": "Theremin được phát minh bởi nhà vật lý người Nga Léon Theremin vào năm 1920, xuất phát từ nghiên cứu về cảm biến cận năng lượng và công nghệ vô tuyến điện. Cấu trúc thiết bị gồm hai ăng-ten kim loại phát ra trường điện từ, cho phép nghệ sĩ điều khiển cao độ và âm lượng chỉ bằng cách di chuyển bàn tay trong không gian mà không hề chạm vào nhạc cụ. Âm thanh ma mị, uốn lượn đặc trưng của Theremin đã trở thành biểu tượng trong nhạc phim khoa học viễn tưởng cổ điển và mở ra kỷ nguyên kiểm soát âm thanh bằng tương tác không chạm. Đây được xem là cội nguồn của mọi nhạc cụ điện tử hiện đại ngày nay.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Etherwave_Theremin_Kit.jpg/1280px-Etherwave_Theremin_Kit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Theremin antenna setup being played in a studio",
+                "aspectRatio": 1.23,
+                "visualWeight": 4,
+                "palette": [
+                  "#1A2421",
+                  "#E6D5C3"
+                ],
+                "imageSearchQuery": "Theremin instrument"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Léon Theremin"
+                },
+                {
+                  "label": "Cơ chế hoạt động",
+                  "value": "Cảm ứng điện từ trường"
+                },
+                {
+                  "label": "Ứng dụng tiêu biểu",
+                  "value": "Nhạc phim điện ảnh cổ điển"
+                }
+              ]
+            },
+            {
+              "id": "nhac-dien-tu-va-ky-thuat-so-03",
+              "title": "Roland TR-808 Rhythm Composer",
+              "subtitle": "Hộp nhịp điệu analog định hình âm nhạc toàn cầu",
+              "period": "Năm 1980",
+              "summary": "Ra mắt vào năm 1980 bởi tập đoàn Roland, TR-808 ra đời trong bối cảnh các nhà sản xuất âm nhạc tìm kiếm một thiết bị tự động tạo tiết tấu ổn định và dễ lập trình cho việc luyện tập. Dù ban đầu không đạt thành công thương mại lớn do âm thanh trống analog chưa đủ giống thật, nó lại được cộng đồng nghệ sĩ underground da màu đón nhận nồng nhiệt nhờ tiếng trống bass trầm sâu thẳm độc nhất. Thiết bị này đã đặt nền móng vững chắc cho sự bùng nổ của các thể loại hip-hop, điện tử và R&B đương đại, trở thành một trong những di sản phần cứng quan trọng nhất của văn hóa âm nhạc hiện đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/TR-808_-_MIM%2C_Phoenix_%282019-08-30_14.59.26_by_Bryan_Pocius%29_%28cropped%29.jpg/1280px-TR-808_-_MIM%2C_Phoenix_%282019-08-30_14.59.26_by_Bryan_Pocius%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Roland TR-808 drum machine interface and step buttons",
+                "aspectRatio": 1.68,
+                "visualWeight": 3,
+                "palette": [
+                  "#3B2F2F",
+                  "#E0C9A6"
+                ],
+                "imageSearchQuery": "Roland TR-808"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Roland Corporation"
+                },
+                {
+                  "label": "Kiến trúc âm thanh",
+                  "value": "Tổng hợp Analog"
+                },
+                {
+                  "label": "Thể loại ảnh hưởng",
+                  "value": "Hip-hop, Techno, Electro"
+                }
+              ]
+            },
+            {
+              "id": "nhac-dien-tu-va-ky-thuat-so-04",
+              "title": "Fairlight CMI",
+              "subtitle": "Hệ thống âm nhạc kỹ thuật số và sampler tiên phong",
+              "period": "Năm 1979",
+              "summary": "Được phát triển tại Úc và thương mại hóa năm 1979, Fairlight CMI là một trong những hệ thống máy trạm âm nhạc kỹ thuật số đầu tiên kết hợp công nghệ lấy mẫu âm thanh (sampling) với bút quang tương tác trên màn hình máy tính. Bối cảnh ra đời của nó gắn liền với khát vọng số hóa hoàn toàn sóng âm tự nhiên để tái tạo và biến đổi linh hoạt trên giao diện số. Mặc dù có mức giá vô cùng đắt đỏ chỉ các ngôi sao lớn mới tiếp cận được, nhạc cụ này đã mở ra cuộc cách mạng kỹ thuật số, định hình phong cách sản xuất âm nhạc pop thập niên 1980.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Fairlight_green_screen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Fairlight CMI workstation with computer screen and keyboard",
+                "aspectRatio": 1,
+                "visualWeight": 3,
+                "palette": [
+                  "#25282A",
+                  "#D1C2A5"
+                ],
+                "imageSearchQuery": "Fairlight CMI"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát triển",
+                  "value": "Peter Vogel và Kim Ryrie"
+                },
+                {
+                  "label": "Công nghệ cốt lõi",
+                  "value": "Digital Sampling & Workstation"
+                },
+                {
+                  "label": "Phạm vi sử dụng",
+                  "value": "Phòng thu âm chuyên nghiệp cao cấp"
+                }
+              ]
+            },
+            {
+              "id": "nhac-dien-tu-va-ky-thuat-so-05",
+              "title": "Yamaha DX7",
+              "subtitle": "Synthesizer kỹ thuật số tổng hợp tần số điều chế",
+              "period": "Năm 1983",
+              "summary": "Yamaha DX7 ra mắt năm 1983 và là cột mốc lịch sử đánh dấu sự chuyển dịch từ công nghệ analog sang kỹ thuật số hoàn toàn trong thế giới bàn phím điện tử. Nhạc cụ này áp dụng thuật toán tổng hợp FM (Frequency Modulation) do kỹ sư John Chowning phát triển, cho phép tạo ra những âm thanh kim loại sắc bén, tiếng chuông trong trẻo và âm bass chắc gọn chưa từng có. Với hàng trăm ngàn bản được tiêu thụ trên toàn cầu, DX7 đã chi phối toàn bộ âm thanh của âm nhạc đại chúng thập niên 1980 và trở thành biểu tượng của công nghệ sản xuất âm nhạc thương mại quy mô lớn.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Yamaha_DX7_synthesizer_-_combined_image_with_diagonal_and_top_views.jpg/1280px-Yamaha_DX7_synthesizer_-_combined_image_with_diagonal_and_top_views.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Yamaha DX7 digital synthesizer keyboard close up",
+                "aspectRatio": 0.94,
+                "visualWeight": 2,
+                "palette": [
+                  "#1F2226",
+                  "#D9CCB8"
+                ],
+                "imageSearchQuery": "Yamaha DX7"
+              },
+              "attributes": [
+                {
+                  "label": "Hãng sản xuất",
+                  "value": "Yamaha Corporation"
+                },
+                {
+                  "label": "Phương pháp tổng hợp",
+                  "value": "FM Synthesis"
+                },
+                {
+                  "label": "Dấu ấn lịch sử",
+                  "value": "Phổ biến hóa âm thanh kỹ thuật số"
+                }
+              ]
+            },
+            {
+              "id": "nhac-dien-tu-va-ky-thuat-so-06",
+              "title": "Ableton Live DAW",
+              "subtitle": "Phần mềm sản xuất và biểu diễn âm nhạc trực tiếp",
+              "period": "Năm 2001",
+              "summary": "Được phát hành lần đầu vào năm 2001, Ableton Live đại diện cho đỉnh cao của công nghệ âm nhạc trong kỷ nguyên kỹ thuật số, chuyển dịch toàn bộ phòng thu cồng kềnh vào không gian máy tính cá nhân. Bối cảnh ra đời của phần mềm đáp ứng nhu cầu cấp thiết của các nghệ sĩ điện tử muốn kết hợp mượt mà giữa việc sáng tác trong phòng thu và biểu diễn sống động trên sân khấu. Giao diện session view độc đáo cùng khả năng xử lý audio thời gian thực đã phá vỡ mọi ranh giới truyền thống, dân chủ hóa hoàn toàn quy trình làm nhạc và trao quyền sáng tạo cho bất kỳ ai có máy tính.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/RF_2806_Justice_Krists_Luhaers-16_%2835520092001%29_%28cropped%29.jpg/1280px-RF_2806_Justice_Krists_Luhaers-16_%2835520092001%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ableton Live software interface displayed on computer screen",
+                "aspectRatio": 1.45,
+                "visualWeight": 2,
+                "palette": [
+                  "#181C20",
+                  "#C7B89E"
+                ],
+                "imageSearchQuery": "Ableton Live"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát triển",
+                  "value": "Ableton AG"
+                },
+                {
+                  "label": "Loại hình",
+                  "value": "Digital Audio Workstation (DAW)"
+                },
+                {
+                  "label": "Tác động thời đại",
+                  "value": "Dân chủ hóa sản xuất âm nhạc"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

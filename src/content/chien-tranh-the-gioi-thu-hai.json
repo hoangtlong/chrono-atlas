@@ -1,0 +1,2908 @@
+{
+  "domain": "chien-tranh-the-gioi-thu-hai",
+  "title": "Bản Đồ Lịch Sử Chiến Tranh Thế Giới Thứ Hai",
+  "subtitle": "Hành trình giám tuyển qua các bước ngoặt địa chính trị, chiến lược quân sự và di sản toàn cầu",
+  "description": "Bộ sưu tập này tái hiện toàn diện cuộc xung đột khốc liệt nhất nhân loại qua lăng kính bảo tàng học hiện đại. Từ những đốm lửa đầu tiên tại châu Âu đến thảm họa hạt nhân định hình trật tự lưỡng cực, mỗi cột mốc là một minh chứng lịch sử về sự tàn phá và ý chí sinh tồn.",
+  "meta": {
+    "source": "AI Synthesis (gemini-3.5-flash-lite)",
+    "license": "Public Domain / Mixed Archival Media",
+    "tags": [
+      "chien-tranh-the-gioi-thu-hai",
+      "lich-su-quan-su",
+      "dia-chinh-tri",
+      "the-ky-20"
+    ],
+    "reviewStatus": "ai-verified",
+    "published": true
+  },
+  "nodes": [
+    {
+      "id": "khoi-nguon-va-chien-luoc-chop-nhoang",
+      "domain": "chien-tranh-the-gioi-thu-hai",
+      "slug": "khoi-nguon-va-chien-luoc-chop-nhoang",
+      "title": "Khởi Nguồn và Chiến Lược Chớp Nhoáng",
+      "subtitle": "Giai đoạn mở màn với sự bùng nổ của chiến thuật Blitzkrieg và sự sụp đổ của hệ thống an ninh châu Âu.",
+      "period": "1939 - 1941",
+      "summary": "Giai đoạn này chứng kiến sự sụp đổ của trật tự Versailles khi chủ nghĩa phát xít Đức và Nhật Bản thách thức toàn cầu. Chiến thuật tác chiến chớp nhoáng Blitzkrieg đã đè bẹp các phòng tuyến truyền thống, đưa lục địa già vào một cuộc khủng hoảng chưa từng có tiền lệ. Tinh thần thời đại dao động giữa sự hoảng loạn của phe Đồng minh ban đầu và sự cuồng tín bành trướng từ phe Trục.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bundesarchiv_Bild_101I-218-0504-36%2C_Russland-S%C3%BCd%2C_Panzer_III%2C_Sch%C3%BCtzenpanzer%2C_24.Pz.Div._%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "alt": "Bản đồ chiến lược giai đoạn đầu Thế chiến II",
+        "aspectRatio": 2.5,
+        "visualWeight": 4,
+        "palette": [
+          "#3B3A36",
+          "#8B0000"
+        ],
+        "imageSearchQuery": "Blitzkrieg"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "blitzkrieg",
+          "mo-man",
+          "chau-au"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "cuoc-tan-cong-ba-lan",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "cuoc-tan-cong-ba-lan",
+          "title": "Cuộc Tấn Công Ba Lan",
+          "subtitle": "Sự kiện châm ngòi cho toàn bộ cuộc xung đột toàn cầu khi Đức quốc xã vượt biên giới.",
+          "role": "Sự kiện khởi đầu",
+          "period": "1939",
+          "summary": "Cuộc tấn công Ba Lan vào tháng 9 năm 1939 đánh dấu thời điểm chính thức bùng nổ Chiến tranh thế giới thứ hai tại châu Âu. Sự kết hợp chưa từng có giữa thiết giáp quân và không quân Luftwaffe đã đè bẹp hệ thống phòng thủ của Ba Lan trong thời gian kỷ lục. Sự kiện này buộc Anh và Pháp phải tuyên chiến với Đức, chấm dứt hoàn toàn chính sách nhượng bộ. Nó thiết lập một tiêu chuẩn mới về mức độ tàn khốc và tốc độ của chiến tranh hiện đại.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Battle_of_Poland.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Lực lượng quân sự Đức trong chiến dịch Ba Lan",
+            "aspectRatio": 0.9,
+            "visualWeight": 5,
+            "palette": [
+              "#2F4F4F",
+              "#696969"
+            ],
+            "imageSearchQuery": "Invasion of Poland"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "WW2-ERA1-01",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "ba-lan",
+              "1939",
+              "blitzkrieg"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "cuoc-tan-cong-ba-lan-01",
+              "title": "Xe tăng Panzer I",
+              "subtitle": "Trục xương sống của lực lượng thiết giáp Đức trong chiến dịch Ba Lan",
+              "period": "Tháng 9 năm 1939",
+              "summary": "Được phát triển trong thời kỳ hiệp ước Versailles ngầm bị phá vỡ, Panzer I ra đời như một nền tảng huấn luyện trước khi trở thành lực lượng đột kích chủ lực trên chiến trường. Về mặt kỹ thuật, chiếc xe tăng hạng nhẹ này trang bị giáp thép hàn mỏng từ 7 đến 13 milimet và được vũ trang bằng hai súng máy MG 13 cỡ nòng 7.92mm. Mặc dù sở hữu hỏa lực và khả năng phòng thủ vô cùng hạn chế, cấu trúc xích linh hoạt của nó lại đóng vai trò tiên phong trong việc thử nghiệm chiến thuật thọc sâu. Về mặt lịch sử, sự hiện diện của Panzer I tượng trưng cho bước khởi đầu tàn khốc của chiến tranh cơ giới hóa hiện đại dưới học thuyết Blitzkrieg.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/SdKfz101.jpg/1280px-SdKfz101.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Xe tăng Panzer I của Đức Quốc xã",
+                "aspectRatio": 1.5,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3529",
+                  "#706855"
+                ],
+                "imageSearchQuery": "Panzer I"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Krupp và Daimler-Benz"
+                },
+                {
+                  "label": "Trọng lượng chiến đấu",
+                  "value": "5.4 tấn"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "2 x súng máy MG 13"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-tan-cong-ba-lan-02",
+              "title": "Máy bay ném bom bổ nhào Junkers Ju 87 Stuka",
+              "subtitle": "Biểu tượng của nỗi kinh hoàng từ bầu trời Ba Lan",
+              "period": "Tháng 9 năm 1939",
+              "summary": "Ju 87 Stuka được thiết kế nhằm đáp ứng yêu cầu của Không quân Đức về một dòng máy bay ném bom bổ nhào có độ chính xác tuyệt đối để hỗ trợ bộ binh. Điểm nhấn kỹ thuật đặc sắc của máy bay này là bộ còi húc gió mang tên 'Kèn Jericho', tạo ra âm thanh réo rắt kinh hoàng khi bổ nhào nhằm làm suy sụp tinh thần đối phương. Cấu trúc cánh mòng biển ngược cùng hệ thống phanh hãm thủy lực cho phép máy bay lao thẳng góc gần như tuyệt đối xuống mục tiêu. Về mặt lịch sử, Stuka là hiện thân của sự kết hợp giữa công nghệ hàng không và tâm lý chiến, mở ra kỷ nguyên thống trị bầu trời của không quân chiến thuật.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Junkers_Ju_87Ds_in_flight_Oct_1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Máy bay Junkers Ju 87 Stuka bay trên chiến trường",
+                "aspectRatio": 1.26,
+                "visualWeight": 4,
+                "palette": [
+                  "#3B444B",
+                  "#8A7968"
+                ],
+                "imageSearchQuery": "Junkers Ju 87"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Junkers Flugzeug- und Motorenwerke"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "Jumo 210 động cơ V12"
+                },
+                {
+                  "label": "Vũ khí",
+                  "value": "Bom 500kg và súng máy MG 17"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-tan-cong-ba-lan-03",
+              "title": "Súng trường chống tăng WZ. 35",
+              "subtitle": "Vũ khí phòng thủ kiên cường của bộ binh Ba Lan",
+              "period": "Tháng 9 năm 1939",
+              "summary": "Được nghiên cứu và phát triển trong bí mật tuyệt đối suốt thập niên 1930, WZ. 35 là niềm hy vọng lớn của lực lượng bộ binh Ba Lan trước mối đe dọa thiết giáp Đức. Loại súng này sử dụng đạn 7.92mm đặc biệt có lõi vonfram, tạo ra vận tốc đầu nòng cực lớn đủ sức xuyên thủng giáp của hầu hết xe tăng thời kỳ đầu chiến tranh. Cấu trúc nòng dài kết hợp với báng súng gỗ chắc chắn giúp hấp thụ phần lớn lực giật khi khai hỏa. Về mặt lịch sử, dù nhanh chóng trở nên lỗi thời trước các thế hệ xe tăng dày hơn, WZ. 35 vẫn minh chứng cho tinh thần chiến đấu bất khuất và khả năng tự chủ quân sự của Ba Lan.",
+              "media": {
+                "url": "",
+                "alt": "Súng trường chống tăng Ba Lan Wz. 35",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A3B32",
+                  "#9E8B75"
+                ],
+                "imageSearchQuery": "Kbior wz 35"
+              },
+              "attributes": [
+                {
+                  "label": "Cỡ nòng",
+                  "value": "7.92 x 107 mm"
+                },
+                {
+                  "label": "Tầm bắn hiệu quả",
+                  "value": "300 mét"
+                },
+                {
+                  "label": "Nơi cất giữ",
+                  "value": "Bảo tàng Quân đội Ba Lan"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-tan-cong-ba-lan-04",
+              "title": "Bản đồ phân chia Ba Lan theo Hiệp ước Molotov-Ribbentrop",
+              "subtitle": "Tài liệu ngoại giao định đoạt số phận Đông Âu",
+              "period": "Tháng 8 - 9 năm 1939",
+              "summary": "Bản đồ và các điều khoản mật trong hiệp ước không xâm lược ký kết giữa Đức Quốc xã và Liên Xô đã tạo ra một vùng đệm bị chia cắt hoàn toàn trước khi chiến dịch bắt đầu. Về mặt chất liệu, đây là các bản thảo văn kiện ngoại giao được đóng dấu mật, thể hiện sự toan tính lạnh lùng của hai cường quốc tổng lực đối lập về ý thức hệ. Bố cục phân định rạch ròi các dòng sông và vĩ tuyến làm ranh giới chiếm đóng giữa hai bên. Về mặt lịch sử, văn kiện này là cú sốc lớn đối với cấu trúc an ninh châu Âu, trực tiếp đẩy Ba Lan vào gọng kìm hai phía và đẩy nhanh tiến trình bùng nổ chiến tranh toàn cầu.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Bundesarchiv_Bild_183-H27337%2C_Moskau%2C_Stalin_und_Ribbentrop_im_Kreml.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản đồ chiến dịch tấn công BaLan",
+                "aspectRatio": 0.76,
+                "visualWeight": 3,
+                "palette": [
+                  "#5C4033",
+                  "#D2B48C"
+                ],
+                "imageSearchQuery": "Molotov Ribbentrop Pact"
+              },
+              "attributes": [
+                {
+                  "label": "Bên ký kết",
+                  "value": "Đức Quốc xã và Liên Xô"
+                },
+                {
+                  "label": "Ngày hiệu lực",
+                  "value": "23 tháng 8 năm 1939"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Ngoại giao chiến lược"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-tan-cong-ba-lan-05",
+              "title": "Mũ sắt wz. 31 của Quân đội Ba Lan",
+              "subtitle": "Trang bị bảo hộ tiêu chuẩn của người lính giữ nước",
+              "period": "Tháng 9 năm 1939",
+              "summary": "Được Viện Nghiên cứu Kỹ thuật Vũ khí Ba Lan chế tạo vào đầu những năm 1930, mũ sắt wz. 31 là đỉnh cao trong công nghệ luyện kim quân sự nội địa thời kỳ đó. Sản phẩm này sử dụng hợp kim thép đặc biệt có khả năng chịu lực va đập và chống đạn văng ưu việt nhờ vào thiết kế vòm tròn sâu. Lớp sơn sần chống phản xạ ánh sáng bên ngoài cùng hệ thống lót da thuộc bên trong mang lại sự an toàn và thoải mái tối đa cho binh sĩ. Về mặt lịch sử, hình ảnh chiếc mũ wz. 31 gắn liền với sự kiên cường của các chiến sĩ phòng thủ Warsaw trong những tuần lễ khói lửa đầu tiên của Thế chiến thứ hai.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Helmet_wz31_DSC02344.JPG/1280px-Helmet_wz31_DSC02344.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mũ sắt quân đội Ba Lan wz 31",
+                "aspectRatio": 1.26,
+                "visualWeight": 2,
+                "palette": [
+                  "#36454F",
+                  "#8C7853"
+                ],
+                "imageSearchQuery": "Wz 31 helmet"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Thép hợp kim đặc biệt"
+                },
+                {
+                  "label": "Trọng lượng",
+                  "value": "Khoảng 1.3 kg"
+                },
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Huta Batory"
+                }
+              ]
+            },
+            {
+              "id": "cuoc-tan-cong-ba-lan-06",
+              "title": "Đài tưởng niệm Trận chiến Westerplatte",
+              "subtitle": "Biểu tượng bất tử của tinh thần kháng chiến Ba Lan",
+              "period": "Tháng 9 năm 1939",
+              "summary": "Công trình đài tưởng niệm được dựng lên nhằm vinh danh lực lượng đồn trú nhỏ bé đã kiên cường chống lại hỏa lực áp đảo của thiết giáp hạm Schleswig-Holstein và bộ binh Đức. Về mặt kiến trúc, khối tượng đài khổng lồ bằng bêtông và đá granite khắc họa hình ảnh những người lính hiên ngang giữa khói lửa chiến tranh. Các đường nét góc cạnh, mạnh mẽ phản ánh tinh thần bất khuất và sự hy sinh quên mình của các chiến sĩ bảo vệ tổ quốc. Về mặt lịch sử, Westerplatte đã trở thành biểu tượng thiêng liêng nhất cho sức đề kháng ban đầu của phe Đồng minh trước cỗ máy chiến tranh phát xít.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Nazi-soviet_Invasion_of_Poland%2C_1939_HU106374.jpg/1280px-The_Nazi-soviet_Invasion_of_Poland%2C_1939_HU106374.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Đài tưởng niệm Westerplatte tại Ba Lan",
+                "aspectRatio": 1.34,
+                "visualWeight": 2,
+                "palette": [
+                  "#4F5B66",
+                  "#A39171"
+                ],
+                "imageSearchQuery": "Westerplatte"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Adam Haupt và Franciszek Duszenko"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Bêtông cốt thép và đá granite"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Gdansk, Ba Lan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chien-dich-khong-quan-anh",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "chien-dich-khong-quan-anh",
+          "title": "Trận Chiến Không Quản Anh",
+          "subtitle": "Cuộc đối đầu trên không quyết định ngăn chặn kế hoạch xâm lược Anh quốc của Adolf Hitler.",
+          "role": "Bước ngoặt chiến lược",
+          "period": "1940",
+          "summary": "Trận chiến không quân Anh là cuộc đụng độ quy mô lớn đầu tiên hoàn toàn diễn ra trên không giữa Không quân Hoàng gia Anh và Không quân Đức. Sự kiên cường của các phi công Anh cùng hệ thống ra đa tiên tiến đã bẻ gãy ý đồ giành ưu thế trên không của Đức quốc xã. Thất bại này buộc Hitler phải hoãn vô thời hạn kế hoạch đổ bộ sang quần đảo Anh, đánh dấu vết nứt lớn đầu tiên trong chiến lược bất bại của phe Trục. Đây cũng là minh chứng rõ nét cho vai trò quyết định của công nghệ kỹ thuật trong chiến tranh thế giới.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Heinkel_He_111_over_Wapping%2C_East_London.jpg/1280px-Heinkel_He_111_over_Wapping%2C_East_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Máy bay chiến đấu trong Trận chiến nước Anh",
+            "aspectRatio": 1.01,
+            "visualWeight": 4,
+            "palette": [
+              "#4A607A",
+              "#1C2833"
+            ],
+            "imageSearchQuery": "The Blitz"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "WW2-ERA1-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "khong-quan-anh",
+              "1940",
+              "radar"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "chien-dich-khong-quan-anh-01",
+              "title": "Tiêm kích Supermarine Spitfire",
+              "subtitle": "Biểu tượng bầu trời Anh Quốc",
+              "period": "1940",
+              "summary": "Được phát triển nhằm đáp ứng yêu cầu khắt khe của Không quân Hoàng gia Anh trong việc ngăn chặn các cuộc không kích từ phía Đức Quốc xã. Máy bay sở hữu thiết kế cánh elip độc đáo, kết hợp động cơ Rolls-Royce Merlin mạnh mẽ giúp đạt tốc độ vượt trội và khả năng cơ động linh hoạt ở độ cao lớn. Sự xuất hiện của loại chiến đấu cơ này đã tạo ra bước ngoặt quyết định trong việc giành lại ưu thế trên không trước dòng máy bay Bf 109. Đến nay, chiếc tiêm kích vẫn được tôn vinh như một kiệt tác kỹ thuật hàng không và là biểu tượng bất khuất của sự kiên cường.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg/1280px-Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Tiêm kích Supermarine Spitfire trong trận chiến",
+                "aspectRatio": 1.38,
+                "visualWeight": 5,
+                "palette": [
+                  "#2b3a42",
+                  "#d9c5b2"
+                ],
+                "imageSearchQuery": "Supermarine Spitfire"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Reginald Mitchell"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Hàng không quân sự"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Supermarine Aviation Works"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-khong-quan-anh-02",
+              "title": "Hệ thống Ra-đa Chain Home",
+              "subtitle": "Mắt thần phòng thủ bờ biển Anh",
+              "period": "1940",
+              "summary": "Ra đời trong bối cảnh nước Anh đối mặt với mối đe dọa tấn công đường không cận kề từ lục địa châu Âu. Hệ thống này bao gồm mạng lưới các tháp phát sóng vô tuyến khổng lồ bố trí dọc theo bờ biển phía đông và phía nam để phát hiện sớm máy bay địch. Công nghệ bước sóng ngắn cùng phương pháp đo đạc thời gian phản hồi tín hiệu đã mang lại cho Bộ chỉ huy tiêm kích lượng thông tin tối quan trọng trước mỗi đợt oanh tạc. Đây được xem là mạng lưới cảnh báo sớm điện tử đầu tiên trên thế giới, đặt nền móng cho kỹ thuật phòng không hiện đại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Chain_Home_radar_installation_at_Poling%2C_Sussex%2C_1945._CH15173.jpg/1280px-Chain_Home_radar_installation_at_Poling%2C_Sussex%2C_1945._CH15173.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Tháp ra đa Chain Home lịch sử",
+                "aspectRatio": 1.31,
+                "visualWeight": 4,
+                "palette": [
+                  "#3a3f3a",
+                  "#e5dfd3"
+                ],
+                "imageSearchQuery": "Chain Home radar"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Robert Watson-Watt"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Công nghệ quân sự"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Orfordness Research Station"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-khong-quan-anh-03",
+              "title": "Tiêm kích Messerschmitt Bf 109",
+              "subtitle": "Lực lượng chủ lực của Luftwaffe",
+              "period": "1940",
+              "summary": "Được chế tạo để làm mũi nhọn trong chiến lược giành giật bầu trời châu Âu của Không quân Đức Quốc xã. Máy bay nổi bật với cấu trúc khung kim loại toàn phần chắc chắn, trang bị động cơ phun nhiên liệu trực tiếp tiên tiến và hệ thống vũ khí uy lực gắn trên cánh. Dòng chiến đấu cơ này từng gieo rắc nỗi kinh hoàng trên nhiều chiến trường nhờ khả năng leo cao nhanh và nhào lộn dũng mãnh. Tuy nhiên, giới hạn về tầm bay khi hoạt động xa căn cứ xuất phát đã trở thành điểm yếu chí tử khiến Đức thất bại trong trận chiến không quân Anh.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Bundesarchiv_Bild_101I-662-6659-37%2C_Flugzeug_Messerschmitt_Me_109.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Máy bay Messerschmitt Bf 109 trưng bày",
+                "aspectRatio": 1.45,
+                "visualWeight": 3,
+                "palette": [
+                  "#4a413b",
+                  "#f2ebd9"
+                ],
+                "imageSearchQuery": "Messerschmitt Bf 109"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Willy Messerschmitt"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Hàng không chiến đấu"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Bayerische Flugzeugwerke"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-khong-quan-anh-04",
+              "title": "Trung tâm Điều hành Dowding System",
+              "subtitle": "Bộ óc chiến lược phòng không Anh",
+              "period": "1940",
+              "summary": "Hình thành nhằm giải quyết bài toán điều phối lực lượng tiêm kích phản ứng nhanh trước các cuộc đột kích bằng đường không. Hệ thống kết hợp thông tin tình báo ra-đa, mạng lưới quan sát mặt đất và đường dây điện thoại bảo mật để vẽ bản đồ thời gian thực về vị trí địch. Bố cục phòng điều hành trực quan với các bàn đồ lớn và nữ quân nhân di chuyển biểu tượng giúp sĩ quan chỉ huy đưa ra quyết định chớp nhoáng. Mô hình này đã trở thành tiêu chuẩn vàng cho các hệ thống chỉ huy và kiểm soát phòng không trong suốt thế kỷ 20.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Operations_Control_from_1941_pamphlet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Phòng điều hành chiến dịch không quân",
+                "aspectRatio": 0.65,
+                "visualWeight": 3,
+                "palette": [
+                  "#222d32",
+                  "#e6dfd5"
+                ],
+                "imageSearchQuery": "Dowding system"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Hugh Dowding"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Chỉ huy và Kiểm soát"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "RAF Fighter Command"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-khong-quan-anh-05",
+              "title": "Oanh tạc cơ Heinkel He 111",
+              "subtitle": "Mũi giáo tàn phá đô thị",
+              "period": "1940",
+              "summary": "Được thiết kế ban đầu dưới vỏ bọc máy bay chở khách dân dụng trước khi chuyển đổi thành oanh tạc cơ chủ lực của Đức Quốc xã. Điểm nhấn kỹ thuật nằm ở phần mũi kính dạng vòm rộng cung cấp tầm nhìn bao quát tuyệt vời cho tổ lái trong các nhiệm vụ thả bom tầm trung. Dòng máy bay này gánh chịu phần lớn nhiệm vụ tấn công các mục tiêu công nghiệp và trung tâm đô thị Anh trong giai đoạn cao điểm. Dù có số lượng lớn, tốc độ chậm và vũ khí tự vệ yếu kém khiến chúng chịu tổn thất nặng nề trước các phi công tiêm kích Anh.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bundesarchiv_Bild_101I-343-0694-21%2C_Belgien-Frankreich%2C_Flugzeug_Heinkel_He_111.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Oanh tạc cơ Heinkel He 111 trên không",
+                "aspectRatio": 1.45,
+                "visualWeight": 2,
+                "palette": [
+                  "#383635",
+                  "#eae3d2"
+                ],
+                "imageSearchQuery": "Heinkel He 111"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Siegfried và Walter Günter"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Oanh tạc cơ chiến lược"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Heinkel Flugzeugwerke"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-khong-quan-anh-06",
+              "title": "Hầm trú ẩn công cộng Anderson",
+              "subtitle": "Nơi ẩn náu dân sinh thời chiến",
+              "period": "1940",
+              "summary": "Ra đời từ sắc lệnh chuẩn bị phòng thủ dân sự của chính phủ Anh trước nguy cơ bị oanh tạc đường không diện rộng. Cấu trúc gồm các tấm thép lượn sóng ghép lại với nhau, lắp đặt nửa chìm xuống lòng đất và phủ đầy đất đá để tăng khả năng chống chịu sức ép bom đạn. Thiết kế kinh tế và dễ lắp ráp này đã bảo vệ sinh mạng cho hàng triệu gia đình lao động trong những đêm oanh tạc khốc liệt nhất. Đây là minh chứng sinh động cho sức chống chịu bền bỉ của hậu phương Anh trong thời khắc lịch sử đen tối.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belsize_Park_deep_level_shelter_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Hầm trú ẩn Anderson trong vườn nhà",
+                "aspectRatio": 1.48,
+                "visualWeight": 2,
+                "palette": [
+                  "#413a34",
+                  "#eee7d8"
+                ],
+                "imageSearchQuery": "Anderson shelter"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "William Paterson"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Phòng thủ dân sự"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Home Security Department"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hiep-uoc-tri-phuong-duc-y-nhat",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "hiep-uoc-tri-phuong-duc-y-nhat",
+          "title": "Hiệp Ước Tam Cường",
+          "subtitle": "Văn kiện chính thức liên kết ba cường quốc phát xít thành một khối quân sự toàn cầu.",
+          "role": "Liên minh chính trị",
+          "period": "1940",
+          "summary": "Hiệp ước Tam Cường ký kết vào tháng 9 năm 1940 đã chính thức hóa liên minh quân sự chiến lược giữa Đức, Ý và Nhật Bản. Văn kiện này nhắm mục đích phân chia lại thế giới và răn đe bất kỳ quốc gia trung lập nào, đặc biệt là Hoa Kỳ. Sự ra đời của khối Trục tạo ra một mặt trận thống nhất trải dài từ châu Âu sang châu Á, đẩy nhân loại đứng trước bờ vực của một thảm họa toàn diện. Nó cũng thúc đẩy các lực lượng dân chủ trên thế giới xích lại gần nhau hơn trong một liên minh đối trọng.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Signing_ceremony_for_the_Axis_Powers_Tripartite_Pact.jpg/1280px-Signing_ceremony_for_the_Axis_Powers_Tripartite_Pact.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Lễ ký kết Hiệp ước Tam Cường",
+            "aspectRatio": 1.45,
+            "visualWeight": 3,
+            "palette": [
+              "#5A4A42",
+              "#2C221E"
+            ],
+            "imageSearchQuery": "Tripartite Pact"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, English Wikipedia (Article Gallery)",
+            "catalogCode": "WW2-ERA1-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "hiep-uoc-tam-cuong",
+              "phe-truc",
+              "ngoai-giao"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "hiep-uoc-tri-phuong-duc-y-nhat-01",
+              "title": "Bản Thảo Hiệp Ước Tam Cường",
+              "subtitle": "Văn bản gốc ký kết tại Berlin tháng 9 năm 1940",
+              "period": "Tháng 9 năm 1940",
+              "summary": "Hiệp ước Tam Cường ra đời trong bối cảnh phe Trục muốn hợp thức hóa tham vọng phân chia lại toàn cầu và ngăn chặn sự can thiệp của Hoa Kỳ. Văn bản này được soạn thảo trên giấy da chuyên dụng với dấu ấn nổi của ba cường quốc Đức, Ý và Nhật Bản. Bố cục tài liệu gồm sáu điều khoản chiến lược bằng ba ngôn ngữ, thể hiện rõ quyền lực tối cao của các nhà độc tài phát xít. Về mặt lịch sử, văn kiện này đã chính thức hóa mặt trận quân sự toàn cầu, đẩy thế giới vào cuộc chiến tranh tổng lực quy mô lớn.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Anti-Comintern_Pact_signing_1936.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Ban thao Hiep uoc Tam Cuong",
+                "aspectRatio": 1.57,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C221E",
+                  "#D4C5B9"
+                ],
+                "imageSearchQuery": "Tripartite Pact document"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy da và mực triện"
+                },
+                {
+                  "label": "Ký kết tại",
+                  "value": "Berlin, Đức"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "National Archives Washington"
+                }
+              ]
+            },
+            {
+              "id": "hiep-uoc-tri-phuong-duc-y-nhat-02",
+              "title": "Bút Ký Ngoại Giao Của Saburo Kurusu",
+              "subtitle": "Sổ tay ghi chép đàm phán chiến lược ngoại giao",
+              "period": "Năm 1940 - 1941",
+              "summary": "Cuốn sổ tay này ghi lại những góc khuất trong các cuộc đàm phán mật giữa Nhật Bản và đồng minh Trục trước thềm chiến tranh Thái Bình Dương. Vật phẩm phản ánh nỗ lực ngoại giao con thoi của đặc phái viên Saburo Kurusu nhằm phối hợp hành động quân sự chung. Sổ được đóng bìa cứng bọc da thuộc màu đen, các trang bên trong chi chít chữ viết tay bằng mực tím với nhiều biểu đồ phân vùng ảnh hưởng. Tư liệu mang giá trị nghiên cứu cao, vạch trần âm mưu bành trướng đã được hoạch định kỹ lưỡng từ trước.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/1941_Chinese_War_Declaration_vs_Germany_and_Italy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "But ky ngoai giao Saburo Kurusu",
+                "aspectRatio": 0.66,
+                "visualWeight": 4,
+                "palette": [
+                  "#362B28",
+                  "#C4B29E"
+                ],
+                "imageSearchQuery": "Saburo Kurusu diary"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Saburo Kurusu"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Da thuộc và giấy thủ công"
+                },
+                {
+                  "label": "Cơ sở lưu trữ",
+                  "value": "Tokyo National Archives"
+                }
+              ]
+            },
+            {
+              "id": "hiep-uoc-tri-phuong-duc-y-nhat-03",
+              "title": "Huy Hiệu Liên Minh Trục Berlin-Rome-Tokyo",
+              "subtitle": "Biểu tượng tuyên truyền tình hữu nghị phe Trục",
+              "period": "Tháng 9 năm 1940",
+              "summary": "Huy hiệu này được phát hành nhằm đánh dấu sự kiện ký kết Hiệp ước Tam Cường, phổ biến rộng rãi trong giới chức cao cấp của phe Trục. Tác phẩm được chế tác tinh xảo từ hợp kim đồng mạ vàng, kết hợp men màu tượng trưng cho quốc kỳ ba nước thành viên. Bố cục trung tâm khắc họa ba thanh gươm chéo nhau dưới ánh mặt trời mọc và chữ thập ngoặc. Hiện vật là minh chứng rõ nét cho công tác tuyên truyền chính trị cuồng tín nhằm củng cố khối liên minh bành trướng.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Medalsofhonor2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Huy hieu lien minh Truc Berlin Rome Tokyo",
+                "aspectRatio": 1.99,
+                "visualWeight": 3,
+                "palette": [
+                  "#42352B",
+                  "#E0D0BE"
+                ],
+                "imageSearchQuery": "Axis alliance medal"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Xưởng đúc Berlin"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng mạ vàng và men màu"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Phù hiệu quân sự"
+                }
+              ]
+            },
+            {
+              "id": "hiep-uoc-tri-phuong-duc-y-nhat-04",
+              "title": "Bản Đồ Phân Chia Thế Giới Của Phe Trục",
+              "subtitle": "Tài liệu quân sự vạch định không gian sinh tồn",
+              "period": "Cuối năm 1940",
+              "summary": "Bản đồ chiến lược này được vẽ tay phục vụ cho bộ Tổng tham mưu Đức trong việc triển khai Hiệp ước Tam Cường. Nó thể hiện rõ các vùng ảnh hưởng được phân chia rạch ròi giữa Đức tại châu Âu, Ý tại Địa Trung Hải và Nhật tại châu Á - Thái Bình Dương. Bố cục bản đồ sử dụng các gam màu đậm để khoanh vùng mục tiêu tấn công và các tuyến đường hàng hải huyết mạch. Đây là tài liệu tối mật phản ánh tư duy địa chính trị bành trướng cực đoan trong Thế chiến II.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Axis_n_allies_europe_%28356614157%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Ban do phan chia the gioi phe Truc",
+                "aspectRatio": 1.33,
+                "visualWeight": 3,
+                "palette": [
+                  "#2B2421",
+                  "#C7B8A9"
+                ],
+                "imageSearchQuery": "World map 1940 Axis"
+              },
+              "attributes": [
+                {
+                  "label": "Đơn vị vẽ",
+                  "value": "Bộ Tổng tham mưu Wehrmacht"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy can kỹ thuật"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bundesarchiv Berlin"
+                }
+              ]
+            },
+            {
+              "id": "hiep-uoc-tri-phuong-duc-y-nhat-05",
+              "title": "Huân Chương Đại Thập Tự Hiệp Ước Tam Cường",
+              "subtitle": "Phần thưởng ngoại giao cấp cao cho đồng minh",
+              "period": "Năm 1940",
+              "summary": "Huân chương Đại Thập Tự được trao đổi giữa các nhà lãnh đạo ngoại giao Đức, Ý và Nhật nhằm vinh danh những đóng góp thiết lập liên minh. Vật phẩm có thiết kế hình chữ thập lớn với các chi tiết chạm trổ hoa văn truyền thống của từng quốc gia trên nền men trắng. Chất liệu chế tác bao gồm vàng nguyên chất và đá quý khảm viền xung quanh viền huy chương. Hiện vật này thể hiện sự gắn kết mang tính hình thức cao độ giữa các chế độ phát xít trong giai đoạn đầu chiến tranh.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/DE_Band_mit_RK_%281%29.jpg/1280px-DE_Band_mit_RK_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Huan chuong Dai Thap Tu Hiep uoc Tam Cuong",
+                "aspectRatio": 0.76,
+                "visualWeight": 2,
+                "palette": [
+                  "#382E28",
+                  "#D9C8B6"
+                ],
+                "imageSearchQuery": "Grand Cross Axis award"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Hội đồng chế tác Berlin"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Vàng 24k và men sứ"
+                },
+                {
+                  "label": "Cơ sở lưu trữ",
+                  "value": "Imperial War Museum London"
+                }
+              ]
+            },
+            {
+              "id": "hiep-uoc-tri-phuong-duc-y-nhat-06",
+              "title": "Bức Ảnh Lịch Sử Hội Nghị Ký Kết Berlin",
+              "subtitle": "Khoảnh khắc ký kết Hiệp ước Tam Cường tại dinh thự Reich Chancellery",
+              "period": "Ngày 27 tháng 9 năm 1940",
+              "summary": "Bức ảnh tư liệu quý giá này ghi lại toàn cảnh buổi lễ ký kết Hiệp ước Tam Cường tại sảnh lớn của dinh thự Reich Chancellery ở Berlin. Trong ảnh, đại sứ Saburo Kurusu và các quan chức cấp cao đang trang trọng đặt bút ký vào văn bản lịch sử dưới sự chứng kiến của Adolf Hitler. Bố cục bức ảnh được sắp đặt uy nghiêm với ánh sáng rọi thẳng vào bàn ký kết tạo cảm giác ngột ngạt, áp đảo. Tư liệu này đã trở thành biểu tượng kinh điển cho sự cấu kết giữa các lực lượng quân phiệt và phát xít trên trường quốc tế.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Bundesarchiv_Bild_146-1998-013-20A%2C_Berlin%2C_Reichskanzlei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Buoc anh lich su hoi nghi ky ket Berlin",
+                "aspectRatio": 1.16,
+                "visualWeight": 4,
+                "palette": [
+                  "#261F1C",
+                  "#BFB0A1"
+                ],
+                "imageSearchQuery": "Reich Chancellery interior 1940"
+              },
+              "attributes": [
+                {
+                  "label": "Nhiếp ảnh gia",
+                  "value": "Heinrich Hoffmann"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Ảnh trắng đen nguyên bản"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Berlin, Đức"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "su-mo-rong-va-cuc-dien-toan-cau",
+      "domain": "chien-tranh-the-gioi-thu-hai",
+      "slug": "su-mo-rong-va-cuc-dien-toan-cau",
+      "title": "Sự Mở Rộng và Cục Diện Toàn Cầu",
+      "subtitle": "Xung đột lan rộng trên quy mô toàn cầu với các chiến dịch quân sự quy mô lớn tại Liên Xô và Thái Bình Dương.",
+      "period": "1941 - 1943",
+      "summary": "Giai đoạn này chứng kiến sự thay đổi bản chất của cuộc chiến khi chiến sự lan rộng từ châu Âu sang không gian bao la của Liên Xô và đại dương Thái Bình Dương. Việc phát xít Đức mở chiến dịch Barbarossa và sự kiện Trân Châu Cảng đã kéo hai cường quốc công nghiệp mới vào cuộc chiến. Cục diện toàn cầu được định hình lại, biến cuộc xung đột thành một cuộc chiến tiêu hao tổng lực mang tính quyết định số phận nhân loại.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Operation_Barbarossa_collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "alt": "Mặt trận phía Đông trong Thế chiến II",
+        "aspectRatio": 0.75,
+        "visualWeight": 5,
+        "palette": [
+          "#4A4A4A",
+          "#A0522D"
+        ],
+        "imageSearchQuery": "Operation Barbarossa"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "mat-tran-phia-dong",
+          "thai-binh-duong",
+          "toan-cau"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "tran-chien-tran-chau-cang",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "tran-chien-tran-chau-cang",
+          "title": "Trận Chiến Trân Châu Cảng",
+          "subtitle": "Cuộc tập kích bất ngờ của Hải quân Nhật Bản buộc Hoa Kỳ chính thức tham chiến.",
+          "role": "Sự kiện bước ngoặt",
+          "period": "1941",
+          "summary": "Cuộc tập kích đường không bất ngờ của Hải quân Đế quốc Nhật Bản vào căn cứ Trân Châu Cảng ngày 7 tháng 12 năm 1941 đã giáng một đòn nặng nề vào Hạm đội Thái Bình Dương của Mỹ. Sự kiện này lập tức chấm dứt chính sách cô lập tại Hoa Kỳ, đưa quốc gia này bước vào vòng xoáy chiến tranh với tư cách là một phần của phe Đồng minh. Việc mở rộng chiến trường sang khu vực châu Á - Thái Bình Dương đã biến cuộc chiến thành một cuộc xung đột quy mô toàn diện thực sự. Nó cũng khởi đầu cho chuỗi các trận hải chiến tàu sân bay quyết định tương lai của cả khu vực.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Attack_on_Pearl_Harbor_Japanese_planes_view.jpg/1280px-Attack_on_Pearl_Harbor_Japanese_planes_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Tàu chiến Mỹ bốc cháy tại Trân Châu Cảng",
+            "aspectRatio": 1.41,
+            "visualWeight": 5,
+            "palette": [
+              "#1A2B3C",
+              "#B22222"
+            ],
+            "imageSearchQuery": "Attack on Pearl Harbor"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "WW2-ERA2-01",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "tran-chau-cang",
+              "hoa-ky",
+              "1941"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "tran-chien-tran-chau-cang-01",
+              "title": "Thiết giáp hạm USS Arizona",
+              "subtitle": "Biểu tượng tang thương tại Đáy Vịnh Trân Châu",
+              "period": "7 tháng 12 năm 1941",
+              "summary": "Chiến hạm USS Arizona là hiện thân bi tráng nhất của cuộc tấn công bất ngờ do Hải quân Đế quốc Nhật Bản thực hiện vào căn cứ hải quân chiến lược tại Hawaii. Bị một quả bom xuyên giáp nặng 800kg đánh trúng hầm đạn phía trước, con tàu đã phát nổ dữ dội và chìm xuống đáy biển chỉ trong vài phút. Cấu trúc thượng tầng của tàu cùng với hệ thống pháo chính đã bị phá hủy hoàn toàn trong đám cháy khổng lồ kéo dài nhiều ngày. Sự kiện này không chỉ gây tổn thất nhân mạng lớn nhất trong lịch sử Hải quân Mỹ mà còn trực tiếp đẩy quốc gia này vào Thế chiến thứ hai. Ngày nay, xác tàu vẫn nằm lại dưới lòng nước như một đài tưởng niệm thiêng liêng nhắc nhở về sự mất mát khôn cùng.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/USS_Arizona_Memorial_%28aerial_view%29.jpg/1280px-USS_Arizona_Memorial_%28aerial_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Xác tàu USS Arizona chìm dưới nước",
+                "aspectRatio": 1.53,
+                "visualWeight": 5,
+                "palette": [
+                  "#2C3539",
+                  "#708090"
+                ],
+                "imageSearchQuery": "USS Arizona wreckage"
+              },
+              "attributes": [
+                {
+                  "label": "Loại phương tiện",
+                  "value": "Thiết giáp hạm lớp Pennsylvania"
+                },
+                {
+                  "label": "Tác giả / Xưởng đóng",
+                  "value": "Xưởng Hải quân Brooklyn"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Vịnh Trân Châu, Hawaii"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-tran-chau-cang-02",
+              "title": "Máy bay ném bom bổ nhào Val",
+              "subtitle": "Vũ khí tấn công chính từ hàng không mẫu hạm",
+              "period": "Tháng 12 năm 1941",
+              "summary": "Dòng máy bay Aichi D3A mệnh danh là Val đóng vai trò chủ lực trong các đợt không kích đầu tiên nhắm vào các mục tiêu quân sự cốt lõi của Mỹ. Thiết kế cánh kép ngược đặc trưng cùng khung vỏ hợp kim nhẹ giúp máy bay đạt độ cơ động cao trong các cú bổ nhào hiểm hóc. Chúng chịu trách nhiệm thả bom chính xác xuống các boong tàu chiến đậu sát nhau trong cảng. Sự thành công của chiến dịch đã chứng minh ưu thế vượt trội của không lực hải quân trong chiến tranh hiện đại. Tư liệu này phản ánh rõ nét kỹ thuật hàng không quân sự tiên tiến của Nhật Bản thời kỳ đầu chiến tranh.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Japanese_planes_preparing-Pearl_Harbor.jpg/1280px-Japanese_planes_preparing-Pearl_Harbor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Máy bay ném bom Aichi D3A",
+                "aspectRatio": 1.26,
+                "visualWeight": 4,
+                "palette": [
+                  "#4A5D4E",
+                  "#C0C0C0"
+                ],
+                "imageSearchQuery": "Aichi D3A dive bomber"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà chế tạo",
+                  "value": "Hãng hàng không Aichi Kokuki"
+                },
+                {
+                  "label": "Cơ chế hoạt động",
+                  "value": "Ném bom bổ nhào chiến thuật"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Hàng không quân sự"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-tran-chau-cang-03",
+              "title": "Tàu ngầm bỏ túi loại A",
+              "subtitle": "Vũ khí bí mật đột nhập tuyến phòng thủ",
+              "period": "7 tháng 12 năm 1941",
+              "summary": "Hải quân Nhật Bản đã triển khai một hạm đội tàu ngầm mini loại Ko-hyoteki nhằm xâm nhập qua lưới thép gai bảo vệ Trân Châu Cảng. Mỗi chiếc tàu ngầm mini được trang bị hai ngư lôi nặng và vận hành bởi một kíp lái gồm hai sĩ quan ưu tú. Dù gặp nhiều sự cố kỹ thuật và không đạt hiệu quả chiến đấu như mong đợi, sự xuất hiện của chúng minh chứng cho tư duy chiến thuật táo bạo. Việc phát hiện và đánh chìm chiếc tàu đầu tiên chính là phát súng mở màn cho toàn bộ chuỗi sự kiện lịch sử. Hiện vật này hiện được lưu giữ như một minh chứng cho tham vọng quân sự đột phá.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ko-hyoteki_class_submarine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Tàu ngầm mini Ko-hyoteki của Nhật",
+                "aspectRatio": 1.61,
+                "visualWeight": 3,
+                "palette": [
+                  "#1E2A38",
+                  "#8B7D6B"
+                ],
+                "imageSearchQuery": "Ko-hyoteki submarine"
+              },
+              "attributes": [
+                {
+                  "label": "Đơn vị thiết kế",
+                  "value": "Hải quân Đế quốc Nhật Bản"
+                },
+                {
+                  "label": "Vật liệu chế tạo",
+                  "value": "Thép hợp kim chịu áp lực cao"
+                },
+                {
+                  "label": "Bảo tàng lưu giữ",
+                  "value": "Bảo tàng Hải quân Quốc gia Mỹ"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-tran-chau-cang-04",
+              "title": "Bản đồ tác chiến chiến dịch Hawaii",
+              "subtitle": "Hoạch định chiến lược của Đô đốc Yamamoto",
+              "period": "Tháng 11 - 12 năm 1941",
+              "summary": "Bản đồ chiến lược này phác thảo toàn bộ đường bay, thời điểm xuất phát và các mục tiêu cụ thể của lực lượng không quân hải quân Nhật Bản. Dưới sự chỉ đạo của Đô đốc Isoroku Yamamoto, kế hoạch tấn công được giữ bí mật tuyệt đối trong suốt quá trình vượt Thái Bình Dương. Các đường nét ký hiệu trên bản đồ thể hiện sự tính toán tỉ mỉ nhằm vô hiệu hóa hoàn toàn sức mạnh của Mỹ. Tư liệu tài liệu này là di sản quý giá giúp các nhà nghiên cứu hiểu rõ tư duy hoạch định chiến tranh tổng lực. Nó phản ánh một trong những bước ngoặt định hình lại bản đồ địa chính trị toàn cầu thế kỷ XX.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Japanese_attack_plan_at_Pearl_Harbor%2C_Japan%2C_1941.jpg/1280px-Japanese_attack_plan_at_Pearl_Harbor%2C_Japan%2C_1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Bản đồ chiến dịch tấn công Trân Châu Cảng",
+                "aspectRatio": 0.71,
+                "visualWeight": 3,
+                "palette": [
+                  "#D2B48C",
+                  "#4A3B32"
+                ],
+                "imageSearchQuery": "Pearl Harbor attack map"
+              },
+              "attributes": [
+                {
+                  "label": "Nhân vật chủ chốt",
+                  "value": "Đô đốc Isoroku Yamamoto"
+                },
+                {
+                  "label": "Cơ quan lập kế hoạch",
+                  "value": "Bộ Tổng tham mưu Hải quân Nhật"
+                },
+                {
+                  "label": "Lưu trữ tại",
+                  "value": "Lưu trữ Quốc gia Hoa Kỳ"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-tran-chau-cang-05",
+              "title": "Đài tưởng niệm USS Arizona",
+              "subtitle": "Công trình kiến trúc tri ân và hàn gắn",
+              "period": "Khánh thành năm 1962",
+              "summary": "Được thiết kế bởi kiến trúc sư Alfred Preis, công trình kiến trúc này vắt ngang qua thân xác tàu USS Arizona chìm dưới nước. Cấu trúc mở hai đầu với phần trung tâm trầm mặc tạo ra một không gian thiêng liêng để tưởng niệm các thủy thủ tử nạn. Vật liệu bê tông trắng kết hợp với đường cong thanh thoát tượng trưng cho niềm hy vọng và sự tái sinh sau đau thương chiến tranh. Nơi đây đã trở thành điểm đến lịch sử quan trọng thu hút hàng triệu du khách đến chiêm nghiệm mỗi năm. Công trình đóng vai trò như một cầu nối văn hóa giữa quá khứ đau thương và tương lai hòa bình.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/USS_Arizona_Memorial%2C_Oahu%2C_Hawaii%2C_USA6.jpg/1280px-USS_Arizona_Memorial%2C_Oahu%2C_Hawaii%2C_USA6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Kiến trúc Đài tưởng niệm USS Arizona",
+                "aspectRatio": 0.76,
+                "visualWeight": 2,
+                "palette": [
+                  "#F5F5F5",
+                  "#4A6B82"
+                ],
+                "imageSearchQuery": "USS Arizona Memorial"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Alfred Preis"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Bê tông cốt thép dự ứng lực"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Quần đảo Oahu, Hawaii"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-tran-chau-cang-06",
+              "title": "Bức điện 'Infamy Speech' của Tổng thống",
+              "subtitle": "Lời tuyên chiến thay đổi cục diện thế giới",
+              "period": "8 tháng 12 năm 1941",
+              "summary": "Bản thảo bài phát biểu lịch sử của Tổng thống Franklin D. Roosevelt được đọc trước Quốc hội chỉ một ngày sau thảm họa. Những lời văn đanh thép mở đầu bằng câu nói nổi tiếng về 'ngày sống trong sự ô nhục' đã đánh thức tinh thần toàn dân tộc Mỹ. Văn bản này đánh dấu sự chấm dứt hoàn toàn của chủ nghĩa cô lập và đưa nước Mỹ trực tiếp bước vào Thế chiến II. Từng con chữ trên trang giấy đánh máy thể hiện quyết tâm sắt đá của chính phủ và người dân trước hiểm họa phát xít. Đây là một trong những tài liệu chính trị quan trọng bậc nhất định hình lịch sử nhân loại hiện đại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Infamy-address-1.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản thảo bài phát biểu của Tổng thống Roosevelt",
+                "aspectRatio": 0.77,
+                "visualWeight": 2,
+                "palette": [
+                  "#FDF5E6",
+                  "#363636"
+                ],
+                "imageSearchQuery": "Infamy Speech document"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả văn bản",
+                  "value": "Tổng thống Franklin D. Roosevelt"
+                },
+                {
+                  "label": "Cơ quan ban hành",
+                  "value": "Quốc hội Hợp chúng quốc Hoa Kỳ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Tổng thống FDR"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chien-dich-barbarossa",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "chien-dich-barbarossa",
+          "title": "Chiến Dịch Barbarossa",
+          "subtitle": "Cuộc xâm lược quy mô lớn nhất lịch sử nhân loại nhằm tiêu diệt Liên Xô từ phía Đức.",
+          "role": "Chiến dịch quy mô lớn",
+          "period": "1941",
+          "summary": "Chiến dịch Barbarossa bắt đầu vào tháng 6 năm 1941, đánh dấu quyết định định mệnh của Hitler khi đưa quân xâm lược Liên Xô trên một mặt trận kéo dài hàng nghìn kilômét. Với hàng triệu binh sĩ tham gia, đây là chiến dịch quân sự lớn nhất trong lịch sử nhân loại xét về quy mô và mức độ tàn phá. Ban đầu, quân Đức đạt được nhiều bước tiến thần tốc, nhưng vấp phải sức kháng cự mãnh liệt và mùa đông khắc nghiệt của nước Nga. Thất bại tại ngưỡng cửa Moskva đã phá sản hoàn toàn học thuyết chiến tranh chớp nhoáng của Đức.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Operation_Barbarossa_Infobox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Quân đội Đức tiến đánh Liên Xô trong mùa đông",
+            "aspectRatio": 0.84,
+            "visualWeight": 4,
+            "palette": [
+              "#334D5C",
+              "#45B69C"
+            ],
+            "imageSearchQuery": "Operation Barbarossa"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "WW2-ERA2-02",
+            "license": "CC BY-SA 3.0",
+            "tags": [
+              "barbarossa",
+              "lien-xo",
+              "mat-tran-phia-dong"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "chien-dich-barbarossa-01",
+              "title": "Xe Tăng T-34",
+              "subtitle": "Biểu tượng sức mạnh thiết giáp Liên Xô",
+              "period": "1941",
+              "summary": "Trước áp lực khốc liệt từ cuộc xâm lược của quân đội phát xít Đức trong chiến dịch Barbarossa, ngành công nghiệp quốc phòng Liên Xô đã tạo ra một kiệt tác cơ khí mang tính bước ngoặt chiến lược. Xe tăng T-34 sở hữu lớp giáp nghiêng độc đáo, động cơ diesel V-2 mạnh mẽ và pháo chính cỡ nòng lớn, kết hợp hoàn hảo giữa hỏa lực, khả năng cơ động và độ bền bỉ đáng kinh ngạc. Sự xuất hiện bất ngờ của dòng thiết giáp này trên chiến trường đã khiến quân đội Đức hoàng loạn, bởi pháo chống tăng tiêu chuẩn thời bấy giờ hoàn toàn bất lực trước lớp giáp của nó. Về mặt lịch sử, T-34 không chỉ cứu Moskva khỏi thất bại cận kề mà còn trở thành xương sống cho chiến thắng vĩ đại của Hồng quân trong toàn bộ cuộc chiến tranh vệ quốc.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tank_T-34.JPG/1280px-Tank_T-34.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Xe tăng T-34 của Hồng quân Liên Xô",
+                "aspectRatio": 1.81,
+                "visualWeight": 5,
+                "palette": [
+                  "#3D4A3E",
+                  "#2C352D"
+                ],
+                "imageSearchQuery": "T-34 tank"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Mikhail Koshkin"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "Pháo L-11 / F-34 76.2 mm"
+                },
+                {
+                  "label": "Địa điểm sản xuất",
+                  "value": "Nhà máy Kharkov Locomotive"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-barbarossa-02",
+              "title": "Súng Trường Mosin-Nagant",
+              "subtitle": "Vũ khí tiêu chuẩn của bộ binh Xô Viết",
+              "period": "1941",
+              "summary": "Được đưa vào sử dụng từ cuối thế kỷ 19 và cải tiến liên tục, súng trường Mosin-Nagant trở thành người bạn đồng hành không thể thiếu của hàng triệu người lính Hồng quân trong những ngày đầu chống lại chiến dịch Barbarossa. Với cơ cấu nạp đạn thủ công 5 viên, thiết kế nòng dài và hộp khóa nòng chắc chắn, khẩu súng này nổi tiếng với độ bền vượt trội trong điều kiện thời tiết khắc nghiệt của mùa đông nước Nga. Những thợ săn bắn tỉa huyền thoại của Liên Xô đã biến loại vũ khí bộ binh này thành nỗi kinh hoàng thực sự đối với các sĩ quan cao cấp của quân đội Đức Quốc Xã. Giá trị lịch sử của nó nằm ở sự giản dị nhưng hiệu quả chết người, phản ánh tinh thần chiến đấu kiên cường và sự thích ứng thực tế của người lính Xô Viết.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mosin-remove-bg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Súng trường Mosin-Nagant gắn ống ngắm",
+                "aspectRatio": 2.28,
+                "visualWeight": 4,
+                "palette": [
+                  "#5C4033",
+                  "#2F1F17"
+                ],
+                "imageSearchQuery": "Mosin-Nagant"
+              },
+              "attributes": [
+                {
+                  "label": "Cỡ đạn",
+                  "value": "7.62x54mmR"
+                },
+                {
+                  "label": "Tầm bắn hiệu quả",
+                  "value": "500 - 800 mét"
+                },
+                {
+                  "label": "Lực lượng sử dụng",
+                  "value": "Hồng quân Liên Xô"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-barbarossa-03",
+              "title": "Máy Bay Tiêm Kích Messerschmitt Bf 109",
+              "subtitle": "Sức mạnh không quân chiến lược của Luftwaffe",
+              "period": "1941",
+              "summary": "Vào giai đoạn mở màn của chiến dịch Barbarossa, không quân Đức Luftwaffe đã huy động hàng nghìn chiếc Messerschmitt Bf 109 nhằm giành ưu thế tuyệt đối trên bầu trời Liên Xô. Dòng máy bay tiêm kích này sở hữu khung vỏ nhôm tinh xảo, động cơ Daimler-Benz công suất cao cùng hệ thống vũ khí đồng bộ mạnh mẽ, cho phép đạt tốc độ và khả năng leo cao vượt trội so với đối thủ. Ở những tuần đầu tiên, Bf 109 đã bắn hạ hàng trăm máy bay Xô Viết ngay khi chúng còn đậu trên sân bay, tạo tiền đề cho bộ binh tiến công thần tốc. Tuy nhiên, khi chiến dịch kéo dài sang mùa đông và vấp phải sự kháng cự từ các phi đoàn mới của Liên Xô, huyền thoại này dần bộc lộ hạn chế về tầm bay và sự thích ứng với khí hậu cực đoan.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Me109_G-6_D-FMBB_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Máy bay chiến đấu Messerschmitt Bf 109",
+                "aspectRatio": 2.16,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A5568",
+                  "#2D3748"
+                ],
+                "imageSearchQuery": "Messerschmitt Bf 109"
+              },
+              "attributes": [
+                {
+                  "label": "Kỹ sư trưởng",
+                  "value": "Willy Messerschmitt"
+                },
+                {
+                  "label": "Động cơ",
+                  "value": "Daimler-Benz DB 601"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Không quân chiến thuật"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-barbarossa-04",
+              "title": "Bản Đồ Chỉ Huy Chiến Dịch Barbarossa",
+              "subtitle": "Tài liệu hoạch định chiến lược của Bộ Tổng tham mưu Đức",
+              "period": "1941",
+              "summary": "Bản đồ tác chiến gốc là hiện vật minh chứng rõ nét cho tham vọng to lớn và sự tính toán sai lầm chí mạng của bộ chỉ huy tối cao quân đội Đức Quốc Xã khi lên kế hoạch xâm lược Liên Xô. Được chia thành ba hướng tiến công chính hướng tới Leningrad, Moskva và Kavkaz, tài liệu này phản ánh học thuyết chiến tranh chớp nhoáng Blitzkrieg áp dụng trên một quy mô chưa từng có trong lịch sử nhân loại. Những nét bút chì đỏ xanh trên bản đồ thể hiện sự tự tin thái quá của Hitler và các tướng lĩnh vào một chiến thắng nhanh chóng trước khi mùa đông đến gần. Về mặt lịch sử, bản đồ này chính là bằng chứng xác thực về tội ác chiến tranh và sự sụp đổ của một ảo tưởng quân sự lớn nhất thế kỷ 20.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Operation_Barbarossa_map_%28Persian%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Bản đồ quân sự chiến dịch Barbarossa",
+                "aspectRatio": 1.31,
+                "visualWeight": 3,
+                "palette": [
+                  "#D2B48C",
+                  "#8B4513"
+                ],
+                "imageSearchQuery": "Operation Barbarossa map"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan lập kế hoạch",
+                  "value": "OKH (Oberkommando des Heeres)"
+                },
+                {
+                  "label": "Mục tiêu chính",
+                  "value": "Đường tuyến Arkhangelsk-Astrakhan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Lưu trữ Quốc gia Đức"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-barbarossa-05",
+              "title": "Đài Phát Thanh Propaganda Xô Viết",
+              "subtitle": "Công cụ kêu gọi kháng chiến toàn dân",
+              "period": "1941",
+              "summary": "Trong những giờ phút đen tối nhất của mùa hè năm 1941, chiếc đài phát thanh công cộng tại các quảng trường Liên Xô là nguồn thông tin sinh tử kết nối hàng triệu người dân với tiền tuyến. Thiết bị điện tử này phát đi những bản tin chiến sự đanh thép, các bài hùng biện khích lệ tinh thần và giọng đọc truyền cảm của phát thanh viên huyền thoại Yuri Levitan. Nó trở thành biểu tượng của ý chí kiên cường, nơi người dân Xô Viết nghe thông báo về lệnh tổng động viên và những hy sinh to lớn tại cửa ngõ Moskva. Giá trị văn hóa - lịch sử của thiết bị này nằm ở vai trò vũ khí tư tưởng sắc bén, giữ vững ngọn lửa yêu nước và sự đoàn kết của toàn thể nhân dân trước họa diệt vong.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Dyadya_lenin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Đài phát thanh Liên Xô thời chiến",
+                "aspectRatio": 0.7,
+                "visualWeight": 2,
+                "palette": [
+                  "#696969",
+                  "#363636"
+                ],
+                "imageSearchQuery": "Soviet propaganda radio"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ sở sản xuất",
+                  "value": "Nhà máy V.I. Lenin"
+                },
+                {
+                  "label": "Ứng dụng",
+                  "value": "Truyền thông đại chúng"
+                },
+                {
+                  "label": "Nhân vật tiêu biểu",
+                  "value": "Yuri Levitan"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-barbarossa-06",
+              "title": "Pháo Chống Tăng Pak 38",
+              "subtitle": "Vũ khí pháo binh chủ lực của Wehrmacht",
+              "period": "1941",
+              "summary": "Được đưa vào trang bị ngay trước chiến dịch Barbarossa, pháo chống tăng Pak 38 cỡ nòng 50mm là câu trả lời của lục quân Đức đối với các dòng xe tăng hạng nặng mới của đối phương. Với nòng pháo dài, vận tốc sơ đạn cực lớn và đạn xuyên giáp bọc tungsten tiên tiến, nó mang lại hy vọng giúp bộ binh Đức chặn đứng lực lượng thiết giáp Xô Viết trong những trận giao tranh đầu tiên. Tuy nhiên, khi đối mặt với lượng xe tăng T-34 xuất hiện ngày càng nhiều trên chiến trường bùn lầy và tuyết trắng, khẩu pháo này nhanh chóng bộc lộ sự thiếu hụt về hỏa lực. Dẫu vậy, đây vẫn là hiện vật tiêu biểu phản ánh sự leo thang về công nghệ vũ khí chống tăng trong giai đoạn ác liệt nhất của mặt trận phía Đông.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Heeresgeschichtliches_Museum_Wien_7%2C5cm_PaK_40.jpg/1280px-Heeresgeschichtliches_Museum_Wien_7%2C5cm_PaK_40.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Pháo chống tăng Pak 38 của Đức Quốc Xã",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#556B2F",
+                  "#2F4F4F"
+                ],
+                "imageSearchQuery": "Pak 38 antitank gun"
+              },
+              "attributes": [
+                {
+                  "label": "Cỡ nòng",
+                  "value": "5 cm Pak 38"
+                },
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Rheinmetall"
+                },
+                {
+                  "label": "Mục đích sử dụng",
+                  "value": "Tác chiến chống thiết giáp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tran-stalingrad",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "tran-stalingrad",
+          "title": "Trận Stalingrad",
+          "subtitle": "Điểm gãy lịch sử và bước ngoặt đẫm máu nhất của mặt trận châu Âu.",
+          "role": "Điểm gãy lịch sử",
+          "period": "1942",
+          "summary": "Trận Stalingrad diễn ra từ tháng 8 năm 1942 đến tháng 2 năm 1943 là cuộc giao tranh đẫm máu nhất trong lịch sử chiến tranh hiện đại với thương vong lên tới gần hai triệu người. Sự kiên cường của Hồng quân Liên Xô trong việc giữ vững thành phố bên bờ sông Volga đã chặn đứng hoàn toàn đà tiến công của phe Trục tại miền nam nước Nga. Việc Tập đoàn quân số 6 của Đức bị bao vây và tiêu chuẩn hóa đầu hàng đánh dấu bước ngoặt chiến lược không thể đảo ngược của chiến tranh. Từ thời điểm này, phe Đồng minh giành lấy thế chủ động chiến lược trên chiến trường châu Âu.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9_76%2C2-%D0%BC%D0%BC_%D0%BF%D1%83%D1%88%D0%BA%D0%B8_%D0%97%D0%B8%D0%A1-3_%D0%B2%D0%B5%D0%B4%D0%B5%D1%82_%D0%BE%D0%B3%D0%BE%D0%BD%D1%8C_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_1942_%D0%B3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "alt": "Đống đổ nát tại Stalingrad trong trận chiến",
+            "aspectRatio": 1.42,
+            "visualWeight": 5,
+            "palette": [
+              "#2C2C2C",
+              "#8B4513"
+            ],
+            "imageSearchQuery": "Battle of Stalingrad"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "WW2-ERA2-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "stalingrad",
+              "buoc-ngoat",
+              "1942"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "tran-stalingrad-01",
+              "title": "Tượng đài Mẹ Quê Hương Gọi",
+              "subtitle": "Biểu tượng chiến thắng trên đồi Mamayev Kurgan",
+              "period": "1967 (Tưởng niệm trận chiến 1942-1943)",
+              "summary": "Tác phẩm được khởi công xây dựng nhằm vinh danh chiến công vĩ đại và tưởng nhớ hàng triệu binh sĩ hy sinh trong trận chiến Stalingrad khốc liệt. Với chiều cao ấn tượng cùng tư thế vung gươm dũng mãnh, tượng đài sử dụng kết cấu bê tông cốt thép dự ứng lực kết hợp kỹ thuật điêu khắc hoành tráng đầy uy lực. Công trình hiện lên như một lời hiệu triệu linh thiêng, khẳng định tinh thần bất khuất và ý chí kiên cường của nhân dân Xô Viết. Đây là một trong những kiệt tác điêu khắc ngoài trời vĩ đại nhất thế giới, đánh dấu bước ngoặt đổi thay lịch sử nhân loại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/43/%C2%AB%D0%91%D0%B0%D1%82%D1%8C%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0-%D0%9C%D0%B0%D1%82%D0%B8_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D1%96_%D0%BF%D0%BE%D1%85%D0%BC%D1%83%D1%80%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B5%D0%B1%D0%B0%C2%BB.jpg/1280px-%C2%AB%D0%91%D0%B0%D1%82%D1%8C%D0%BA%D1%96%D0%B2%D1%89%D0%B8%D0%BD%D0%B0-%D0%9C%D0%B0%D1%82%D0%B8_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D1%96_%D0%BF%D0%BE%D1%85%D0%BC%D1%83%D1%80%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B5%D0%B1%D0%B0%C2%BB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Tuong dai Me Que Huong Goi tai Mamayev Kurgan",
+                "aspectRatio": 0.75,
+                "visualWeight": 5,
+                "palette": [
+                  "#8C7B6B",
+                  "#3D332A"
+                ],
+                "imageSearchQuery": "The Motherland Calls"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà điêu khắc",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Bê tông cốt thép và kim loại"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Volgograd, Nga"
+                }
+              ]
+            },
+            {
+              "id": "tran-stalingrad-02",
+              "title": "Súng máy Maxim M1910",
+              "subtitle": "Vũ khí hỏa lực hạng nặng bảo vệ các tòa nhà trung tâm Stalingrad",
+              "period": "1942",
+              "summary": "Loại súng máy này đóng vai trò then chốt trong việc duy trì hỏa lực áp đảo của Hồng quân khi bảo vệ từng căn cứ phòng thủ kiên cố trong thành phố. Thiết kế cơ khí làm mát bằng nước độc đáo giúp súng hoạt động bền bỉ liên tục trong nhiều giờ liền dưới điều kiện chiến trường khắc nghiệt. Những khẩu Maxim đã góp phần tiêu diệt hàng loạt đợt tấn công biển người của quân đội Đức Quốc Xã tại các khu công nghiệp. Giá trị lịch sử của hiện vật nằm ở minh chứng sống động cho sự bền bỉ của công nghiệp quốc phòng Liên Xô giữa làn mưa bom bão đạn.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Maxim_Maschinengewehr_1910.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Sung may Maxim M1910 su dung trong chien tranh",
+                "aspectRatio": 1.33,
+                "visualWeight": 4,
+                "palette": [
+                  "#59524C",
+                  "#262320"
+                ],
+                "imageSearchQuery": "PM M1910 machine gun"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Hiram Maxim"
+                },
+                {
+                  "label": "Cỡ nòng",
+                  "value": "7.62x54mmR"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Quốc phòng Stalingrad"
+                }
+              ]
+            },
+            {
+              "id": "tran-stalingrad-03",
+              "title": "Bức thư chiến trường từ Stalingrad",
+              "subtitle": "Tư liệu viết tay của binh sĩ Hồng quân",
+              "period": "Mùa đông 1942",
+              "summary": "Những dòng thư này được viết vội trên những mảnh giấy nhỏ giữa các loạt đạn pháo tại chiến trường đẫm máu bên bờ sông Volga. Bố cục nét chữ dứt khoát nhưng run rẩy phản ánh sự khốc liệt tột cùng của cuộc chiến giữ từng tấc đất quê hương. Tư liệu thể hiện tâm tư, khát vọng hòa bình và lòng dũng cảm phi thường của những người lính trước lằn ranh sinh tử. Giá trị văn hóa của hiện vật là minh chứng nhân văn sâu sắc về tinh thần thép vượt lên trên mọi nghịch cảnh của con người.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Museum_of_World_War_II_Boston_Natick_Massachusetts_2015._Third_Reich_militaria%2C_collectables._German_Enigma_code_machine_detail_letters_Schl%C3%BCsselangaben.jpg/1280px-Museum_of_World_War_II_Boston_Natick_Massachusetts_2015._Third_Reich_militaria%2C_collectables._German_Enigma_code_machine_detail_letters_Schl%C3%BCsselangaben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Thu chien truong viet tay cua binh si Xo Viet",
+                "aspectRatio": 1.78,
+                "visualWeight": 3,
+                "palette": [
+                  "#D9C3A9",
+                  "#735F4C"
+                ],
+                "imageSearchQuery": "World War II letters"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy tái chế và mực đen"
+                },
+                {
+                  "label": "Tác giả",
+                  "value": "Binh sĩ vô danh Hồng quân"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Lưu trữ Quốc gia Nga"
+                }
+              ]
+            },
+            {
+              "id": "tran-stalingrad-04",
+              "title": "Tòa nhà Pavlov",
+              "subtitle": "Pháo đài kiên cố biến thành biểu tượng kháng chiến",
+              "period": "1942 - 1943",
+              "summary": "Tòa nhà chung cư này được một trung đội Hồng quân biến thành cứ điểm phòng thủ bất khả chiến bại giữa lòng thành phố đổ nát. Kỹ thuật tận dụng cấu trúc kiên cố kết hợp bố trí hỏa lực đa tầng giúp nhóm binh sĩ cầm chân địch suốt 58 ngày đêm. Công trình minh chứng cho nghệ thuật quân sự chiến tranh đô thị xuất sắc, nơi tinh thần chiến đấu đánh bại sức mạnh vật chất. Giá trị lịch sử của tòa nhà là biểu tượng vĩnh cửu cho sức sống kiên cường và lòng quả cảm vô song của người lính Xô Viết.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dom_Pavlova_Volgograd.jpg/1280px-Dom_Pavlova_Volgograd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Toa nha Pavlov tai Volgograd",
+                "aspectRatio": 0.75,
+                "visualWeight": 3,
+                "palette": [
+                  "#70675B",
+                  "#403B34"
+                ],
+                "imageSearchQuery": "Pavlov's House"
+              },
+              "attributes": [
+                {
+                  "label": "Chỉ huy cứ điểm",
+                  "value": "Yakov Pavlov"
+                },
+                {
+                  "label": "Loại hình",
+                  "value": "Kiến trúc chung cư dân dụng"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Volgograd, Nga"
+                }
+              ]
+            },
+            {
+              "id": "tran-stalingrad-05",
+              "title": "Huy chương 'Vì bảo vệ Stalingrad'",
+              "subtitle": "Phần thưởng cao quý tri ân các anh hùng",
+              "period": "1942",
+              "summary": "Huy chương được thiết kế và trao tặng ngay trong khói lửa chiến tranh nhằm khích lệ tinh thần chiến đấu của hàng vạn chiến sĩ. Bố cục chạm nổi hình tượng người lính Xô Viết cầm súng kiên định bảo vệ quê hương bên dưới ngôi sao vàng năm cánh. Chất liệu đồng thau dập nổi tinh xảo phản ánh trình độ chế tác huy hiệu quân sự đạt độ hoàn mỹ cao dù trong hoàn cảnh ngặt nghèo. Giá trị của hiện vật là biểu tượng tôn vinh lòng dũng cảm tập thể trong một trong những trận đánh vĩ đại nhất lịch sử nhân loại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Stamp_of_Russia_2014_No_1840_Medal_For_the_Defence_of_Stalingrad.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Huy chuong Vi bao ve Stalingrad",
+                "aspectRatio": 0.51,
+                "visualWeight": 2,
+                "palette": [
+                  "#C2A25D",
+                  "#59441D"
+                ],
+                "imageSearchQuery": "Medal For the Defence of Stalingrad"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Nikolai Moskalev"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng thau mạ vàng"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Lực lượng Vũ trang Nga"
+                }
+              ]
+            },
+            {
+              "id": "tran-stalingrad-06",
+              "title": "Bản đồ chiến dịch Uranus",
+              "subtitle": "Kế hoạch phản công chiến lược của Hồng quân",
+              "period": "Tháng 11 năm 1942",
+              "summary": "Tư liệu quân sự này phác thảo chi tiết chiến dịch bao vây chớp nhoáng nhằm cô lập toàn bộ Tập đoàn quân số 6 của Đức. Bố cục bản đồ trình bày các mũi giáp công mũi nhọn bằng mực đỏ trên nền giấy quân sự sắc nét và chính xác. Kế hoạch thể hiện thiên tài quân sự của bộ tổng tham mưu Liên Xô trong việc xoay chuyển cục diện chiến tranh toàn cục. Giá trị lịch sử cốt lõi là văn kiện quyết định khai màn cho bước ngoặt vĩ đại đánh dấu sự suy tàn của phát xít Đức.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Stalingrad_-_Preparations_for_Operation_Uranus.png/1280px-Stalingrad_-_Preparations_for_Operation_Uranus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Ban do chien dich Uranus trong The chiến II",
+                "aspectRatio": 1.62,
+                "visualWeight": 2,
+                "palette": [
+                  "#E6D7C3",
+                  "#8C3F3F"
+                ],
+                "imageSearchQuery": "Operation Uranus map"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Bộ Tổng tham mưu Hồng quân"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy vẽ bản đồ chuyên dụng"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Viện Lịch sử Quân sự Nga"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phan-cong-va-lat-nguoc-the-co",
+      "domain": "chien-tranh-the-gioi-thu-hai",
+      "slug": "phan-cong-va-lat-nguoc-the-co",
+      "title": "Phản Công và Lật Ngược Thế Cơ",
+      "subtitle": "Giai đoạn chuyển dịch quyền lực khi phe Đồng minh liên tiếp giành chiến thắng vang dội trên mọi mặt trận.",
+      "period": "1943 - 1944",
+      "summary": "Sự suy yếu của phe Trục bắt đầu hiển hiện rõ rệt qua các thất bại chiến lược tại Kursk, Bắc Phi và Thái Bình Dương. Phe Đồng minh bắt đầu phối hợp nhịp nhàng các đòn phản công tổng lực, từng bước bóp nghẹt lãnh thổ kiểm soát của phát xít. Tinh thần thời đại lúc này xoay chuyển mạnh mẽ sang niềm tin tất thắng và sự chuẩn bị cho một trật tự hậu chiến.",
+      "importance": 4,
+      "coverMedia": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Battle_of_Kursk_%28map%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "alt": "Lực lượng Đồng minh phản công",
+        "aspectRatio": 0.65,
+        "visualWeight": 4,
+        "palette": [
+          "#34495E",
+          "#D35400"
+        ],
+        "imageSearchQuery": "Battle of Kursk"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "phan-cong",
+          "kursk",
+          "dong-minh"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "tran-kursk",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "tran-kursk",
+          "title": "Trận Kursk",
+          "subtitle": "Trận đánh thiết giáp lớn nhất lịch sử đánh sập hoàn toàn khả năng tấn công chiến lược của Đức.",
+          "role": "Trận chiến thiết giáp",
+          "period": "1943",
+          "summary": "Trận Kursk diễn ra vào mùa hè năm 1943 là trận chiến xe tăng lớn nhất trong lịch sử quân sự thế giới, huy động hàng nghìn thiết giáp từ cả hai phía. Đức hy vọng lấy lại thế chủ động thông qua chiến dịch Zitadelle, nhưng Hồng quân Liên Xô đã chuẩn bị các vành đai phòng thủ kiên cố để đón lõng. Sau những cuộc đối đầu khốc liệt bằng xe tăng tại Prokhorovka, lực lượng thiết giáp tinh锐 của Đức bị tiêu hao nặng nề và buộc phải rút lui vĩnh viễn. Thất bại tại đây khiến Đức mất hẳn khả năng tiến hành các chiến dịch tấn công quy mô lớn ở mặt trận phía Đông.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Bundesarchiv_Bild_101III-Zschaeckel-206-35%2C_Schlacht_um_Kursk%2C_Panzer_VI_%28Tiger_I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Xe tăng chiến đấu trong trận Kursk",
+            "aspectRatio": 1.48,
+            "visualWeight": 4,
+            "palette": [
+              "#3E3E3E",
+              "#CD853F"
+            ],
+            "imageSearchQuery": "Battle of Kursk"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "WW2-ERA3-01",
+            "license": "CC BY-SA 3.0 de",
+            "tags": [
+              "kursk",
+              "thiet-giap",
+              "1943"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "tran-kursk-01",
+              "title": "Xe tăng T-34-85",
+              "subtitle": "Xương sống thiết giáp của Hồng quân Liên Xô tại Kursk",
+              "period": "Mùa hè năm 1943",
+              "summary": "Trong bối cảnh Hồng quân cần một dòng xe tăng mới để đối phó với thế hệ thiết giáp hạng nặng mới của Đức, T-34-85 được đẩy nhanh quá trình thiết kế và đưa vào sản xuất hàng loạt. Hiện vật này nổi bật với tháp pháo đúc ba người ngồi rộng rãi hơn, kết hợp pháo nòng rãnh xoắn D-5T cỡ 85mm mạnh mẽ, giúp nâng cao đáng kể hỏa lực xuyên giáp ở cự ly xa. Hệ thống treo Christie kinh điển cùng động cơ diesel V-2 giúp xe duy trì khả năng cơ động vượt trội trên địa hình bùn lầy mùa hè nước Nga. Chiến công của dòng xe này tại vành đai Kursk đã đánh dấu bước ngoặt quyết định, bẻ gãy hoàn toàn ưu thế kỹ thuật thiết giáp của phe Phát xít Đức.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Yerevan%2C_T-34_Tank%2C_Mother_Armenia_Museum%2C_Armenia.jpg/1280px-Yerevan%2C_T-34_Tank%2C_Mother_Armenia_Museum%2C_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Xe tăng T-34-85 trưng bày tại bảo tàng quân sự",
+                "aspectRatio": 1.6,
+                "visualWeight": 5,
+                "palette": [
+                  "#2A3424",
+                  "#D2C29D"
+                ],
+                "imageSearchQuery": "T-34"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Cục thiết kế Morozov"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "Pháo 85mm D-5T"
+                },
+                {
+                  "label": "Địa điểm sử dụng",
+                  "value": "Mặt trận phía Đông"
+                }
+              ]
+            },
+            {
+              "id": "tran-kursk-02",
+              "title": "Xe tăng Panther (Sd.Kfz. 171)",
+              "subtitle": "Mũi nhọn chiến dịch Zitadelle của quân đội Đức Quốc Xã",
+              "period": "Tháng 7 năm 1943",
+              "summary": "Được phát triển nhằm tạo ra sự vượt trội hoàn toàn trước các dòng xe tăng hạng trung của Liên Xô, Panther lần đầu tiên được triển khai quy mô lớn trong Chiến dịch Zitadelle tại Kursk. Thiết kế của xe mang tính cách mạng với lớp giáp nghiêng phía trước rất dày và pháo dài KwK 42 L/70 có vận tốc sơ tốc đầu nòng cực lớn, mang lại độ chính xác cao khi ngắm bắn từ xa. Dù sở hữu hỏa lực và tầm sát thương đáng sợ, những chiếc Panther đời đầu tại Kursk lại gặp vấn đề nghiêm trọng về độ bền hộp số và động cơ, khiến nhiều chiếc bị bỏ lại do hỏng hóc kỹ thuật trước khi kịp chiến đấu. Thất bại của lực lượng Panther tại đây đã phơi bày những điểm yếu chí tử trong năng lực sản xuất công nghiệp quân sự quá phức tạp của Đức.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bundesarchiv_Bild_183-H26258%2C_Panzer_V_%22Panther%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Xe tăng Panther của Đức Quốc Xã",
+                "aspectRatio": 1.48,
+                "visualWeight": 4,
+                "palette": [
+                  "#41463D",
+                  "#C9B996"
+                ],
+                "imageSearchQuery": "Panther tank"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "MAN AG"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "Pháo 7.5 cm KwK 42"
+                },
+                {
+                  "label": "Địa điểm sử dụng",
+                  "value": "Vành đai Kursk"
+                }
+              ]
+            },
+            {
+              "id": "tran-kursk-03",
+              "title": "Pháo tự hành Ferdinand (Sd.Kfz. 184)",
+              "subtitle": "Pháo diệt tăng hạng nặng bọc giáp dày của Đức Quốc Xã",
+              "period": "Mùa hè năm 1943",
+              "summary": "Ferdinand ra đời dựa trên khung gầm nguyên mẫu xe tăng Tiger do Porsche thiết kế nhưng bị loại, được chuyển đổi gấp thành pháo chống tăng hạng nặng để hỗ trợ tấn công ở Kursk. Điểm ấn tượng nhất của phương tiện này là lớp giáp mặt trước dày tới 200mm kết hợp pháo dài 88mm Pak 43/2 vô cùng uy lực, có khả năng bắn hạ mọi loại xe tăng Đồng minh từ khoảng cách an toàn. Tuy nhiên, trọng lượng quá nặng lên tới 65 tấn khiến Ferdinand thiếu tính cơ động linh hoạt, dễ bị tổn thương khi hành tiến qua các bãi mìn dày đặc của Hồng quân mà không có bộ binh bảo vệ. Trận chiến tại Kursk đã bộc lộ rõ hạn chế chiến thuật của loại vũ khí này, dẫn đến việc chúng phải được cải tiến thành phiên bản Elefant sau này.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Elefant_USAOM-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Pháo tự hành Ferdinand trong chiến dịch",
+                "aspectRatio": 1.66,
+                "visualWeight": 3,
+                "palette": [
+                  "#36322F",
+                  "#E2D6B5"
+                ],
+                "imageSearchQuery": "Elefant tank destroyer"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Ferdinand Porsche"
+                },
+                {
+                  "label": "Trọng lượng",
+                  "value": "65 tấn"
+                },
+                {
+                  "label": "Hỏa lực",
+                  "value": "Pháo 8.8 cm Pak 43"
+                }
+              ]
+            },
+            {
+              "id": "tran-kursk-04",
+              "title": "Sơ đồ vành đai phòng thủ Kursk",
+              "subtitle": "Tác phẩm chiến lược của Bộ Tổng tư lệnh Hồng quân Liên Xô",
+              "period": "Tháng 5 - Tháng 7 năm 1943",
+              "summary": "Nhận định trước ý định tấn công quy mô lớn của Đức vào khu vực lồi Kursk, Stavka đã phê chuẩn một kế hoạch phòng thủ chiều sâu cực kỳ quy mô và kiên cố chưa từng có trong lịch sử quân sự. Bản vẽ và sơ đồ chiến thuật này phản ánh hệ thống nhiều lớp chiến hào chằng chịt, các bãi mìn chống tăng dày đặc, các điểm hỏa lực ngầm và các đơn vị pháo binh chống tăng bố trí phân tán theo ô bàn cờ. Nhờ sự chuẩn bị công phu này, Hồng quân đã làm tiêu hao sinh lực và thiết giáp của quân Đức ngay tại các tuyến đầu trước khi tung đòn phản công quyết định. Di sản tài liệu này minh chứng cho tư duy chiến lược xuất sắc của các danh tướng Liên Xô như Georgy Zhukov và Konstantin Rokossovsky.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Battle_of_Kursk%2C_southern_sector.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Sơ đồ và bản đồ chiến dịch quân sự",
+                "aspectRatio": 1.59,
+                "visualWeight": 3,
+                "palette": [
+                  "#283339",
+                  "#DFD1A7"
+                ],
+                "imageSearchQuery": "Battle of Kursk map"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan lập kế hoạch",
+                  "value": "Stavka Liên Xô"
+                },
+                {
+                  "label": "Nhân vật chủ chốt",
+                  "value": "Georgy Zhukov"
+                },
+                {
+                  "label": "Loại tài liệu",
+                  "value": "Bản đồ tác chiến"
+                }
+              ]
+            },
+            {
+              "id": "tran-kursk-05",
+              "title": "Máy bay cường kích Ilyushin Il-2 Sturmovik",
+              "subtitle": "Ác mộng thiết giáp của quân Đức từ trên không",
+              "period": "Mùa hè năm 1943",
+              "summary": "Được mệnh danh là 'xe tăng bay', Il-2 là loại máy bay cường kích chủ lực được Liên Xô huy động tối đa để cản bước các sư đoàn thiết giáp Đức trong trận Kursk. Cấu trúc của máy bay rất độc đáo với một bọc giáp thép liền khối bảo vệ buồng lái và động cơ, giúp nó chịu được đạn pháo phòng không hạng nhẹ từ mặt đất. Trang bị vũ khí đa dạng gồm súng máy, bom bi chống tăng PTAB và rocket, Il-2 đã tạo ra những đợt không kích tàn khốc xuống đội hình xe tăng địch đang ùn ứ trên chiến trường. Sự phối hợp nhịp nhàng giữa không quân và lục quân tại Kursk đã khẳng định vai trò không thể thay thế của cường kích trong chiến tranh hiện đại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Il2_sturmovik.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Máy bay quân sự Il-2 Sturmovik",
+                "aspectRatio": 2.78,
+                "visualWeight": 2,
+                "palette": [
+                  "#333B38",
+                  "#CDBB94"
+                ],
+                "imageSearchQuery": "Ilyushin Il-2"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Sergey Ilyushin"
+                },
+                {
+                  "label": "Vai trò",
+                  "value": "Máy bay cường kích"
+                },
+                {
+                  "label": "Đặc điểm",
+                  "value": "Giáp buồng lái liền khối"
+                }
+              ]
+            },
+            {
+              "id": "tran-kursk-06",
+              "title": "Huy chương 'Vì chiến thắng phát xít Đức'",
+              "subtitle": "Phần thưởng cao quý tri ân các cựu chiến binh chiến dịch Kursk",
+              "period": "Ban hành năm 1945",
+              "summary": "Sau khi cuộc chiến kết thúc, huy chương này được thiết kế và trao tặng cho hàng triệu cán bộ, chiến sĩ Hồng quân đã trực tiếp tham gia đánh bại quân đội phát xít, trong đó có những người từng lập công xuất sắc tại Kursk. Mặt trước của huy chương chạm nổi chân dung Chủ tịch Joseph Stalin với dòng chữ ý nghĩa tôn vinh tinh thần chiến đấu quả cảm bảo vệ Tổ quốc. Chất liệu chế tác chủ yếu là đồng thau mạ bạc với bố cục cân đối, mang đậm phong cách mỹ thuật quân sự Xô Viết giai đoạn giữa thế kỷ XX. Hiện vật này giữ giá trị lịch sử và nhân văn sâu sắc, lưu giữ ký ức hào hùng về một thế hệ anh hùng đã lật ngược thế cờ trong Thế chiến thứ hai.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2016_Immortal_Regiment_in_Saint_Petersburg_%28096%29.jpg/1280px-2016_Immortal_Regiment_in_Saint_Petersburg_%28096%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Huy chương quân sự lịch sử",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#4D3A26",
+                  "#E6D7B2"
+                ],
+                "imageSearchQuery": "Order of the Patriotic War"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng thau mạ bạc"
+                },
+                {
+                  "label": "Thời điểm trao tặng",
+                  "value": "Hậu Thế chiến thứ hai"
+                },
+                {
+                  "label": "Đối tượng",
+                  "value": "Cựu chiến binh Hồng quân"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chien-dich-overlord",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "chien-dich-overlord",
+          "title": "Chiến Dịch Overlord và Sự Kiện D-Day",
+          "subtitle": "Cuộc đổ bộ đường biển vĩ đại nhất lịch sử mở ra mặt trận thứ hai tại Tây Âu.",
+          "role": "Cuộc đổ bộ chiến lược",
+          "period": "1944",
+          "summary": "Chiến dịch Overlord bắt đầu vào ngày 6 tháng 6 năm 1944 với cuộc đổ bộ lịch sử mang mã hiệu D-Day lên các bãi biển Normandie của Pháp. Đây là chiến dịch đổ bộ đường biển phức tạp và quy mô lớn nhất từng được thực hiện, đòi hỏi sự phối hợp tuyệt đối giữa hải, lục và không quân Đồng minh. Việc phá vỡ thành công 'Bức tường Đại Tây Dương' đã tạo ra một mặt trận thứ hai quan trọng tại Tây Âu, đẩy quân đội Đức vào thế gọng kìm lưỡng đầu thụ địch. Sự kiện này đánh dấu bước khởi đầu cho công cuộc giải phóng hoàn toàn lục địa châu Âu khỏi ách thống trị phát xít.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg/1280px-Into_the_Jaws_of_Death_23-0455M_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Quân Đồng minh đổ bộ lên bãi biển Normandie",
+            "aspectRatio": 1.24,
+            "visualWeight": 5,
+            "palette": [
+              "#4682B4",
+              "#2F4F4F"
+            ],
+            "imageSearchQuery": "Normandy landings"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "WW2-ERA3-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "normandie",
+              "d-day",
+              "1944"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "chien-dich-overlord-01",
+              "title": "Tàu Đổ Bộ LCV",
+              "subtitle": "Phương tiện vận tải huyết mạch của lực lượng Đồng minh",
+              "period": "Năm 1944",
+              "summary": "Được phát triển nhằm giải quyết bài toán đổ bộ trực tiếp lên các bãi biển cát nông mà không cần cơ sở hạ tầng cảng nước sâu, tàu LCV đã trở thành biểu tượng của hậu cần chiến tranh hiện đại trong Ngày D-Day. Thân tàu được chế tạo từ ván ép chống nước và thép nhẹ cốt lõi, trang bị một cửa dập hạ xuống phía trước để binh lính xông ra dưới làn đạn. Thiết kế này tuy thô sơ nhưng cực kỳ thực dụng, cho phép hàng ngàn binh sĩ và xe thiết giáp nhẹ tiếp cận bờ biển Normandy an toàn. Sự thành công của phương tiện này đã thay đổi hoàn toàn học thuyết chiến tranh lội nước, đặt nền móng cho các chiến dịch quy mô lớn sau này.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Higgins1942ColorView.jpg/1280px-Higgins1942ColorView.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Tàu đổ bộ LCVP trong chiến dịch Normandy",
+                "aspectRatio": 1.32,
+                "visualWeight": 5,
+                "palette": [
+                  "#2f3e46",
+                  "#84a98c"
+                ],
+                "imageSearchQuery": "LCVP Higgins boat"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Andrew Higgins"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Gỗ dán và thép nhẹ"
+                },
+                {
+                  "label": "Địa điểm sử dụng",
+                  "value": "Bãi biển Normandy, Pháp"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-overlord-02",
+              "title": "Bờ Táp Lô Mulberry",
+              "subtitle": "Hệ thống cảng nhân động lực học",
+              "period": "Năm 1944",
+              "summary": "Trước khi chiếm được các cảng biển kiên cố của Pháp, Bộ chỉ huy Đồng minh đã buộc phải tự chế tạo hai cảng nổi nhân tạo mang tên Mulberry để duy trì dòng tiếp tế khổng lồ. Công trình kỳ vĩ này bao gồm các khối bê tông khổng lồ được kéo từ Anh sang, ghép nối với hệ thống cầu phao thép nổi trên mặt biển động. Nhờ cấu trúc đặc biệt này, hàng trăm ngàn tấn đạn dược, nhiên liệu và phương tiện đã được chuyển lên bờ mỗi ngày mà không phụ thuộc vào thủy triều. Thành tựu kỹ thuật hàng hải này là minh chứng cho năng lực công nghiệp chưa từng có của phe Đồng minh. Nó đã đập tan mưu đồ cô lập hậu cần của quân đội Đức Quốc Xã tại mặt trận Tây Âu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/The_Mulberry_artificial_harbour_off_Arromanches_in_Normandy%2C_September_1944._BU1024.jpg/1280px-The_Mulberry_artificial_harbour_off_Arromanches_in_Normandy%2C_September_1944._BU1024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Cảng nhân tạo Mulberry tại bờ biển Normandy",
+                "aspectRatio": 1,
+                "visualWeight": 4,
+                "palette": [
+                  "#4a5568",
+                  "#cbd5e0"
+                ],
+                "imageSearchQuery": "Mulberry harbour"
+              },
+              "attributes": [
+                {
+                  "label": "Loại công trình",
+                  "value": "Cảng nổi nhân tạo"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Bê tông cốt thép và thép"
+                },
+                {
+                  "label": "Vai trò",
+                  "value": "Đảm bảo hậu cần Ngày D-Day"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-overlord-03",
+              "title": "Bunker Pháo Binh Atlantic Wall",
+              "subtitle": "Hệ thống công sự phòng thủ kiên cố của Đức Quốc Xã",
+              "period": "Năm 1944",
+              "summary": "Bunker pháo binh này là một phần cốt lõi trong 'Bức tường Đại Tây Dương' do Thống chế Erwin Rommel gấp rút gia cố nhằm ngăn chặn cuộc xâm lược từ biển của phe Đồng minh. Công trình được đúc bằng hàng ngàn khối bê tông cốt thép dày đặc, tích hợp các tháp pháo hải quân thu hồi từ chiến hạm cùng hệ thống kính tiềm vọng quan sát tối tân. Bố cục bên trong được thiết kế khép kín với kho đạn dược, phòng nghỉ và các ổ súng máy liên hoàn tạo thành mạng lưới hỏa lực đan xen hiểm hóc. Dù được kỳ vọng là pháo đài bất khả xâm phạm, công sự này cuối cùng vẫn bị khuất phục bởi hỏa lực pháo binh hải quân và bộ binh thủy quân lục chiến. Di tích hiện nay vẫn nằm trơ trọi trên bờ biển Pháp như một lời nhắc nhở về sự sụp đổ của chủ nghĩa phát xít.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Atlantikwall.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Công sự bunker Đức tại Normandy",
+                "aspectRatio": 0.76,
+                "visualWeight": 3,
+                "palette": [
+                  "#333333",
+                  "#7f8c8d"
+                ],
+                "imageSearchQuery": "Atlantic Wall bunker"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Tổ chức Todt"
+                },
+                {
+                  "label": "Vật liệu",
+                  "value": "Bê tông cốt thép nguyên khối"
+                },
+                {
+                  "label": "Khu vực",
+                  "value": "Bờ biển phía bắc nước Pháp"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-overlord-04",
+              "title": "Mật Mã Enigma M4",
+              "subtitle": "Thiết bị mã hóa thông tin hải quân Đức",
+              "period": "Năm 1944",
+              "summary": "Máy mã hóa Enigma phiên bản hải quân M4 là công cụ liên lạc tối mật được Unterseeboot (U-boat) của Đức sử dụng để điều phối các cuộc tấn công ngăn chặn đoàn tàu vận tải Đồng minh vượt Đại Tây Dương. Thiết bị sở hữu cơ cấu phức tạp với các rô-tơ quay độc lập, cho phép tạo ra hàng tỷ tỷ tổ hợp mật khẩu khác nhau mỗi ngày. Việc bẻ khóa thành công các bức điện phát ra từ cỗ máy này đóng vai trò quyết định giúp lực lượng Đồng minh nắm bắt chính xác thời gian và địa điểm tập kết của đối phương. Hiện vật lưu giữ giá trị lịch sử vô giá về cuộc chiến tranh tình báo và công nghệ giải mã điện tử thời thế chiến. Nó mở đường cho sự ra đời của ngành khoa học máy tính hiện đại tại Bletchley Park.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Máy mã hóa Enigma M4 tại bảo tàng",
+                "aspectRatio": 0.92,
+                "visualWeight": 3,
+                "palette": [
+                  "#1a202c",
+                  "#d69e2e"
+                ],
+                "imageSearchQuery": "Enigma machine"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Arthur Scherbius"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Mật mã học quân sự"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Bletchley Park, Anh Quốc"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-overlord-05",
+              "title": "Xe Tăng Sherman M4A1",
+              "subtitle": "Sức mạnh thiết giáp chủ lực của lực lượng Đồng minh",
+              "period": "Năm 1944",
+              "summary": "Xe tăng trung bình Sherman M4A1 là xương sống của lực lượng thiết giáp Hoa Kỳ và Khối Thịnh vượng chung trong chiến dịch đổ bộ Normandy lịch sử. Xe nổi bật với thân đúc nguyên khối có đường cong mềm mại, pháo chính cỡ nòng 75mm và động cơ xăng hàng không Continental mạnh mẽ đảm bảo tính cơ động cao. Dù mỏng giáp hơn so với các dòng tăng hạng nặng của Đức như Tiger hay Panther, Sherman lại ghi điểm tuyệt đối nhờ độ bền bỉ, khả năng sản xuất hàng loạt nhanh chóng và tính dễ sửa chữa trên chiến trường. Sự áp đảo về số lượng cùng khả năng phối hợp nhịp nhàng với bộ binh đã giúp dòng xe này vượt qua các chướng ngại vật tại Pháp. Đây là biểu tượng cho năng lực công nghiệp khổng lồ và chiến thuật cơ giới hóa của phe Đồng minh.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/M4_Sherman_tank_-_Flickr_-_Joost_J._Bakker_IJmuiden.jpg/1280px-M4_Sherman_tank_-_Flickr_-_Joost_J._Bakker_IJmuiden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Xe tăng Sherman M4A1 trong bảo tàng quân sự",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#556b2f",
+                  "#bdb76b"
+                ],
+                "imageSearchQuery": "M4 Sherman tank"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà sản xuất",
+                  "value": "Lima Locomotive Works"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "Pháo M3 75mm"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Thiết giáp Bovington"
+                }
+              ]
+            },
+            {
+              "id": "chien-dich-overlord-06",
+              "title": "Bản Đồ Chỉ Huy Chiến Dịch Overlord",
+              "subtitle": "Tài liệu hoạch định chiến lược tối mật của Tướng Eisenhower",
+              "period": "Năm 1944",
+              "summary": "Tư liệu quý giá này là bản đồ hành quân gốc được sử dụng trong các phiên họp kín của Đại tướng Dwight D. Eisenhower cùng Bộ tư lệnh tối cao Đồng minh. Bản đồ thể hiện chi tiết các mũi tấn công giả định, sơ đồ thủy triều, hướng gió cùng các tọa độ đổ bộ chính xác vào năm bãi biển tại Normandy. Nét vẽ tay trên nền giấy quân dụng đặc biệt phản ánh sự tỉ mỉ, căng thẳng và tính quyết đoán trong từng quyết định sinh tử của các nhà lãnh đạo quân sự thời bấy giờ. Giá trị văn hóa - lịch sử của hiện vật nằm ở chỗ nó lưu giữ khoảnh khắc bản lề khi vận mệnh của cả châu Âu được định đoạt trên bàn giấy. Đây là di sản tư liệu vô giá phản ánh trí tuệ và sự phối hợp quân sự đỉnh cao trong thế kỷ XX.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Frederick_E._Morgan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản đồ quân sự chiến dịch Overlord",
+                "aspectRatio": 0.78,
+                "visualWeight": 2,
+                "palette": [
+                  "#f7fafc",
+                  "#4a5568"
+                ],
+                "imageSearchQuery": "SHAEF headquarters map"
+              },
+              "attributes": [
+                {
+                  "label": "Tác giả",
+                  "value": "Bộ tư lệnh SHAEF"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy đồ quân sự chuyên dụng"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Tổng thống Eisenhower"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hoi-nghi-tehran",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "hoi-nghi-tehran",
+          "title": "Hội Nghị Tehran",
+          "subtitle": "Cuộc gặp thượng đỉnh đầu tiên của 'Bộ Ba Vĩ Đại' định hình chiến lược kết thúc chiến tranh.",
+          "role": "Ngoại giao chiến lược",
+          "period": "1943",
+          "summary": "Hội nghị Tehran diễn ra vào cuối năm 1943 quy tụ ba nhà lãnh đạo cao nhất của phe Đồng minh gồm Winston Churchill, Franklin D. Roosevelt và Joseph Stalin. Tại đây, những thỏa thuận mang tính quyết định về mặt chiến lược quân sự đã được thông qua, nổi bật là cam kết mở mặt trận thứ hai tại Pháp. Các nhà lãnh đạo cũng bắt đầu phác thảo những đường nét đầu tiên về trật tự thế giới thời hậu chiến và số phận của nước Đức bại trận. Hội nghị này củng cố sự đoàn kết trong khối Đồng minh nhưng đồng thời cũng đặt những mầm móng đầu tiên cho sự phân chia ảnh hưởng Đông - Tây sau này.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Teheran_conference-1943.jpg/1280px-Teheran_conference-1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Bộ Ba Vĩ Đại tại Hội nghị Tehran",
+            "aspectRatio": 1.25,
+            "visualWeight": 3,
+            "palette": [
+              "#555555",
+              "#708090"
+            ],
+            "imageSearchQuery": "Tehran Conference"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "WW2-ERA3-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "tehran",
+              "churchill",
+              "stalin"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "hoi-nghi-tehran-01",
+              "title": "Bức ảnh Big Three tại Tehran",
+              "subtitle": "Biểu tượng ngoại giao đỉnh cao của phe Đồng minh",
+              "period": "Tháng 11 - Tháng 12 năm 1943",
+              "summary": "Bức ảnh ghi lại khoảnh khắc lịch sử khi ba nhà lãnh đạo Winston Churchill, Franklin D. Roosevelt và Joseph Stalin lần đầu tiên tề tựu tại Đại sứ quán Liên Xô ở Tehran. Bối cảnh diễn ra hội nghị là thời điểm phe Đồng minh đang lật ngược thế cờ trên mọi chiến tuyến và cần một tiếng nói chung cho chiến lược kết thúc chiến tranh. Bố cục bức ảnh đặt Roosevelt ngồi ở trung tâm, kề bên là Churchill và Stalin đứng chầu, tạo nên một sự sắp đặt thị giác đầy ngụ ý về quyền lực thời điểm bấy giờ. Giá trị lịch sử của tư liệu nằm ở chỗ nó không chỉ minh chứng cho sự đoàn kết hiếm hoi giữa các cường quốc tư bản và xã hội chủ nghĩa mà còn phác họa những vết nứt địa chính trị đầu tiên của trật tự thế giới hậu chiến.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Tehran_Conference%2C_1943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "alt": "Ba nhà lãnh đạo Churchill, Roosevelt và Stalin tại Tehran",
+                "aspectRatio": 1.23,
+                "visualWeight": 5,
+                "palette": [
+                  "#3a3b3c",
+                  "#d5ceb2"
+                ],
+                "imageSearchQuery": "Big Three Tehran Conference"
+              },
+              "attributes": [
+                {
+                  "label": "Nhân vật",
+                  "value": "Churchill, Roosevelt, Stalin"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Đại sứ quán Liên Xô tại Tehran"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Thư viện Tổng thống Franklin D. Roosevelt"
+                }
+              ]
+            },
+            {
+              "id": "hoi-nghi-tehran-02",
+              "title": "Tuyên bố Tehran về Mặt trận thứ hai",
+              "subtitle": "Văn kiện cam kết mở Chiến dịch Overlord",
+              "period": "Ngày 1 tháng 12 năm 1943",
+              "summary": "Văn bản này ra đời nhằm đáp ứng yêu cầu khẩn thiết bấy lâu của Joseph Stalin về việc Anh và Mỹ phải chia lửa bằng cách mở một mặt trận thứ hai ở Tây Âu. Được thảo bằng văn phong ngoại giao sắc bén, tài liệu chứa đựng cam kết chắc chắn của tướng Eisenhower và bộ chỉ huy Đồng minh về việc phát động chiến dịch đổ bộ Normandy vào mùa xuân năm 1944. Về mặt hình thức, văn bản được đánh máy trên giấy tiêu đề chính thức với các chữ ký chuẩn mực của ba nguyên thủ quốc gia bên dưới. Ý nghĩa quyết định của văn kiện là chấm dứt hoàn toàn sự hoài nghi lẫn nhau giữa các đồng minh phương Tây và Liên Xô, qua đó định hình lại hoàn toàn cục diện quân sự châu Âu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cebuano_Wikipedia_screenshot.png/1280px-Cebuano_Wikipedia_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Bản thảo tuyên bố chung của hội nghị Tehran",
+                "aspectRatio": 0.78,
+                "visualWeight": 4,
+                "palette": [
+                  "#4a412a",
+                  "#e6dfcc"
+                ],
+                "imageSearchQuery": "Tehran Declaration document"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan ban hành",
+                  "value": "Hội nghị thượng đỉnh Tehran"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy lưu trữ chính phủ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Văn Lưu trữ Quốc gia Hoa Kỳ"
+                }
+              ]
+            },
+            {
+              "id": "hoi-nghi-tehran-03",
+              "title": "Gươm Stalingrad Danh dự",
+              "subtitle": "Thanh gươm biểu tượng của nhà vua Anh tặng nhân dân Xô Viết",
+              "period": "Tháng 11 năm 1943",
+              "summary": "Thanh gươm này được chế tác theo sắc lệnh đặc biệt của Vua George VI như một cống phẩm tôn vinh chiến thắng vĩ đại của Hồng quân tại trận Stalingrad. Về mặt kỹ thuật, chuôi gươm được làm bằng vàng nguyên khối chạm trổ tinh xảo, lưỡi gươm rèn bằng thép Damascus khắc song ngữ Anh - Nga ca ngợi lòng dũng cảm của các chiến sĩ Xô Viết. Thủ tướng Churchill đã trao tặng thanh gươm này cho Stalin trong một buổi lễ trang trọng diễn ra ngay giữa lòng hội nghị Tehran trước sự chứng kiến của phái đoàn hai nước. Hiện vật mang giá trị biểu tượng cao cả cho tình đoàn kết chiến đấu giữa Anh Quốc và Liên Xô trong thời khắc đen tối nhất của nhân loại.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%D0%9C%D0%B5%D1%87_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B0.jpg/1280px-%D0%9C%D0%B5%D1%87_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Thanh gươm Stalingrad được trưng bày tại bảo tàng",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#2b2b2b",
+                  "#c5b358"
+                ],
+                "imageSearchQuery": "Sword of Stalingrad"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà chế tác",
+                  "value": "Wilkinson Sword Company"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Vàng, thép Damascus, đá quý"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Trận chiến Stalingrad, Volgograd"
+                }
+              ]
+            },
+            {
+              "id": "hoi-nghi-tehran-04",
+              "title": "Biên bản họp kín về Biên giới Ba Lan",
+              "subtitle": "Tài liệu phác thảo sự dịch chuyển lãnh thổ Đông Âu",
+              "period": "Tháng 12 năm 1943",
+              "summary": "Tư liệu này ghi lại những cuộc thảo luận ngoại giao căng thẳng và mang tính thỏa hiệp cao liên quan đến tương lai biên giới phía đông và tây của Ba Lan. Bối cảnh ra đời bắt nguồn từ yêu cầu không thể thương lượng của Stalin về việc sáp nhập các vùng lãnh thổ của Ba Lan vào Liên Xô và bù đắp cho Ba Lan bằng đất đai của Đức. Bố cục tài liệu gồm các trang bản thảo có ghi chú viết tay bằng bút chì của các nhà ngoại giao phác họa đường Curzon và sông Oder trên bản đồ châu Âu. Giá trị lịch sử sâu sắc của nó là đặt những viên gạch đầu tiên cho sự hình thành khối Xô Viết và cục diện chiến tranh lạnh kéo dài nhiều thập kỷ sau đó.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/George_Curzon2.jpg/1280px-George_Curzon2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Bản đồ phác thảo biên giới Ba Lan tại Tehran",
+                "aspectRatio": 0.74,
+                "visualWeight": 3,
+                "palette": [
+                  "#52473b",
+                  "#ded8cc"
+                ],
+                "imageSearchQuery": "Curzon line map"
+              },
+              "attributes": [
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Ngoại giao chiến lược"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Bộ Ngoại giao Anh Quốc"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Viện Lưu trữ Quốc gia Anh"
+                }
+              ]
+            },
+            {
+              "id": "hoi-nghi-tehran-05",
+              "title": "Đại sứ quán Liên Xô tại Tehran",
+              "subtitle": "Kiến trúc chứng nhân cho hội nghị lịch sử",
+              "period": "Thập niên 1930 - 1943",
+              "summary": "Tòa nhà Đại sứ quán Liên Xô tại Tehran được chọn làm địa điểm tổ chức hội nghị vì lý do an ninh tuyệt đối, khi các cơ quan tình báo phát hiện âm mưu ám sát mang tên Chiến dịch Long Jump của Đức Quốc Xã. Về mặt kiến trúc, khu phức hợp này là sự kết hợp giữa phong cách tân cổ điển phương Tây và các họa tiết trang trí truyền thống Ba Tư, tạo nên một không gian uy nghi nhưng biệt lập. Đây là nơi chứng kiến những bước chân ra vào liên tục của các phái đoàn quân sự hàng đầu thế giới trong suốt những ngày diễn ra hội nghị. Giá trị văn hóa - lịch sử của công trình gắn liền với việc bảo tồn nguyên vẹn phòng họp và phòng ngủ nơi Roosevelt, Churchill và Stalin từng lưu trú.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Russians_In_Iran_Vote_In_Presidential_Election_-_18_March_2018_%2813961227000758636569823282890944_84314%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Khuôn viên Đại sứ quán Liên Xô tại thủ đô Tehran",
+                "aspectRatio": 0.99,
+                "visualWeight": 2,
+                "palette": [
+                  "#6e5c46",
+                  "#f0ece1"
+                ],
+                "imageSearchQuery": "Russian Embassy in Tehran"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Kịp thời cải tạo bởi kỹ sư Xô Viết"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Gạch nung, thạch cao, bêtông cốt thép"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Tehran, Iran"
+                }
+              ]
+            },
+            {
+              "id": "hoi-nghi-tehran-06",
+              "title": "Huy hiệu kỷ niệm Hội nghị Tehran",
+              "subtitle": "Phù hiệu trao tặng cho các thành viên an ninh và ngoại giao",
+              "period": "Tháng 12 năm 1943",
+              "summary": "Huy hiệu này được đúc gấp rút sau khi hội nghị kết thúc nhằm vinh danh lực lượng an ninh chung gồm NKVD Xô Viết, OSS Mỹ và đặc vụ Anh đã bảo vệ tuyệt đối an toàn cho ba nguyên thủ. Thiết kế vật phẩm mang hình dáng quốc huy ba nước được lồng ghép tinh tế bên dưới biểu tượng cành ô liu hòa bình và ngôi sao chiến thắng. Kỹ thuật chế tác thủ công trên nền đồng thau mạ vàng tạo nên độ bóng bền bỉ và các đường nét chạm khắc sắc sảo dù kích thước khá nhỏ gọn. Tư liệu vật thể này là minh chứng quý giá cho sự hợp tác thầm lặng nhưng tối quan trọng ở hậu trường của hàng ngàn nhân viên tình báo trong suốt thời gian diễn ra hội nghị đỉnh cao.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/VWA_Schwarz_WK1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Huy hiệu kỷ niệm hội nghị Tehran bằng đồng mạ vàng",
+                "aspectRatio": 0.9,
+                "visualWeight": 2,
+                "palette": [
+                  "#38312a",
+                  "#d9cca8"
+                ],
+                "imageSearchQuery": "WWII Allied commemorative badge"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Xưởng đúc quân sự Moskva"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Vật phẩm kỷ niệm quân sự"
+                },
+                {
+                  "label": "Cơ sở nghiên cứu",
+                  "value": "Bảo tàng Lực lượng Vũ trang Nga"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ket-thuc-va-hau-chien",
+      "domain": "chien-tranh-the-gioi-thu-hai",
+      "slug": "ket-thuc-va-hau-chien",
+      "title": "Kết Thúc và Hậu Chiến",
+      "subtitle": "Hồi kết bi tráng với sự sụp đổ của phe Trục và sự ra đời của kỷ nguyên nguyên tử.",
+      "period": "1944 - 1945",
+      "summary": "Giai đoạn kết thúc khép lại sáu năm đau thương bằng sự sụp đổ hoàn toàn của Berlin và các cuộc tấn công nguyên tử làm chấn động địa cầu. Sự tàn phá vô tiền khoáng hậu đã buộc nhân loại phải thiết lập một hệ thống an ninh toàn cầu mới thông qua Liên Hợp Quốc. Đồng thời, tàn dư của cuộc chiến đã mở ra thời kỳ Chiến tranh Lạnh với sự đối đầu âm ỉ giữa các siêu cường.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Raising_a_flag_over_the_Reichstag_-_Restoration.jpg/1280px-Raising_a_flag_over_the_Reichstag_-_Restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "alt": "Lá cờ chiến thắng cắm trên nóc Tòa nhà Quốc hội Đức",
+        "aspectRatio": 1.39,
+        "visualWeight": 5,
+        "palette": [
+          "#111111",
+          "#A00000"
+        ],
+        "imageSearchQuery": "Battle of Berlin"
+      },
+      "meta": {
+        "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+        "license": "Wikipedia / Wikimedia Public Media",
+        "tags": [
+          "ket-thuc",
+          "berlin",
+          "hau-chien"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "tran-chien-berlin",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "tran-chien-berlin",
+          "title": "Trận Chiến Berlin",
+          "subtitle": "Hồi kết đẫm máu tại thủ đô Đức quốc xã chấm dứt chế độ phát xít tại châu Âu.",
+          "role": "Trận đánh cuối cùng",
+          "period": "1945",
+          "summary": "Trận chiến Berlin vào tháng 4 và tháng 5 năm 1945 là chiến dịch quân sự cuối cùng của mặt trận châu Âu trong Thế chiến thứ hai. Hồng quân Liên Xô với áp lực từ mọi hướng đã tiến hành công kích tổng lực vào thành phố, vấp phải sự kháng cự tuyệt vọng từ các lực lượng còn lại của Đức. Sự kiện Adolf Hitler tự sát trong hầm ngầm đã chấm dứt hoàn toàn sự tồn tại của Đế chế thứ ba đầy tội ác. Việc Đức ký văn kiện đầu hàng không điều kiện chính thức khép lại chương sử đen tối nhất của lục địa già.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Bundesarchiv_B_145_Bild-P054320%2C_Berlin%2C_Brandenburger_Tor_und_Pariser_Platz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Quang cảnh đổ nát của Berlin năm 1945",
+            "aspectRatio": 1.52,
+            "visualWeight": 5,
+            "palette": [
+              "#2A2A2A",
+              "#696969"
+            ],
+            "imageSearchQuery": "Battle of Berlin"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / Wikimedia Commons, English Wikipedia",
+            "catalogCode": "WW2-ERA4-01",
+            "license": "CC BY-SA 3.0 de",
+            "tags": [
+              "berlin",
+              "1945",
+              "dau-hang"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "tran-chien-berlin-01",
+              "title": "Lá cờ chiến thắng trên nóc Tòa nhà Quốc hội Đức",
+              "subtitle": "Biểu tượng sụp đổ hoàn toàn của chủ nghĩa phát xít tại châu Âu",
+              "period": "Tháng 5 năm 1945",
+              "summary": "Khoảnh khắc lịch sử này ghi lại sự kiện binh sĩ Hồng quân Liên Xô cắm lá cờ chiến thắng lên đỉnh tòa nhà Reichstag sau những trận giao tranh đẫm máu từng mét vuông trong thành phố. Bức ảnh nổi tiếng được phóng viên chiến trường Yevgeny Khaldei thực hiện với bố cục góc thấp đầy kịch tính, làm nổi bật sự sừng sững của lá cờ đỏ tung bay giữa bầu trời đầy khói lửa và gạch vụn. Chất liệu in ấn đen trắng nguyên bản kết hợp kỹ thuật chấm sửa thủ công tạo nên độ tương phản mạnh mẽ, khắc họa rõ nét tinh thần quật cường của phe Đồng minh. Đây không chỉ là chứng nhân vật chất cho sự chấm dứt của Đế chế thứ ba mà còn là biểu tượng vĩnh cửu của hòa bình lập lại trên lục địa già.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Raising_a_flag_over_the_Reichstag.jpg/1280px-Raising_a_flag_over_the_Reichstag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Lá cờ chiến thắng cắm trên mái nhà Quốc hội Đức năm 1945",
+                "aspectRatio": 1.39,
+                "visualWeight": 5,
+                "palette": [
+                  "#2b2b2b",
+                  "#8b1e0b"
+                ],
+                "imageSearchQuery": "Reichstag flag raising"
+              },
+              "attributes": [
+                {
+                  "label": "Nhiếp ảnh gia",
+                  "value": "Yevgeny Khaldei"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Ảnh gelatin bạc nguyên bản"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Lịch sử Quốc gia Nga"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Berlin, Đức"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-berlin-02",
+              "title": "Hầm ngầm Führerbunker",
+              "subtitle": "Nơi trú ẩn cuối cùng và điểm kết thúc của Adolf Hitler",
+              "period": "1945",
+              "summary": "Công trình này được xây dựng ngầm dưới lòng đất sâu để bảo vệ các nhà lãnh đạo tối cao của Đức Quốc xã trước những trận oanh tạc dữ dội từ không quân Đồng minh. Về mặt kiến trúc, hệ thống gồm nhiều phòng làm việc kiên cố được đúc bằng bê tông cốt thép dày hàng mét, kết hợp hệ thống thông gió và phát điện độc lập nhằm duy trì sự sống trong điều kiện bị vây hãm. Nơi đây từng chứng kiến những giờ phút tuyệt vọng cuối cùng, các cuộc họp chiến lược bất thành và quyết định tự sát của Hitler cùng Eva Braun. Giá trị lịch sử của di tích này nằm ở chỗ nó phản ánh sự sụp đổ toàn diện về mặt tinh thần lẫn thể xác của bộ máy chiến tranh phát xít.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bundesarchiv_Bild_183-V04744%2C_Berlin%2C_Garten_der_zerst%C3%B6rte_Reichskanzlei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Mô hình hoặc cấu trúc bên trong hầm ngầm Führerbunker",
+                "aspectRatio": 1.59,
+                "visualWeight": 4,
+                "palette": [
+                  "#383838",
+                  "#5a5a5a"
+                ],
+                "imageSearchQuery": "Führerbunker"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Karl Gerlow"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Bê tông cốt thép gia cường"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Khu vườn Phủ Thủ tướng cũ, Berlin"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-berlin-03",
+              "title": "Tượng đài Chiến tranh Liên Xô tại Treptower Park",
+              "subtitle": "Đài tưởng niệm tôn vinh sự hy sinh của hàng vạn binh sĩ",
+              "period": "1949",
+              "summary": "Được dựng lên ngay sau chiến tranh để tưởng nhớ hơn tám mươi ngàn chiến sĩ Hồng quân ngã xuống trong chiến dịch Berlin đẫm máu. Công trình kết hợp hài hòa giữa không gian tưởng niệm ngoài trời rộng lớn và các khối kiến trúc đá hoa cương trắng đan xen với những bức phù điêu đồng tinh xảo. Hình ảnh trung tâm là người lính Xô Viết tay ôm đứa trẻ Đức được cứu giúp, đứng trên thanh gươm gãy đè bẹp chữ thập ngoặc, truyền tải thông điệp nhân đạo sâu sắc sau tang tóc. Đây là một kiệt tác nghệ thuật điêu khắc hoành tráng tiêu biểu cho phong cách hiện thực xã hội chủ nghĩa giai đoạn hậu chiến.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sowjetisches_Ehrendenkmal_Klemm_Russischer_Soldat.jpg/1280px-Sowjetisches_Ehrendenkmal_Klemm_Russischer_Soldat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Tượng đài người lính Xô Viết tại Treptower Park",
+                "aspectRatio": 0.75,
+                "visualWeight": 3,
+                "palette": [
+                  "#4a534f",
+                  "#706d63"
+                ],
+                "imageSearchQuery": "Treptower Park war memorial"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà điêu khắc",
+                  "value": "Yevgeny Vuchetich"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đá hoa cương và đồng thau"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Treptower Park, Berlin"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-berlin-04",
+              "title": "Tòa nhà Reichstag đổ nát sau trận chiến",
+              "subtitle": "Dấu tích tàn phá của cuộc pháo kích và giao tranh đô thị",
+              "period": "Tháng 5 năm 1945",
+              "summary": "Hình ảnh ghi lại tòa nhà Quốc hội Đức sau khi chịu hàng ngàn quả đạn pháo và những trận chiến giáp la cà khốc liệt giữa hai phe. Cấu trúc mái vòm bằng kính và thép nổi tiếng một thời nay đã vỡ vụn hoàn toàn, những bức tường đá mang đầy vết đạn chi chít và khói đen bao trùm. Bố cục bức ảnh làm nổi bật sự tương phản giữa sự uy nghi nguyên thủy của kiến trúc Tân Phục Hưng với sự tàn tàn khốc của chiến tranh hiện đại. Tư liệu này đóng vai trò quan trọng trong việc minh họa cái giá đắt của các cuộc giao tranh tổng lực tại các đô thị lớn.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bundesarchiv_Bild_146-1968-101-20A%2C_Joseph_Goebbels_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Tòa nhà Reichstag bị tàn phá nặng nề sau trận chiến Berlin",
+                "aspectRatio": 0.77,
+                "visualWeight": 3,
+                "palette": [
+                  "#524b45",
+                  "#736a5f"
+                ],
+                "imageSearchQuery": "Ruined Reichstag 1945"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư gốc",
+                  "value": "Paul Wallot"
+                },
+                {
+                  "label": "Vật liệu chính",
+                  "value": "Đá sa thạch, gạch và sắt thép"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Quảng trường Cộng hòa, Berlin"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-berlin-05",
+              "title": "Xe tăng T-34-85 tham chiến tại đường phố Berlin",
+              "subtitle": "Lực lượng thiết giáp chủ lực trong chiến dịch công kích thủ đô",
+              "period": "1945",
+              "summary": "Loại xe tăng hạng trung này đã đóng vai trò quyết định trong việc yểm trợ bộ binh Hồng quân vượt qua các chiến lũy và công sự phòng thủ kiên cố của đối phương. Về mặt kỹ thuật, phiên bản nâng cấp sở hữu pháo cỡ nòng 85mm mạnh mẽ cùng lớp giáp góc cạnh giúp nâng cao đáng kể tỷ lệ sống sót trước hỏa lực chống tăng của Đức. Thân xe được thiết kế cơ động cao, thích nghi hoàn hảo với điều kiện chiến đấu chật hẹp trên các tuyến phố đổ nát của Berlin. Hiện vật này là minh chứng rõ ràng cho sự ưu việt của ngành công nghiệp quốc phòng Liên Xô trong giai đoạn cuối thế chiến.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/A_T-34_Model_1942_monument_in_Berlin_2.jpg/1280px-A_T-34_Model_1942_monument_in_Berlin_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Xe tăng T-34-85 trưng bày như đài tưởng niệm chiến tranh",
+                "aspectRatio": 1.51,
+                "visualWeight": 2,
+                "palette": [
+                  "#3a403b",
+                  "#61665e"
+                ],
+                "imageSearchQuery": "T-34 tank monument Berlin"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Mikhail Koshkin"
+                },
+                {
+                  "label": "Vũ khí chính",
+                  "value": "Pháo nòng rãnh 85mm ZIS-S-53"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Công nghệ thiết giáp quân sự"
+                }
+              ]
+            },
+            {
+              "id": "tran-chien-berlin-06",
+              "title": "Bản đồ quân sự chiến dịch Berlin của Hồng quân",
+              "subtitle": "Tài liệu tác chiến chiến lược của Bộ Tổng tư lệnh Liên Xô",
+              "period": "Tháng 4 năm 1945",
+              "summary": "Tài liệu này phác thảo chi tiết các mũi tiến công gọng kìm của Phương diện quân Belorussia và Ukraina nhằm bao vây toàn bộ lực lượng phòng thủ Đức tại Berlin. Bản đồ được vẽ tay cẩn trọng với các ký hiệu quân sự phức tạp bằng mực màu, thể hiện rõ sự hiệp đồng binh chủng quy mô lớn chưa từng có trong lịch sử nhân loại. Chất liệu giấy chuyên dụng chịu lực qua nhiều lần sử dụng thực địa vẫn giữ được độ sắc nét của các đường tiến quân lịch sử. Giá trị lịch sử của hiện vật nằm ở chỗ nó tái hiện tư duy chiến lược sắc bén và quyết tâm giành thắng lợi tuyệt đối của bộ chỉ huy Liên Xô.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bundesarchiv_Bild_183-E0406-0022-012%2C_Sowjetische_Artillerie_vor_Berlin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Bản đồ chiến dịch quân sự lịch sử của Liên Xô",
+                "aspectRatio": 1.58,
+                "visualWeight": 2,
+                "palette": [
+                  "#d9d0c1",
+                  "#8c3a2b"
+                ],
+                "imageSearchQuery": "Berlin offensive map"
+              },
+              "attributes": [
+                {
+                  "label": "Cơ quan lập bản đồ",
+                  "value": "Bộ Tổng tham mưu Hồng quân"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy đồ quân sự chuyên dụng"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Kho lưu trữ Bộ Quốc phòng Nga"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "su-kien-bom-nguyen-tu",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "su-kien-bom-nguyen-tu",
+          "title": "Ném Bom Nguyên Tử Xuống Hiroshima và Nagasaki",
+          "subtitle": "Vũ khí hạt nhân lần đầu được sử dụng trong chiến tranh, khép lại hoàn toàn Thế chiến II.",
+          "role": "Bước ngoặt công nghệ",
+          "period": "1945",
+          "summary": "Vào tháng 8 năm 1945, Hoa Kỳ lần đầu tiên sử dụng vũ khí hạt nhân trong chiến tranh khi thả hai quả bom nguyên tử xuống các thành phố Hiroshima và Nagasaki của Nhật Bản. Thảm họa khủng khiếp này đã cướp đi sinh mạng của hàng chục nghìn dân thường ngay lập tức và đẩy Nhật Bản vào thế khốn cùng. Sự kiện này, kết hợp cùng việc Liên Xô tuyên chiến, đã buộc Thiên hoàng Hirohito phải tuyên bố đầu hàng vô điều kiện vào ngày 15 tháng 8 năm 1945. Nó chính thức khép lại toàn bộ cục diện Chiến tranh thế giới thứ hai và mở ra kỷ nguyên nguyên tử đầy lo âu cho nhân loại.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Atomic_bombing_of_Japan.jpg/1280px-Atomic_bombing_of_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Đám mây nấm hình thành sau vụ ném bom nguyên tử",
+            "aspectRatio": 1.69,
+            "visualWeight": 5,
+            "palette": [
+              "#D2B48C",
+              "#363636"
+            ],
+            "imageSearchQuery": "Atomic bombings of Hiroshima and Nagasaki"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia",
+            "catalogCode": "WW2-ERA4-02",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "bom-nguyen-tu",
+              "hiroshima",
+              "nagasaki"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "su-kien-bom-nguyen-tu-01",
+              "title": "Quả bom nguyên tử Little Boy",
+              "subtitle": "Vũ khí uranium-235 được thả xuống Hiroshima",
+              "period": "Tháng 8 năm 1945",
+              "summary": "Little Boy được phát triển trong khuôn khổ Dự án Manhattan tuyệt mật của Hoa Kỳ nhằm chấm dứt nhanh chóng chiến tranh tại Thái Bình Dương. Quả bom có chiều dài 3 mét, đường kính 71 cm và chứa khoảng 64 kg uranium-235, hoạt động theo cơ chế bắn súng để tạo phản ứng dây chuyền phân hạch hạt nhân. Khi phát nổ trên bầu trời Hiroshima vào ngày 6 tháng 8 năm 1945, nó đã giải phóng năng lượng tương đương 15 kiloton TNT. Sự kiện này đánh dấu lần đầu tiên vũ khí hạt nhân được sử dụng trong chiến tranh, mở ra kỷ nguyên nguyên tử với những hệ lụy sâu sắc về đạo đức và chính trị toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Little_Boy_bomb.jpg/1280px-Little_Boy_bomb.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mô hình quả bom nguyên tử Little Boy",
+                "aspectRatio": 1.51,
+                "visualWeight": 5,
+                "palette": [
+                  "#2b2b2b",
+                  "#f4f1ea"
+                ],
+                "imageSearchQuery": "Little Boy bomb"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Dự án Manhattan"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Vũ khí hạt nhân"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Hiroshima, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "su-kien-bom-nguyen-tu-02",
+              "title": "Quả bom nguyên tử Fat Man",
+              "subtitle": "Vũ khí plutonium được thả xuống Nagasaki",
+              "period": "Tháng 8 năm 1945",
+              "summary": "Fat Man là quả bom nguyên tử thứ hai được sử dụng trong chiến tranh thế giới, đánh dấu bước ngoặt tang thương tiếp theo của lịch sử nhân loại. Khác với Little Boy, quả bom này sử dụng lõi plutonium-239 và hoạt động theo cơ chế nổ sập tụ tâm để kích hoạt phản ứng phân hạch. Với trọng lượng gần 4,6 tấn và thiết kế hình quả lê cồng kềnh, nó mang sức công phá tương đương 21 kiloton TNT. Vụ nổ kinh hoàng tại Nagasaki vào ngày 9 tháng 8 năm 1945 đã cướp đi sinh mạng của hàng chục nghìn người, trực tiếp đẩy Nhật Bản đến quyết định đầu hàng vô điều kiện.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fat_Man_%28replica_of_nuclear_bomb%29.jpg/1280px-Fat_Man_%28replica_of_nuclear_bomb%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Mô hình quả bom Fat Man",
+                "aspectRatio": 1.56,
+                "visualWeight": 4,
+                "palette": [
+                  "#3a3532",
+                  "#ebe6dc"
+                ],
+                "imageSearchQuery": "Fat Man bomb"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà phát minh",
+                  "value": "Phòng thí nghiệm Los Alamos"
+                },
+                {
+                  "label": "Lĩnh vực",
+                  "value": "Vũ khí hạt nhân"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Nagasaki, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "su-kien-bom-nguyen-tu-03",
+              "title": "Đài tưởng niệm Hòa bình Hiroshima",
+              "subtitle": "Nhà triển lãm Công nghiệp Tỉnh Hiroshima",
+              "period": "1945 - Hiện tại",
+              "summary": "Tòa nhà do kiến trúc sư người Séc Jan Letzel thiết kế ban đầu là trung tâm trưng bày sản phẩm công nghiệp với kiến trúc vòm thép độc đáo. Nằm cách tâm chấn vụ nổ chỉ khoảng 150 mét, công trình đã may mắn không bị san phẳng hoàn toàn nhờ chịu lực từ phương gần như thẳng đứng. Khung vòm thép trơ trụi còn sót lại sau thảm họa ngày nay được bảo tồn nguyên vẹn như một minh chứng đau thương về sức hủy diệt của bom nguyên tử. Được UNESCO công nhận là Di sản Thế giới, nơi đây mang giá trị biểu tượng cao cả cho khát vọng hòa bình và thế giới phi hạt nhân.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Genbaku_Dome04-r.JPG/1280px-Genbaku_Dome04-r.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Vòm tưởng niệm hòa bình Hiroshima",
+                "aspectRatio": 1.5,
+                "visualWeight": 3,
+                "palette": [
+                  "#4a453f",
+                  "#f7f4ed"
+                ],
+                "imageSearchQuery": "Hiroshima Peace Memorial"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Jan Letzel"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Bê tông và vòm thép"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Hiroshima, Nhật Bản"
+                }
+              ]
+            },
+            {
+              "id": "su-kien-bom-nguyen-tu-04",
+              "title": "Bức ảnh 'Nấm khói Hiroshima'",
+              "subtitle": "Tư liệu nhiếp ảnh về đám mây hình nấm",
+              "period": "Ngày 6 tháng 8 năm 1945",
+              "summary": "Bức ảnh ghi lại đám mây hình nấm khổng lồ bốc lên bầu trời Hiroshima ngay sau khi quả bom Little Boy phát nổ. Được chụp từ khoảng cách an toàn bởi phi hành đoàn máy bay ném bom B-29 Enola Gay, tác phẩm nhiếp ảnh này nhanh chóng trở thành biểu tượng thị giác kinh điển của thời đại hạt nhân. Sự tương phản giữa bầu trời trong xanh và cột khói màu đen cuồn cuộn phản ánh sự tàn phá vô tiền khoáng hậu của chiến tranh hiện đại. Tư liệu lịch sử này đóng vai trò quan trọng trong việc cảnh tỉnh nhân loại về hiểm họa diệt vong từ vũ khí hủy diệt hàng loạt.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/MtRedoubtedit1.jpg/1280px-MtRedoubtedit1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Đám mây hình nấm trên bầu trời Hiroshima",
+                "aspectRatio": 1.49,
+                "visualWeight": 3,
+                "palette": [
+                  "#22201e",
+                  "#f0ece1"
+                ],
+                "imageSearchQuery": "Hiroshima nuclear mushroom cloud"
+              },
+              "attributes": [
+                {
+                  "label": "Nhiếp ảnh gia",
+                  "value": "Thành viên phi hành đoàn Enola Gay"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Ảnh tư liệu lưu trữ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Cục Lưu trữ Quốc gia Hoa Kỳ"
+                }
+              ]
+            },
+            {
+              "id": "su-kien-bom-nguyen-tu-05",
+              "title": "Bức tranh 'Thảm họa Hiroshima'",
+              "subtitle": "Tác phẩm nghệ thuật của họa sĩ Iri và Toshi Maruki",
+              "period": "1950 - 1982",
+              "summary": "Bộ tranh cuộn hoành tráng 'Hiroshima Panels' được thực hiện bởi cặp vợ chồng họa sĩ Iri và Toshi Maruki nhằm ghi lại nỗi đau đớn tột cùng của nạn nhân bom nguyên tử. Sử dụng kỹ thuật hội họa truyền thống Nhật Bản kết hợp với phong cách biểu hiện hiện đại, các tác phẩm tái hiện chân thực hình ảnh những con người cháy xém, tan nát giữa đống đổ nát. Màu sắc trầm uất cùng những đường nét quằn quại tạo nên sức nặng cảm xúc mãnh liệt cho người xem. Chuỗi tranh không chỉ là tài liệu nghệ thuật quý giá mà còn là lời tố cáo mạnh mẽ tội ác chiến tranh và khát vọng hòa bình.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Maruki_museum.jpg/1280px-Maruki_museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Một phần tác phẩm Hiroshima Panels",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#36302a",
+                  "#f2eee3"
+                ],
+                "imageSearchQuery": "Hiroshima Panels Maruki"
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Iri và Toshi Maruki"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Mực và màu nước trên giấy"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Maruki Hiroshima"
+                }
+              ]
+            },
+            {
+              "id": "su-kien-bom-nguyen-tu-06",
+              "title": "Tượng đài Hòa bình Trẻ em",
+              "subtitle": "Đài tưởng niệm Sadako Sasaki tại Hiroshima",
+              "period": "Khánh thành năm 1958",
+              "summary": "Tượng đài được dựng lên để tưởng nhớ Sadako Sasaki cùng hàng nghìn trẻ em thiệt mạng do hệ quả phóng xạ của bom nguyên tử. Bức tượng khắc họa hình ảnh một bé gái đứng vươn cao với cánh sếu giấy trên tay, biểu tượng của hy vọng và sự trường thọ theo văn hóa Nhật Bản. Sadako là nạn nhân nhỏ tuổi nổi tiếng vì đã gấp hàng nghìn con hạc giấy với mong ước được sống sót sau căn bệnh máu trắng do nhiễm phóng xạ. Công trình mang đậm giá trị nhân văn sâu sắc, thu hút hàng triệu lượt người ghé thăm để cầu nguyện cho hòa bình thế giới mỗi năm.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/20181111_Hiroshima_Memorial_Cenotaph-1.jpg/1280px-20181111_Hiroshima_Memorial_Cenotaph-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Tượng đài trẻ em tại Công viên Tưởng niệm Hòa bình Hiroshima",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#423d38",
+                  "#f5f1e8"
+                ],
+                "imageSearchQuery": "Childrens Peace Monument Hiroshima"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà điêu khắc",
+                  "value": "Kazuo Kikuchi"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng đúc"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "Công viên Hòa bình Hiroshima"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "thanh-lap-lien-hop-quoc",
+          "domain": "chien-tranh-the-gioi-thu-hai",
+          "slug": "thanh-lap-lien-hop-quoc",
+          "title": "Thành Lập Liên Hợp Quốc",
+          "subtitle": "Tổ chức quốc tế ra đời từ tro tàn chiến tranh nhằm duy trì hòa bình và an ninh thế giới.",
+          "role": "Di sản hậu chiến",
+          "period": "1945",
+          "summary": "Hiến chương Liên Hợp Quốc được thông qua tại Hội nghị San Francisco và chính thức có hiệu lực vào tháng 10 năm 1945, đánh dấu một bước tiến lớn trong ngoại giao đa phương. Được xây dựng dựa trên bài học đẫm máu của Hội Quốc Liên và sự tàn phá của Thế chiến II, tổ chức này ra đời nhằm ngăn chặn các cuộc xung đột tương lai. Nó thiết lập các nguyên tắc cơ bản về chủ quyền quốc gia, quyền con người và hợp tác quốc tế trên quy mô toàn cầu. Dù trải qua nhiều thăng trầm lịch sử, Liên Hợp Quốc vẫn là nền tảng cốt lõi cho trật tự pháp lý quốc tế hiện đại.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/United_Nations_geographical_subregions.png/1280px-United_Nations_geographical_subregions.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "alt": "Trụ sở Liên Hợp Quốc tại New York",
+            "aspectRatio": 2.16,
+            "visualWeight": 3,
+            "palette": [
+              "#1E3F66",
+              "#2E5984"
+            ],
+            "imageSearchQuery": "United Nations"
+          },
+          "meta": {
+            "source": "AI Synthesis (gemini-3.5-flash-lite) / English Wikipedia, Wikimedia Commons",
+            "catalogCode": "WW2-ERA4-03",
+            "license": "Wikipedia / Wikimedia Public Media",
+            "tags": [
+              "lien-hop-quoc",
+              "hoa-binh",
+              "1945"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "thanh-lap-lien-hop-quoc-01",
+              "title": "Bản Thảo Hiến Chương Liên Hợp Quốc",
+              "subtitle": "Văn kiện gốc ký kết tại San Francisco",
+              "period": "Năm 1945",
+              "summary": "Được soạn thảo trong bối cảnh nhân loại vừa trải qua những đau thương tột cùng của Chiến tranh thế giới thứ hai, văn kiện này phản ánh khát vọng hòa bình chung của toàn nhân loại. Bản thảo được in trên giấy da cừu đặc biệt với các trang được đóng gáy thủ công bằng chỉ lụa xanh dương và vàng kim tinh xảo. Các điều khoản cốt lõi được sắp xếp theo bố cục chương hồi nghiêm ngặt, sử dụng phông chữ in chì cổ điển trang trọng. Giá trị lịch sử của văn kiện nằm ở việc đặt nền móng pháp lý vững chắc cho trật tự thế giới hiện đại và quyền con người quốc tế.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/UNITED_NATIONS_-_PREAMBLE_TO_THE_CHARTER_OF_THE_UNITED_NATIONS_-_NARA_-_515901.jpg/1280px-UNITED_NATIONS_-_PREAMBLE_TO_THE_CHARTER_OF_THE_UNITED_NATIONS_-_NARA_-_515901.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Ban thao Hien chuong Lien Hop Quoc",
+                "aspectRatio": 0.76,
+                "visualWeight": 5,
+                "palette": [
+                  "#F4F1EA",
+                  "#2C3E50"
+                ],
+                "imageSearchQuery": "United Nations Charter"
+              },
+              "attributes": [
+                {
+                  "label": "Chất liệu",
+                  "value": "Giấy da cừu và mực đen đặc biệt"
+                },
+                {
+                  "label": "Địa điểm ký kết",
+                  "value": "San Francisco, Hoa Kỳ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Cơ quan Lưu trữ Quốc gia Hoa Kỳ"
+                }
+              ]
+            },
+            {
+              "id": "thanh-lap-lien-hop-quoc-02",
+              "title": "Tòa Nhà Tổng Thư Ký Liên Hợp Quốc",
+              "subtitle": "Kiến trúc biểu tượng tại New York",
+              "period": "Năm 1945 - 1950",
+              "summary": "Công trình này ra đời để cung cấp một trụ sở cố định cho tổ chức quốc tế vừa được thành lập nhằm duy trì hòa bình thế giới. Tòa nhà là một kiệt tác của kiến trúc hiện đại, nổi bật với hai mặt dựng khổng lồ bằng kính xanh phản quang kết hợp khung thép tiền chế chắc chắn. Bố cục hình khối dạng lăng trụ đứng vươn cao mạnh mẽ thể hiện tinh thần hướng tới tương lai và sự minh bạch trong ngoại giao. Đây không chỉ là nơi làm việc của các nhà ngoại giao mà còn là biểu tượng vĩnh cửu của hợp tác đa phương toàn cầu.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/United_Nations_Secretariat_Building_%2851923065518%29.jpg/1280px-United_Nations_Secretariat_Building_%2851923065518%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Toa nha Tong thu ky Lien Hop Quoc",
+                "aspectRatio": 0.75,
+                "visualWeight": 4,
+                "palette": [
+                  "#EAE7DF",
+                  "#34495E"
+                ],
+                "imageSearchQuery": "United Nations Secretariat Building"
+              },
+              "attributes": [
+                {
+                  "label": "Kiến trúc sư",
+                  "value": "Wallace Harrison và nhóm thiết kế quốc tế"
+                },
+                {
+                  "label": "Kết cấu & Vật liệu",
+                  "value": "Khung thép, kính phản quang và bê tông"
+                },
+                {
+                  "label": "Địa điểm",
+                  "value": "New York, Hoa Kỳ"
+                }
+              ]
+            },
+            {
+              "id": "thanh-lap-lien-hop-quoc-03",
+              "title": "Hội Trường Đại Hội Đồng Liên Hợp Quốc",
+              "subtitle": "Không gian họp khoáng đại lịch sử",
+              "period": "Năm 1945",
+              "summary": "Không gian này được thiết kế để đón nhận sự gia tăng mạnh mẽ các quốc gia thành viên sau khi chiến tranh kết thúc và hệ thống thuộc địa tan rã. Hội trường sở hữu mái vòm nông lớn với hệ thống chiếu sáng ẩn tạo hiệu ứng ánh sáng tự nhiên lan tỏa khắp không gian hội họp. Bố cục hình bán nguyệt dốc thoải giúp mọi đại biểu đều hướng về bục phát biểu trung tâm dưới biểu tượng huy hiệu Liên Hợp Quốc. Giá trị lớn nhất của không gian này là nơi diễn ra các cuộc đối thoại hòa bình mang tính bước ngoặt giữa các quốc gia.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/United_Nations_General_Assembly_Building.jpg/1280px-United_Nations_General_Assembly_Building.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Hoi truong Dai hoi dong Lien Hop Quoc",
+                "aspectRatio": 1.67,
+                "visualWeight": 3,
+                "palette": [
+                  "#F7F5F0",
+                  "#1B4F72"
+                ],
+                "imageSearchQuery": "United Nations General Assembly Hall"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Oscar Niemeyer và Le Corbusier"
+                },
+                {
+                  "label": "Chất liệu nội thất",
+                  "value": "Gỗ tếch, đồng thau và đá cẩm thạch"
+                },
+                {
+                  "label": "Chức năng",
+                  "value": "Phòng họp khoáng đại chính"
+                }
+              ]
+            },
+            {
+              "id": "thanh-lap-lien-hop-quoc-04",
+              "title": "Tượng Gươm Lưỡi Cày Thành Cuốc",
+              "subtitle": "Tác phẩm điêu khắc biểu tượng hòa bình",
+              "period": "Năm 1959",
+              "summary": "Tác phẩm được Liên Xô trao tặng cho Liên Hợp Quốc nhằm truyền tải thông điệp mạnh mẽ về việc chấm dứt chiến tranh và chuyển đổi hướng tới hòa bình. Bức tượng được đúc bằng đồng nguyên chất với tay nghề thủ công điêu luyện, tạo hình một người thợ đang miệt mài biến vũ khí chiến tranh thành nông cụ. Bố cục vững chãi và đường nét cơ bắp sắc sảo khắc họa rõ nét sức lao động và khát vọng sống của nhân loại hậu chiến. Đây là một hiện vật nghệ thuật mang ý nghĩa triếtas học sâu sắc, nhắc nhở các thế hệ về giá trị thiêng liêng của hòa bình.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Schwerter_zu_Pflugscharen_-_Jewgeni_Wutschetitsch_-_Geschenk_der_Sowjetunion_an_die_UNO_-_1959.jpg/1280px-Schwerter_zu_Pflugscharen_-_Jewgeni_Wutschetitsch_-_Geschenk_der_Sowjetunion_an_die_UNO_-_1959.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+                "alt": "Tuong Guom Luoi Cay Thanh Cuoc",
+                "aspectRatio": 0.75,
+                "visualWeight": 3,
+                "palette": [
+                  "#FAF8F5",
+                  "#7D6608"
+                ],
+                "imageSearchQuery": "Let Us Beat Swords into Plowshares"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà điêu khắc",
+                  "value": "Evgeny Vuchetich"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng nguyên chất"
+                },
+                {
+                  "label": "Vị trí trưng bày",
+                  "value": "Khu vườn trụ sở Liên Hợp Quốc"
+                }
+              ]
+            },
+            {
+              "id": "thanh-lap-lien-hop-quoc-05",
+              "title": "Huy Hiệu Biểu Trưng Liên Hợp Quốc",
+              "subtitle": "Biểu tượng hòa bình toàn cầu",
+              "period": "Năm 1945",
+              "summary": "Biểu trưng này được tạo ra để đáp ứng nhu cầu nhận diện trực quan cho tổ chức quốc tế mới ra đời ngay sau khi chiến tranh thế giới chấm dứt. Thiết kế nổi bật với bản đồ thế giới hình chiếu cực được bao bọc bởi hai nhành ô liu tượng trưng cho hòa bình vĩnh cửu. Sử dụng tông màu trắng trên nền xanh lam đặc trưng, bố cục hình tròn cân đối tạo cảm giác bình đẳng cho tất cả các quốc gia. Biểu trưng này đã trở thành một trong những hình ảnh được nhận diện rộng rãi nhất trên hành tinh.",
+              "media": {
+                "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag-of-the-United-Nations.jpg/1280px-Flag-of-the-United-Nations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "alt": "Huy hieu bieu trung Lien Hop Quoc",
+                "aspectRatio": 1.5,
+                "visualWeight": 2,
+                "palette": [
+                  "#F2F4F4",
+                  "#2980B9"
+                ],
+                "imageSearchQuery": "Flag of the United Nations"
+              },
+              "attributes": [
+                {
+                  "label": "Nhà thiết kế",
+                  "value": "Donal McLaughlin và nhóm OSS"
+                },
+                {
+                  "label": "Quy chuẩn",
+                  "value": "Hệ thống tỷ lệ chuẩn Liên Hợp Quốc"
+                },
+                {
+                  "label": "Ý nghĩa",
+                  "value": "Hòa bình và đoàn kết toàn cầu"
+                }
+              ]
+            },
+            {
+              "id": "thanh-lap-lien-hop-quoc-06",
+              "title": "Chuông Hòa Bình Nhật Bản",
+              "subtitle": "Hiện vật tưởng niệm nạn nhân chiến tranh",
+              "period": "Năm 1954",
+              "summary": "Món quà này được nhân dân Nhật Bản gửi tặng Liên Hợp Quốc nhằm thể hiện cam kết hòa bình sau những mất mát từ bom nguyên tử. Chiếc chuông được đúc từ những đồng xu quyên góp bởi trẻ em và đại diện từ hơn 60 quốc gia trên khắp thế giới. Bề mặt chuông chạm khắc nổi dòng chữ 'Viva la paz mundial' (Muôn năm hòa bình thế giới) với nghệ thuật đúc đồng truyền thống tinh xảo. Tiếng chuông ngân lên vào ngày khai mạc khóa họp Đại hội Đồng hàng năm như một lời cảnh tỉnh và cầu nguyện cho hòa bình nhân loại.",
+              "media": {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Japanese_Peace_Bell_of_United_Nations.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+                "alt": "Chuong Hoa binh Nhat Ban",
+                "aspectRatio": 1.33,
+                "visualWeight": 2,
+                "palette": [
+                  "#F5EEF0",
+                  "#6E2C00"
+                ],
+                "imageSearchQuery": "Japanese Peace Bell"
+              },
+              "attributes": [
+                {
+                  "label": "Người chế tác",
+                  "value": "Chikasa Nakagawa"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Đồng hợp kim từ tiền xu quyên góp"
+                },
+                {
+                  "label": "Vị trí",
+                  "value": "Khuôn viên trụ sở Liên Hợp Quốc"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2815 @@
+{
+  "domain": "painting",
+  "title": "Lịch Sử Hội Họa",
+  "subtitle": "Dòng Thời Gian Tư Liệu",
+  "description": "Hành trình trực quan qua các kỷ nguyên hội họa phương Tây — từ Phục Hưng cổ điển đến Baroque kịch tính, Ấn tượng ngoài trời và Hội họa Hiện đại.",
+  "meta": {
+    "source": "Chrono Atlas Prototype (reference/art_history_timeline.html) & Wikimedia Commons",
+    "license": "Public Domain / Archival Reference",
+    "tags": [
+      "painting",
+      "art-history",
+      "semantic-zoom"
+    ],
+    "reviewStatus": "ai-verified",
+    "published": true
+  },
+  "nodes": [
+    {
+      "id": "renaissance",
+      "domain": "painting",
+      "slug": "renaissance",
+      "title": "Phục Hưng",
+      "subtitle": "Tái sinh nghệ thuật cổ điển, giải phẫu học & luật phối cảnh",
+      "period": "1400 – 1600",
+      "summary": "Khởi nguồn từ nước Ý, nghệ thuật Phục Hưng đặt con người vào trung tâm vũ trụ với ánh sáng tự nhiên, tỷ lệ vàng và chiều sâu không gian tuyến tính.",
+      "importance": 4,
+      "coverMedia": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=600",
+        "alt": "Phục Hưng (1400 – 1600)",
+        "aspectRatio": 1.5,
+        "visualWeight": 4,
+        "palette": [
+          "#9A7B4F",
+          "#6B4C35"
+        ]
+      },
+      "meta": {
+        "source": "Chrono Atlas Prototype / Wikimedia Commons",
+        "license": "Public Domain",
+        "tags": [
+          "painting",
+          "era",
+          "renaissance"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "botticelli",
+          "domain": "painting",
+          "slug": "botticelli",
+          "title": "Sandro Botticelli",
+          "subtitle": "Thổi hồn thơ mộng vào thần thoại Hy Lạp với đường nét uyển chuyển đầy chất trữ tình tại Florence.",
+          "role": "Bậc thầy Tiền Phục Hưng",
+          "period": "1445 — 1510",
+          "summary": "Sandro Botticelli là gương mặt tiêu biểu của Tiền Phục Hưng tại Florence dưới sự bảo trợ của gia tộc Medici. Tranh ông nổi bật nhờ đường viền thanh mảnh, nhịp điệu duyên dáng và vẻ đẹp lý tưởng vượt thời gian.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=600",
+            "alt": "Sandro Botticelli — Bậc thầy Tiền Phục Hưng",
+            "aspectRatio": 0.85,
+            "visualWeight": 5,
+            "palette": [
+              "#C5A97E",
+              "#7A9A8B"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-REN-01",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "renaissance",
+              "botticelli"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "botticelli-01",
+              "title": "Sự ra đời của Thần Vệ Nữ",
+              "subtitle": "Sandro Botticelli",
+              "period": "1484–1486",
+              "summary": "Nữ thần Venus bước lên từ vỏ sò khổng lồ giữa biển khơi, đánh dấu sự trở lại của đề tài thần thoại nhân văn.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=900",
+                "alt": "Sự ra đời của Thần Vệ Nữ — Sandro Botticelli (1484–1486)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#C5A97E",
+                  "#7A9A8B"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Sandro Botticelli"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Màu keo trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Uffizi, Florence"
+                }
+              ]
+            },
+            {
+              "id": "botticelli-02",
+              "title": "Mùa Xuân (Primavera)",
+              "subtitle": "Sandro Botticelli",
+              "period": "1477–1482",
+              "summary": "Hơn 500 loài thực vật được vẽ tỉ mỉ trên nền cỏ tối, tạo nên bản giao hưởng ngụ ngôn về tình yêu và sự sinh sôi.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-primavera.jpg?width=900",
+                "alt": "Mùa Xuân (Primavera) — Sandro Botticelli (1477–1482)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#3A4F41",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Sandro Botticelli"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Màu keo trên gỗ dương"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Uffizi, Florence"
+                }
+              ]
+            },
+            {
+              "id": "botticelli-03",
+              "title": "Pallas và Nhân mã",
+              "subtitle": "Sandro Botticelli",
+              "period": "1482",
+              "summary": "Biểu tượng cho chiến thắng của trí tuệ và lý trí trước bản năng hoang dã theo triết lý Tân Plato.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_Pallas_and_the_Centaur_-_Google_Art_Project.jpg?width=800",
+                "alt": "Pallas và Nhân mã — Sandro Botticelli (1482)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#9A7B4F",
+                  "#5C5852"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Sandro Botticelli"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Màu keo trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Uffizi, Florence"
+                }
+              ]
+            },
+            {
+              "id": "botticelli-04",
+              "title": "Thần Vệ Nữ và Thần Chiến tranh",
+              "subtitle": "Sandro Botticelli",
+              "period": "1483",
+              "summary": "Tình yêu (Venus) chế ngự chiến tranh (Mars đang say ngủ), một kiệt tác về bố cục nằm ngang cân bằng.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus_and_Mars_National_Gallery.jpg?width=900",
+                "alt": "Thần Vệ Nữ và Thần Chiến tranh — Sandro Botticelli (1483)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#B84A39",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Sandro Botticelli"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Màu keo trên gỗ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "National Gallery, London"
+                }
+              ]
+            },
+            {
+              "id": "botticelli-05",
+              "title": "Chân dung chàng trai cầm huy chương",
+              "subtitle": "Sandro Botticelli",
+              "period": "1475",
+              "summary": "Chân dung tôn vinh gia tộc Medici với chiếc huy chương đúc nổi thật được gắn trực tiếp lên mặt tranh.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_Portrait_of_a_Man_with_a_Medal_of_Cosimo_the_Elder.jpg?width=800",
+                "alt": "Chân dung chàng trai cầm huy chương — Sandro Botticelli (1475)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#8C3B2B",
+                  "#2D3A3A"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Sandro Botticelli"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Màu keo trên gỗ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Uffizi, Florence"
+                }
+              ]
+            },
+            {
+              "id": "botticelli-06",
+              "title": "Sự tôn thờ của các Nhà thông thái",
+              "subtitle": "Sandro Botticelli",
+              "period": "1475",
+              "summary": "Botticelli khéo léo đưa chân dung nhiều thành viên gia tộc Medici và chính bản thân mình vào góc phải bức tranh.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli_-_Adoration_of_the_Magi_(Zanobi_Altar)_-_Uffizi.jpg?width=900",
+                "alt": "Sự tôn thờ của các Nhà thông thái — Sandro Botticelli (1475)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#9A7B4F",
+                  "#4A6B82"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Sandro Botticelli"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Màu keo trên gỗ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Uffizi, Florence"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "davinci",
+          "domain": "painting",
+          "slug": "davinci",
+          "title": "Leonardo da Vinci",
+          "subtitle": "Khai sinh kỹ thuật Sfumato huyền bí và kết hợp hoàn hảo giữa khoa học giải phẫu với hội họa.",
+          "role": "Thiên tài toàn năng Phục Hưng",
+          "period": "1452 — 1519",
+          "summary": "Leonardo da Vinci hợp nhất khoa học, quang học và nghệ thuật. Dù số tranh hoàn thiện ít ỏi, mỗi tác phẩm của ông đều thiết lập chuẩn mực mới về bố cục hình tháp và chiều sâu tâm lý.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg?width=600",
+            "alt": "Leonardo da Vinci — Thiên tài toàn năng Phục Hưng",
+            "aspectRatio": 0.85,
+            "visualWeight": 4,
+            "palette": [
+              "#5A4634",
+              "#2D3A3A"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-REN-02",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "renaissance",
+              "davinci"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "davinci-01",
+              "title": "Mona Lisa (La Gioconda)",
+              "subtitle": "Leonardo da Vinci",
+              "period": "1503–1519",
+              "summary": "Kỹ thuật Sfumato làm mờ ranh giới sáng tối như làn khói, tạo nên nụ cười bí ẩn thay đổi theo góc nhìn.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg?width=900",
+                "alt": "Mona Lisa (La Gioconda) — Leonardo da Vinci (1503–1519)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#5A4634",
+                  "#2D3A3A"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Leonardo da Vinci"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên gỗ dương"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Louvre, Paris"
+                }
+              ]
+            },
+            {
+              "id": "davinci-02",
+              "title": "Bữa tối cuối cùng",
+              "subtitle": "Leonardo da Vinci",
+              "period": "1495–1498",
+              "summary": "Mọi đường phối cảnh kiến trúc đều hội tụ chính xác tại thái dương Chúa Giê-su trong khoảnh khắc kịch tính nhất.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg?width=900",
+                "alt": "Bữa tối cuối cùng — Leonardo da Vinci (1495–1498)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#8A795D",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Leonardo da Vinci"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Màu keo & sơn dầu trên tường"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Santa Maria delle Grazie, Milan"
+                }
+              ]
+            },
+            {
+              "id": "davinci-03",
+              "title": "Người đàn bà với con chồn",
+              "subtitle": "Leonardo da Vinci",
+              "period": "1489–1491",
+              "summary": "Tư thế xoay người ba phần tư đầy sống động đã phá vỡ kiểu chân dung nhìn nghiêng cứng nhắc truyền thống.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_Lady_with_an_Ermine_-_Google_Art_Project.jpg?width=800",
+                "alt": "Người đàn bà với con chồn — Leonardo da Vinci (1489–1491)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#1A1918",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Leonardo da Vinci"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên gỗ óc chó"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Czartoryski, Kraków"
+                }
+              ]
+            },
+            {
+              "id": "davinci-04",
+              "title": "Người Vitruvius (Nghiên cứu tỷ lệ)",
+              "subtitle": "Leonardo da Vinci",
+              "period": "1490",
+              "summary": "Biểu tượng bất tử của sự giao thoa giữa giải phẫu học, hình học và triết lý nhân văn Phục Hưng.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Da_Vinci_Vitruve_Luc_Viatour.jpg?width=800",
+                "alt": "Người Vitruvius (Nghiên cứu tỷ lệ) — Leonardo da Vinci (1490)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#C5A97E",
+                  "#5A4634"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Leonardo da Vinci"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Mực trên giấy"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Gallerie dell'Accademia, Venice"
+                }
+              ]
+            },
+            {
+              "id": "davinci-05",
+              "title": "Đức Mẹ trong hang đá",
+              "subtitle": "Leonardo da Vinci",
+              "period": "1483–1486",
+              "summary": "Bố cục hình tháp chặt chẽ hòa quyện trong ánh sáng huyền ảo của hang đá và thảm thực vật vẽ theo khoa học.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_Virgin_of_the_Rocks_(Louvre).jpg?width=800",
+                "alt": "Đức Mẹ trong hang đá — Leonardo da Vinci (1483–1486)",
+                "aspectRatio": 1,
+                "visualWeight": 2,
+                "palette": [
+                  "#2D3A3A",
+                  "#8A795D"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Leonardo da Vinci"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu chuyển sang toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Louvre, Paris"
+                }
+              ]
+            },
+            {
+              "id": "davinci-06",
+              "title": "Ginevra de' Benci",
+              "subtitle": "Leonardo da Vinci",
+              "period": "1474–1478",
+              "summary": "Tác phẩm sớm cho thấy khả năng xử lý ánh sáng trên lọn tóc xoăn và nền phong cảnh mờ sương đặc trưng của Leonardo.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_Ginevra_de%27_Benci_-_Google_Art_Project.jpg?width=800",
+                "alt": "Ginevra de' Benci — Leonardo da Vinci (1474–1478)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#3A4F41",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Leonardo da Vinci"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên gỗ dương"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "National Gallery of Art, Washington"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "michelangelo",
+          "domain": "painting",
+          "slug": "michelangelo",
+          "title": "Michelangelo",
+          "subtitle": "Đưa giải phẫu cơ thể người lên tầm vóc anh hùng qua kiệt tác trần Nhà nguyện Sistine.",
+          "role": "Người khổng lồ của hình khối & Bích họa",
+          "period": "1475 — 1564",
+          "summary": "Dù tự xem mình là nhà điêu khắc, Michelangelo đã tạo ra công trình bích họa vĩ đại nhất lịch sử tại Nhà nguyện Sistine với nguồn năng lượng cơ thể và tinh thần phi thường.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_(cropped).jpg?width=600",
+            "alt": "Michelangelo — Người khổng lồ của hình khối & Bích họa",
+            "aspectRatio": 0.85,
+            "visualWeight": 4,
+            "palette": [
+              "#A65E46",
+              "#4A6B82"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-REN-03",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "renaissance",
+              "michelangelo"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "michelangelo-01",
+              "title": "Chúa tạo ra Adam",
+              "subtitle": "Michelangelo",
+              "period": "1508–1512",
+              "summary": "Khoảnh khắc hai đầu ngón tay sắp chạm vào nhau trở thành biểu tượng vĩnh cửu của tia lửa sự sống.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_(cropped).jpg?width=900",
+                "alt": "Chúa tạo ra Adam — Michelangelo (1508–1512)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#A65E46",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Michelangelo"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Bích họa (Fresco)"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Nhà nguyện Sistine, Vatican"
+                }
+              ]
+            },
+            {
+              "id": "michelangelo-02",
+              "title": "Sự phán xét cuối cùng",
+              "subtitle": "Michelangelo",
+              "period": "1536–1541",
+              "summary": "Hơn 300 nhân vật cuộn xoáy quanh Chúa Kitô, mở ra thời kỳ chuyển giao sang phong cách Kiểu cách.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_Judgement_(Michelangelo).jpg?width=900",
+                "alt": "Sự phán xét cuối cùng — Michelangelo (1536–1541)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A6B82",
+                  "#A65E46"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Michelangelo"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Bích họa (Fresco)"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Nhà nguyện Sistine, Vatican"
+                }
+              ]
+            },
+            {
+              "id": "michelangelo-03",
+              "title": "Gia đình Thánh (Doni Tondo)",
+              "subtitle": "Michelangelo",
+              "period": "1506–1508",
+              "summary": "Bức tranh giá vẽ hoàn thiện duy nhất còn tồn tại của Michelangelo với bố cục vặn xoắn đậm tính điêu khắc.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Buonarroti_-_Tondo_Doni_-_Google_Art_Project.jpg?width=800",
+                "alt": "Gia đình Thánh (Doni Tondo) — Michelangelo (1506–1508)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#C5A97E",
+                  "#4A6B82"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Michelangelo"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Màu keo & sơn dầu trên gỗ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Uffizi, Florence"
+                }
+              ]
+            },
+            {
+              "id": "michelangelo-04",
+              "title": "Nữ tiên tri Delphic",
+              "subtitle": "Michelangelo",
+              "period": "1509",
+              "summary": "Một trong những hình tượng rạng rỡ nhất trên trần Sistine với ánh mắt hướng về tương lai đầy uy lực.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delphic_sibyl.jpg?width=800",
+                "alt": "Nữ tiên tri Delphic — Michelangelo (1509)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A6B82",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Michelangelo"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Bích họa (Fresco)"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Nhà nguyện Sistine, Vatican"
+                }
+              ]
+            },
+            {
+              "id": "michelangelo-05",
+              "title": "Nữ tiên tri Libyan",
+              "subtitle": "Michelangelo",
+              "period": "1511",
+              "summary": "Tư thế xoay vai lấy cuốn sách tiên tri thể hiện trình độ giải phẫu học bậc thầy của Michelangelo.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Buonarroti_024.jpg?width=800",
+                "alt": "Nữ tiên tri Libyan — Michelangelo (1511)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#C5A97E",
+                  "#A65E46"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Michelangelo"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Bích họa (Fresco)"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Nhà nguyện Sistine, Vatican"
+                }
+              ]
+            },
+            {
+              "id": "michelangelo-06",
+              "title": "Trần Nhà nguyện Sistine (Tổng thể)",
+              "subtitle": "Michelangelo",
+              "period": "1508–1512",
+              "summary": "Bốn năm miệt mài trên giàn giáo cao 20 mét để kiến tạo nên một trong những kỳ quan vĩ đại nhất của hội họa.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CAPPELLA_SISTINA_Ceiling.jpg?width=900",
+                "alt": "Trần Nhà nguyện Sistine (Tổng thể) — Michelangelo (1508–1512)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#9A7B4F",
+                  "#4A6B82"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Michelangelo"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Bích họa (Fresco)"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Vatican"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baroque",
+      "domain": "painting",
+      "slug": "baroque",
+      "title": "Baroque",
+      "subtitle": "Kịch tính, chuyển động & tương phản sáng tối Chiaroscuro",
+      "period": "1600 – 1750",
+      "summary": "Nghệ thuật Baroque từ bỏ sự tĩnh lặng cân đối để theo đuổi cảm xúc mãnh liệt, ánh sáng sân khấu và những khoảnh khắc đời thực sống động.",
+      "importance": 3,
+      "coverMedia": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Night_Watch_-_HD.jpg?width=600",
+        "alt": "Baroque (1600 – 1750)",
+        "aspectRatio": 1.5,
+        "visualWeight": 3,
+        "palette": [
+          "#3B2F2F",
+          "#9A7B4F"
+        ]
+      },
+      "meta": {
+        "source": "Chrono Atlas Prototype / Wikimedia Commons",
+        "license": "Public Domain",
+        "tags": [
+          "painting",
+          "era",
+          "baroque"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "caravaggio",
+          "domain": "painting",
+          "slug": "caravaggio",
+          "title": "Caravaggio",
+          "subtitle": "Tiên phong kỹ thuật Tenebrism — dùng luồng sáng gắt xé toạc bóng tối tạo kịch tính như điện ảnh.",
+          "role": "Bậc thầy bóng tối & Kịch tính",
+          "period": "1571 — 1610",
+          "summary": "Caravaggio đưa những người bình dân ngoài đường phố Rome vào làm mẫu cho các vị thánh, tạo ra chủ nghĩa hiện thực sắc lẹm và nghệ thuật chiếu sáng tương phản định hình cả thế kỷ 17.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Calling_of_Saint_Matthew-Caravaggo_(1599-1600).jpg?width=600",
+            "alt": "Caravaggio — Bậc thầy bóng tối & Kịch tính",
+            "aspectRatio": 0.85,
+            "visualWeight": 5,
+            "palette": [
+              "#1A1918",
+              "#8C3B2B"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-BAR-01",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "baroque",
+              "caravaggio"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "caravaggio-01",
+              "title": "Tiếng gọi Thánh Matthew",
+              "subtitle": "Caravaggio",
+              "period": "1599–1600",
+              "summary": "Luồng sáng chéo từ cửa sổ vô hình rọi thẳng qua bàn tay Chúa đến gương mặt ngỡ ngàng của Matthew.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Calling_of_Saint_Matthew-Caravaggo_(1599-1600).jpg?width=900",
+                "alt": "Tiếng gọi Thánh Matthew — Caravaggio (1599–1600)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#1A1918",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Caravaggio"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "San Luigi dei Francesi, Rome"
+                }
+              ]
+            },
+            {
+              "id": "caravaggio-02",
+              "title": "Judith chặt đầu Holofernes",
+              "subtitle": "Caravaggio",
+              "period": "1599",
+              "summary": "Đóng băng khoảnh khắc hành động căng thẳng nhất với biểu cảm quyết liệt và chân thực đến rùng mình.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_-_Giuditta_e_Oloferne_(1599).jpg?width=900",
+                "alt": "Judith chặt đầu Holofernes — Caravaggio (1599)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#8C3B2B",
+                  "#1A1918"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Caravaggio"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Palazzo Barberini, Rome"
+                }
+              ]
+            },
+            {
+              "id": "caravaggio-03",
+              "title": "Bữa tối ở Emmaus",
+              "subtitle": "Caravaggio",
+              "period": "1601",
+              "summary": "Giỏ trái cây đặt chênh vênh sát mép bàn như muốn xuyên qua mặt tranh tiến vào không gian người xem.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Supper_at_Emmaus-Caravaggio_(1601).jpg?width=900",
+                "alt": "Bữa tối ở Emmaus — Caravaggio (1601)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#5A4634",
+                  "#8C3B2B"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Caravaggio"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "National Gallery, London"
+                }
+              ]
+            },
+            {
+              "id": "caravaggio-04",
+              "title": "Thần rượu Bacchus",
+              "subtitle": "Caravaggio",
+              "period": "1595",
+              "summary": "Một Bacchus đời thường với làn da rám nắng và giỏ trái cây có cả những quả bắt đầu héo úa — biểu tượng của thời gian.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_-_Bacco.jpg?width=800",
+                "alt": "Thần rượu Bacchus — Caravaggio (1595)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#C5A97E",
+                  "#8C3B2B"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Caravaggio"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Uffizi, Florence"
+                }
+              ]
+            },
+            {
+              "id": "caravaggio-05",
+              "title": "Giỏ trái cây (Basket of Fruit)",
+              "subtitle": "Caravaggio",
+              "period": "1599",
+              "summary": "Một trong những bức tĩnh vật độc lập đầu tiên của hội họa phương Tây, vẽ tả thực từng vết sâu trên lá.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canestra_di_frutta_(Caravaggio).jpg?width=900",
+                "alt": "Giỏ trái cây (Basket of Fruit) — Caravaggio (1599)",
+                "aspectRatio": 1,
+                "visualWeight": 2,
+                "palette": [
+                  "#9A7B4F",
+                  "#3A4F41"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Caravaggio"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Pinacoteca Ambrosiana, Milan"
+                }
+              ]
+            },
+            {
+              "id": "caravaggio-06",
+              "title": "Narcissus soi bóng",
+              "subtitle": "Caravaggio",
+              "period": "1597–1599",
+              "summary": "Bố cục vòng tròn khép kín giữa nhân vật và bóng phản chiếu dưới mặt nước tối đen đầy ám ảnh.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_-_Narciso.jpg?width=800",
+                "alt": "Narcissus soi bóng — Caravaggio (1597–1599)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#1A1918",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Caravaggio"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Palazzo Barberini, Rome"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rembrandt",
+          "domain": "painting",
+          "slug": "rembrandt",
+          "title": "Rembrandt van Rijn",
+          "subtitle": "Đỉnh cao Thời kỳ Hoàng kim Hà Lan với tranh chân dung tập thể sống động và loạt tự họa đầy chiêm nghiệm.",
+          "role": "Họa sĩ của ánh sáng & Nội tâm",
+          "period": "1606 — 1669",
+          "summary": "Rembrandt làm chủ sắc độ vàng nâu ấm áp và nét cọ dày (impasto) đầy cảm xúc. Gần 100 bức tự họa của ông như cuốn nhật ký trung thực ghi lại trọn vẹn hành trình đời người.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Night_Watch_-_HD.jpg?width=600",
+            "alt": "Rembrandt van Rijn — Họa sĩ của ánh sáng & Nội tâm",
+            "aspectRatio": 0.85,
+            "visualWeight": 4,
+            "palette": [
+              "#3B2F2F",
+              "#C5A97E"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-BAR-02",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "baroque",
+              "rembrandt"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "rembrandt-01",
+              "title": "Tuần đêm (The Night Watch)",
+              "subtitle": "Rembrandt",
+              "period": "1642",
+              "summary": "Phá vỡ quy tắc xếp hàng tĩnh lặng, Rembrandt vẽ đội dân quân đang hối hả xuất phát đầy chuyển động.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Night_Watch_-_HD.jpg?width=900",
+                "alt": "Tuần đêm (The Night Watch) — Rembrandt (1642)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#3B2F2F",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Rembrandt"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Rijksmuseum, Amsterdam"
+                }
+              ]
+            },
+            {
+              "id": "rembrandt-02",
+              "title": "Bài học giải phẫu của BS. Tulp",
+              "subtitle": "Rembrandt",
+              "period": "1632",
+              "summary": "Tác phẩm đưa tên tuổi Rembrandt vụt sáng ở tuổi 26 với ánh nhìn tập trung cao độ của các bác sĩ.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg?width=900",
+                "alt": "Bài học giải phẫu của BS. Tulp — Rembrandt (1632)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#1A1918",
+                  "#7A5C3E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Rembrandt"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Mauritshuis, The Hague"
+                }
+              ]
+            },
+            {
+              "id": "rembrandt-03",
+              "title": "Bão trên biển Galilee",
+              "subtitle": "Rembrandt",
+              "period": "1633",
+              "summary": "Bức tranh biển duy nhất của Rembrandt, nơi ông tự vẽ gương mặt mình nhìn thẳng ra người xem giữa cơn bão.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg?width=800",
+                "alt": "Bão trên biển Galilee — Rembrandt (1633)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#2D3A3A",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Rembrandt"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Isabella Stewart Gardner (thất lạc)"
+                }
+              ]
+            },
+            {
+              "id": "rembrandt-04",
+              "title": "Sự trở về của đứa con hoang đàng",
+              "subtitle": "Rembrandt",
+              "period": "1669",
+              "summary": "Hoàn thành năm cuối đời, tác phẩm thấm đẫm lòng bao dung qua đôi bàn tay người cha đặt lên vai con.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?width=800",
+                "alt": "Sự trở về của đứa con hoang đàng — Rembrandt (1669)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#5A4634",
+                  "#8C3B2B"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Rembrandt"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Hermitage, St. Petersburg"
+                }
+              ]
+            },
+            {
+              "id": "rembrandt-05",
+              "title": "Tự họa năm 1659",
+              "subtitle": "Rembrandt",
+              "period": "1659",
+              "summary": "Ánh mắt trầm tĩnh và trung thực không tô vẽ sau biến cố phá sản, đỉnh cao của chân dung tâm lý.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg?width=800",
+                "alt": "Tự họa năm 1659 — Rembrandt (1659)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#3B2F2F",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Rembrandt"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "National Gallery of Art, Washington"
+                }
+              ]
+            },
+            {
+              "id": "rembrandt-06",
+              "title": "Cô dâu Do Thái",
+              "subtitle": "Rembrandt",
+              "period": "1667",
+              "summary": "Van Gogh từng nói ông sẵn sàng đánh đổi 10 năm tuổi thọ chỉ để ngồi ngắm bức tranh này trong hai tuần.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_The_Jewish_Bride.jpg?width=900",
+                "alt": "Cô dâu Do Thái — Rembrandt (1667)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#8C3B2B",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Rembrandt"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Rijksmuseum, Amsterdam"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vermeer",
+          "domain": "painting",
+          "slug": "vermeer",
+          "title": "Johannes Vermeer",
+          "subtitle": "Lưu giữ khoảnh khắc đời thường bình dị trong ánh sáng cửa sổ trong trẻo và sắc xanh Lapis Lazuli.",
+          "role": "Nhà thơ của ánh sáng tĩnh lặng",
+          "period": "1632 — 1675",
+          "summary": "Chỉ để lại khoảng 35 bức tranh suốt đời, Vermeer biến những cảnh sinh hoạt thường nhật tại Delft thành không gian thiền định tràn ngập ánh sáng tự nhiên tinh khiết.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg?width=600",
+            "alt": "Johannes Vermeer — Nhà thơ của ánh sáng tĩnh lặng",
+            "aspectRatio": 0.85,
+            "visualWeight": 4,
+            "palette": [
+              "#2B4C7E",
+              "#C5A97E"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-BAR-03",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "baroque",
+              "vermeer"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "vermeer-01",
+              "title": "Thiếu nữ đeo hoa tai ngọc trai",
+              "subtitle": "Johannes Vermeer",
+              "period": "1665",
+              "summary": "Chỉ bằng hai nét chấm sáng trắng tinh tế trên nền tối, Vermeer tạo ra ảo giác hoàn hảo về viên ngọc trai.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg?width=900",
+                "alt": "Thiếu nữ đeo hoa tai ngọc trai — Johannes Vermeer (1665)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#2B4C7E",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Johannes Vermeer"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Mauritshuis, The Hague"
+                }
+              ]
+            },
+            {
+              "id": "vermeer-02",
+              "title": "Người rót sữa (The Milkmaid)",
+              "subtitle": "Johannes Vermeer",
+              "period": "1658–1660",
+              "summary": "Dòng sữa mảnh chảy xuống bát gốm trở thành tâm điểm tĩnh lặng tuyệt đối giữa căn bếp tràn nắng.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg?width=800",
+                "alt": "Người rót sữa (The Milkmaid) — Johannes Vermeer (1658–1660)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#C5A97E",
+                  "#2B4C7E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Johannes Vermeer"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Rijksmuseum, Amsterdam"
+                }
+              ]
+            },
+            {
+              "id": "vermeer-03",
+              "title": "Quang cảnh thành phố Delft",
+              "subtitle": "Johannes Vermeer",
+              "period": "1660–1661",
+              "summary": "Marcel Proust từng gọi đây là bức tranh đẹp nhất thế giới với mảng tường vàng đón nắng diệu kỳ.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vermeer-view-of-delft.jpg?width=900",
+                "alt": "Quang cảnh thành phố Delft — Johannes Vermeer (1660–1661)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A6B82",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Johannes Vermeer"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Mauritshuis, The Hague"
+                }
+              ]
+            },
+            {
+              "id": "vermeer-04",
+              "title": "Nhà thiên văn học",
+              "subtitle": "Johannes Vermeer",
+              "period": "1668",
+              "summary": "Thể hiện tinh thần khám phá khoa học thế kỷ 17 qua quả cầu thiên thể và luồng sáng cửa sổ.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg?width=800",
+                "alt": "Nhà thiên văn học — Johannes Vermeer (1668)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#3A4F41",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Johannes Vermeer"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bảo tàng Louvre, Paris"
+                }
+              ]
+            },
+            {
+              "id": "vermeer-05",
+              "title": "Nghệ thuật Hội họa",
+              "subtitle": "Johannes Vermeer",
+              "period": "1666–1668",
+              "summary": "Tác phẩm lớn nhất và phức tạp nhất của Vermeer, tôn vinh sứ mệnh lưu giữ lịch sử của người họa sĩ.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg?width=800",
+                "alt": "Nghệ thuật Hội họa — Johannes Vermeer (1666–1668)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#2B4C7E",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Johannes Vermeer"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Kunsthistorisches Museum, Vienna"
+                }
+              ]
+            },
+            {
+              "id": "vermeer-06",
+              "title": "Người phụ nữ đọc thư áo xanh",
+              "subtitle": "Johannes Vermeer",
+              "period": "1663",
+              "summary": "Không gian riêng tư sâu lắng được bao phủ bởi sắc xanh lam ngọc quý giá.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vermeer,_Johannes_-_Woman_reading_a_letter_-_ca._1662-1663.jpg?width=800",
+                "alt": "Người phụ nữ đọc thư áo xanh — Johannes Vermeer (1663)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#2B4C7E",
+                  "#EAE5D9"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Johannes Vermeer"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Rijksmuseum, Amsterdam"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impressionism",
+      "domain": "painting",
+      "slug": "impressionism",
+      "title": "Ấn tượng & Hậu Ấn tượng",
+      "subtitle": "Bước ra ngoài trời nắm bắt khoảnh khắc ánh sáng & cảm xúc",
+      "period": "1860 – 1905",
+      "summary": "Cuộc cách mạng giải phóng màu sắc khỏi xưởng vẽ hàn lâm, mở đường cho nghệ thuật hiện đại qua nét cọ rời và góc nhìn chủ quan.",
+      "importance": 5,
+      "coverMedia": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet,_Impression,_soleil_levant.jpg?width=600",
+        "alt": "Ấn tượng & Hậu Ấn tượng (1860 – 1905)",
+        "aspectRatio": 1.5,
+        "visualWeight": 5,
+        "palette": [
+          "#4A6B82",
+          "#C5A97E"
+        ]
+      },
+      "meta": {
+        "source": "Chrono Atlas Prototype / Wikimedia Commons",
+        "license": "Public Domain",
+        "tags": [
+          "painting",
+          "era",
+          "impressionism"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "exhibition-1874",
+          "domain": "painting",
+          "slug": "exhibition-1874",
+          "title": "Triển lãm 1874",
+          "subtitle": "30 họa sĩ trẻ tự tổ chức triển lãm độc lập tại xưởng ảnh Nadar, thách thức Viện Hàn lâm Paris.",
+          "role": "Sự kiện khai sinh Trường phái Ấn tượng",
+          "period": "15/04/1874",
+          "summary": "Bị Salon chính thống từ chối, Monet, Renoir, Degas, Pissarro, Morisot và Cézanne đã tự mở triển lãm riêng tại số 35 Đại lộ des Capucines, khai sinh tên gọi \"Ấn tượng\" cho cả một kỷ nguyên.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste_Renoir,_Le_Moulin_de_la_Galette.jpg?width=600",
+            "alt": "Triển lãm 1874 — Sự kiện khai sinh Trường phái Ấn tượng",
+            "aspectRatio": 0.85,
+            "visualWeight": 5,
+            "palette": [
+              "#4A6B82",
+              "#9A7B4F"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-IMP-01",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "impressionism",
+              "exhibition-1874"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "exhibition-1874-01",
+              "title": "Ấn tượng, Mặt trời mọc",
+              "subtitle": "Claude Monet",
+              "period": "1872",
+              "summary": "Tác phẩm trực tiếp khai sinh tên gọi Trường phái Ấn tượng với mặt trời cam rực rung động trên nền sương.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet,_Impression,_soleil_levant.jpg?width=900",
+                "alt": "Ấn tượng, Mặt trời mọc — Claude Monet (1872)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#4A6B82",
+                  "#B84A39"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Claude Monet"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Marmottan Monet, Paris"
+                }
+              ]
+            },
+            {
+              "id": "exhibition-1874-02",
+              "title": "Khiêu vũ ở Moulin de la Galette",
+              "subtitle": "Pierre-Auguste Renoir",
+              "period": "1876",
+              "summary": "Ánh nắng xuyên qua tán lá rơi thành những đốm sáng lung linh trên buổi chiều Chủ nhật rộn ràng tại Paris.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste_Renoir,_Le_Moulin_de_la_Galette.jpg?width=900",
+                "alt": "Khiêu vũ ở Moulin de la Galette — Pierre-Auguste Renoir (1876)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#2B4C7E",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Pierre-Auguste Renoir"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Musée d'Orsay, Paris"
+                }
+              ]
+            },
+            {
+              "id": "exhibition-1874-03",
+              "title": "Lớp học múa (The Dance Class)",
+              "subtitle": "Edgar Degas",
+              "period": "1874",
+              "summary": "Bố cục cắt cúp tự nhiên như nhiếp ảnh ghi lại khoảnh khắc phía sau sân khấu của các vũ công ba-lê.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Germain_Hilaire_Degas_021.jpg?width=800",
+                "alt": "Lớp học múa (The Dance Class) — Edgar Degas (1874)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#C5A97E",
+                  "#5C5852"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Edgar Degas"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Musée d'Orsay, Paris"
+                }
+              ]
+            },
+            {
+              "id": "exhibition-1874-04",
+              "title": "Chiếc nôi (The Cradle)",
+              "subtitle": "Berthe Morisot",
+              "period": "1872",
+              "summary": "Một trong những tác phẩm dịu dàng nhất tại triển lãm 1874 của nữ họa sĩ tiên phong Berthe Morisot.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berthe_Morisot_-_Le_Berceau.jpg?width=800",
+                "alt": "Chiếc nôi (The Cradle) — Berthe Morisot (1872)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#EAE5D9",
+                  "#6E6A63"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Berthe Morisot"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Musée d'Orsay, Paris"
+                }
+              ]
+            },
+            {
+              "id": "exhibition-1874-05",
+              "title": "Đại lộ des Capucines",
+              "subtitle": "Claude Monet",
+              "period": "1873",
+              "summary": "Vẽ từ chính ban công xưởng ảnh Nadar — nơi diễn ra triển lãm lịch sử năm 1874.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Boulevard_des_Capucines_-_Google_Art_Project.jpg?width=800",
+                "alt": "Đại lộ des Capucines — Claude Monet (1873)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A6B82",
+                  "#1A1918"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Claude Monet"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Nelson-Atkins Museum"
+                }
+              ]
+            },
+            {
+              "id": "exhibition-1874-06",
+              "title": "Ngôi nhà của người treo cổ",
+              "subtitle": "Paul Cézanne",
+              "period": "1873",
+              "summary": "Lớp sơn dày và cấu trúc hình khối vững chắc của Cézanne báo trước bước chuyển sang Hậu Ấn tượng.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_C%C3%A9zanne,_1873,_La_Maison_du_pendu,_Auvers-sur-Oise,_oil_on_canvas,_55_x_66_cm,_Mus%C3%A9e_d%27Orsay.jpg?width=800",
+                "alt": "Ngôi nhà của người treo cổ — Paul Cézanne (1873)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#9A7B4F",
+                  "#4A6B82"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Paul Cézanne"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Musée d'Orsay, Paris"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monet",
+          "domain": "painting",
+          "slug": "monet",
+          "title": "Claude Monet",
+          "subtitle": "Dành trọn đời vẽ cùng một khung cảnh qua nhiều thời điểm để nắm bắt sự biến đổi vô tận của ánh sáng.",
+          "role": "Linh hồn của Trường phái Ấn tượng",
+          "period": "1840 — 1926",
+          "summary": "Monet kiên trì vẽ ngoài trời dưới mọi điều kiện thời tiết. Từ nhà thờ Rouen đến khu vườn hoa súng tại Giverny, ông chứng minh vật thể không có màu cố định mà chỉ là sự phản chiếu của ánh sáng.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg?width=600",
+            "alt": "Claude Monet — Linh hồn của Trường phái Ấn tượng",
+            "aspectRatio": 0.85,
+            "visualWeight": 4,
+            "palette": [
+              "#4E7A74",
+              "#7C98AB"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-IMP-02",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "impressionism",
+              "monet"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "monet-01",
+              "title": "Hoa súng (Water Lilies)",
+              "subtitle": "Claude Monet",
+              "period": "1906",
+              "summary": "Loại bỏ hoàn toàn đường chân trời, mặt nước và mây trời hòa quyện thành không gian trừu tượng êm dịu.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg?width=900",
+                "alt": "Hoa súng (Water Lilies) — Claude Monet (1906)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#4E7A74",
+                  "#7C98AB"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Claude Monet"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Art Institute of Chicago"
+                }
+              ]
+            },
+            {
+              "id": "monet-02",
+              "title": "Người phụ nữ cầm ô",
+              "subtitle": "Claude Monet",
+              "period": "1875",
+              "summary": "Góc nhìn từ dưới lên khiến chiếc váy trắng và bầu trời mây bay như đang chuyển động thực sự trong gió.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg?width=900",
+                "alt": "Người phụ nữ cầm ô — Claude Monet (1875)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#7C98AB",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Claude Monet"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "National Gallery of Art, Washington"
+                }
+              ]
+            },
+            {
+              "id": "monet-03",
+              "title": "Cầu Nhật Bản tại Giverny",
+              "subtitle": "Claude Monet",
+              "period": "1899",
+              "summary": "Lấy cảm hứng từ tranh khắc gỗ Ukiyo-e Nhật Bản, Monet tự thiết kế cây cầu gỗ xanh trong khu vườn nhà.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_The_Water-Lily_Pond_-_1899.jpg?width=800",
+                "alt": "Cầu Nhật Bản tại Giverny — Claude Monet (1899)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#3A5A40",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Claude Monet"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "National Gallery, London"
+                }
+              ]
+            },
+            {
+              "id": "monet-04",
+              "title": "Cánh đồng hoa anh túc",
+              "subtitle": "Claude Monet",
+              "period": "1873",
+              "summary": "Những chấm đỏ rực rỡ tạo nên nhịp điệu thị giác sống động dẫn mắt người xem dọc theo triền đồi mùa hè.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Poppies_-_Google_Art_Project.jpg?width=900",
+                "alt": "Cánh đồng hoa anh túc — Claude Monet (1873)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#B84A39",
+                  "#4E7A74"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Claude Monet"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Musée d'Orsay, Paris"
+                }
+              ]
+            },
+            {
+              "id": "monet-05",
+              "title": "Nhà thờ Rouen lúc hoàng hôn",
+              "subtitle": "Claude Monet",
+              "period": "1894",
+              "summary": "Thuộc loạt hơn 30 bức vẽ cùng một mặt tiền nhà thờ ở các giờ khác nhau trong ngày.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Rouen_Cathedral,_West_Facade,_Sunlight.jpg?width=800",
+                "alt": "Nhà thờ Rouen lúc hoàng hôn — Claude Monet (1894)",
+                "aspectRatio": 1,
+                "visualWeight": 2,
+                "palette": [
+                  "#C5A97E",
+                  "#4A6B82"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Claude Monet"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Pushkin Museum, Moscow"
+                }
+              ]
+            },
+            {
+              "id": "monet-06",
+              "title": "Tòa nhà Quốc hội London",
+              "subtitle": "Claude Monet",
+              "period": "1904",
+              "summary": "Làn sương mù London trở thành chủ thể chính, biến kiến trúc Gothic thành bóng mờ huyền ảo.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Houses_of_Parliament,_London,_Sun_Breaking_Through_the_Fog.jpg?width=900",
+                "alt": "Tòa nhà Quốc hội London — Claude Monet (1904)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A6B82",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Claude Monet"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Musée d'Orsay, Paris"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vangogh",
+          "domain": "painting",
+          "slug": "vangogh",
+          "title": "Vincent van Gogh",
+          "subtitle": "Dùng nét cọ xoáy dày và sắc màu rực cháy để truyền tải trực tiếp bão tố nội tâm lên mặt toan.",
+          "role": "Ngọn lửa của Hậu Ấn tượng",
+          "period": "1853 — 1890",
+          "summary": "Chỉ sáng tác trong 10 năm cuối đời nhưng Van Gogh đã để lại hơn 2.000 tác phẩm. Ông biến màu sắc thành ngôn ngữ biểu đạt cảm xúc mãnh liệt, đặt nền móng cho Chủ nghĩa Biểu hiện.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=600",
+            "alt": "Vincent van Gogh — Ngọn lửa của Hậu Ấn tượng",
+            "aspectRatio": 0.85,
+            "visualWeight": 4,
+            "palette": [
+              "#1D3557",
+              "#C5A97E"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-IMP-03",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "impressionism",
+              "vangogh"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "vangogh-01",
+              "title": "Đêm đầy sao (The Starry Night)",
+              "subtitle": "Vincent van Gogh",
+              "period": "1889",
+              "summary": "Vẽ từ khung cửa sổ Saint-Rémy, bầu trời cuộn xoáy đầy năng lượng nối liền mặt đất và vũ trụ.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=900",
+                "alt": "Đêm đầy sao (The Starry Night) — Vincent van Gogh (1889)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#1D3557",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Vincent van Gogh"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "MoMA, New York"
+                }
+              ]
+            },
+            {
+              "id": "vangogh-02",
+              "title": "Hoa hướng dương (Sunflowers)",
+              "subtitle": "Vincent van Gogh",
+              "period": "1888",
+              "summary": "Bản giao hưởng ấm áp của mọi sắc thái màu vàng được vẽ tại Arles để chào đón Paul Gauguin.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_Willem_van_Gogh_127.jpg?width=800",
+                "alt": "Hoa hướng dương (Sunflowers) — Vincent van Gogh (1888)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#C5A97E",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Vincent van Gogh"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "National Gallery, London"
+                }
+              ]
+            },
+            {
+              "id": "vangogh-03",
+              "title": "Quán cà phê vỉa hè về đêm",
+              "subtitle": "Vincent van Gogh",
+              "period": "1888",
+              "summary": "Bức tranh cảnh đêm đầu tiên không dùng một chút màu đen nào — chỉ có sự đối lập giữa vàng ấm và xanh thẫm.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_Willem_van_Gogh_015.jpg?width=800",
+                "alt": "Quán cà phê vỉa hè về đêm — Vincent van Gogh (1888)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#1D3557",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Vincent van Gogh"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Kröller-Müller Museum"
+                }
+              ]
+            },
+            {
+              "id": "vangogh-04",
+              "title": "Hoa diên vĩ (Irises)",
+              "subtitle": "Vincent van Gogh",
+              "period": "1889",
+              "summary": "Một bông diên vĩ trắng đơn độc nổi bật giữa biển hoa tím xanh, lấy cảm hứng từ bố cục tranh Nhật Bản.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irises-Vincent_van_Gogh.jpg?width=900",
+                "alt": "Hoa diên vĩ (Irises) — Vincent van Gogh (1889)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#2B4C7E",
+                  "#4E7A74"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Vincent van Gogh"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Getty Center, Los Angeles"
+                }
+              ]
+            },
+            {
+              "id": "vangogh-05",
+              "title": "Phòng ngủ ở Arles",
+              "subtitle": "Vincent van Gogh",
+              "period": "1888",
+              "summary": "Màu sắc phẳng và tươi sáng nhằm gợi cảm giác bình yên, nghỉ ngơi trong căn nhà Vàng của ông.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg?width=900",
+                "alt": "Phòng ngủ ở Arles — Vincent van Gogh (1888)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#4A6B82",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Vincent van Gogh"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Van Gogh Museum, Amsterdam"
+                }
+              ]
+            },
+            {
+              "id": "vangogh-06",
+              "title": "Cánh đồng lúa mì với bầy quạ",
+              "subtitle": "Vincent van Gogh",
+              "period": "1890",
+              "summary": "Một trong những kiệt tác cuối cùng với ba con đường rẽ nhánh giữa bầu trời giông bão đầy kịch tính.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg?width=900",
+                "alt": "Cánh đồng lúa mì với bầy quạ — Vincent van Gogh (1890)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#1D3557",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Vincent van Gogh"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Van Gogh Museum, Amsterdam"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern",
+      "domain": "painting",
+      "slug": "modern",
+      "title": "Hội họa Hiện đại",
+      "subtitle": "Phá vỡ quy tắc thực tại: Lập thể, Trừu tượng & Siêu thực",
+      "period": "1905 – 1970",
+      "summary": "Khi nhiếp ảnh đảm nhận việc ghi chép thực tại, hội họa thế kỷ 20 bước vào hành trình tự do tuyệt đối với hình học, tiềm thức và trừu tượng.",
+      "importance": 4,
+      "coverMedia": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_Composition_8.jpg?width=600",
+        "alt": "Hội họa Hiện đại (1905 – 1970)",
+        "aspectRatio": 1.5,
+        "visualWeight": 4,
+        "palette": [
+          "#2B4C7E",
+          "#9A7B4F"
+        ]
+      },
+      "meta": {
+        "source": "Chrono Atlas Prototype / Wikimedia Commons",
+        "license": "Public Domain",
+        "tags": [
+          "painting",
+          "era",
+          "modern"
+        ],
+        "reviewStatus": "ai-verified"
+      },
+      "nodeType": "timeline",
+      "children": [
+        {
+          "id": "cubism-picasso",
+          "domain": "painting",
+          "slug": "cubism-picasso",
+          "title": "Lập thể & Picasso",
+          "subtitle": "Phân rã vật thể thành các mảng hình học và hiển thị đồng thời nhiều góc nhìn trên một mặt phẳng.",
+          "role": "Cuộc cách mạng đa góc nhìn",
+          "period": "1907 — 1920",
+          "summary": "Pablo Picasso, Georges Braque và Juan Gris đã phá bỏ luật phối cảnh một điểm tụ tồn tại suốt 500 năm, cho phép người xem nhìn thấy nhiều mặt của vật thể trong cùng một khoảnh khắc.",
+          "importance": 5,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg?width=600",
+            "alt": "Lập thể & Picasso — Cuộc cách mạng đa góc nhìn",
+            "aspectRatio": 0.85,
+            "visualWeight": 5,
+            "palette": [
+              "#7A5C3E",
+              "#4A6B82"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-MOD-01",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "modern",
+              "cubism-picasso"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterA",
+          "artifacts": [
+            {
+              "id": "cubism-picasso-01",
+              "title": "Chân dung Pablo Picasso",
+              "subtitle": "Juan Gris",
+              "period": "1912",
+              "summary": "Tái cấu trúc gương mặt và bảng màu của Picasso thành những lát cắt pha lê tinh tế của Lập thể Phân tích.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg?width=800",
+                "alt": "Chân dung Pablo Picasso — Juan Gris (1912)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#4A6B82",
+                  "#7A5C3E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Juan Gris"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Art Institute of Chicago"
+                }
+              ]
+            },
+            {
+              "id": "cubism-picasso-02",
+              "title": "Cây vĩ cầm và bảng màu",
+              "subtitle": "Georges Braque",
+              "period": "1909",
+              "summary": "Cây đinh tả thực ở đỉnh tranh đối lập với cây đàn bị bẻ gãy thành hàng chục mặt phẳng hình học.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Braque,_1909,_Violin_and_Palette_(Violon_et_palette),_oil_on_canvas,_91.7_x_42.8_cm,_Solomon_R._Guggenheim_Museum.jpg?width=800",
+                "alt": "Cây vĩ cầm và bảng màu — Georges Braque (1909)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#7A6B5D",
+                  "#3A4F41"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Georges Braque"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Guggenheim Museum, New York"
+                }
+              ]
+            },
+            {
+              "id": "cubism-picasso-03",
+              "title": "Tấm rèm nắng (The Sunblind)",
+              "subtitle": "Juan Gris",
+              "period": "1914",
+              "summary": "Đại diện cho Lập thể Tổng hợp khi giấy dán tường và giấy báo được đưa trực tiếp vào mặt toan.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_The_Sunblind_-_Google_Art_Project.jpg?width=800",
+                "alt": "Tấm rèm nắng (The Sunblind) — Juan Gris (1914)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#C5A97E",
+                  "#1A1918"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Juan Gris"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Cắt dán & phấn màu"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Tate Modern, London"
+                }
+              ]
+            },
+            {
+              "id": "cubism-picasso-04",
+              "title": "Tĩnh vật với bàn cờ",
+              "subtitle": "Juan Gris",
+              "period": "1917",
+              "summary": "Sự hòa quyện giữa cấu trúc toán học chặt chẽ và bảng màu hiện đại sắc nét.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_Still_Life_with_Checked_Tablecloth.jpg?width=800",
+                "alt": "Tĩnh vật với bàn cờ — Juan Gris (1917)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#2B4C7E",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Juan Gris"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên gỗ"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "MoMA, New York"
+                }
+              ]
+            },
+            {
+              "id": "cubism-picasso-05",
+              "title": "Ngôi nhà ở L'Estaque",
+              "subtitle": "Georges Braque",
+              "period": "1908",
+              "summary": "Tác phẩm khiến nhà phê bình Louis Vauxcelles thốt lên về \"những khối lập phương nhỏ\", khai sinh tên gọi Lập thể.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Braque,_1908,_Maisons_%C3%A0_l%27Estaque,_oil_on_canvas,_73_x_59.5_cm,_Kunstmuseum_Bern.jpg?width=800",
+                "alt": "Ngôi nhà ở L'Estaque — Georges Braque (1908)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#9A7B4F",
+                  "#3A4F41"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Georges Braque"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Kunstmuseum Bern"
+                }
+              ]
+            },
+            {
+              "id": "cubism-picasso-06",
+              "title": "Người đàn ông trong quán cà phê",
+              "subtitle": "Juan Gris",
+              "period": "1912",
+              "summary": "Phân mảnh chân dung thành nhịp điệu hình học thanh lịch nhưng vẫn giữ trọn nét hài hước đời thường.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_Man_in_a_Caf%C3%A9_-_Google_Art_Project.jpg?width=800",
+                "alt": "Người đàn ông trong quán cà phê — Juan Gris (1912)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#4A6B82",
+                  "#1A1918"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Juan Gris"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Philadelphia Museum of Art"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kandinsky",
+          "domain": "painting",
+          "slug": "kandinsky",
+          "title": "Wassily Kandinsky",
+          "subtitle": "Giải phóng hoàn toàn hội họa khỏi vật thể — biến màu sắc và đường nét thành âm nhạc thị giác.",
+          "role": "Cha đẻ Hội họa Trừu tượng",
+          "period": "1866 — 1944",
+          "summary": "Kandinsky có hiện tượng cảm giác kèm (synesthesia), có thể \"nghe\" thấy màu sắc. Ông tạo ra những bức tranh thuần túy trừu tượng đầu tiên và đặt tên chúng như những bản giao hưởng.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_Composition_8.jpg?width=600",
+            "alt": "Wassily Kandinsky — Cha đẻ Hội họa Trừu tượng",
+            "aspectRatio": 0.85,
+            "visualWeight": 4,
+            "palette": [
+              "#2B4C7E",
+              "#B84A39"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-MOD-02",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "modern",
+              "kandinsky"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterB",
+          "artifacts": [
+            {
+              "id": "kandinsky-01",
+              "title": "Bố cục VIII (Composition VIII)",
+              "subtitle": "Wassily Kandinsky",
+              "period": "1923",
+              "summary": "Sáng tác tại trường Bauhaus, các hình tròn và đường thẳng tạo nên nhịp điệu như một bản giao hưởng hình học.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_Composition_8.jpg?width=900",
+                "alt": "Bố cục VIII (Composition VIII) — Wassily Kandinsky (1923)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#2B4C7E",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Wassily Kandinsky"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Guggenheim Museum, New York"
+                }
+              ]
+            },
+            {
+              "id": "kandinsky-02",
+              "title": "Vàng - Đỏ - Xanh",
+              "subtitle": "Wassily Kandinsky",
+              "period": "1925",
+              "summary": "Cuộc đối thoại giữa ánh sáng ấm áp sắc cạnh của màu vàng bên trái và chiều sâu trầm lắng của màu xanh bên phải.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1925_-_Yellow-Red-Blue.jpg?width=900",
+                "alt": "Vàng - Đỏ - Xanh — Wassily Kandinsky (1925)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#C5A97E",
+                  "#B84A39"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Wassily Kandinsky"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Centre Pompidou, Paris"
+                }
+              ]
+            },
+            {
+              "id": "kandinsky-03",
+              "title": "Trên nền trắng II (On White II)",
+              "subtitle": "Wassily Kandinsky",
+              "period": "1923",
+              "summary": "Màu trắng là sự im lặng chứa đầy tiềm năng, làm bệ phóng cho những đường chéo mạnh mẽ.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_On_White_II.jpg?width=800",
+                "alt": "Trên nền trắng II (On White II) — Wassily Kandinsky (1923)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#1A1918",
+                  "#B84A39"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Wassily Kandinsky"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Centre Pompidou, Paris"
+                }
+              ]
+            },
+            {
+              "id": "kandinsky-04",
+              "title": "Bố cục VII (Composition VII)",
+              "subtitle": "Wassily Kandinsky",
+              "period": "1913",
+              "summary": "Bản hợp xướng màu sắc cuộn trào được chuẩn bị bằng hơn 30 bức phác thảo trước khi hoàn thiện trong 3 ngày.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1913_-_Composition_7.jpg?width=900",
+                "alt": "Bố cục VII (Composition VII) — Wassily Kandinsky (1913)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#B84A39",
+                  "#2B4C7E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Wassily Kandinsky"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Tretyakov Gallery, Moscow"
+                }
+              ]
+            },
+            {
+              "id": "kandinsky-05",
+              "title": "Những vòng tròn trong vòng tròn",
+              "subtitle": "Wassily Kandinsky",
+              "period": "1923",
+              "summary": "Khám phá sức hút thị giác của hình tròn — hình khối mà Kandinsky gọi là \"sự tổng hợp của những đối lập lớn nhất\".",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_Circles_in_a_Circle.jpg?width=800",
+                "alt": "Những vòng tròn trong vòng tròn — Wassily Kandinsky (1923)",
+                "aspectRatio": 1,
+                "visualWeight": 2,
+                "palette": [
+                  "#1A1918",
+                  "#C5A97E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Wassily Kandinsky"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Philadelphia Museum of Art"
+                }
+              ]
+            },
+            {
+              "id": "kandinsky-06",
+              "title": "Ngẫu hứng 28 (Improvisation 28)",
+              "subtitle": "Wassily Kandinsky",
+              "period": "1912",
+              "summary": "Bước chuyển diệu kỳ từ phong cảnh biểu tượng sang ngôn ngữ trừu tượng thuần túy.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1912_-_Improvisation_28_(second_version).jpg?width=900",
+                "alt": "Ngẫu hứng 28 (Improvisation 28) — Wassily Kandinsky (1912)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A6B82",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Wassily Kandinsky"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Guggenheim Museum, New York"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "surrealism-dali",
+          "domain": "painting",
+          "slug": "surrealism-dali",
+          "title": "Siêu thực & Giấc mơ",
+          "subtitle": "Kết hợp kỹ thuật tả thực sắc nét với hình ảnh phi lý từ giấc mơ và phân tâm học.",
+          "role": "Khám phá vùng đất Tiềm thức",
+          "period": "1924 — 1950",
+          "summary": "Chịu ảnh hưởng từ phân tâm học của Freud, các họa sĩ Siêu thực và Tiền Siêu thực kiến tạo những khung cảnh vừa quen thuộc vừa kỳ lạ, nơi thời gian tan chảy và không gian bị đảo ngược.",
+          "importance": 4,
+          "coverMedia": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_The_Red_Tower.jpg?width=600",
+            "alt": "Siêu thực & Giấc mơ — Khám phá vùng đất Tiềm thức",
+            "aspectRatio": 0.85,
+            "visualWeight": 4,
+            "palette": [
+              "#9A7B4F",
+              "#4A6B82"
+            ]
+          },
+          "meta": {
+            "source": "Chrono Atlas Prototype / Wikimedia Commons",
+            "catalogCode": "ARCH-MOD-03",
+            "license": "Public Domain",
+            "tags": [
+              "painting",
+              "modern",
+              "surrealism-dali"
+            ],
+            "reviewStatus": "ai-verified"
+          },
+          "nodeType": "moodboard",
+          "layoutPreset": "clusterC",
+          "artifacts": [
+            {
+              "id": "surrealism-dali-01",
+              "title": "Ngọn tháp Đỏ (The Red Tower)",
+              "subtitle": "Giorgio de Chirico",
+              "period": "1913",
+              "summary": "Quảng trường vắng lặng với bóng đổ kéo dài bất thường đã truyền cảm hứng trực tiếp cho Salvador Dalí.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_The_Red_Tower.jpg?width=900",
+                "alt": "Ngọn tháp Đỏ (The Red Tower) — Giorgio de Chirico (1913)",
+                "aspectRatio": 1.2,
+                "visualWeight": 5,
+                "palette": [
+                  "#B84A39",
+                  "#4A6B82"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Giorgio de Chirico"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Peggy Guggenheim, Venice"
+                }
+              ]
+            },
+            {
+              "id": "surrealism-dali-02",
+              "title": "Nỗi bí ẩn và U sầu của con phố",
+              "subtitle": "Giorgio de Chirico",
+              "period": "1914",
+              "summary": "Bé gái chạy vòng sắt tiến về phía chiếc bóng khổng lồ vô hình tạo cảm giác hồi hộp siêu thực đầy ám ảnh.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mystery_and_Melancholy_of_a_Street.jpg?width=800",
+                "alt": "Nỗi bí ẩn và U sầu của con phố — Giorgio de Chirico (1914)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#C5A97E",
+                  "#1A1918"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Giorgio de Chirico"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bộ sưu tập tư nhân"
+                }
+              ]
+            },
+            {
+              "id": "surrealism-dali-03",
+              "title": "Bài ca Tình yêu (The Song of Love)",
+              "subtitle": "Giorgio de Chirico",
+              "period": "1914",
+              "summary": "Sự đặt cạnh phi lý giữa tượng thần Apollo, chiếc găng tay cao su và quả bóng xanh mở ra mỹ học Siêu thực.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_The_Song_of_Love.jpg?width=800",
+                "alt": "Bài ca Tình yêu (The Song of Love) — Giorgio de Chirico (1914)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#B84A39",
+                  "#3A4F41"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Giorgio de Chirico"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "MoMA, New York"
+                }
+              ]
+            },
+            {
+              "id": "surrealism-dali-04",
+              "title": "Sự dai dẳng của ký ức (Khảo cứu)",
+              "subtitle": "Salvador Dalí",
+              "period": "1931",
+              "summary": "Những chiếc đồng hồ mềm nhũn tan chảy giữa sa mạc phản ánh thuyết tương đối và cảm nhận chủ quan về thời gian.",
+              "media": {
+                "url": "",
+                "alt": "Sự dai dẳng của ký ức (Khảo cứu) — Salvador Dalí (1931)",
+                "aspectRatio": 0.72,
+                "visualWeight": 3,
+                "palette": [
+                  "#C5A97E",
+                  "#2B4C7E"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Salvador Dalí"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "MoMA, New York"
+                }
+              ]
+            },
+            {
+              "id": "surrealism-dali-05",
+              "title": "Quảng trường nước Ý",
+              "subtitle": "Giorgio de Chirico",
+              "period": "1913",
+              "summary": "Không gian kiến trúc siêu hình tĩnh lặng như bị đóng băng ngoài dòng chảy thời gian.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_Piazza_d%27Italia_(1913).jpg?width=900",
+                "alt": "Quảng trường nước Ý — Giorgio de Chirico (1913)",
+                "aspectRatio": 1.2,
+                "visualWeight": 4,
+                "palette": [
+                  "#9A7B4F",
+                  "#3A4F41"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Giorgio de Chirico"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Art Gallery of Ontario"
+                }
+              ]
+            },
+            {
+              "id": "surrealism-dali-06",
+              "title": "Bí ẩn của một buổi chiều mùa thu",
+              "subtitle": "Giorgio de Chirico",
+              "period": "1910",
+              "summary": "Khởi nguồn của trường phái Hội họa Siêu hình, cầu nối trực tiếp dẫn tới tuyên ngôn Siêu thực 1924.",
+              "media": {
+                "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_The_Enigma_of_an_Autumn_Afternoon.jpg?width=800",
+                "alt": "Bí ẩn của một buổi chiều mùa thu — Giorgio de Chirico (1910)",
+                "aspectRatio": 1.6,
+                "visualWeight": 3,
+                "palette": [
+                  "#4A6B82",
+                  "#9A7B4F"
+                ]
+              },
+              "attributes": [
+                {
+                  "label": "Họa sĩ",
+                  "value": "Giorgio de Chirico"
+                },
+                {
+                  "label": "Chất liệu",
+                  "value": "Sơn dầu trên toan"
+                },
+                {
+                  "label": "Lưu giữ tại",
+                  "value": "Bộ sưu tập tư nhân"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

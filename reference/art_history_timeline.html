@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lịch Sử Hội Họa — Dòng Thời Gian Tư Liệu</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts hỗ trợ tiếng Việt: Playfair Display, Be Vietnam Pro, IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F7F5F0',
+                        paperDark: '#ECE8DF',
+                        ink: '#1A1918',
+                        inkLight: '#6E6A63',
+                        bronze: '#9A7B4F',
+                        bronzeLight: '#C5A97E',
+                        hairline: '#DDD8CE',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+                        mono: ['"IBM Plex Mono"', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Nền giấy ngà bảo tàng */
+        html, body {
+            background-color: #F7F5F0;
+            color: #1A1918;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-image:
+                radial-gradient(rgba(26, 25, 24, 0.028) 1px, transparent 0),
+                radial-gradient(rgba(154, 123, 79, 0.025) 1px, transparent 0);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+        }
+
+        /* Thanh cuộn tinh tế */
+        .custom-scroll::-webkit-scrollbar {
+            height: 5px;
+            width: 5px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: rgba(110, 106, 99, 0.3);
+            border-radius: 999px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb:hover {
+            background: rgba(154, 123, 79, 0.7);
+        }
+
+        /* ==================== ĐỘNG CƠ CHUYỂN CẢNH 3D ĐIỂM TỤ (VANISHING-POINT ZOOM) ==================== */
+        #viewport-stack {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            perspective: 1200px;
+            transform-style: preserve-3d;
+        }
+
+        .zoom-layer {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            overflow-y: auto;
+            overflow-x: hidden;
+            will-change: transform, opacity, filter;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        .zoom-transition {
+            transition:
+                transform 780ms cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 660ms cubic-bezier(0.22, 1, 0.36, 1),
+                filter 660ms cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Canvas hiệu ứng tia phối cảnh du hành thời gian */
+        #warp-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 35;
+        }
+
+        /* Trục ngang chấm bi & đường kẻ dọc */
+        .dotted-axis {
+            background-image: radial-gradient(circle, #1A1918 1.4px, transparent 1.4px);
+            background-position: center;
+            background-size: 12px 4px;
+            background-repeat: repeat-x;
+        }
+        .dotted-stem {
+            background-image: radial-gradient(circle, #6E6A63 1.2px, transparent 1.2px);
+            background-position: center;
+            background-size: 4px 8px;
+            background-repeat: repeat-y;
+        }
+
+        .grab-cursor { cursor: grab; }
+        .grab-cursor:active { cursor: grabbing; }
+
+        /* ==================== TẦNG 3: BỐ CỤC MOODBOARD KHẢM NGẪU HỨNG ==================== */
+        .moodboard-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            grid-auto-rows: 92px;
+            gap: 8px;
+            width: 100%;
+            max-width: 760px;
+        }
+
+        @media (min-width: 1024px) {
+            .moodboard-grid {
+                grid-auto-rows: 108px;
+                max-width: 820px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .moodboard-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                grid-auto-rows: 150px;
+                gap: 8px;
+            }
+            .moodboard-tile {
+                grid-column: auto / span 1 !important;
+                grid-row: auto / span 1 !important;
+            }
+            .moodboard-tile.tile-hero-mobile {
+                grid-column: auto / span 2 !important;
+                grid-row: auto / span 1 !important;
+            }
+        }
+
+        .moodboard-tile {
+            position: relative;
+            overflow: hidden;
+            background-color: #ECE8DF;
+            cursor: pointer;
+            transition: transform 400ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 400ms ease, filter 300ms ease;
+        }
+
+        .moodboard-tile:hover {
+            transform: scale(1.028);
+            z-index: 15;
+            box-shadow: 0 18px 36px -12px rgba(26, 25, 24, 0.25);
+        }
+
+        .moodboard-tile img {
+            transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1), filter 350ms ease;
+        }
+
+        .moodboard-tile:hover img {
+            transform: scale(1.04);
+            filter: brightness(1.04);
+        }
+
+        .moodboard-caption {
+            transform: translateY(100%);
+            opacity: 0;
+            transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), opacity 280ms ease;
+        }
+
+        .moodboard-tile:hover .moodboard-caption {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Modal Lightbox */
+        .modal-backdrop { transition: opacity 300ms ease; }
+        .modal-content { transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease; }
+    </style>
+</head>
+<body class="font-sans selection:bg-bronze/20 selection:text-ink">
+
+    <!-- ==================== THANH ĐIỀU HƯỚNG TỐI GIẢN (HEADER) ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-paper/85 backdrop-blur-md border-b border-hairline/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between gap-3">
+            <!-- Logo & Breadcrumb -->
+            <div class="flex items-center gap-3 min-w-0">
+                <button onclick="navigateToLevel(1, null, null, event)" class="flex items-center gap-2.5 group shrink-0 text-left" title="Về Tầng 1">
+                    <span class="w-6 h-6 rounded-full border border-ink/80 flex items-center justify-center font-serif italic font-semibold text-xs group-hover:bg-bronze group-hover:border-bronze group-hover:text-paper transition-colors">
+                        H
+                    </span>
+                    <span class="hidden sm:inline font-serif font-semibold text-xs tracking-widest uppercase text-ink">
+                        Lịch sử Hội họa
+                    </span>
+                </button>
+
+                <span class="text-hairline hidden sm:inline">/</span>
+
+                <nav id="breadcrumb-nav" aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs overflow-x-auto custom-scroll whitespace-nowrap py-1">
+                    <!-- Render bằng JS -->
+                </nav>
+            </div>
+
+            <!-- Nút Thu nhỏ (Quay ngược thời gian) -->
+            <div class="flex items-center gap-2 shrink-0">
+                <button id="btn-zoom-out" onclick="zoomOut()" class="hidden items-center gap-1.5 px-3 py-1 rounded-full border border-ink/20 hover:border-bronze hover:text-bronze bg-paper text-[11px] font-mono transition-all">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 19l-7-7 7-7"/></svg>
+                    <span>Thu nhỏ</span>
+                    <kbd class="hidden md:inline-block ml-1 px-1.5 py-0.5 text-[9px] bg-paperDark border border-hairline rounded text-inkLight">ESC</kbd>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== KHÔNG GIAN CHỒNG LỚP 3D (VIEWPORT STACK) ==================== -->
+    <div id="viewport-stack">
+        <!-- Các tầng (outgoing & incoming) sẽ được dựng song song tại đây khi zoom -->
+    </div>
+
+    <!-- ==================== CANVAS TIA PHỐI CẢNH DU HÀNH THỜI GIAN ==================== -->
+    <canvas id="warp-canvas"></canvas>
+
+    <!-- ==================== HƯỚNG DẪN & CHỈ BÁO ĐỘ SÂU 3 TẦNG ==================== -->
+    <div class="fixed bottom-4 left-4 sm:left-8 z-40 pointer-events-none hidden md:block">
+        <p id="hint-text" class="font-mono text-[10px] tracking-wider text-inkLight/80 uppercase">
+            Cuộn hoặc kéo ngang • Nhấp vào mốc để du hành sâu hơn • ESC để quay lại
+        </p>
+    </div>
+
+    <div class="fixed bottom-4 right-4 sm:right-8 z-40">
+        <div class="bg-paper/90 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-hairline shadow-sm flex items-center gap-2.5 text-[10px] font-mono">
+            <button onclick="navigateToLevel(1)" id="ind-lvl-1" class="flex items-center gap-1.5 transition-colors hover:text-bronze">
+                <span class="w-2 h-2 rounded-full bg-bronze"></span>
+                <span>I</span>
+            </button>
+            <span class="text-hairline">·</span>
+            <button onclick="navigateToLevel(2)" id="ind-lvl-2" class="flex items-center gap-1.5 transition-colors disabled:opacity-35 disabled:cursor-not-allowed hover:text-bronze">
+                <span class="w-2 h-2 rounded-full bg-hairline"></span>
+                <span>II</span>
+            </button>
+            <span class="text-hairline">·</span>
+            <span id="ind-lvl-3" class="flex items-center gap-1.5 opacity-35">
+                <span class="w-2 h-2 rounded-full bg-hairline"></span>
+                <span>III</span>
+            </span>
+        </div>
+    </div>
+
+    <!-- ==================== CỬA SỔ LIGHTBOX XEM TÁC PHẨM ==================== -->
+    <div id="artwork-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-8">
+        <div onclick="closeArtworkModal()" class="modal-backdrop absolute inset-0 bg-ink/85 backdrop-blur-sm opacity-0"></div>
+
+        <div class="modal-content relative bg-paper border border-hairline shadow-2xl max-w-5xl w-full max-h-[88vh] overflow-hidden flex flex-col md:flex-row opacity-0 scale-95">
+            <!-- Nút đóng -->
+            <button onclick="closeArtworkModal()" aria-label="Đóng" class="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-paper/90 hover:bg-bronze hover:text-paper border border-hairline flex items-center justify-center transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+
+            <!-- Cột trái: Tranh cỡ lớn + Nút Prev/Next -->
+            <div class="w-full md:w-3/5 bg-[#EFECE5] flex items-center justify-center p-5 sm:p-8 min-h-[260px] md:min-h-[500px] relative border-b md:border-b-0 md:border-r border-hairline group">
+                <button onclick="stepArtwork(-1)" aria-label="Tác phẩm trước" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-paper/90 hover:bg-ink hover:text-paper border border-hairline flex items-center justify-center transition-all shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 19l-7-7 7-7"/></svg>
+                </button>
+
+                <div id="modal-image-container" class="w-full h-full flex items-center justify-center"></div>
+
+                <button onclick="stepArtwork(1)" aria-label="Tác phẩm tiếp theo" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-paper/90 hover:bg-ink hover:text-paper border border-hairline flex items-center justify-center transition-all shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+
+            <!-- Cột phải: Ghi chú giám tuyển -->
+            <div class="w-full md:w-2/5 p-6 sm:p-8 overflow-y-auto custom-scroll max-h-[45vh] md:max-h-[88vh] flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span id="modal-year" class="font-mono text-xs px-2 py-0.5 bg-bronze/15 text-bronze font-semibold">1889</span>
+                        <span id="modal-counter" class="font-mono text-[10px] text-inkLight uppercase tracking-widest">01 / 06</span>
+                    </div>
+
+                    <h2 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-ink leading-tight mb-1">Tên tác phẩm</h2>
+                    <p id="modal-artist" class="font-serif italic text-base text-inkLight mb-6">Tên họa sĩ</p>
+
+                    <div class="space-y-2.5 py-4 border-y border-hairline text-xs mb-6">
+                        <div class="flex justify-between gap-4">
+                            <span class="font-mono text-inkLight uppercase text-[10px]">Chất liệu</span>
+                            <span id="modal-medium" class="text-right font-medium text-ink">Sơn dầu trên toan</span>
+                        </div>
+                        <div class="flex justify-between gap-4">
+                            <span class="font-mono text-inkLight uppercase text-[10px]">Lưu giữ tại</span>
+                            <span id="modal-museum" class="text-right font-medium text-ink">Bảo tàng</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="font-mono text-[10px] uppercase tracking-widest text-bronze mb-2">Câu chuyện & Kỹ thuật nổi bật</h3>
+                        <p id="modal-story" class="text-sm text-ink/85 leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <div class="mt-8 pt-4 border-t border-hairline flex items-center justify-between text-[10px] font-mono text-inkLight">
+                    <span id="modal-era-tag">ARCHIVAL PLATE</span>
+                    <span>← → CHUYỂN TRANH · ESC ĐÓNG</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== DỮ LIỆU & ĐỘNG CƠ ỨNG DỤNG ==================== -->
+    <script>
+        /**
+         * CẤU TRÚC BỐ CỤC KHẢM NGẪU HỨNG (IRREGULAR STEPPED MOSAIC PRESETS)
+         * Mỗi preset là một cụm 6 ô trên lưới 6 cột x 4 hàng, có chủ ý chừa khoảng trắng ở các góc
+         * để tạo đường viền bậc thang tự do giống bảng cảm hứng kiến trúc (INSPIRATION 02).
+         * Định dạng: [colStart, colSpan, rowStart, rowSpan]
+         */
+        const MOSAIC_LAYOUTS = {
+            clusterA: [
+                [2, 2, 1, 2], // Hero trung tâm trên
+                [4, 2, 1, 1], // Ngang phải trên
+                [1, 1, 2, 2], // Dọc trái nhô ra
+                [4, 1, 2, 2], // Dọc giữa phải
+                [5, 2, 2, 1], // Ngang phải giữa nhô ra
+                [2, 2, 3, 2], // Khối lớn dưới trái
+                [5, 1, 3, 1], // Ô nhỏ chấm phá dưới phải
+            ],
+            clusterB: [
+                [1, 2, 1, 2], // Hero trái trên
+                [3, 2, 1, 1], // Ngang đỉnh giữa
+                [3, 1, 2, 2], // Dọc trung tâm
+                [4, 2, 2, 2], // Hero phải giữa
+                [6, 1, 2, 1], // Ô nhỏ nhô sang phải
+                [2, 1, 3, 2], // Chân dọc trái dưới
+                [3, 2, 4, 1], // Ngang đáy
+            ],
+            clusterC: [
+                [3, 2, 1, 2], // Hero đỉnh giữa
+                [1, 2, 2, 1], // Ngang trái nhô ra
+                [5, 1, 1, 2], // Dọc mảnh phải trên
+                [2, 1, 3, 2], // Dọc trái dưới
+                [3, 2, 3, 2], // Hero đáy giữa
+                [5, 2, 3, 1], // Ngang phải dưới nhô ra
+                [6, 1, 2, 1], // Ô nhỏ phải giữa
+            ]
+        };
+
+        /**
+         * DỮ LIỆU 3 TẦNG: 4 THỜI KỲ -> 12 HỌA SĨ / SỰ KIỆN -> 72+ TÁC PHẨM CÔNG CỘNG (WIKIMEDIA COMMONS)
+         */
+        const ART_HISTORY_DATA = [
+            {
+                id: 'renaissance',
+                title: 'Phục Hưng',
+                subtitle: 'Tái sinh nghệ thuật cổ điển, giải phẫu học & luật phối cảnh',
+                period: '1400 – 1600',
+                dotSize: 'w-7 h-7',
+                palette: ['#9A7B4F', '#6B4C35'],
+                previewImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=600',
+                summary: 'Khởi nguồn từ nước Ý, nghệ thuật Phục Hưng đặt con người vào trung tâm vũ trụ với ánh sáng tự nhiên, tỷ lệ vàng và chiều sâu không gian tuyến tính.',
+                milestones: [
+                    {
+                        id: 'botticelli',
+                        catalog: 'ARCH-REN-01',
+                        layout: 'clusterA',
+                        title: 'Sandro Botticelli',
+                        role: 'Bậc thầy Tiền Phục Hưng',
+                        period: '1445 — 1510',
+                        palette: ['#C5A97E', '#7A9A8B'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=600',
+                        shortDesc: 'Thổi hồn thơ mộng vào thần thoại Hy Lạp với đường nét uyển chuyển đầy chất trữ tình tại Florence.',
+                        bio: 'Sandro Botticelli là gương mặt tiêu biểu của Tiền Phục Hưng tại Florence dưới sự bảo trợ của gia tộc Medici. Tranh ông nổi bật nhờ đường viền thanh mảnh, nhịp điệu duyên dáng và vẻ đẹp lý tưởng vượt thời gian.',
+                        artworks: [
+                            { title: 'Sự ra đời của Thần Vệ Nữ', artist: 'Sandro Botticelli', year: '1484–1486', medium: 'Màu keo trên toan', museum: 'Uffizi, Florence', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=900', palette: ['#C5A97E', '#7A9A8B'], story: 'Nữ thần Venus bước lên từ vỏ sò khổng lồ giữa biển khơi, đánh dấu sự trở lại của đề tài thần thoại nhân văn.' },
+                            { title: 'Mùa Xuân (Primavera)', artist: 'Sandro Botticelli', year: '1477–1482', medium: 'Màu keo trên gỗ dương', museum: 'Uffizi, Florence', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-primavera.jpg?width=900', palette: ['#3A4F41', '#C5A97E'], story: 'Hơn 500 loài thực vật được vẽ tỉ mỉ trên nền cỏ tối, tạo nên bản giao hưởng ngụ ngôn về tình yêu và sự sinh sôi.' },
+                            { title: 'Pallas và Nhân mã', artist: 'Sandro Botticelli', year: '1482', medium: 'Màu keo trên toan', museum: 'Uffizi, Florence', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_Pallas_and_the_Centaur_-_Google_Art_Project.jpg?width=800', palette: ['#9A7B4F', '#5C5852'], story: 'Biểu tượng cho chiến thắng của trí tuệ và lý trí trước bản năng hoang dã theo triết lý Tân Plato.' },
+                            { title: 'Thần Vệ Nữ và Thần Chiến tranh', artist: 'Sandro Botticelli', year: '1483', medium: 'Màu keo trên gỗ', museum: 'National Gallery, London', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Venus_and_Mars_National_Gallery.jpg?width=900', palette: ['#B84A39', '#C5A97E'], story: 'Tình yêu (Venus) chế ngự chiến tranh (Mars đang say ngủ), một kiệt tác về bố cục nằm ngang cân bằng.' },
+                            { title: 'Chân dung chàng trai cầm huy chương', artist: 'Sandro Botticelli', year: '1475', medium: 'Màu keo trên gỗ', museum: 'Uffizi, Florence', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_Portrait_of_a_Man_with_a_Medal_of_Cosimo_the_Elder.jpg?width=800', palette: ['#8C3B2B', '#2D3A3A'], story: 'Chân dung tôn vinh gia tộc Medici với chiếc huy chương đúc nổi thật được gắn trực tiếp lên mặt tranh.' },
+                            { title: 'Sự tôn thờ của các Nhà thông thái', artist: 'Sandro Botticelli', year: '1475', medium: 'Màu keo trên gỗ', museum: 'Uffizi, Florence', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli_-_Adoration_of_the_Magi_(Zanobi_Altar)_-_Uffizi.jpg?width=900', palette: ['#9A7B4F', '#4A6B82'], story: 'Botticelli khéo léo đưa chân dung nhiều thành viên gia tộc Medici và chính bản thân mình vào góc phải bức tranh.' }
+                        ]
+                    },
+                    {
+                        id: 'davinci',
+                        catalog: 'ARCH-REN-02',
+                        layout: 'clusterB',
+                        title: 'Leonardo da Vinci',
+                        role: 'Thiên tài toàn năng Phục Hưng',
+                        period: '1452 — 1519',
+                        palette: ['#5A4634', '#2D3A3A'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg?width=600',
+                        shortDesc: 'Khai sinh kỹ thuật Sfumato huyền bí và kết hợp hoàn hảo giữa khoa học giải phẫu với hội họa.',
+                        bio: 'Leonardo da Vinci hợp nhất khoa học, quang học và nghệ thuật. Dù số tranh hoàn thiện ít ỏi, mỗi tác phẩm của ông đều thiết lập chuẩn mực mới về bố cục hình tháp và chiều sâu tâm lý.',
+                        artworks: [
+                            { title: 'Mona Lisa (La Gioconda)', artist: 'Leonardo da Vinci', year: '1503–1519', medium: 'Sơn dầu trên gỗ dương', museum: 'Bảo tàng Louvre, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg?width=900', palette: ['#5A4634', '#2D3A3A'], story: 'Kỹ thuật Sfumato làm mờ ranh giới sáng tối như làn khói, tạo nên nụ cười bí ẩn thay đổi theo góc nhìn.' },
+                            { title: 'Bữa tối cuối cùng', artist: 'Leonardo da Vinci', year: '1495–1498', medium: 'Màu keo & sơn dầu trên tường', museum: 'Santa Maria delle Grazie, Milan', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg?width=900', palette: ['#8A795D', '#9A7B4F'], story: 'Mọi đường phối cảnh kiến trúc đều hội tụ chính xác tại thái dương Chúa Giê-su trong khoảnh khắc kịch tính nhất.' },
+                            { title: 'Người đàn bà với con chồn', artist: 'Leonardo da Vinci', year: '1489–1491', medium: 'Sơn dầu trên gỗ óc chó', museum: 'Bảo tàng Czartoryski, Kraków', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_Lady_with_an_Ermine_-_Google_Art_Project.jpg?width=800', palette: ['#1A1918', '#9A7B4F'], story: 'Tư thế xoay người ba phần tư đầy sống động đã phá vỡ kiểu chân dung nhìn nghiêng cứng nhắc truyền thống.' },
+                            { title: 'Người Vitruvius (Nghiên cứu tỷ lệ)', artist: 'Leonardo da Vinci', year: '1490', medium: 'Mực trên giấy', museum: 'Gallerie dell\'Accademia, Venice', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Da_Vinci_Vitruve_Luc_Viatour.jpg?width=800', palette: ['#C5A97E', '#5A4634'], story: 'Biểu tượng bất tử của sự giao thoa giữa giải phẫu học, hình học và triết lý nhân văn Phục Hưng.' },
+                            { title: 'Đức Mẹ trong hang đá', artist: 'Leonardo da Vinci', year: '1483–1486', medium: 'Sơn dầu chuyển sang toan', museum: 'Bảo tàng Louvre, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_Virgin_of_the_Rocks_(Louvre).jpg?width=800', palette: ['#2D3A3A', '#8A795D'], story: 'Bố cục hình tháp chặt chẽ hòa quyện trong ánh sáng huyền ảo của hang đá và thảm thực vật vẽ theo khoa học.' },
+                            { title: 'Ginevra de\' Benci', artist: 'Leonardo da Vinci', year: '1474–1478', medium: 'Sơn dầu trên gỗ dương', museum: 'National Gallery of Art, Washington', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci_-_Ginevra_de%27_Benci_-_Google_Art_Project.jpg?width=800', palette: ['#3A4F41', '#C5A97E'], story: 'Tác phẩm sớm cho thấy khả năng xử lý ánh sáng trên lọn tóc xoăn và nền phong cảnh mờ sương đặc trưng của Leonardo.' }
+                        ]
+                    },
+                    {
+                        id: 'michelangelo',
+                        catalog: 'ARCH-REN-03',
+                        layout: 'clusterC',
+                        title: 'Michelangelo',
+                        role: 'Người khổng lồ của hình khối & Bích họa',
+                        period: '1475 — 1564',
+                        palette: ['#A65E46', '#4A6B82'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_(cropped).jpg?width=600',
+                        shortDesc: 'Đưa giải phẫu cơ thể người lên tầm vóc anh hùng qua kiệt tác trần Nhà nguyện Sistine.',
+                        bio: 'Dù tự xem mình là nhà điêu khắc, Michelangelo đã tạo ra công trình bích họa vĩ đại nhất lịch sử tại Nhà nguyện Sistine với nguồn năng lượng cơ thể và tinh thần phi thường.',
+                        artworks: [
+                            { title: 'Chúa tạo ra Adam', artist: 'Michelangelo', year: '1508–1512', medium: 'Bích họa (Fresco)', museum: 'Nhà nguyện Sistine, Vatican', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_(cropped).jpg?width=900', palette: ['#A65E46', '#C5A97E'], story: 'Khoảnh khắc hai đầu ngón tay sắp chạm vào nhau trở thành biểu tượng vĩnh cửu của tia lửa sự sống.' },
+                            { title: 'Sự phán xét cuối cùng', artist: 'Michelangelo', year: '1536–1541', medium: 'Bích họa (Fresco)', museum: 'Nhà nguyện Sistine, Vatican', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Last_Judgement_(Michelangelo).jpg?width=900', palette: ['#4A6B82', '#A65E46'], story: 'Hơn 300 nhân vật cuộn xoáy quanh Chúa Kitô, mở ra thời kỳ chuyển giao sang phong cách Kiểu cách.' },
+                            { title: 'Gia đình Thánh (Doni Tondo)', artist: 'Michelangelo', year: '1506–1508', medium: 'Màu keo & sơn dầu trên gỗ', museum: 'Uffizi, Florence', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Buonarroti_-_Tondo_Doni_-_Google_Art_Project.jpg?width=800', palette: ['#C5A97E', '#4A6B82'], story: 'Bức tranh giá vẽ hoàn thiện duy nhất còn tồn tại của Michelangelo với bố cục vặn xoắn đậm tính điêu khắc.' },
+                            { title: 'Nữ tiên tri Delphic', artist: 'Michelangelo', year: '1509', medium: 'Bích họa (Fresco)', museum: 'Nhà nguyện Sistine, Vatican', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Delphic_sibyl.jpg?width=800', palette: ['#4A6B82', '#9A7B4F'], story: 'Một trong những hình tượng rạng rỡ nhất trên trần Sistine với ánh mắt hướng về tương lai đầy uy lực.' },
+                            { title: 'Nữ tiên tri Libyan', artist: 'Michelangelo', year: '1511', medium: 'Bích họa (Fresco)', museum: 'Nhà nguyện Sistine, Vatican', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Buonarroti_024.jpg?width=800', palette: ['#C5A97E', '#A65E46'], story: 'Tư thế xoay vai lấy cuốn sách tiên tri thể hiện trình độ giải phẫu học bậc thầy của Michelangelo.' },
+                            { title: 'Trần Nhà nguyện Sistine (Tổng thể)', artist: 'Michelangelo', year: '1508–1512', medium: 'Bích họa (Fresco)', museum: 'Vatican', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/CAPPELLA_SISTINA_Ceiling.jpg?width=900', palette: ['#9A7B4F', '#4A6B82'], story: 'Bốn năm miệt mài trên giàn giáo cao 20 mét để kiến tạo nên một trong những kỳ quan vĩ đại nhất của hội họa.' }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 'baroque',
+                title: 'Baroque',
+                subtitle: 'Kịch tính, chuyển động & tương phản sáng tối Chiaroscuro',
+                period: '1600 – 1750',
+                dotSize: 'w-6 h-6',
+                palette: ['#3B2F2F', '#9A7B4F'],
+                previewImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Night_Watch_-_HD.jpg?width=600',
+                summary: 'Nghệ thuật Baroque từ bỏ sự tĩnh lặng cân đối để theo đuổi cảm xúc mãnh liệt, ánh sáng sân khấu và những khoảnh khắc đời thực sống động.',
+                milestones: [
+                    {
+                        id: 'caravaggio',
+                        catalog: 'ARCH-BAR-01',
+                        layout: 'clusterB',
+                        title: 'Caravaggio',
+                        role: 'Bậc thầy bóng tối & Kịch tính',
+                        period: '1571 — 1610',
+                        palette: ['#1A1918', '#8C3B2B'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Calling_of_Saint_Matthew-Caravaggo_(1599-1600).jpg?width=600',
+                        shortDesc: 'Tiên phong kỹ thuật Tenebrism — dùng luồng sáng gắt xé toạc bóng tối tạo kịch tính như điện ảnh.',
+                        bio: 'Caravaggio đưa những người bình dân ngoài đường phố Rome vào làm mẫu cho các vị thánh, tạo ra chủ nghĩa hiện thực sắc lẹm và nghệ thuật chiếu sáng tương phản định hình cả thế kỷ 17.',
+                        artworks: [
+                            { title: 'Tiếng gọi Thánh Matthew', artist: 'Caravaggio', year: '1599–1600', medium: 'Sơn dầu trên toan', museum: 'San Luigi dei Francesi, Rome', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Calling_of_Saint_Matthew-Caravaggo_(1599-1600).jpg?width=900', palette: ['#1A1918', '#9A7B4F'], story: 'Luồng sáng chéo từ cửa sổ vô hình rọi thẳng qua bàn tay Chúa đến gương mặt ngỡ ngàng của Matthew.' },
+                            { title: 'Judith chặt đầu Holofernes', artist: 'Caravaggio', year: '1599', medium: 'Sơn dầu trên toan', museum: 'Palazzo Barberini, Rome', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_-_Giuditta_e_Oloferne_(1599).jpg?width=900', palette: ['#8C3B2B', '#1A1918'], story: 'Đóng băng khoảnh khắc hành động căng thẳng nhất với biểu cảm quyết liệt và chân thực đến rùng mình.' },
+                            { title: 'Bữa tối ở Emmaus', artist: 'Caravaggio', year: '1601', medium: 'Sơn dầu trên toan', museum: 'National Gallery, London', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Supper_at_Emmaus-Caravaggio_(1601).jpg?width=900', palette: ['#5A4634', '#8C3B2B'], story: 'Giỏ trái cây đặt chênh vênh sát mép bàn như muốn xuyên qua mặt tranh tiến vào không gian người xem.' },
+                            { title: 'Thần rượu Bacchus', artist: 'Caravaggio', year: '1595', medium: 'Sơn dầu trên toan', museum: 'Uffizi, Florence', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_-_Bacco.jpg?width=800', palette: ['#C5A97E', '#8C3B2B'], story: 'Một Bacchus đời thường với làn da rám nắng và giỏ trái cây có cả những quả bắt đầu héo úa — biểu tượng của thời gian.' },
+                            { title: 'Giỏ trái cây (Basket of Fruit)', artist: 'Caravaggio', year: '1599', medium: 'Sơn dầu trên toan', museum: 'Pinacoteca Ambrosiana, Milan', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Canestra_di_frutta_(Caravaggio).jpg?width=900', palette: ['#9A7B4F', '#3A4F41'], story: 'Một trong những bức tĩnh vật độc lập đầu tiên của hội họa phương Tây, vẽ tả thực từng vết sâu trên lá.' },
+                            { title: 'Narcissus soi bóng', artist: 'Caravaggio', year: '1597–1599', medium: 'Sơn dầu trên toan', museum: 'Palazzo Barberini, Rome', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio_-_Narciso.jpg?width=800', palette: ['#1A1918', '#9A7B4F'], story: 'Bố cục vòng tròn khép kín giữa nhân vật và bóng phản chiếu dưới mặt nước tối đen đầy ám ảnh.' }
+                        ]
+                    },
+                    {
+                        id: 'rembrandt',
+                        catalog: 'ARCH-BAR-02',
+                        layout: 'clusterA',
+                        title: 'Rembrandt van Rijn',
+                        role: 'Họa sĩ của ánh sáng & Nội tâm',
+                        period: '1606 — 1669',
+                        palette: ['#3B2F2F', '#C5A97E'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Night_Watch_-_HD.jpg?width=600',
+                        shortDesc: 'Đỉnh cao Thời kỳ Hoàng kim Hà Lan với tranh chân dung tập thể sống động và loạt tự họa đầy chiêm nghiệm.',
+                        bio: 'Rembrandt làm chủ sắc độ vàng nâu ấm áp và nét cọ dày (impasto) đầy cảm xúc. Gần 100 bức tự họa của ông như cuốn nhật ký trung thực ghi lại trọn vẹn hành trình đời người.',
+                        artworks: [
+                            { title: 'Tuần đêm (The Night Watch)', artist: 'Rembrandt', year: '1642', medium: 'Sơn dầu trên toan', museum: 'Rijksmuseum, Amsterdam', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/The_Night_Watch_-_HD.jpg?width=900', palette: ['#3B2F2F', '#C5A97E'], story: 'Phá vỡ quy tắc xếp hàng tĩnh lặng, Rembrandt vẽ đội dân quân đang hối hả xuất phát đầy chuyển động.' },
+                            { title: 'Bài học giải phẫu của BS. Tulp', artist: 'Rembrandt', year: '1632', medium: 'Sơn dầu trên toan', museum: 'Mauritshuis, The Hague', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg?width=900', palette: ['#1A1918', '#7A5C3E'], story: 'Tác phẩm đưa tên tuổi Rembrandt vụt sáng ở tuổi 26 với ánh nhìn tập trung cao độ của các bác sĩ.' },
+                            { title: 'Bão trên biển Galilee', artist: 'Rembrandt', year: '1633', medium: 'Sơn dầu trên toan', museum: 'Isabella Stewart Gardner (thất lạc)', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg?width=800', palette: ['#2D3A3A', '#C5A97E'], story: 'Bức tranh biển duy nhất của Rembrandt, nơi ông tự vẽ gương mặt mình nhìn thẳng ra người xem giữa cơn bão.' },
+                            { title: 'Sự trở về của đứa con hoang đàng', artist: 'Rembrandt', year: '1669', medium: 'Sơn dầu trên toan', museum: 'Bảo tàng Hermitage, St. Petersburg', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?width=800', palette: ['#5A4634', '#8C3B2B'], story: 'Hoàn thành năm cuối đời, tác phẩm thấm đẫm lòng bao dung qua đôi bàn tay người cha đặt lên vai con.' },
+                            { title: 'Tự họa năm 1659', artist: 'Rembrandt', year: '1659', medium: 'Sơn dầu trên toan', museum: 'National Gallery of Art, Washington', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg?width=800', palette: ['#3B2F2F', '#9A7B4F'], story: 'Ánh mắt trầm tĩnh và trung thực không tô vẽ sau biến cố phá sản, đỉnh cao của chân dung tâm lý.' },
+                            { title: 'Cô dâu Do Thái', artist: 'Rembrandt', year: '1667', medium: 'Sơn dầu trên toan', museum: 'Rijksmuseum, Amsterdam', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_The_Jewish_Bride.jpg?width=900', palette: ['#8C3B2B', '#C5A97E'], story: 'Van Gogh từng nói ông sẵn sàng đánh đổi 10 năm tuổi thọ chỉ để ngồi ngắm bức tranh này trong hai tuần.' }
+                        ]
+                    },
+                    {
+                        id: 'vermeer',
+                        catalog: 'ARCH-BAR-03',
+                        layout: 'clusterC',
+                        title: 'Johannes Vermeer',
+                        role: 'Nhà thơ của ánh sáng tĩnh lặng',
+                        period: '1632 — 1675',
+                        palette: ['#2B4C7E', '#C5A97E'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg?width=600',
+                        shortDesc: 'Lưu giữ khoảnh khắc đời thường bình dị trong ánh sáng cửa sổ trong trẻo và sắc xanh Lapis Lazuli.',
+                        bio: 'Chỉ để lại khoảng 35 bức tranh suốt đời, Vermeer biến những cảnh sinh hoạt thường nhật tại Delft thành không gian thiền định tràn ngập ánh sáng tự nhiên tinh khiết.',
+                        artworks: [
+                            { title: 'Thiếu nữ đeo hoa tai ngọc trai', artist: 'Johannes Vermeer', year: '1665', medium: 'Sơn dầu trên toan', museum: 'Mauritshuis, The Hague', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg?width=900', palette: ['#2B4C7E', '#C5A97E'], story: 'Chỉ bằng hai nét chấm sáng trắng tinh tế trên nền tối, Vermeer tạo ra ảo giác hoàn hảo về viên ngọc trai.' },
+                            { title: 'Người rót sữa (The Milkmaid)', artist: 'Johannes Vermeer', year: '1658–1660', medium: 'Sơn dầu trên toan', museum: 'Rijksmuseum, Amsterdam', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg?width=800', palette: ['#C5A97E', '#2B4C7E'], story: 'Dòng sữa mảnh chảy xuống bát gốm trở thành tâm điểm tĩnh lặng tuyệt đối giữa căn bếp tràn nắng.' },
+                            { title: 'Quang cảnh thành phố Delft', artist: 'Johannes Vermeer', year: '1660–1661', medium: 'Sơn dầu trên toan', museum: 'Mauritshuis, The Hague', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vermeer-view-of-delft.jpg?width=900', palette: ['#4A6B82', '#C5A97E'], story: 'Marcel Proust từng gọi đây là bức tranh đẹp nhất thế giới với mảng tường vàng đón nắng diệu kỳ.' },
+                            { title: 'Nhà thiên văn học', artist: 'Johannes Vermeer', year: '1668', medium: 'Sơn dầu trên toan', museum: 'Bảo tàng Louvre, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg?width=800', palette: ['#3A4F41', '#9A7B4F'], story: 'Thể hiện tinh thần khám phá khoa học thế kỷ 17 qua quả cầu thiên thể và luồng sáng cửa sổ.' },
+                            { title: 'Nghệ thuật Hội họa', artist: 'Johannes Vermeer', year: '1666–1668', medium: 'Sơn dầu trên toan', museum: 'Kunsthistorisches Museum, Vienna', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg?width=800', palette: ['#2B4C7E', '#9A7B4F'], story: 'Tác phẩm lớn nhất và phức tạp nhất của Vermeer, tôn vinh sứ mệnh lưu giữ lịch sử của người họa sĩ.' },
+                            { title: 'Người phụ nữ đọc thư áo xanh', artist: 'Johannes Vermeer', year: '1663', medium: 'Sơn dầu trên toan', museum: 'Rijksmuseum, Amsterdam', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vermeer,_Johannes_-_Woman_reading_a_letter_-_ca._1662-1663.jpg?width=800', palette: ['#2B4C7E', '#EAE5D9'], story: 'Không gian riêng tư sâu lắng được bao phủ bởi sắc xanh lam ngọc quý giá.' }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 'impressionism',
+                title: 'Ấn tượng & Hậu Ấn tượng',
+                subtitle: 'Bước ra ngoài trời nắm bắt khoảnh khắc ánh sáng & cảm xúc',
+                period: '1860 – 1905',
+                dotSize: 'w-8 h-8',
+                palette: ['#4A6B82', '#C5A97E'],
+                previewImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet,_Impression,_soleil_levant.jpg?width=600',
+                summary: 'Cuộc cách mạng giải phóng màu sắc khỏi xưởng vẽ hàn lâm, mở đường cho nghệ thuật hiện đại qua nét cọ rời và góc nhìn chủ quan.',
+                milestones: [
+                    {
+                        id: 'exhibition-1874',
+                        catalog: 'ARCH-IMP-01',
+                        layout: 'clusterA',
+                        title: 'Triển lãm 1874',
+                        role: 'Sự kiện khai sinh Trường phái Ấn tượng',
+                        period: '15/04/1874',
+                        palette: ['#4A6B82', '#9A7B4F'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste_Renoir,_Le_Moulin_de_la_Galette.jpg?width=600',
+                        shortDesc: '30 họa sĩ trẻ tự tổ chức triển lãm độc lập tại xưởng ảnh Nadar, thách thức Viện Hàn lâm Paris.',
+                        bio: 'Bị Salon chính thống từ chối, Monet, Renoir, Degas, Pissarro, Morisot và Cézanne đã tự mở triển lãm riêng tại số 35 Đại lộ des Capucines, khai sinh tên gọi "Ấn tượng" cho cả một kỷ nguyên.',
+                        artworks: [
+                            { title: 'Ấn tượng, Mặt trời mọc', artist: 'Claude Monet', year: '1872', medium: 'Sơn dầu trên toan', museum: 'Marmottan Monet, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet,_Impression,_soleil_levant.jpg?width=900', palette: ['#4A6B82', '#B84A39'], story: 'Tác phẩm trực tiếp khai sinh tên gọi Trường phái Ấn tượng với mặt trời cam rực rung động trên nền sương.' },
+                            { title: 'Khiêu vũ ở Moulin de la Galette', artist: 'Pierre-Auguste Renoir', year: '1876', medium: 'Sơn dầu trên toan', museum: 'Musée d\'Orsay, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste_Renoir,_Le_Moulin_de_la_Galette.jpg?width=900', palette: ['#2B4C7E', '#C5A97E'], story: 'Ánh nắng xuyên qua tán lá rơi thành những đốm sáng lung linh trên buổi chiều Chủ nhật rộn ràng tại Paris.' },
+                            { title: 'Lớp học múa (The Dance Class)', artist: 'Edgar Degas', year: '1874', medium: 'Sơn dầu trên toan', museum: 'Musée d\'Orsay, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Germain_Hilaire_Degas_021.jpg?width=800', palette: ['#C5A97E', '#5C5852'], story: 'Bố cục cắt cúp tự nhiên như nhiếp ảnh ghi lại khoảnh khắc phía sau sân khấu của các vũ công ba-lê.' },
+                            { title: 'Chiếc nôi (The Cradle)', artist: 'Berthe Morisot', year: '1872', medium: 'Sơn dầu trên toan', museum: 'Musée d\'Orsay, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Berthe_Morisot_-_Le_Berceau.jpg?width=800', palette: ['#EAE5D9', '#6E6A63'], story: 'Một trong những tác phẩm dịu dàng nhất tại triển lãm 1874 của nữ họa sĩ tiên phong Berthe Morisot.' },
+                            { title: 'Đại lộ des Capucines', artist: 'Claude Monet', year: '1873', medium: 'Sơn dầu trên toan', museum: 'Nelson-Atkins Museum', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Boulevard_des_Capucines_-_Google_Art_Project.jpg?width=800', palette: ['#4A6B82', '#1A1918'], story: 'Vẽ từ chính ban công xưởng ảnh Nadar — nơi diễn ra triển lãm lịch sử năm 1874.' },
+                            { title: 'Ngôi nhà của người treo cổ', artist: 'Paul Cézanne', year: '1873', medium: 'Sơn dầu trên toan', museum: 'Musée d\'Orsay, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Paul_C%C3%A9zanne,_1873,_La_Maison_du_pendu,_Auvers-sur-Oise,_oil_on_canvas,_55_x_66_cm,_Mus%C3%A9e_d%27Orsay.jpg?width=800', palette: ['#9A7B4F', '#4A6B82'], story: 'Lớp sơn dày và cấu trúc hình khối vững chắc của Cézanne báo trước bước chuyển sang Hậu Ấn tượng.' }
+                        ]
+                    },
+                    {
+                        id: 'monet',
+                        catalog: 'ARCH-IMP-02',
+                        layout: 'clusterB',
+                        title: 'Claude Monet',
+                        role: 'Linh hồn của Trường phái Ấn tượng',
+                        period: '1840 — 1926',
+                        palette: ['#4E7A74', '#7C98AB'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg?width=600',
+                        shortDesc: 'Dành trọn đời vẽ cùng một khung cảnh qua nhiều thời điểm để nắm bắt sự biến đổi vô tận của ánh sáng.',
+                        bio: 'Monet kiên trì vẽ ngoài trời dưới mọi điều kiện thời tiết. Từ nhà thờ Rouen đến khu vườn hoa súng tại Giverny, ông chứng minh vật thể không có màu cố định mà chỉ là sự phản chiếu của ánh sáng.',
+                        artworks: [
+                            { title: 'Hoa súng (Water Lilies)', artist: 'Claude Monet', year: '1906', medium: 'Sơn dầu trên toan', museum: 'Art Institute of Chicago', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg?width=900', palette: ['#4E7A74', '#7C98AB'], story: 'Loại bỏ hoàn toàn đường chân trời, mặt nước và mây trời hòa quyện thành không gian trừu tượng êm dịu.' },
+                            { title: 'Người phụ nữ cầm ô', artist: 'Claude Monet', year: '1875', medium: 'Sơn dầu trên toan', museum: 'National Gallery of Art, Washington', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg?width=900', palette: ['#7C98AB', '#C5A97E'], story: 'Góc nhìn từ dưới lên khiến chiếc váy trắng và bầu trời mây bay như đang chuyển động thực sự trong gió.' },
+                            { title: 'Cầu Nhật Bản tại Giverny', artist: 'Claude Monet', year: '1899', medium: 'Sơn dầu trên toan', museum: 'National Gallery, London', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_The_Water-Lily_Pond_-_1899.jpg?width=800', palette: ['#3A5A40', '#C5A97E'], story: 'Lấy cảm hứng từ tranh khắc gỗ Ukiyo-e Nhật Bản, Monet tự thiết kế cây cầu gỗ xanh trong khu vườn nhà.' },
+                            { title: 'Cánh đồng hoa anh túc', artist: 'Claude Monet', year: '1873', medium: 'Sơn dầu trên toan', museum: 'Musée d\'Orsay, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Poppies_-_Google_Art_Project.jpg?width=900', palette: ['#B84A39', '#4E7A74'], story: 'Những chấm đỏ rực rỡ tạo nên nhịp điệu thị giác sống động dẫn mắt người xem dọc theo triền đồi mùa hè.' },
+                            { title: 'Nhà thờ Rouen lúc hoàng hôn', artist: 'Claude Monet', year: '1894', medium: 'Sơn dầu trên toan', museum: 'Pushkin Museum, Moscow', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Rouen_Cathedral,_West_Facade,_Sunlight.jpg?width=800', palette: ['#C5A97E', '#4A6B82'], story: 'Thuộc loạt hơn 30 bức vẽ cùng một mặt tiền nhà thờ ở các giờ khác nhau trong ngày.' },
+                            { title: 'Tòa nhà Quốc hội London', artist: 'Claude Monet', year: '1904', medium: 'Sơn dầu trên toan', museum: 'Musée d\'Orsay, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Houses_of_Parliament,_London,_Sun_Breaking_Through_the_Fog.jpg?width=900', palette: ['#4A6B82', '#9A7B4F'], story: 'Làn sương mù London trở thành chủ thể chính, biến kiến trúc Gothic thành bóng mờ huyền ảo.' }
+                        ]
+                    },
+                    {
+                        id: 'vangogh',
+                        catalog: 'ARCH-IMP-03',
+                        layout: 'clusterC',
+                        title: 'Vincent van Gogh',
+                        role: 'Ngọn lửa của Hậu Ấn tượng',
+                        period: '1853 — 1890',
+                        palette: ['#1D3557', '#C5A97E'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=600',
+                        shortDesc: 'Dùng nét cọ xoáy dày và sắc màu rực cháy để truyền tải trực tiếp bão tố nội tâm lên mặt toan.',
+                        bio: 'Chỉ sáng tác trong 10 năm cuối đời nhưng Van Gogh đã để lại hơn 2.000 tác phẩm. Ông biến màu sắc thành ngôn ngữ biểu đạt cảm xúc mãnh liệt, đặt nền móng cho Chủ nghĩa Biểu hiện.',
+                        artworks: [
+                            { title: 'Đêm đầy sao (The Starry Night)', artist: 'Vincent van Gogh', year: '1889', medium: 'Sơn dầu trên toan', museum: 'MoMA, New York', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=900', palette: ['#1D3557', '#C5A97E'], story: 'Vẽ từ khung cửa sổ Saint-Rémy, bầu trời cuộn xoáy đầy năng lượng nối liền mặt đất và vũ trụ.' },
+                            { title: 'Hoa hướng dương (Sunflowers)', artist: 'Vincent van Gogh', year: '1888', medium: 'Sơn dầu trên toan', museum: 'National Gallery, London', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_Willem_van_Gogh_127.jpg?width=800', palette: ['#C5A97E', '#9A7B4F'], story: 'Bản giao hưởng ấm áp của mọi sắc thái màu vàng được vẽ tại Arles để chào đón Paul Gauguin.' },
+                            { title: 'Quán cà phê vỉa hè về đêm', artist: 'Vincent van Gogh', year: '1888', medium: 'Sơn dầu trên toan', museum: 'Kröller-Müller Museum', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_Willem_van_Gogh_015.jpg?width=800', palette: ['#1D3557', '#C5A97E'], story: 'Bức tranh cảnh đêm đầu tiên không dùng một chút màu đen nào — chỉ có sự đối lập giữa vàng ấm và xanh thẫm.' },
+                            { title: 'Hoa diên vĩ (Irises)', artist: 'Vincent van Gogh', year: '1889', medium: 'Sơn dầu trên toan', museum: 'Getty Center, Los Angeles', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Irises-Vincent_van_Gogh.jpg?width=900', palette: ['#2B4C7E', '#4E7A74'], story: 'Một bông diên vĩ trắng đơn độc nổi bật giữa biển hoa tím xanh, lấy cảm hứng từ bố cục tranh Nhật Bản.' },
+                            { title: 'Phòng ngủ ở Arles', artist: 'Vincent van Gogh', year: '1888', medium: 'Sơn dầu trên toan', museum: 'Van Gogh Museum, Amsterdam', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg?width=900', palette: ['#4A6B82', '#C5A97E'], story: 'Màu sắc phẳng và tươi sáng nhằm gợi cảm giác bình yên, nghỉ ngơi trong căn nhà Vàng của ông.' },
+                            { title: 'Cánh đồng lúa mì với bầy quạ', artist: 'Vincent van Gogh', year: '1890', medium: 'Sơn dầu trên toan', museum: 'Van Gogh Museum, Amsterdam', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg?width=900', palette: ['#1D3557', '#9A7B4F'], story: 'Một trong những kiệt tác cuối cùng với ba con đường rẽ nhánh giữa bầu trời giông bão đầy kịch tính.' }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 'modern',
+                title: 'Hội họa Hiện đại',
+                subtitle: 'Phá vỡ quy tắc thực tại: Lập thể, Trừu tượng & Siêu thực',
+                period: '1905 – 1970',
+                dotSize: 'w-7 h-7',
+                palette: ['#2B4C7E', '#9A7B4F'],
+                previewImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_Composition_8.jpg?width=600',
+                summary: 'Khi nhiếp ảnh đảm nhận việc ghi chép thực tại, hội họa thế kỷ 20 bước vào hành trình tự do tuyệt đối với hình học, tiềm thức và trừu tượng.',
+                milestones: [
+                    {
+                        id: 'cubism-picasso',
+                        catalog: 'ARCH-MOD-01',
+                        layout: 'clusterA',
+                        title: 'Lập thể & Picasso',
+                        role: 'Cuộc cách mạng đa góc nhìn',
+                        period: '1907 — 1920',
+                        palette: ['#7A5C3E', '#4A6B82'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg?width=600',
+                        shortDesc: 'Phân rã vật thể thành các mảng hình học và hiển thị đồng thời nhiều góc nhìn trên một mặt phẳng.',
+                        bio: 'Pablo Picasso, Georges Braque và Juan Gris đã phá bỏ luật phối cảnh một điểm tụ tồn tại suốt 500 năm, cho phép người xem nhìn thấy nhiều mặt của vật thể trong cùng một khoảnh khắc.',
+                        artworks: [
+                            { title: 'Chân dung Pablo Picasso', artist: 'Juan Gris', year: '1912', medium: 'Sơn dầu trên toan', museum: 'Art Institute of Chicago', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg?width=800', palette: ['#4A6B82', '#7A5C3E'], story: 'Tái cấu trúc gương mặt và bảng màu của Picasso thành những lát cắt pha lê tinh tế của Lập thể Phân tích.' },
+                            { title: 'Cây vĩ cầm và bảng màu', artist: 'Georges Braque', year: '1909', medium: 'Sơn dầu trên toan', museum: 'Guggenheim Museum, New York', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Braque,_1909,_Violin_and_Palette_(Violon_et_palette),_oil_on_canvas,_91.7_x_42.8_cm,_Solomon_R._Guggenheim_Museum.jpg?width=800', palette: ['#7A6B5D', '#3A4F41'], story: 'Cây đinh tả thực ở đỉnh tranh đối lập với cây đàn bị bẻ gãy thành hàng chục mặt phẳng hình học.' },
+                            { title: 'Tấm rèm nắng (The Sunblind)', artist: 'Juan Gris', year: '1914', medium: 'Cắt dán & phấn màu', museum: 'Tate Modern, London', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_The_Sunblind_-_Google_Art_Project.jpg?width=800', palette: ['#C5A97E', '#1A1918'], story: 'Đại diện cho Lập thể Tổng hợp khi giấy dán tường và giấy báo được đưa trực tiếp vào mặt toan.' },
+                            { title: 'Tĩnh vật với bàn cờ', artist: 'Juan Gris', year: '1917', medium: 'Sơn dầu trên gỗ', museum: 'MoMA, New York', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_Still_Life_with_Checked_Tablecloth.jpg?width=800', palette: ['#2B4C7E', '#9A7B4F'], story: 'Sự hòa quyện giữa cấu trúc toán học chặt chẽ và bảng màu hiện đại sắc nét.' },
+                            { title: 'Ngôi nhà ở L\'Estaque', artist: 'Georges Braque', year: '1908', medium: 'Sơn dầu trên toan', museum: 'Kunstmuseum Bern', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Braque,_1908,_Maisons_%C3%A0_l%27Estaque,_oil_on_canvas,_73_x_59.5_cm,_Kunstmuseum_Bern.jpg?width=800', palette: ['#9A7B4F', '#3A4F41'], story: 'Tác phẩm khiến nhà phê bình Louis Vauxcelles thốt lên về "những khối lập phương nhỏ", khai sinh tên gọi Lập thể.' },
+                            { title: 'Người đàn ông trong quán cà phê', artist: 'Juan Gris', year: '1912', medium: 'Sơn dầu trên toan', museum: 'Philadelphia Museum of Art', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Gris_-_Man_in_a_Caf%C3%A9_-_Google_Art_Project.jpg?width=800', palette: ['#4A6B82', '#1A1918'], story: 'Phân mảnh chân dung thành nhịp điệu hình học thanh lịch nhưng vẫn giữ trọn nét hài hước đời thường.' }
+                        ]
+                    },
+                    {
+                        id: 'kandinsky',
+                        catalog: 'ARCH-MOD-02',
+                        layout: 'clusterB',
+                        title: 'Wassily Kandinsky',
+                        role: 'Cha đẻ Hội họa Trừu tượng',
+                        period: '1866 — 1944',
+                        palette: ['#2B4C7E', '#B84A39'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_Composition_8.jpg?width=600',
+                        shortDesc: 'Giải phóng hoàn toàn hội họa khỏi vật thể — biến màu sắc và đường nét thành âm nhạc thị giác.',
+                        bio: 'Kandinsky có hiện tượng cảm giác kèm (synesthesia), có thể "nghe" thấy màu sắc. Ông tạo ra những bức tranh thuần túy trừu tượng đầu tiên và đặt tên chúng như những bản giao hưởng.',
+                        artworks: [
+                            { title: 'Bố cục VIII (Composition VIII)', artist: 'Wassily Kandinsky', year: '1923', medium: 'Sơn dầu trên toan', museum: 'Guggenheim Museum, New York', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_Composition_8.jpg?width=900', palette: ['#2B4C7E', '#C5A97E'], story: 'Sáng tác tại trường Bauhaus, các hình tròn và đường thẳng tạo nên nhịp điệu như một bản giao hưởng hình học.' },
+                            { title: 'Vàng - Đỏ - Xanh', artist: 'Wassily Kandinsky', year: '1925', medium: 'Sơn dầu trên toan', museum: 'Centre Pompidou, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1925_-_Yellow-Red-Blue.jpg?width=900', palette: ['#C5A97E', '#B84A39'], story: 'Cuộc đối thoại giữa ánh sáng ấm áp sắc cạnh của màu vàng bên trái và chiều sâu trầm lắng của màu xanh bên phải.' },
+                            { title: 'Trên nền trắng II (On White II)', artist: 'Wassily Kandinsky', year: '1923', medium: 'Sơn dầu trên toan', museum: 'Centre Pompidou, Paris', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_On_White_II.jpg?width=800', palette: ['#1A1918', '#B84A39'], story: 'Màu trắng là sự im lặng chứa đầy tiềm năng, làm bệ phóng cho những đường chéo mạnh mẽ.' },
+                            { title: 'Bố cục VII (Composition VII)', artist: 'Wassily Kandinsky', year: '1913', medium: 'Sơn dầu trên toan', museum: 'Tretyakov Gallery, Moscow', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1913_-_Composition_7.jpg?width=900', palette: ['#B84A39', '#2B4C7E'], story: 'Bản hợp xướng màu sắc cuộn trào được chuẩn bị bằng hơn 30 bức phác thảo trước khi hoàn thiện trong 3 ngày.' },
+                            { title: 'Những vòng tròn trong vòng tròn', artist: 'Wassily Kandinsky', year: '1923', medium: 'Sơn dầu trên toan', museum: 'Philadelphia Museum of Art', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1923_-_Circles_in_a_Circle.jpg?width=800', palette: ['#1A1918', '#C5A97E'], story: 'Khám phá sức hút thị giác của hình tròn — hình khối mà Kandinsky gọi là "sự tổng hợp của những đối lập lớn nhất".' },
+                            { title: 'Ngẫu hứng 28 (Improvisation 28)', artist: 'Wassily Kandinsky', year: '1912', medium: 'Sơn dầu trên toan', museum: 'Guggenheim Museum, New York', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky,_1912_-_Improvisation_28_(second_version).jpg?width=900', palette: ['#4A6B82', '#9A7B4F'], story: 'Bước chuyển diệu kỳ từ phong cảnh biểu tượng sang ngôn ngữ trừu tượng thuần túy.' }
+                        ]
+                    },
+                    {
+                        id: 'surrealism-dali',
+                        catalog: 'ARCH-MOD-03',
+                        layout: 'clusterC',
+                        title: 'Siêu thực & Giấc mơ',
+                        role: 'Khám phá vùng đất Tiềm thức',
+                        period: '1924 — 1950',
+                        palette: ['#9A7B4F', '#4A6B82'],
+                        coverImage: 'https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_The_Red_Tower.jpg?width=600',
+                        shortDesc: 'Kết hợp kỹ thuật tả thực sắc nét với hình ảnh phi lý từ giấc mơ và phân tâm học.',
+                        bio: 'Chịu ảnh hưởng từ phân tâm học của Freud, các họa sĩ Siêu thực và Tiền Siêu thực kiến tạo những khung cảnh vừa quen thuộc vừa kỳ lạ, nơi thời gian tan chảy và không gian bị đảo ngược.',
+                        artworks: [
+                            { title: 'Ngọn tháp Đỏ (The Red Tower)', artist: 'Giorgio de Chirico', year: '1913', medium: 'Sơn dầu trên toan', museum: 'Peggy Guggenheim, Venice', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_The_Red_Tower.jpg?width=900', palette: ['#B84A39', '#4A6B82'], story: 'Quảng trường vắng lặng với bóng đổ kéo dài bất thường đã truyền cảm hứng trực tiếp cho Salvador Dalí.' },
+                            { title: 'Nỗi bí ẩn và U sầu của con phố', artist: 'Giorgio de Chirico', year: '1914', medium: 'Sơn dầu trên toan', museum: 'Bộ sưu tập tư nhân', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mystery_and_Melancholy_of_a_Street.jpg?width=800', palette: ['#C5A97E', '#1A1918'], story: 'Bé gái chạy vòng sắt tiến về phía chiếc bóng khổng lồ vô hình tạo cảm giác hồi hộp siêu thực đầy ám ảnh.' },
+                            { title: 'Bài ca Tình yêu (The Song of Love)', artist: 'Giorgio de Chirico', year: '1914', medium: 'Sơn dầu trên toan', museum: 'MoMA, New York', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_The_Song_of_Love.jpg?width=800', palette: ['#B84A39', '#3A4F41'], story: 'Sự đặt cạnh phi lý giữa tượng thần Apollo, chiếc găng tay cao su và quả bóng xanh mở ra mỹ học Siêu thực.' },
+                            { title: 'Sự dai dẳng của ký ức (Khảo cứu)', artist: 'Salvador Dalí', year: '1931', medium: 'Sơn dầu trên toan', museum: 'MoMA, New York', image: '', palette: ['#C5A97E', '#2B4C7E'], story: 'Những chiếc đồng hồ mềm nhũn tan chảy giữa sa mạc phản ánh thuyết tương đối và cảm nhận chủ quan về thời gian.' },
+                            { title: 'Quảng trường nước Ý', artist: 'Giorgio de Chirico', year: '1913', medium: 'Sơn dầu trên toan', museum: 'Art Gallery of Ontario', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_Piazza_d%27Italia_(1913).jpg?width=900', palette: ['#9A7B4F', '#3A4F41'], story: 'Không gian kiến trúc siêu hình tĩnh lặng như bị đóng băng ngoài dòng chảy thời gian.' },
+                            { title: 'Bí ẩn của một buổi chiều mùa thu', artist: 'Giorgio de Chirico', year: '1910', medium: 'Sơn dầu trên toan', museum: 'Bộ sưu tập tư nhân', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_de_Chirico_-_The_Enigma_of_an_Autumn_Afternoon.jpg?width=800', palette: ['#4A6B82', '#9A7B4F'], story: 'Khởi nguồn của trường phái Hội họa Siêu hình, cầu nối trực tiếp dẫn tới tuyên ngôn Siêu thực 1924.' }
+                        ]
+                    }
+                ]
+            }
+        ];
+
+        /* ==================== TRẠNG THÁI & LƯU ĐIỂM TỤ (VANISHING POINT STACK) ==================== */
+        const state = {
+            level: 1,
+            selectedEraId: null,
+            selectedMilestoneId: null,
+            activeArtworkIndex: null,
+            isTransitioning: false,
+            // Lưu tọa độ điểm tụ (originX, originY) của từng bước zoom để khi Zoom Out thu ngược về đúng tâm đó
+            originHistory: {
+                1: { x: window.innerWidth / 2, y: window.innerHeight / 2 },
+                2: { x: window.innerWidth / 2, y: window.innerHeight / 2 }
+            }
+        };
+
+        const viewportStack = document.getElementById('viewport-stack');
+        const breadcrumbEl = document.getElementById('breadcrumb-nav');
+        const btnZoomOut = document.getElementById('btn-zoom-out');
+
+        /* ==================== HIỆU ỨNG CANVAS TIA PHỐI CẢNH DU HÀNH THỜI GIAN ==================== */
+        const warpCanvas = document.getElementById('warp-canvas');
+        const warpCtx = warpCanvas.getContext('2d');
+        let warpAnimId = null;
+
+        function resizeWarpCanvas() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            warpCanvas.width = window.innerWidth * dpr;
+            warpCanvas.height = window.innerHeight * dpr;
+            warpCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        window.addEventListener('resize', resizeWarpCanvas);
+        resizeWarpCanvas();
+
+        /**
+         * Vẽ các tia phối cảnh mảnh & vòng đồng tâm lưu trữ tỏa ra (zoom-in) hoặc hút vào (zoom-out)
+         * tại đúng điểm tụ (ox, oy) trong 780ms.
+         */
+        function triggerWarpEffect(ox, oy, direction) {
+            if (warpAnimId) cancelAnimationFrame(warpAnimId);
+            const duration = 760;
+            const startTime = performance.now();
+            const maxR = Math.hypot(
+                Math.max(ox, window.innerWidth - ox),
+                Math.max(oy, window.innerHeight - oy)
+            );
+            const rayCount = 24;
+
+            function frame(now) {
+                const elapsed = now - startTime;
+                const t = Math.min(elapsed / duration, 1);
+                // Easing cubic-out
+                const ease = 1 - Math.pow(1 - t, 3);
+                // Fade in nhanh rồi fade out mượt
+                const alpha = Math.sin(t * Math.PI) * 0.28;
+
+                warpCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+                if (alpha > 0.005) {
+                    const progress = direction === 'in' ? ease : (1 - ease);
+
+                    // 1. Các vòng đồng tâm mảnh màu đồng cổ
+                    for (let i = 0; i < 3; i++) {
+                        const ringProgress = (progress + i * 0.24) % 1;
+                        const r = 20 + ringProgress * maxR * 0.85;
+                        warpCtx.beginPath();
+                        warpCtx.arc(ox, oy, r, 0, Math.PI * 2);
+                        warpCtx.strokeStyle = `rgba(154, 123, 79, ${alpha * (1 - ringProgress * 0.6)})`;
+                        warpCtx.lineWidth = 0.8;
+                        warpCtx.stroke();
+                    }
+
+                    // 2. Các tia phối cảnh hướng tâm siêu mảnh
+                    warpCtx.strokeStyle = `rgba(154, 123, 79, ${alpha * 0.85})`;
+                    warpCtx.lineWidth = 0.7;
+                    for (let i = 0; i < rayCount; i++) {
+                        const angle = (i / rayCount) * Math.PI * 2;
+                        const innerR = 30 + progress * 140;
+                        const outerR = innerR + 90 + progress * maxR * 0.45;
+                        warpCtx.beginPath();
+                        warpCtx.moveTo(ox + Math.cos(angle) * innerR, oy + Math.sin(angle) * innerR);
+                        warpCtx.lineTo(ox + Math.cos(angle) * outerR, oy + Math.sin(angle) * outerR);
+                        warpCtx.stroke();
+                    }
+                }
+
+                if (t < 1) {
+                    warpAnimId = requestAnimationFrame(frame);
+                } else {
+                    warpCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+                    warpAnimId = null;
+                }
+            }
+
+            warpAnimId = requestAnimationFrame(frame);
+        }
+
+        /* ==================== KHUNG ẢNH KÈM FALLBACK NGHỆ THUẬT ==================== */
+        function createArtImageHTML(src, title, subtitle, palette = ['#9A7B4F', '#6E6A63'], imgClass = 'w-full h-full object-cover') {
+            const c1 = palette[0] || '#9A7B4F';
+            const c2 = palette[1] || '#6E6A63';
+            const hasSrc = src && src.trim().length > 0;
+
+            return `
+                <div class="relative w-full h-full overflow-hidden bg-paperDark flex items-center justify-center">
+                    ${hasSrc ? `
+                        <img
+                            src="${src}"
+                            alt="${title}"
+                            loading="lazy"
+                            class="${imgClass}"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                        />
+                    ` : ''}
+                    <div style="display: ${hasSrc ? 'none' : 'flex'}; background: linear-gradient(135deg, ${c1}24 0%, ${c2}30 100%);"
+                         class="absolute inset-0 flex-col items-center justify-center p-3 text-center">
+                        <div class="w-8 h-8 rounded-full border border-ink/20 flex items-center justify-center mb-2" style="background-color: ${c1}20;">
+                            <svg class="w-4 h-4" style="color: ${c1};" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <span class="font-serif font-semibold text-xs text-ink leading-snug line-clamp-2">${title}</span>
+                        ${subtitle ? `<span class="font-mono text-[9px] text-inkLight mt-0.5">${subtitle}</span>` : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        /* ==================== LẤY TỌA ĐỘ ĐIỂM TỤ TỪ PHẦN TỬ ĐƯỢC CLICK ==================== */
+        function getClickOrigin(evt) {
+            if (evt && evt.currentTarget) {
+                const rect = evt.currentTarget.getBoundingClientRect();
+                return {
+                    x: Math.round(rect.left + rect.width / 2),
+                    y: Math.round(rect.top + rect.height / 2)
+                };
+            }
+            return { x: Math.round(window.innerWidth / 2), y: Math.round(window.innerHeight / 2) };
+        }
+
+        /* ==================== ĐỘNG CƠ CHUYỂN TẦNG SONG SONG (DUAL-LAYER TIME-TRAVEL) ==================== */
+        function navigateToLevel(targetLevel, eraId = null, milestoneId = null, evt = null) {
+            if (state.isTransitioning) return;
+            if (targetLevel === state.level && eraId === state.selectedEraId && milestoneId === state.selectedMilestoneId) return;
+
+            const prevLevel = state.level;
+            const direction = targetLevel > prevLevel ? 'in' : 'out';
+
+            // Xác định điểm tụ (originX, originY)
+            let origin = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
+            if (direction === 'in') {
+                origin = getClickOrigin(evt);
+                state.originHistory[prevLevel] = origin;
+            } else {
+                // Thu ngược về đúng điểm tụ đã lưu của tầng cha
+                origin = state.originHistory[targetLevel] || origin;
+            }
+
+            // Cập nhật state
+            if (targetLevel === 1) {
+                state.level = 1;
+                state.selectedEraId = null;
+                state.selectedMilestoneId = null;
+            } else if (targetLevel === 2) {
+                const eId = eraId || state.selectedEraId;
+                if (!eId) return;
+                state.level = 2;
+                state.selectedEraId = eId;
+                state.selectedMilestoneId = null;
+            } else if (targetLevel === 3) {
+                const eId = eraId || state.selectedEraId;
+                const mId = milestoneId || state.selectedMilestoneId;
+                if (!eId || !mId) return;
+                state.level = 3;
+                state.selectedEraId = eId;
+                state.selectedMilestoneId = mId;
+            }
+
+            state.isTransitioning = true;
+            updateHeaderAndIndicators();
+
+            const outgoingLayer = viewportStack.querySelector('.zoom-layer');
+            const incomingLayer = document.createElement('div');
+            incomingLayer.className = 'zoom-layer custom-scroll';
+            incomingLayer.innerHTML = buildLayerHTML(state.level);
+
+            const originStr = `${origin.x}px ${origin.y}px`;
+            incomingLayer.style.transformOrigin = originStr;
+
+            // Thiết lập trạng thái ban đầu của Incoming Layer
+            if (direction === 'in') {
+                incomingLayer.style.transform = 'scale3d(0.15, 0.15, 1)';
+                incomingLayer.style.opacity = '0';
+                incomingLayer.style.filter = 'blur(6px)';
+            } else {
+                incomingLayer.style.transform = 'scale3d(3.5, 3.5, 1)';
+                incomingLayer.style.opacity = '0';
+                incomingLayer.style.filter = 'blur(5px)';
+            }
+
+            viewportStack.appendChild(incomingLayer);
+            bindLayerInteractions(incomingLayer, state.level);
+
+            // Kích hoạt hiệu ứng tia phối cảnh Canvas
+            triggerWarpEffect(origin.x, origin.y, direction);
+
+            // Double requestAnimationFrame đảm bảo trình duyệt paint frame đầu trước khi kích hoạt GPU transition
+            requestAnimationFrame(() => {
+                requestAnimationFrame(() => {
+                    incomingLayer.classList.add('zoom-transition');
+                    incomingLayer.style.transform = 'scale3d(1, 1, 1)';
+                    incomingLayer.style.opacity = '1';
+                    incomingLayer.style.filter = 'blur(0px)';
+
+                    if (outgoingLayer) {
+                        outgoingLayer.style.pointerEvents = 'none';
+                        outgoingLayer.style.transformOrigin = originStr;
+                        outgoingLayer.classList.add('zoom-transition');
+
+                        if (direction === 'in') {
+                            outgoingLayer.style.transform = 'scale3d(3.8, 3.8, 1)';
+                            outgoingLayer.style.opacity = '0';
+                            outgoingLayer.style.filter = 'blur(4px)';
+                        } else {
+                            outgoingLayer.style.transform = 'scale3d(0.18, 0.18, 1)';
+                            outgoingLayer.style.opacity = '0';
+                            outgoingLayer.style.filter = 'blur(5px)';
+                        }
+                    }
+
+                    // Dọn dẹp tầng cũ sau khi chuyển cảnh hoàn tất
+                    setTimeout(() => {
+                        if (outgoingLayer && outgoingLayer.parentNode) {
+                            outgoingLayer.remove();
+                        }
+                        incomingLayer.classList.remove('zoom-transition');
+                        incomingLayer.style.filter = '';
+                        state.isTransitioning = false;
+                    }, 800);
+                });
+            });
+        }
+
+        function zoomOut() {
+            if (state.level === 3) navigateToLevel(2);
+            else if (state.level === 2) navigateToLevel(1);
+        }
+
+        /* ==================== DỰNG HTML CHO TỪNG TẦNG ==================== */
+        function buildLayerHTML(level) {
+            if (level === 1) return buildLevel1HTML();
+            if (level === 2) return buildLevel2HTML();
+            return buildLevel3HTML();
+        }
+
+        /* --- TẦNG 1: TIMELINE VĨ MÔ --- */
+        function buildLevel1HTML() {
+            const nodesHTML = ART_HISTORY_DATA.map((era, index) => {
+                const isTop = index % 2 === 0;
+                return `
+                    <div class="relative flex flex-col items-center shrink-0 w-[290px] sm:w-[340px] group select-none">
+                        <div class="h-[220px] sm:h-[240px] flex flex-col justify-end items-center pb-3 w-full">
+                            ${isTop ? `
+                                <button onclick="navigateToLevel(2, '${era.id}', null, event)" class="text-left w-[250px] sm:w-[270px] bg-paper border border-hairline hover:border-bronze p-3 shadow-sm hover:shadow-md transition-all duration-300 group-hover:-translate-y-1">
+                                    <div class="h-28 w-full overflow-hidden mb-2.5 border border-hairline/60">
+                                        ${createArtImageHTML(era.previewImage, era.title, era.period, era.palette)}
+                                    </div>
+                                    <div class="flex items-center justify-between gap-2 mb-1">
+                                        <span class="font-mono text-[11px] font-semibold text-bronze">${era.period}</span>
+                                        <span class="font-mono text-[10px] text-inkLight uppercase tracking-wider group-hover:text-bronze">Du hành →</span>
+                                    </div>
+                                    <h3 class="font-serif text-lg sm:text-xl font-bold text-ink leading-tight">${era.title}</h3>
+                                    <p class="text-xs text-inkLight mt-1 line-clamp-2 leading-relaxed">${era.subtitle}</p>
+                                </button>
+                                <div class="w-1 h-8 dotted-stem mt-1"></div>
+                            ` : `
+                                <div class="pb-6 text-center px-4">
+                                    <span class="font-mono text-xs text-inkLight/70 tracking-widest">${era.period}</span>
+                                </div>
+                            `}
+                        </div>
+
+                        <!-- Chấm tròn điểm tụ trên trục chính -->
+                        <button onclick="navigateToLevel(2, '${era.id}', null, event)" aria-label="Xem thời kỳ ${era.title}" class="relative z-10 flex items-center justify-center">
+                            <span class="${era.dotSize} rounded-full bg-ink border-4 border-paper shadow-md group-hover:bg-bronze group-hover:scale-125 transition-all duration-300 flex items-center justify-center">
+                                <span class="w-1.5 h-1.5 rounded-full bg-paper"></span>
+                            </span>
+                        </button>
+
+                        <div class="h-[220px] sm:h-[240px] flex flex-col justify-start items-center pt-3 w-full">
+                            ${!isTop ? `
+                                <div class="w-1 h-8 dotted-stem mb-1"></div>
+                                <button onclick="navigateToLevel(2, '${era.id}', null, event)" class="text-left w-[250px] sm:w-[270px] bg-paper border border-hairline hover:border-bronze p-3 shadow-sm hover:shadow-md transition-all duration-300 group-hover:translate-y-1">
+                                    <div class="h-28 w-full overflow-hidden mb-2.5 border border-hairline/60">
+                                        ${createArtImageHTML(era.previewImage, era.title, era.period, era.palette)}
+                                    </div>
+                                    <div class="flex items-center justify-between gap-2 mb-1">
+                                        <span class="font-mono text-[11px] font-semibold text-bronze">${era.period}</span>
+                                        <span class="font-mono text-[10px] text-inkLight uppercase tracking-wider group-hover:text-bronze">Du hành →</span>
+                                    </div>
+                                    <h3 class="font-serif text-lg sm:text-xl font-bold text-ink leading-tight">${era.title}</h3>
+                                    <p class="text-xs text-inkLight mt-1 line-clamp-2 leading-relaxed">${era.subtitle}</p>
+                                </button>
+                            ` : `
+                                <div class="pt-6 text-center px-4">
+                                    <span class="font-mono text-xs text-inkLight/70 tracking-widest">${era.period}</span>
+                                </div>
+                            `}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            return `
+                <div class="min-h-full pt-16 pb-16 flex flex-col justify-center">
+                    <div class="w-full max-w-7xl mx-auto px-4 sm:px-8 pt-4 pb-2 text-center">
+                        <div class="inline-block font-mono text-[10px] text-bronze uppercase tracking-[0.22em] mb-2">
+                            Tầng I · Trục Thời Gian Vĩ Mô
+                        </div>
+                        <h1 class="font-serif text-3xl sm:text-5xl font-bold text-ink tracking-tight">Lịch Sử Hội Họa</h1>
+                        <p class="text-xs sm:text-sm text-inkLight max-w-lg mx-auto mt-2">
+                            Chọn một thời kỳ trên trục để mở cánh cửa thời gian đi sâu vào các bậc thầy và kiệt tác.
+                        </p>
+                    </div>
+
+                    <div class="timeline-h-scroll w-full overflow-x-auto custom-scroll grab-cursor py-4">
+                        <div class="relative inline-flex items-center min-w-full justify-start lg:justify-center px-10 sm:px-20">
+                            <div class="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-1 dotted-axis pointer-events-none"></div>
+                            ${nodesHTML}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        /* --- TẦNG 2: TIMELINE CHI TIẾT THỜI KỲ --- */
+        function buildLevel2HTML() {
+            const era = ART_HISTORY_DATA.find(e => e.id === state.selectedEraId);
+            if (!era) return '';
+
+            const milestonesHTML = era.milestones.map((m, idx) => `
+                <div class="relative flex flex-col items-center shrink-0 w-[280px] sm:w-[320px] group select-none">
+                    <button onclick="navigateToLevel(3, '${era.id}', '${m.id}', event)" class="w-[210px] sm:w-[230px] flex flex-col items-center text-center group-hover:-translate-y-1.5 transition-transform duration-300">
+                        <div class="w-full h-[220px] sm:h-[245px] overflow-hidden border border-ink/15 shadow-sm group-hover:shadow-xl group-hover:border-bronze transition-all bg-paperDark relative">
+                            ${createArtImageHTML(m.coverImage, m.title, m.period, m.palette)}
+                            <div class="absolute top-2 left-2 bg-paper/90 backdrop-blur-sm px-2 py-0.5 font-mono text-[9px] text-ink border border-hairline">
+                                FIG. 0${idx + 1}
+                            </div>
+                        </div>
+                        <span class="font-mono text-xs font-semibold text-bronze mt-3">${m.period}</span>
+                    </button>
+
+                    <div class="w-1 h-7 dotted-stem my-1"></div>
+
+                    <button onclick="navigateToLevel(3, '${era.id}', '${m.id}', event)" class="relative z-10 w-5 h-5 rounded-full bg-bronze border-4 border-paper shadow group-hover:scale-125 transition-transform"></button>
+
+                    <button onclick="navigateToLevel(3, '${era.id}', '${m.id}', event)" class="mt-4 text-center px-3 max-w-[260px]">
+                        <div class="font-mono text-[10px] uppercase tracking-widest text-inkLight mb-1">${m.role}</div>
+                        <h3 class="font-serif text-xl font-bold text-ink group-hover:text-bronze transition-colors">${m.title}</h3>
+                        <p class="text-xs text-inkLight mt-2 leading-relaxed line-clamp-3">${m.shortDesc}</p>
+                        <div class="inline-flex items-center gap-1 mt-3 font-mono text-[10px] text-bronze font-medium border-b border-bronze/40 pb-0.5 uppercase tracking-wider">
+                            <span>Mở bảng tư liệu (${m.artworks.length})</span>
+                            <span>→</span>
+                        </div>
+                    </button>
+                </div>
+            `).join('');
+
+            return `
+                <div class="min-h-full pt-16 pb-16 flex flex-col justify-center">
+                    <div class="w-full max-w-6xl mx-auto px-4 sm:px-8 pt-4 pb-3 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-hairline/80 mb-4">
+                        <div>
+                            <div class="flex items-center gap-2.5 mb-1">
+                                <span class="font-mono text-[11px] px-2 py-0.5 bg-ink text-paper">${era.period}</span>
+                                <span class="font-mono text-[10px] text-inkLight uppercase tracking-widest">Tầng II · Cột mốc & Họa sĩ</span>
+                            </div>
+                            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-ink">${era.title}</h1>
+                        </div>
+                        <p class="text-xs sm:text-sm text-inkLight max-w-md leading-relaxed">${era.summary}</p>
+                    </div>
+
+                    <div class="timeline-h-scroll w-full overflow-x-auto custom-scroll grab-cursor py-4">
+                        <div class="relative inline-flex items-start min-w-full justify-start lg:justify-center gap-6 sm:gap-12 px-8 sm:px-16">
+                            <div class="absolute left-0 right-0 top-[292px] sm:top-[317px] h-[1px] bg-ink/25 pointer-events-none"></div>
+                            ${milestonesHTML}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        /* --- TẦNG 3: THƯ VIỆN MOODBOARD KHẢM NGẪU HỨNG (INSPIRATION SHEET) --- */
+        function buildLevel3HTML() {
+            const era = ART_HISTORY_DATA.find(e => e.id === state.selectedEraId);
+            const milestone = era ? era.milestones.find(m => m.id === state.selectedMilestoneId) : null;
+            if (!era || !milestone) return '';
+
+            const coords = MOSAIC_LAYOUTS[milestone.layout] || MOSAIC_LAYOUTS.clusterA;
+
+            const tilesHTML = milestone.artworks.map((art, idx) => {
+                const pos = coords[idx] || [1, 2, 1, 1];
+                const [colStart, colSpan, rowStart, rowSpan] = pos;
+                const heroMobileClass = idx === 0 ? 'tile-hero-mobile' : '';
+
+                return `
+                    <div onclick="openArtworkModal(${idx})"
+                         style="grid-column: ${colStart} / span ${colSpan}; grid-row: ${rowStart} / span ${rowSpan};"
+                         class="moodboard-tile ${heroMobileClass} group">
+                        ${createArtImageHTML(art.image, art.title, art.year, art.palette)}
+                        <!-- Dải chú thích tối giản chỉ hiện khi hover -->
+                        <div class="moodboard-caption absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/85 via-ink/55 to-transparent px-3 pt-6 pb-2.5 pointer-events-none">
+                            <div class="font-serif text-xs sm:text-sm text-paper font-medium leading-tight truncate">${art.title}</div>
+                            <div class="font-mono text-[9px] text-paper/75 mt-0.5">${art.year}</div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            return `
+                <div class="min-h-full bg-[#FAF9F6] pt-20 pb-16 px-5 sm:px-10 lg:px-14 flex flex-col justify-between relative">
+                    
+                    <!-- Góc trên trái: Neo tiêu đề tối giản kiểu tờ cảm hứng kiến trúc -->
+                    <div class="max-w-xs z-10 mb-8 lg:mb-0">
+                        <div class="font-mono text-[10px] tracking-[0.2em] text-bronze uppercase mb-1">
+                            ${milestone.catalog} · ${era.title}
+                        </div>
+                        <h1 class="font-serif text-2xl sm:text-3xl font-bold text-ink tracking-tight uppercase leading-none">
+                            ${milestone.title}
+                        </h1>
+                        <div class="font-mono text-[11px] text-inkLight mt-1.5">
+                            ${milestone.period} — ${milestone.role}
+                        </div>
+                    </div>
+
+                    <!-- Trung tâm: Cụm khảm bất đối xứng lơ lửng giữa khoảng trắng rộng -->
+                    <div class="flex-1 flex items-center justify-center py-6 sm:py-10">
+                        <div class="moodboard-grid">
+                            ${tilesHTML}
+                        </div>
+                    </div>
+
+                    <!-- Góc dưới trái: Chú thích lưu trữ tinh gọn -->
+                    <div class="max-w-md z-10 mt-6 lg:mt-0 pb-6 md:pb-8">
+                        <div class="w-8 h-[1px] bg-bronze/60 mb-2.5"></div>
+                        <p class="text-[11px] sm:text-xs text-inkLight leading-relaxed">
+                            <span class="font-mono font-semibold text-ink uppercase tracking-wider mr-1.5">Ghi chú tư liệu:</span>
+                            ${milestone.bio}
+                        </p>
+                    </div>
+
+                </div>
+            `;
+        }
+
+        /* ==================== CẬP NHẬT HEADER & CHỈ BÁO ==================== */
+        function updateHeaderAndIndicators() {
+            const era = ART_HISTORY_DATA.find(e => e.id === state.selectedEraId);
+            const milestone = era ? era.milestones.find(m => m.id === state.selectedMilestoneId) : null;
+
+            let crumbs = `
+                <button onclick="navigateToLevel(1)" class="${state.level === 1 ? 'text-ink font-semibold' : 'text-inkLight hover:text-bronze'} transition-colors">
+                    Tổng quan
+                </button>
+            `;
+            if (era) {
+                crumbs += `
+                    <span class="text-hairline">›</span>
+                    <button onclick="navigateToLevel(2, '${era.id}')" class="${state.level === 2 ? 'text-ink font-semibold' : 'text-inkLight hover:text-bronze'} transition-colors">
+                        ${era.title}
+                    </button>
+                `;
+            }
+            if (milestone) {
+                crumbs += `
+                    <span class="text-hairline">›</span>
+                    <span class="text-bronze font-semibold">${milestone.title}</span>
+                `;
+            }
+            breadcrumbEl.innerHTML = crumbs;
+
+            if (state.level > 1) {
+                btnZoomOut.classList.remove('hidden');
+                btnZoomOut.classList.add('flex');
+            } else {
+                btnZoomOut.classList.add('hidden');
+                btnZoomOut.classList.remove('flex');
+            }
+
+            const ind1 = document.getElementById('ind-lvl-1');
+            const ind2 = document.getElementById('ind-lvl-2');
+            const ind3 = document.getElementById('ind-lvl-3');
+
+            ind1.querySelector('span').className = `w-2 h-2 rounded-full ${state.level === 1 ? 'bg-bronze ring-4 ring-bronze/20' : 'bg-hairline'}`;
+            ind1.className = `flex items-center gap-1.5 transition-colors hover:text-bronze ${state.level === 1 ? 'text-ink font-semibold' : 'text-inkLight'}`;
+
+            ind2.disabled = !era;
+            ind2.querySelector('span').className = `w-2 h-2 rounded-full ${state.level === 2 ? 'bg-bronze ring-4 ring-bronze/20' : 'bg-hairline'}`;
+            ind2.className = `flex items-center gap-1.5 transition-colors disabled:opacity-35 disabled:cursor-not-allowed hover:text-bronze ${state.level === 2 ? 'text-ink font-semibold' : 'text-inkLight'}`;
+
+            ind3.querySelector('span').className = `w-2 h-2 rounded-full ${state.level === 3 ? 'bg-bronze ring-4 ring-bronze/20' : 'bg-hairline'}`;
+            ind3.className = `flex items-center gap-1.5 ${state.level === 3 ? 'text-ink font-semibold opacity-100' : 'opacity-35 text-inkLight'}`;
+        }
+
+        /* ==================== KÉO CHUỘT & CUỘN NGANG ==================== */
+        function bindLayerInteractions(layerEl, level) {
+            if (level === 1 || level === 2) {
+                const slider = layerEl.querySelector('.timeline-h-scroll');
+                if (!slider) return;
+
+                let isDown = false;
+                let startX;
+                let scrollLeft;
+
+                slider.addEventListener('mousedown', (e) => {
+                    if (e.target.closest('button')) return;
+                    isDown = true;
+                    startX = e.pageX - slider.offsetLeft;
+                    scrollLeft = slider.scrollLeft;
+                });
+                slider.addEventListener('mouseleave', () => { isDown = false; });
+                slider.addEventListener('mouseup', () => { isDown = false; });
+                slider.addEventListener('mousemove', (e) => {
+                    if (!isDown) return;
+                    e.preventDefault();
+                    const x = e.pageX - slider.offsetLeft;
+                    slider.scrollLeft = scrollLeft - (x - startX) * 1.4;
+                });
+                slider.addEventListener('wheel', (e) => {
+                    if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+                        slider.scrollLeft += e.deltaY;
+                    }
+                }, { passive: true });
+            }
+        }
+
+        /* ==================== LIGHTBOX XEM CHI TIẾT TÁC PHẨM ==================== */
+        function getCurrentMilestone() {
+            const era = ART_HISTORY_DATA.find(e => e.id === state.selectedEraId);
+            return era ? era.milestones.find(m => m.id === state.selectedMilestoneId) : null;
+        }
+
+        function openArtworkModal(index) {
+            const milestone = getCurrentMilestone();
+            if (!milestone || !milestone.artworks[index]) return;
+            state.activeArtworkIndex = index;
+            renderModalContent();
+
+            const modal = document.getElementById('artwork-modal');
+            const backdrop = modal.querySelector('.modal-backdrop');
+            const content = modal.querySelector('.modal-content');
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            requestAnimationFrame(() => {
+                backdrop.classList.remove('opacity-0');
+                backdrop.classList.add('opacity-100');
+                content.classList.remove('opacity-0', 'scale-95');
+                content.classList.add('opacity-100', 'scale-100');
+            });
+        }
+
+        function renderModalContent() {
+            const milestone = getCurrentMilestone();
+            if (!milestone) return;
+            const art = milestone.artworks[state.activeArtworkIndex];
+            if (!art) return;
+
+            document.getElementById('modal-year').textContent = art.year;
+            document.getElementById('modal-counter').textContent = `0${state.activeArtworkIndex + 1} / 0${milestone.artworks.length}`;
+            document.getElementById('modal-title').textContent = art.title;
+            document.getElementById('modal-artist').textContent = art.artist;
+            document.getElementById('modal-medium').textContent = art.medium;
+            document.getElementById('modal-museum').textContent = art.museum;
+            document.getElementById('modal-story').textContent = art.story;
+            document.getElementById('modal-era-tag').textContent = milestone.catalog;
+
+            const imgContainer = document.getElementById('modal-image-container');
+            imgContainer.innerHTML = createArtImageHTML(
+                art.image,
+                art.title,
+                `${art.artist} (${art.year})`,
+                art.palette,
+                'max-h-[55vh] md:max-h-[74vh] w-auto object-contain shadow-md'
+            );
+        }
+
+        function stepArtwork(delta) {
+            const milestone = getCurrentMilestone();
+            if (!milestone || state.activeArtworkIndex === null) return;
+            const total = milestone.artworks.length;
+            state.activeArtworkIndex = (state.activeArtworkIndex + delta + total) % total;
+            renderModalContent();
+        }
+
+        function closeArtworkModal() {
+            const modal = document.getElementById('artwork-modal');
+            const backdrop = modal.querySelector('.modal-backdrop');
+            const content = modal.querySelector('.modal-content');
+
+            backdrop.classList.remove('opacity-100');
+            backdrop.classList.add('opacity-0');
+            content.classList.remove('opacity-100', 'scale-100');
+            content.classList.add('opacity-0', 'scale-95');
+
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                state.activeArtworkIndex = null;
+            }, 280);
+        }
+
+        /* ==================== PHÍM TẮT ==================== */
+        document.addEventListener('keydown', (e) => {
+            if (state.activeArtworkIndex !== null) {
+                if (e.key === 'Escape') closeArtworkModal();
+                else if (e.key === 'ArrowRight') stepArtwork(1);
+                else if (e.key === 'ArrowLeft') stepArtwork(-1);
+                return;
+            }
+            if (e.key === 'Escape' && state.level > 1) {
+                zoomOut();
+            }
+        });
+
+        /* ==================== KHỞI TẠO BAN ĐẦU ==================== */
+        window.onload = function() {
+            const initialLayer = document.createElement('div');
+            initialLayer.className = 'zoom-layer custom-scroll';
+            initialLayer.innerHTML = buildLevel1HTML();
+            viewportStack.appendChild(initialLayer);
+            bindLayerInteractions(initialLayer, 1);
+            updateHeaderAndIndicators();
+        };
+    </script>
+</body>
+</html>
